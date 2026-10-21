@@ -22,7 +22,7 @@ The user is not technical and does not use Git. **You (Claude) handle all Git an
 1. `docs/MASTER_GUIDE.md`: the beginner guide (what is where, what to do).
 2. `docs/claude_memory/`: your memory from earlier sessions. Treat it as true background.
    - If your own memory folder is empty, copy these files into it.
-   - Files: `nukeit-project-context.md`, `nukeit-deliverable-preferences.md`, `nukeit-scripting-playbook.md`.
+   - Files: `nukeit-project-context.md`, `nukeit-deliverable-preferences.md`, `nukeit-scripting-playbook.md`, `nukeit-github-repo.md`.
 3. `nukeit/playbook/nukeit_scripting_playbook.md`: read before writing ANY NukeIt script.
 4. `docs/PROJECT_HISTORY.md`: what was done, when, why, and what is next.
 5. `docs/STATS.md`: the key numbers.
