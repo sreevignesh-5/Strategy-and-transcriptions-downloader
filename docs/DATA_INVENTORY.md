@@ -1,6 +1,6 @@
 # Data inventory: every file in this repo
 
-274 files, about 73 MB in total. Regenerated on 21 Oct 2026 by the main session.
+277 files, about 108 MB in total. Regenerated on 21 Oct 2026 by the main session.
 
 | File | Size | What it is |
 |---|---|---|
@@ -78,11 +78,14 @@
 | `archive/chat1_thinkschool_working_files/t/yt_transcripts_output/videos.json` | 1 KB | Chat 1: first test runs of yt_transcripts.py (history only) |
 | `archive/chats/01_thinkschool_chat_2026-10-01_to_10-08.md` | 35 KB | Readable copy of chat 1 (Think School, 1-8 Oct 2026) |
 | `archive/chats/02_nukeit_chat_2026-10-01_to_10-20.md` | 222 KB | Readable copy of chat 2 (fork of chat 1, then NukeIt, to 20 Oct 2026) |
+| `archive/chats/03_nukeit_chat_2026-10-20_to_10-21.md` | 372 KB | Readable copy of chat 3 (reels, playbook, scripts, GitHub push, audit, cleanup; 20-21 Oct 2026) |
+| `archive/cleanup_log_2026-10-21.md` | 6 KB | Exactly what was deleted or moved to the Recycle Bin on 21 Oct 2026, and what was kept |
 | `archive/conversation_readable.md` | 297 KB | Readable copy of chat 3 up to the first GitHub push (it includes chats 1-2 because of the forks) |
 | `archive/handover_audit_2026-10-21_raw_output.txt` | 264 KB | Raw output of the 21 Oct 2026 handover audit (89 findings, 33 fixes) |
 | `archive/session-export-2026-10-21.zip` | 28.6 MB | Raw export of chat 3 up to 18:43 on 21 Oct 2026 (superseded by the chat 3 final zip) |
 | `archive/session-export-chat1-aa4d0edc.zip` | 3.4 MB | Raw chat 1 history (jsonl + subagents + tool results), zipped |
 | `archive/session-export-chat2-ff8235d6.zip` | 8.1 MB | Raw chat 2 history (jsonl + subagents + tool results), zipped |
+| `archive/session-export-chat3-29da89a2-final.zip` | 35.0 MB | Raw chat 3 history, final export after the cleanup, zipped |
 | `CLAUDE.md` | 20 KB | Rules Claude Code loads automatically: how to act, do's and don'ts |
 | `docs/claude_memory/MEMORY.md` | 1 KB | Index of the Claude memory notes |
 | `docs/claude_memory/nukeit-deliverable-preferences.md` | 4 KB | Memory: the user's writing and layout rules |
@@ -92,7 +95,7 @@
 | `docs/claude_memory/thinkschool-research.md` | 3 KB | Think School memory note: how the 199 videos were chosen, missing #164 (cT93a0ENcqg) with the manual route, the main files (start with ThinkSchool_Analysis_and_Findings.md), findings.md 1.9 blueprint, extra_versions of unknown origin, Case_Study_Machine.html, account-level case-study skills, chat-1 archive, re-download rules, and the research-engine goal. |
 | `docs/DATA_INVENTORY.md` | - | This file |
 | `docs/MASTER_GUIDE.md` | 30 KB | Beginner guide: setup, map, what each chat was for, tools, cleanup, next steps |
-| `docs/PROJECT_HISTORY.md` | 17 KB | Timeline, decisions and open tasks |
+| `docs/PROJECT_HISTORY.md` | 18 KB | Timeline, decisions and open tasks |
 | `docs/STARTER_PROMPTS.md` | 7 KB | Copy-paste prompts for a new Claude account |
 | `docs/STATS.md` | 10 KB | Key numbers: channel, long-form, Shorts, reels, Think School |
 | `nukeit/briefs/archive/nukeit_topic_brief_v1_2026-10-20.html` | 60 KB | Long-form brief v1 (SUPERSEDED; kept for extra cards, minute plans, scoring) |

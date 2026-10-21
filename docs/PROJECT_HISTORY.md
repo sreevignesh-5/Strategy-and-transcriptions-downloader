@@ -154,7 +154,7 @@ The readable copies leave out tool calls and tool output. The raw zips have ever
     - 8 auditors found 89 issues, merged into 33 fixes. The raw output is `archive/handover_audit_2026-10-21_raw_output.txt`.
     - The fixes saved what existed only on the laptop: the Instagram reel transcript, chats 1 and 2 (readable and raw), the research sources and analysis scripts, the 68-reel labels and posting times, the Instagram profile snapshot (in `STATS.md`), brief v1, the `transcribe` skill, the user's Case Study Machine page, and the exact package versions (`tools/requirements-lock.txt`, `tools/requirements-demucs-lock.txt`).
     - **Kept on the laptop by the user's decision (not on GitHub):** `Desktop\Transcription download\audio`, `Desktop\Transcription download\vocals`, `Downloads\Nuke assets\auidos`, and every other audio or video file.
-    - **Planned and approved for deletion.** See `archive/cleanup_log_2026-10-21.md` (added after the cleanup) for exactly what was removed:
+    - **Done on 21 Oct 2026, about 16 GB freed** (free space went from 59.3 GB to 75.2 GB). Data files went to the Recycle Bin; software and caches were deleted. See `archive/cleanup_log_2026-10-21.md` for exactly what was removed:
       - the two Python environments, `.venv` (about 2.4 GB) and `.venv-demucs` (about 4.4 GB). The setup scripts rebuild them;
       - the downloaded AI model cache, `~/.cache/huggingface` (about 4.4 GB). It downloads again on first use;
       - the pip download cache (about 4.8 GB);
