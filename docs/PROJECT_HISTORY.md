@@ -1,8 +1,39 @@
 # Project history: what we did, why, and what's next
 
-Everything here happened in October 2026 with Claude Code (desktop app). The full chat is saved in `archive/`:
-- `conversation_readable.md`: the readable copy, 206 messages;
-- `session-export-2026-10-21.zip`: the raw export.
+Everything here happened in October 2026 with Claude Code (desktop app), across **3 chats**.
+
+- The repo always has the latest state. The old chats do not.
+- Don't continue an old chat. Start a new chat in the repo folder instead (see `STARTER_PROMPTS.md`).
+
+## The 3 chats
+
+| Chat | Title in the Claude app sidebar | Folder it was opened in | Session ID | Dates (2026) | What it did |
+|---|---|---|---|---|---|
+| **Chat 1** | YouTube transcript extraction tool | `C:\Sree\New folder\Code\New folder` (later deleted) | `aa4d0edc-e2b1-4609-8e55-32f9036a307b` | 1 to 8 Oct | Think School: items 1 to 6 below |
+| **Chat 2** | YouTube transcript extraction tool (fork) | `Desktop\Transcription download` | `ff8235d6-0191-4baa-8929-7d0486ab8b31` | 1 to 20 Oct (its first part repeats chat 1) | Items 7 to 9: rebuilt the lost Think School files, NukeIt transcripts, long-form brief up to the user's line-by-line Sun TV opening |
+| **Chat 3** | YouTube transcript extraction tool (fork) | same folder | `29da89a2-26a4-49ff-a15b-5d90a56e7049` | 20 to 21 Oct | Items 9 to 15: zigzag openings, reels brief, playbook, Reels 1 and 2, GitHub push, deep audit and cleanup |
+
+Things to know:
+- Chats 2 and 3 have the same title, so use the session ID to tell them apart.
+- Each chat started as a copy (fork) of the one before. So chat 2 first repeats chat 1's messages, and chat 3 first repeats chat 2's.
+- Chat 2's last request (zigzag openings) was interrupted there and finished in chat 3.
+
+## Where the chats are saved (`archive/`)
+
+| File | Which chat | What it holds |
+|---|---|---|
+| `archive/chats/01_thinkschool_chat_2026-10-01_to_10-08.md` | Chat 1 | Readable copy: your messages and Claude's replies (31 messages) |
+| `archive/chats/02_nukeit_chat_2026-10-01_to_10-20.md` | Chat 2 | Readable copy (88 messages; the first part repeats chat 1) |
+| `archive/chats/03_nukeit_chat_2026-10-20_to_10-21.md` | Chat 3 | Readable copy, exported at the very end of chat 3 so it covers the push, the audit and the cleanup |
+| `archive/conversation_readable.md` | Chat 3, up to 18:43 IST on 21 Oct | The first readable copy (206 messages). Because of the forks, it also holds the messages of chats 1 and 2 |
+| `archive/session-export-2026-10-21.zip` | Chat 3, up to 18:43 IST on 21 Oct | Raw export: the session file with every tool call, plus its subagent and tool-result files |
+| `archive/session-export-chat1-aa4d0edc.zip` | Chat 1 | Raw export: the session file plus its folder (subagents and tool results) |
+| `archive/session-export-chat2-ff8235d6.zip` | Chat 2 | Raw export: the session file plus its folder (subagents and tool results) |
+| `archive/session-export-chat3-29da89a2-final.zip` | Chat 3, complete | Final raw export, added as the very last step after the cleanup |
+| `archive/chat1_thinkschool_working_files/` | Chat 1 | Chat 1's scratch files (batch notes, test runs). History only |
+| `archive/handover_audit_2026-10-21_raw_output.txt` | Chat 3 | Raw output of the deep audit on 21 Oct (item 15) |
+
+The readable copies leave out tool calls and tool output. The raw zips have everything.
 
 ## Why this work exists
 
@@ -13,27 +44,54 @@ Everything here happened in October 2026 with Claude Code (desktop app). The ful
   3. fresh, fact-checked topics;
   4. finished scripts.
 - Think School came first. It's the gold standard for Indian business case studies, so we studied how they research and structure episodes.
+- **The user's Think School goal:** decode Think School's research pattern to build their own "research engine like Think School", and ask questions of one transcripts file.
+  - The blueprint is `thinkschool/findings.md` section 1.9 (a 13-step research brief).
+  - Section 1.10 lists useful questions to ask.
 
 ## Timeline
 
-### Phase 1: Think School (earlier chat, before the fork)
+### Phase 1: Think School (Chat 1, 1 to 8 Oct)
 
 1. **Bulk transcripts.** The user asked for 200 videos using a GitHub tool they found (`roundyyy/yt-bulk-subtitles-downloader`), used "safely".
-   - We built our own safer tool instead: `tools/youtube_captions/yt_transcripts.py`.
-   - **Decision:** try the methods in order (Apify cloud, then local API, then yt-dlp), and stop on IP blocks. No proxies, no cookies.
-   - YouTube blocked the local IP (IpBlocked/429), so the cloud method (Apify) did the bulk of the work.
+   - Claude read the tool first and did not run it, because it works around YouTube blocks with free proxies.
+   - The first script (`fetch_transcripts.py`) was blocked by YouTube at once (IpBlocked). A one-video test with yt-dlp got HTTP 429 too.
+   - **Decision:** use Apify (cloud), with the free methods as fallbacks, each tried only once. No proxies, no cookies, stop on IP blocks.
+   - **The transcripts came from the Apify connector inside Claude**, not from a script:
+     - actor `johnvc/YoutubeTranscripts`;
+     - 3 runs (100 + 100 + 24 videos), languages en and hi;
+     - a $0.10 cap per run, a few cents in total.
+     - `build_from_apify.py` turned the results into files.
+   - The reusable tool `tools/youtube_captions/yt_transcripts.py` and its runbook were built later, on 6 Oct, from this experience.
+     - Its own Apify step was only tested with a fake token (it gave the expected "invalid token" error).
+     - On the first real use, run it with `--limit 5` and check that 5 transcripts arrive before a big job.
+   - Chat 3's reel research used the same connector, with actor `apify/instagram-reel-scraper`.
+   - **A new Claude account has no Apify connector.** Do one of these:
+     - connect your own Apify account in Claude (Settings > Connectors);
+     - or get a token from Apify (Settings > API & Integrations) and paste it only into the session as `APIFY_TOKEN`, never into a file.
+   - Links the user gave:
+     - https://www.youtube.com/@ThinkSchool/videos
+     - https://github.com/roundyyy/yt-bulk-subtitles-downloader (read, not used)
+     - https://www.reddit.com/r/notebooklm/comments/1qgcoxm/free_tool_for_bulk_downloading_transcripts_from/
 2. **Scope changed:** the latest 200 *solo case studies*, 10-40 minutes, no podcasts. The result is 199 transcripts (#164 is age-restricted).
 3. **Analysis:**
    - Ten parallel readers took 20 transcripts each, then the notes were merged.
    - The output is `thinkschool/ThinkSchool_Analysis_and_Findings.md` and `findings.md`.
-4. **Claude Project files:** the transcripts and findings were packed into 1-2 files ("just pile up, don't research again"). They're in `thinkschool/extra_versions/`.
+4. **Claude Project files:** the user asked for 2 full files (one for transcripts, one for analysis and findings), with no new research. The result:
+   - `thinkschool/ThinkSchool_Analysis_and_Findings.md`: findings, index of all 200 videos and per-video notes (about 83,000 words). Start here.
+   - `thinkschool/ThinkSchool_Transcripts_199.md`: all 199 transcripts (about 683,000 words). Ask about one video by its number.
+   - The 765,000-word combined file and its 3 NotebookLM split files were deleted on purpose.
+   - `thinkschool/extra_versions/`: the 40K and "context optimized" files were **not made in these chats**. They were found in Downloads, dated 4 Oct 2026, and their origin is unknown. The `_2026-10-01_first_version.md` file there is the 1 Oct first build of the analysis file.
+   - `thinkschool/research_engine/Case_Study_Machine.html`: the user's own "Case Study Machine" page, found in Downloads (8 Oct). It was made outside these 3 chats.
 5. **Runbook for a senior:** `tools/youtube_captions/YouTube_Transcript_Runbook.md`, so anyone can re-run the download from Claude Code.
-6. **Instagram reel transcript** (`DeLw2M6mx8n`): this was done, then lost. **It has not been redone.**
+6. **Instagram reel transcript** (`DeLw2M6mx8n`):
+   - It's a 29-second English reel by Griffin Wooldridge about Claude Opus 5.5 making motion graphics, and the "Prompt Motion" gallery.
+   - It was made with the user's own `transcribe` skill, which lived only on the laptop. A copy is now in `tools/transcribe_skill/`.
+   - The file was lost with the old folder. The text was recovered from the chat history on 21 Oct 2026: `other/instagram_reel_DeLw2M6mx8n_transcript.md`.
 
-### Phase 2: NukeIt (this chat, after the fork)
+### Phase 2: NukeIt (Chats 2 and 3, 20 to 21 Oct)
 
-7. **Rebuilt the lost files** (runbook, script) in `Desktop\Transcription download`.
-8. **NukeIt long-form transcripts.** YouTube has no Tamil captions for these videos, so we built the Tanglish Whisper pipeline (`tools/tanglish_whisper/`):
+7. **Rebuilt the lost files** (runbook, script) in `Desktop\Transcription download` (Chat 2).
+8. **NukeIt long-form transcripts** (Chat 2). YouTube has no Tamil captions for these videos, so we built the Tanglish Whisper pipeline (`tools/tanglish_whisper/`):
    - Demucs removes the music.
    - Whisper large-v3 transcribes the Tamil.
    - Loop repair and gap fill catch Whisper's failures.
@@ -41,7 +99,7 @@ Everything here happened in October 2026 with Claude Code (desktop app). The ful
    - **Key lessons:** English hints make Whisper translate; Whisper's default thresholds drop Tamil speech.
 
    The user stopped it after 6-7 videos because they already had 6 transcripts from Gemini. Together these cover all 12 talking videos (see `nukeit/transcripts/README.md`).
-9. **Long-form topic brief.** We analysed all 12 transcripts plus the stats, then went through many revisions with the user. The **final 6, in the user's order**:
+9. **Long-form topic brief** (Chat 2; the zigzag openings were finished in Chat 3). We analysed all 12 transcripts plus the stats, then went through many revisions with the user. The **final 6, in the user's order**:
    1. Sun TV: one family owns Jailer 2 & 3 cricket teams.
    2. CSK without Dhoni: No.1 brand to No.4.
    3. Campa Cola vs Coke & Pepsi (and Bovonto), with Ajith Kumar promoting Campa.
@@ -56,7 +114,11 @@ Everything here happened in October 2026 with Claude Code (desktop app). The ful
      - No emojis or images in the money map.
      - No em dashes.
      - "We" voice.
-10. **Reels topic brief** (a NEW page, separate from long-form). We studied all 68 reels, then picked 6 fresh topics:
+   - **Openings:** the user dictated their own openings, then a line-by-line Sun TV opening, then asked for all openings in that style with zigzag lines. Chat 2 was interrupted at that last request, and chat 3 finished it.
+     - The zigzag pass also trimmed a few of the user's words (for example "varala-nu vechukkonga" in CSK and "Indha varusham" in Diwali).
+     - The user's exact text and the full list of dropped words are in `nukeit/briefs/longform_openings_user_text.md`. Ask the user whether to restore them.
+   - **Brief v1** (5 topics, including UPI and the ₹2,500 / Tamil Nadu debt topic, with minute-by-minute video plans, Shorts to cut, thumbnail ideas and a scoring table) is archived at `nukeit/briefs/archive/nukeit_topic_brief_v1_2026-10-20.html`. It is superseded. Its omni-bus topic is DO NOT PITCH.
+10. **Reels topic brief** (Chat 3; a NEW page, separate from long-form). We studied all 68 reels, then picked 6 fresh topics:
     1. Who really owns Anirudh's hit songs? (Sun/Kaviya Maran wedding hook)
     2. Why Zoho gave no hike this year.
     3. The "wastage" line on your jewellery bill.
@@ -64,41 +126,77 @@ Everything here happened in October 2026 with Claude Code (desktop app). The ful
     5. Pink tax: real or myth?
     6. One wedding = 2x a child's education.
     - Page: `nukeit/briefs/nukeit_reels_brief.html`, published at https://claude.ai/artifact/SDTHyRgXJN3i74oycje1iA.
-    - Research and fact-checks: `nukeit/research/`.
+    - Research and fact-checks: `nukeit/research/`. The full research workflow result is `nukeit/research/reels_workflow_full_result_2026-10-20.json`, and the downloaded sources are in `nukeit/research/source_documents/`.
     - **Verified examples:**
       - The UPI fee news was confirmed through the Finance Ministry FAQ.
       - The reception on 21 Nov 2026 in Chennai was reported via the Telangana CMO. The couple had not personally confirmed it, and the Greece ceremony is unverified.
-11. **Scripting decode.** A line-by-line study of 68 reels and 12 long-form scripts produced `nukeit/playbook/nukeit_scripting_playbook.md` (10.6K words). It covers:
+11. **Scripting decode** (Chat 3). A line-by-line study of 68 reels and 12 long-form scripts produced `nukeit/playbook/nukeit_scripting_playbook.md` (10.6K words). It covers:
     - the formula and hook library;
     - curiosity knots and payoffs;
     - the CTA library and common fails;
     - 15 enhancement rules and a 24-point checklist.
 
-    It's also saved as Claude memory (`docs/claude_memory/`).
-12. **Reel 1 script (Anirudh/Hukum):**
+    It's also saved as Claude memory (`docs/claude_memory/`). The evidence behind its numbers:
+    - `nukeit/data/reel_labels.tsv`: the hand-coded pillar, format and timing of every reel (see the content pillars in `STATS.md`);
+    - `nukeit/data/reel_post_times_ist.tsv`: posting date and time of every reel;
+    - `nukeit/research/analysis_scripts/`: the scripts that made the numbers;
+    - `nukeit/playbook/playbook_workflow_result_with_v1_critique.json`: the full workflow result, with the critique of the first draft.
+12. **Reel 1 script (Anirudh/Hukum)** (Chat 3):
     - Many rounds: add layers, make it crisp, the user's own rewrite, "what's missing vs NukeIt", fix all.
     - **The user's final version** became a PDF: headings only, no colour highlight, speaker "Prabha" not "Host".
     - Files: `nukeit/scripts/reels/Reel1_Anirudh_Hukum_Script.pdf` and `.md`.
-13. **Reel 2 script (Zoho):**
+13. **Reel 2 script (Zoho)** (Chat 3):
     - The user asked for a technical word to keep viewers watching to the end, so the reveal became "Inference!".
     - It's a draft and not yet approved: `nukeit/scripts/reels/Reel2_Zoho_Inference_Script.md`.
-14. **GitHub push (21 Oct 2026).** Everything was organised into this repo, with guides for a new device or account, so the local copies can be deleted to free space.
+14. **GitHub push (21 Oct 2026, Chat 3).** Everything was organised into this repo, with guides for a new device or account, so the local copies can be deleted to free space.
+15. **Deep audit and local cleanup (21 Oct 2026, Chat 3).**
+    - The user asked for one deep check, before deleting anything: is everything they asked for, every file and every chat on GitHub, and can a new Claude account set up from it? The user's rule: **don't delete the audios, don't delete the vocals.**
+    - 8 auditors found 89 issues, merged into 33 fixes. The raw output is `archive/handover_audit_2026-10-21_raw_output.txt`.
+    - The fixes saved what existed only on the laptop: the Instagram reel transcript, chats 1 and 2 (readable and raw), the research sources and analysis scripts, the 68-reel labels and posting times, the Instagram profile snapshot (in `STATS.md`), brief v1, the `transcribe` skill, the user's Case Study Machine page, and the exact package versions (`tools/requirements-lock.txt`, `tools/requirements-demucs-lock.txt`).
+    - **Kept on the laptop by the user's decision (not on GitHub):** `Desktop\Transcription download\audio`, `Desktop\Transcription download\vocals`, `Downloads\Nuke assets\auidos`, and every other audio or video file.
+    - **Planned and approved for deletion.** See `archive/cleanup_log_2026-10-21.md` (added after the cleanup) for exactly what was removed:
+      - the two Python environments, `.venv` (about 2.4 GB) and `.venv-demucs` (about 4.4 GB). The setup scripts rebuild them;
+      - the downloaded AI model cache, `~/.cache/huggingface` (about 4.4 GB). It downloads again on first use;
+      - the pip download cache (about 4.8 GB);
+      - local copies of project files that are already on GitHub (checked as exact or same-text copies);
+      - the saved Instagram pages in `Downloads\Nuke assets\Insta saved html`. They hold login data, so they are never pushed. The one useful part, the profile snapshot, is now in `STATS.md`.
+    - **Never deleted as a whole:** Downloads, Desktop and `Temp\claude`, because they also hold other projects and personal files.
+    - The old chat folders in `~/.claude/projects` go last, only after all 3 chats are on GitHub.
+    - Chat 3 is re-exported as the very last step, after the cleanup, so `archive/chats/03_nukeit_chat_2026-10-20_to_10-21.md` and `archive/session-export-chat3-29da89a2-final.zip` include the audit and the cleanup.
 
 ## Decisions to keep
 
 | Decision | Reason |
 |---|---|
 | No free proxies, no browser cookies, stop on IP block | Safety: protects the user's accounts and IP |
+| State the Apify cost and get a yes before any paid run | The user pays for it |
 | Whisper with no prompt or hotwords, ratio 2.8, no_speech off | Tamil-specific; tested on real NukeIt audio |
 | "We" voice, short points, no dashes, no emojis | The user's repeated corrections |
 | Every number sourced and dated | The work goes to the founder; it must be defensible |
 | New page for each deliverable type | The user asked for it explicitly |
 | Song lyrics removed from the Jana Nayagan raw transcript (from 6:37) | Copyright |
+| Never delete audio, vocals or any audio/video file | The user's decision, 21 Oct 2026 |
+| Never push the saved Instagram HTML pages, not even cleaned | They hold the logged-in viewer's session data |
 
 ## What's next
 
 See [`MASTER_GUIDE.md` Part 10](MASTER_GUIDE.md#part-10-whats-next-open-tasks). In short:
-1. Review and finish the Reel 2 (Zoho) script.
-2. Write scripts for reels 3-6.
-3. Expand the long-form picks into full scripts.
-4. Re-check fast-moving facts before shooting.
+1. **Ask the user which long-form picks the founder approved.**
+2. **Watch the posting windows** (as of 21 Oct 2026):
+   - Sun TV / Jailer 2: by about 3 Nov, while Jailer 2 is in theatres.
+   - Diwali discount: by 1 Nov (Diwali is 8 Nov).
+   - CSK: mid-Nov to early Dec, before the IPL auction (likely 15-16 Dec 2026).
+   - Campa, MRF and Hatsun: no deadline.
+   - Before scripting, re-check the Jailer 2 numbers, the auction date, the MRF share price and the Aavin farmer price.
+3. Review and finish the Reel 2 (Zoho) script.
+4. Write scripts for reels 3-6.
+5. **Backup reel topics** (already fact-checked; dates need refreshing). They are in the `verified` list of `nukeit/research/reels_topic_research_and_factcheck.json`:
+   - RBI hike and your EMI tenure (`tre-04`);
+   - Purattasi chicken prices (`tam-01`);
+   - tomato price swings (`tre-08`);
+   - Jailer 2 week: who takes your ticket and popcorn money (`pil-1`). It repeats the Sun/Jailer angle, so use it sparingly.
+   - **Do not use `tre-02` (Deepavali omni bus):** the user dropped it.
+6. Ask the user whether to restore the opening words the zigzag pass dropped (item 9).
+7. Expand the long-form picks into full scripts. Brief v1 has minute-by-minute plans to start from.
+8. Re-check fast-moving facts before shooting.
+9. Think School #164 still has no transcript (age-restricted). The only way: open it while signed in to YouTube, click "...more", then "Show transcript", and copy the text. Never use cookies.

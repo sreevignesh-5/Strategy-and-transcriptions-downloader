@@ -1,3 +1,5 @@
+# pdfimg.py: one-off helper. Saves each PDF page as a PNG image (needs PyMuPDF).
+# Made the DGFT notification image. Run: python -I nukeit/research/analysis_scripts/pdfimg.py <file.pdf> <output_prefix>
 import sys, fitz
 doc = fitz.open(sys.argv[1], filetype="pdf")
 print("PAGES", doc.page_count)

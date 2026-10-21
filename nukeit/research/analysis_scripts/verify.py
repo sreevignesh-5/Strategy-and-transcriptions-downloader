@@ -1,3 +1,6 @@
+# verify.py: the playbook (v2) checks on nukeit/data/reel_stats.json: medians for follow ask, skit, share,
+# comment, length, words per second and unclear marks, raw and with repost groups collapsed (53 unique scripts).
+# Run from the repo root: python -I nukeit/research/analysis_scripts/verify.py nukeit/data/reel_stats.json
 import json,statistics as st,sys
 d=json.load(open(sys.argv[1],encoding='utf-8'))
 by={r['rank']:r for r in d}

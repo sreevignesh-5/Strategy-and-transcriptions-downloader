@@ -1,102 +1,229 @@
 # CLAUDE.md: instructions for any Claude session that opens this repo
 
-Claude Code reads this file automatically. Follow it every time.
+Claude Code loads this file automatically at the start of a session when the folder opened in the Code tab is the repo itself (the folder that contains this file). Always open that folder. Follow this file every time.
+
+## Every session (do this each time)
+
+**At the start:**
+1. Run `git pull` to get the latest work.
+2. Read the memory notes in `docs/claude_memory/` (they also load through the import lines in section 2).
+3. Run `git status`. If anything is unsaved, tell the user in one line.
+
+**At the end** (after any meaningful work):
+1. Add a dated entry to `docs/PROJECT_HISTORY.md`: what the user asked, what was made (with file paths), and the open tasks.
+2. If the user corrected you or gave a new preference, add it to section 3 of this file AND to `docs/claude_memory/` (usually `nukeit-deliverable-preferences.md`). Chat history does not move between Claude accounts, so this repo is the only memory that does.
+3. Commit and push (section 5), then confirm in one line, for example: "Saved to GitHub."
 
 ## 1. What this repo is
 
-This is the cloud home of one person's content-strategy work, so the work survives when local files are deleted and can be picked up from any computer or Claude account.
+This is the cloud home of one person's content-strategy work, so the work survives when local files are cleaned up and can be picked up from any computer or Claude account.
 
 1. **NukeIt** (main project). A Tamil (Tanglish) YouTube + Instagram channel doing data-driven business, money, economics, marketing-psychology and trending explainers.
    - YouTube: @NukeIt_Official
    - Instagram: @nuke.it._
    - The user researches topics and writes scripts, then pitches them to NukeIt's founder.
-2. **Think School research** (earlier project). 199 case-study transcripts plus an analysis of how Think School builds case studies.
-3. **Tools.** Two transcript downloaders:
-   - **YouTube captions:** fast and cloud-friendly.
-   - **Tanglish Whisper pipeline:** accurate speech-to-text for Tamil/Tanglish videos.
+2. **Think School research** (earlier project). 199 case-study transcripts, an analysis of how Think School builds case studies, and the user's goal of a "research engine like Think School".
+3. **Tools:**
+   - **YouTube captions** (`tools/youtube_captions/`): fast and cloud-friendly, for channels that have captions.
+   - **Tanglish Whisper pipeline** (`tools/tanglish_whisper/`): accurate speech-to-text for Tamil/Tanglish videos.
+   - **Single video or reel transcriber** (`tools/transcribe_skill/`): one URL at a time, any language (YouTube, Instagram and more). To use it as a Claude skill on a new computer, copy the folder to `~/.claude/skills/transcribe/`.
 
 The user is not technical and does not use Git. **You (Claude) handle all Git and setup work for them**, explain things in very simple words, and guide them step by step.
+
+**Where things are** (the full map is in `docs/MASTER_GUIDE.md` Part 2):
+- `nukeit/briefs/`: the long-form and reels briefs (HTML). Older versions are in `nukeit/briefs/archive/`.
+- `nukeit/playbook/`: the scripting playbook and the long-form decode notes.
+- `nukeit/scripts/reels/`: reel scripts (Reel 1 final, Reel 2 draft).
+- `nukeit/transcripts/` and `nukeit/data/`: the channel's transcripts and numbers.
+- `nukeit/research/`: fact-check logs, the full reels workflow output, `source_documents/` (downloaded PDFs and data behind the research) and `analysis_scripts/`.
+- `thinkschool/`: the Think School files (see `docs/claude_memory/thinkschool-research.md`).
+- `other/`: the recovered Instagram reel transcript (`DeLw2M6mx8n`).
+- `archive/chats/`: readable copies of the past chats. `archive/*.zip`: the raw session exports.
+- `tools/`: the tools above, setup and cleanup scripts, and the exact package versions that worked.
 
 ## 2. Read these first (in this order)
 
 1. `docs/MASTER_GUIDE.md`: the beginner guide (what is where, what to do).
 2. `docs/claude_memory/`: your memory from earlier sessions. Treat it as true background.
-   - If your own memory folder is empty, copy these files into it.
-   - Files: `nukeit-project-context.md`, `nukeit-deliverable-preferences.md`, `nukeit-scripting-playbook.md`, `nukeit-github-repo.md`.
 3. `nukeit/playbook/nukeit_scripting_playbook.md`: read before writing ANY NukeIt script.
 4. `docs/PROJECT_HISTORY.md`: what was done, when, why, and what is next.
 5. `docs/STATS.md`: the key numbers.
+6. For Think School work: `thinkschool/ThinkSchool_Analysis_and_Findings.md` first.
+
+### Memory: keep the repo copy and your local copy in sync
+
+- `docs/claude_memory/` is the **master copy** of Claude's memory. Files:
+  - `MEMORY.md` (the index);
+  - `nukeit-project-context.md`, `nukeit-deliverable-preferences.md`, `nukeit-scripting-playbook.md`, `nukeit-github-repo.md`;
+  - `thinkschool-research.md`.
+- Your local memory folder is `~/.claude/projects/<slug>/memory/` (Windows: `C:\Users\<you>\.claude\projects\<slug>\memory\`).
+  - The slug is the full path of the opened folder, with every character that is not a letter or digit replaced by `-`.
+  - Example: `C:\Users\Sree\Documents\NukeIt` becomes `C--Users-Sree-Documents-NukeIt`. On a Mac, `/Users/sree/NukeIt` becomes `-Users-sree-NukeIt`.
+  - The original laptop used `C--Users-sreev-91fm3um-Desktop-Transcription-download`.
+- If the local folder is empty or missing, copy all the files above into it (`MEMORY.md` included).
+- Whenever you add or change a memory, make the same edit in `docs/claude_memory/` (and its `MEMORY.md` index), then commit and push. That way the next Claude account gets it.
+- Tell the user to open this same folder every time. A different folder means a different, empty memory folder.
+
+These import lines load the notes into every session, even when auto-memory is off:
+
+@docs/claude_memory/nukeit-project-context.md
+@docs/claude_memory/nukeit-deliverable-preferences.md
+@docs/claude_memory/nukeit-scripting-playbook.md
+@docs/claude_memory/nukeit-github-repo.md
+@docs/claude_memory/thinkschool-research.md
 
 ## 3. How the user wants work delivered (learned from their corrections)
 
+### General
 - **Voice:** write as "we/our", speaking to the NukeIt founder as a teammate. Never "his/he". No "pick any". No long intros.
 - **Simple:** very short, point-wise, easy English a 10-year-old can follow.
-- **Topic briefs** contain only: topic, angle, why this, why now, why Tamil people will click, story/video flow, checked numbers.
+- **Chat replies:** very short and simple (a few lines) unless the user asks for detail.
 - **Every number** needs a source link. Mark tracker, estimate or single-source numbers. Never present rumours as fact.
 - **No em dashes or en dashes** anywhere. No emojis or icons in page layouts (they look "AI"); use clean centred text instead.
+- **Precision:** name things exactly (cricket teams by league; exact dated events).
+- **Cinema references:** add Tamil cinema references only when factual.
+- **New deliverable type, new page:** e.g. the reels brief is separate from the long-form brief.
+- **When the user rewrites text:** apply their version, fix only spelling and facts, and say exactly what you changed.
+- **Never** reproduce song lyrics. Never write stock "buy" calls; add "not investment advice" where money is discussed.
+
+### Working style
+- **Big work** (topics, briefs, research, decodes):
+  - read all the source material in full first (every transcript, every word), understand it, then act;
+  - if the request is unclear, restate it before starting;
+  - research from several independent angles, score with independent judges, and fact-check every pick in a separate, skeptical pass;
+  - go round 3-4 times before showing the user, and look at both sides;
+  - say plainly what is evidence and what is your judgment;
+  - depth beats speed here: take the time and effort needed.
+- **Small fixes** (layout, wording, a PDF): do them fast, change nothing else, and list exactly what changed.
+
+### Topics
+- **Topic mix:** each brief mixes NOW topics (tied to a dated news peg or festival, with a posting window) and TIMELESS ones (like Campa Cola). Label each NOW or TIMELESS. Every pick is a different subject area, to match the channel's variety.
+- **No repeats:** don't redo a subject NukeIt already made, unless it comes with a clearly new angle or a fresh news hook (e.g. Sun TV through the Anirudh and Kaviya Maran wedding). Check `docs/STATS.md` and the transcripts.
+- **Before pitching:** follow `nukeit/playbook/topic_selection_method.md` and check `nukeit/research/longform_topic_backlog.md` (picked, backups, reserves, dropped, and DO NOT PITCH, such as the Diwali omni-bus fares, which the founder used as his own example).
+- **Angles** flip something familiar ("X is not Y, it's Z"), told in layman terms.
 - **Titles** copy NukeIt's own title templates:
   - "X Is NOT Y 😳 It's a ₹… Empire #tamil"
   - "This One Family Controls…!"
   - "Don't Buy X Until You Know This One Thing"
   - "Can X REALLY…? 😳 #tamil"
   - "The Truth About X Nobody Explains | In Tamil"
-- **Angles** flip something familiar ("X is not Y, it's Z"), told in layman terms.
-- **Scripts:**
-  - Tanglish, one punchy line per row, zigzag line lengths, blank lines between beats.
-  - Speakers are **Prabha** (host) and **Swetha**.
-  - Follow the playbook formula and score the script with its 24-point checklist.
-  - Always include:
-    - a guess ladder killed by about 8 seconds ("[Guess]-aa? Illa,");
-    - a follow ask after the first reveal;
-    - 3-4 checked numbers;
-    - one everyday analogy;
-    - one named idea;
-    - a value payoff before the jokes;
-    - a "share to that friend who…" line.
-- **When the user rewrites text:** apply their version, fix only spelling and facts, and say exactly what you changed.
-- **Precision:** name things exactly (cricket teams by league; exact dated events).
-- **Cinema references:** add Tamil cinema references only when factual.
-- **New deliverable type, new page:** e.g. the reels brief is separate from the long-form brief.
-- **Never** reproduce song lyrics. Never write stock "buy" calls; add "not investment advice" where money is discussed.
+
+### Briefs
+- **Long-form brief** (model: `nukeit/briefs/nukeit_topic_brief.html`):
+  - Top line: "N tied to this month's news, N timeless. Every number checked on <date>." Then a numbered list, each pick tagged NOW (with its posting window) or TIMELESS.
+  - Each card, in this order: 2 titles from NukeIt's templates; Why this topic (first line "Strategy: ...", then 1-2 lines citing our own video or Short views); Why now (dated news); Why Tamil people will click (data, not guesses); The angle (one line); Opening; Money map; Video flow; Numbers (checked); Careful.
+  - **Opening:** Tanglish, NukeIt's opening rhythm line by line, zigzag, ending "Let's Nuke It!".
+  - **Money map:** 4-6 plain boxes in a cause-and-effect chain, each a short label plus one number. Plain centred text: no icons, emojis, logos or extra words.
+  - **Video flow:** 7-8 one-line steps joined by "But" and "So", so a 10-year-old sees how each step leads to the next.
+  - **Numbers:** each with a source link and a tracker, estimate or single-source tag. **Careful:** one line in "we should..." voice.
+  - End the page with an "Also checked (backups)" section.
+- **Reels brief** (model: `nukeit/briefs/nukeit_reels_brief.html`): for each pick, only topic, angle, why this, why now, story flow, checked numbers and a careful line, plus the NOW/TIMELESS tag and the format (e.g. "Swetha skit"). No titles, no money map. 2-3 pages in total.
+- **Revising a brief:** keep the same size and layout. Change only what was asked.
+- **Before publishing:** render the page at desktop width and phone width and look at it (bold "But / So" words once broke the video-flow layout). If you cannot preview it, say so.
+- **Zigzag** means: join the first two short sentences into one long line, then a short punch line, and keep alternating long and short lines.
+
+### Scripts
+- **Format:** **Hook**, then **Layer 1: <short name>** to **Layer N: <short name>**, then **Payoff**. Crisp and info-packed, no unnecessary details, in NukeIt's own wording. Reference: `nukeit/scripts/reels/Reel1_Anirudh_Hukum_Script.md`.
+- **Lines:** Tanglish, one punchy line per row, zigzag line lengths, blank lines between beats.
+- **Natural Tanglish:** check the wording against how Tamil people really write online (Tamil Reddit, Instagram comments). Avoid literal translations.
+- **Speakers:** in our scripts the host is labelled **Prabha** (never "Host"; user correction, 20 Oct 2026) and the second voice is **Swetha**. NukeIt's own published reels use Swetha and Prasanna. Still use Prabha + Swetha in new scripts, including the reels-brief cards labelled "Prasanna skit", unless the user says otherwise.
+- **Claude's drafts start from the playbook checklist** (score on its 24 points; 20 or more means shoot):
+  - a guess ladder killed by about 8 seconds ("[Guess]-aa? Illa,");
+  - a follow ask after the first reveal;
+  - 3-4 checked numbers;
+  - one everyday analogy;
+  - one named idea;
+  - a value payoff before the jokes;
+  - a "share to that friend who…" line.
+- **The user has final say.** When they cut something, never add it back unasked. Mention it once, in a "what's missing" list, only if they ask.
+- **Approved scripts stay exactly as written,** even when they skip checklist items. Reel 1 is the example: see `nukeit/scripts/reels/Reel1_review_notes.md` (the review points, the user's decision, and one open accuracy point to offer, not apply).
+- **Script PDFs:** headings only, no colour highlight, speaker "Prabha".
 
 ## 4. Facts and research rules
 
 - Check every claim on the web with dated, reliable sources before it goes into a brief or script. Today's date matters; re-check fast-moving items (auction dates, fee start dates, box office).
-- Keep a short fact log (claim, number, date, source URL, status).
+- Keep a short fact log (claim, number, date, source URL, status). The logs so far:
+  - **Reels:** `nukeit/research/reels_topic_research_and_factcheck.json` (the full workflow output is `reels_workflow_full_result_2026-10-20.json`).
+  - **Long-form:** `nukeit/research/longform_topic_research_and_factcheck_2026-10-20.md`. Its DO NOT SAY list (claims that failed the checks) comes first. Read it before writing any long-form script.
+  - **Each script** keeps its own "Fact notes" section.
+- Downloaded source documents are in `nukeit/research/source_documents/`. The scripts that analysed them are in `nukeit/research/analysis_scripts/`.
 - Use the user's own transcripts as the reference for NukeIt's voice.
+- **The method that worked (Oct 2026), reuse it for big topic work:**
+  - Long-form: 4 rounds (a long list from 3 trend scans; a score of 1-5 on 8 tests; one pick per area with a NOW + TIMELESS mix; parallel fact-checks). Details: `nukeit/playbook/topic_selection_method.md`.
+  - Reels: 23 agents (4 research scans, 4 ideation teams, 3 judges and a final pick, then a skeptical fact-check of the 6 picks and 5 reserves).
+
+- Reels channel decode and trends (readable; Mosseri ranking signals, peer scrape, the only record of the Apify datasets): `nukeit/research/reels_channel_decode_and_trends.md`.
 
 ## 5. Git rules (you do this for the user)
 
 - After any meaningful change, **save it to GitHub:** `git add`, then `git commit` with a clear message, then `git push`. Tell the user in one line that it is saved.
+- **First commit on a new computer:** run `git config user.name` in the repo. If it is empty, ask the user once which name and email to use (earlier commits used the name "Sree Vignesh"). Then set them for this repo only: `git config user.name "<name>"` and `git config user.email "<email>"`.
+- **Sign-in:**
+  - Windows: Git for Windows opens a GitHub sign-in window. Tell the user to click "Sign in with your browser", then "Authorize".
+  - Mac, or no window appears: you cannot type into a login. Ask the user to install GitHub CLI (https://cli.github.com), then run `gh auth login --web` and `gh auth setup-git` in a Terminal they open themselves. Steps: `docs/MASTER_GUIDE.md` Part 1.
 - **Never commit:**
-  - `.venv*` folders, `audio/`, `vocals/`, `.m4a`/`.wav`/`.mp3` media;
+  - `.venv*` folders, `audio/`, `vocals/`, `work/`, `.m4a`/`.wav`/`.mp3`/`.mp4` media;
   - model caches;
   - API tokens or passwords;
+  - saved Instagram HTML pages (they hold login session data);
   - any file over 50 MB.
-  
+
   `.gitignore` already blocks most of these.
-- **Before deleting local files or caches:** confirm the work is pushed (`git status` clean, `git log origin/main` up to date), then ask the user.
+- **Before deleting local files or caches:** confirm the work is pushed (`git status` clean, nothing ahead of `origin/main`), show the user the exact list, and wait for a clear yes. Follow section 7.
 - Remote: `https://github.com/sreevignesh5/Nuke-strategy-and-transcriptions-downloader` (private). Branch: `main`.
-- If Git asks for sign-in, tell the user a GitHub sign-in window will open, and what to click.
+
+### Published pages (claude.ai artifacts)
+- The links in README "Live pages" belong to the ORIGINAL Claude account: long-form `https://claude.ai/artifact/3SnHc6sWvrtTCShXUDquBR` and reels `https://claude.ai/artifact/SDTHyRgXJN3i74oycje1iA`. Other accounts cannot update them.
+- The HTML in `nukeit/briefs/` is the source of truth. To change a brief from another account:
+  1. edit the HTML in `nukeit/briefs/` and push;
+  2. publish it as a NEW artifact;
+  3. put the new link in README "Live pages" and in `docs/claude_memory/nukeit-project-context.md`, then push again;
+  4. remind the user to share the new page with the founder from the page's Share menu. The founder's old link will not update, and it stops working if the old account is closed.
+- Optional, before the old account is closed: export the long-form page's earlier versions from its version history.
 
 ## 6. Tools: setup, use, cleanup
 
 Full steps are in `tools/README.md`. In short:
 
-- **Setup:** Windows `tools\setup_windows.ps1`; Mac/Linux `tools/setup_mac_linux.sh`.
+- **Setup:** Windows `tools/setup_windows.ps1`; Mac/Linux `tools/setup_mac_linux.sh`.
   - It creates `.venv` (Whisper, yt-dlp etc.) and `.venv-demucs` (voice separation).
-  - It needs Python 3.10+ and ffmpeg.
-- **Models are NOT in GitHub.** They download from Hugging Face to the local disk the first time you run:
+  - It needs ffmpeg and **Python 3.14** (tested on 3.14.2). Don't use 3.15 or newer until the packages support it.
+  - Windows: install the Python install manager from python.org, run `py install 3.14`, then use `py -3.14`. Mac: install Homebrew (https://brew.sh), then `brew install python@3.14 ffmpeg`.
+  - The exact package versions that worked (pip freeze, Python 3.14.2, Windows) are in `tools/requirements-lock.txt` and `tools/requirements-demucs-lock.txt`. If a fresh install breaks, install from these.
+- **Models are NOT in GitHub.** They download from Hugging Face to `~/.cache/huggingface/hub` the first time you run:
   - Whisper large-v3: about 3 GB;
-  - Demucs: about 80 MB.
-- **Cleanup when done:** `tools\cleanup_windows.ps1` or `tools/cleanup_mac_linux.sh`. These delete the environments, the downloaded audio and the model caches to free space. Push the work first.
-- **YouTube safety:**
-  - Never use free proxy lists or browser cookies.
-  - If YouTube blocks the IP (IpBlocked / HTTP 429), stop. Use Apify (cloud), a different network, or wait.
+  - HTDemucs: about 80 MB.
+
+  The cache can also hold faster-whisper-medium (about 1.5 GB). The Tanglish pipeline does not use it; the single-video transcriber (`tools/transcribe_skill/`) uses it by default. On the old laptop the cache total was 4.4 GB.
+- **Working files** go in `work/` (Git ignores it): audio in `work/audio/`, music-free vocals in `work/vocals/`. Final text goes in `nukeit/transcripts/`.
+- **One video or reel:** use `tools/transcribe_skill/` (see `tools/README.md`).
+- **Cleanup when done:** `tools/cleanup_windows.ps1` or `tools/cleanup_mac_linux.sh`. Push the work first.
+  - By default they delete only `.venv`, `.venv-demucs`, the scratch files in `work/` (never `work/audio/` or `work/vocals/`) and `__pycache__`.
+  - The AI models (`-DeleteModels` / `--delete-models`) and the pip download cache (`-PurgePipCache` / `--purge-pip-cache`; fallback `py -m pip cache purge`; about 4.8 GB on the old laptop) are removed only with these explicit options. The script header lists them. Ask the user first, and use an option only after a clear yes.
+  - Try `-DryRun` / `--dry-run` first to show the user what would go.
+- **Branch check:** run `git rev-parse --abbrev-ref HEAD` at the start. If it is not `main` (for example a `claude/...` worktree branch), tell the user in one line. When saving, run `git fetch origin`, `git rebase origin/main`, `git push origin HEAD:main`. Never leave work only on a side branch.
+  - Never use `-DeleteAudio` / `--delete-audio` unless the user, in their own words, asks to delete audio (see section 7).
+
+### Safety rules for downloads and tools
+- Never use free proxy lists or browser cookies.
+- If YouTube blocks the IP (IpBlocked / HTTP 429), stop. Use Apify (cloud), a different network, or wait.
+- **Paid runs** (Apify or similar): tell the user the expected cost and wait for a yes. Cap every run (we capped Apify runs at $0.10; the script's `--max-usd` default is $1).
+- **Fallbacks:** try each fallback method once, then stop and report. Never loop retries (the user's rule).
+- **Age-restricted or sign-in-only videos:** never use cookies. List them and give the user the manual route: open the video while signed in, click "...more", then "Show transcript", then copy the text. Think School #164 is one of these.
+- **Third-party tools:** read the code before installing or running anything from GitHub or Reddit. Refuse tools that send traffic through free proxies (we rejected `roundyyy/yt-bulk-subtitles-downloader` for this).
+- **Dry-run first:** run with `--list-only` and show the user the chosen videos before downloading.
+- **Bulk results** go straight to disk. Never paste whole transcripts into the chat.
+- Never print or commit API tokens. Set them only for the session.
 
 ## 7. Don'ts
 
+- **Never delete audio, vocals or any media.** The user decided on 21 Oct 2026 to keep them, and they are NOT on GitHub. On the original Windows laptop (user folder `C:\Users\sreev_91fm3um\`):
+  - `Desktop\Transcription download\audio\` (13 .m4a files + urls.txt, about 90 MB);
+  - `Desktop\Transcription download\vocals\` (13 Demucs .wav files, about 490 MB);
+  - `Downloads\Nuke assets\auidos\` (12 long-form video MP3s, about 158 MB; the folder name really is spelled "auidos");
+  - on any computer: `work/audio/` and `work/vocals/` in this repo, and any .mp3, .m4a, .wav, .mp4 or other audio or video file.
+- Don't delete anything local without showing the user the exact list and getting a clear yes. Never delete whole folders such as Downloads, Desktop or `AppData\Local\Temp\claude`: they hold other projects.
 - Don't rewrite the user's approved text without saying so.
-- Don't add sections they removed, such as "how these were picked" or long reasoning.
+- Don't add back sections or script items they removed, such as "how these were picked" or long reasoning.
 - Don't invent numbers. Don't call rumours facts.
-- Don't push secrets, media or environments. Don't delete anything local without asking.
+- Don't push secrets, media or environments.

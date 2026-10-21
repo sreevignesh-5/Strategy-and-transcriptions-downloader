@@ -1,3 +1,9 @@
+# reels_stats.py: the hand-coded label table for all 68 reels and the pillar, format and peg statistics.
+# Dict R holds, per reel rank: views, likes, comments, length, pillar P1-P7, format, peg, repost, teaser, short label.
+# The same labels are exported as nukeit/data/reel_labels.tsv (change both together).
+# Re-cut clusters are collapsed to their best version, which gives
+# 47 unique scripts (used by the reels research). The playbook uses verify.py's grouping instead, which gives 53.
+# Run from the repo root: python -I nukeit/research/analysis_scripts/reels_stats.py   (no input file; the data is inside)
 import statistics as st
 # rank: (views, likes, comments, len, pillar, format, peg, repost, teaser, short label)
 R = {

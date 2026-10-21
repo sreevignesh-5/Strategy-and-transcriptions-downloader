@@ -1,7 +1,7 @@
 # NukeIt Scripting Playbook (v2)
 
 **What this is based on**
-- **All 68 Instagram reels, read line by line** (`reels.txt`), plus `reel_stats.json`.
+- **All 68 Instagram reels, read line by line** (`nukeit/transcripts/reels_68_tanglish.txt`), plus `nukeit/data/reel_stats.json`.
   - The channel posted 8 scripts more than once. Each group of reposts is counted once, using its best-performing version, which leaves **53 unique scripts**. Unless a figure is marked "raw", medians are over these 53.
   - The posting order inside each repost group comes from the Instagram shortcodes, which sort by time.
 - **13 long-form videos with their metadata, and 12 transcripts** (the brand quiz has none).
@@ -161,9 +161,9 @@ The hits: **IPL 324K** (8 May 2026, mid-season), **Pepsi family 198K** (Jan 2025
 | Line 1 | A team that lost for 17 years sold for ₹16,660 cr (0:06) | "this one family… you consume" + a list of brands (0:00-0:14) | A job offer with perks and no job title (0:01-0:18) | Put the viewer inside the system, or open with a paradox |
 | Scale in cinema terms | IPL ≈ the ₹13,395 cr box office of all Indian films (0:20-0:34) | Kollywood's ₹3,500-4,000 cr a year (~0:17) | Promises "Tamil cine actors" as the explainer | Measure money in cinema |
 | The snap | "periya joke": the winner gets only ₹20 cr (0:39) | "16 madangu" (~0:26; the real ratio is about 34x) | "Kekkavey muttaalthanamaa…" → it's what we do every election (0:22-0:24) | One line that makes the viewer react |
-| Proof | — | — | Vox pops 0:26-1:00, ending "Theriyadhu pa", then "Paatheengala?" (~1:02) | Street proof |
+| Proof | - | - | Vox pops 0:26-1:00, ending "Theriyadhu pa", then "Paatheengala?" (~1:02) | Street proof |
 | Question stack | Inaudible (0:50-1:03) | "yaaru? ennalam? epdi?" (~0:36) | Eligibility, salary, perks, powers (~1:05) | 3-4 questions |
-| Ask or signature | — | Subscribe at ~0:44; comment ask at ~0:54 | Boast "Tamil YouTube history laye…" + "Let's nuke it" (~1:25) | Optional |
+| Ask or signature | - | Subscribe at ~0:44; comment ask at ~0:54 | Boast "Tamil YouTube history laye…" + "Let's nuke it" (~1:25) | Optional |
 
 **"So, let's nuke it" is a brand tag, not a hit ingredient.**
 - It appears in Banks (0:39), GTA (0:45, "…with Breaking Money"), RTE (1:06), Land (~1:12) and Who Runs India (~1:25).
@@ -184,7 +184,7 @@ The hits: **IPL 324K** (8 May 2026, mid-season), **Pepsi family 198K** (Jan 2025
   - Land: 4 steps.
 - **Follow one amount of money through the system.**
   - Banks: ₹100 → ₹97 → ₹94, which makes ₹291 of digital money.
-  - Jana Nayagan: a ₹160 ticket leaves ₹55-70 for the producer.
+  - Jana Nayagan: a ₹160 ticket leaves ₹55-70 for the producer. (₹160 is inferred from the speaker's maths, because Whisper wrote "120"; check the audio before quoting it. See `nukeit/transcripts/README.md`, Known issues.)
   - Gold: a $100 product costs $150 after the tariff.
   - NEET: seats scaled to 100 (39 government / 46 private / 15 abroad), described as three doors.
 - **A named local person and Tamil places.**
@@ -234,6 +234,39 @@ The hits: **IPL 324K** (8 May 2026, mid-season), **Pepsi family 198K** (Jan 2025
 - **What doesn't:** the signature line, an early subscribe ask (Pepsi has one at ~0:44), or the type of ending.
 - **Topics that hit as Shorts didn't carry long-form:** Shrinkflation Short 1.1M vs long-form 10K; Kinder Short 786K vs long-form 15K. Which came first is unknown.
 - **Debates get little reach but lead long-form comments per view:** Jana Nayagan 0.98%, NEET 0.87% and Shrinkflation 0.90%, against IPL's 0.15%.
+
+### 1.8 Long-form opening templates (approved Oct 2026)
+Section 1.7 decodes NukeIt's own first 60 seconds. This section is how we turned that into our own openings for the six long-form topics in `nukeit/briefs/nukeit_topic_brief.html` (chat 2, Oct 2026; see `archive/conversation_readable.md` lines 2492-2628).
+
+**The spec for one opening**
+- About 40 seconds.
+- 3-6 checked numbers. Each number has a source in that topic's numbers list.
+- End on 2-3 short questions, then "Let's Nuke It!" (the user's final format; it replaced "So, let's nuke it.").
+- One line per sentence. Lines zigzag: long and short lines alternate. The first two lines are joined into one line.
+
+**The user's rules for openings**
+- **Tease the brand or owner, don't name it early.** Campa: say "India-voda biggest company-la onnu", not Reliance (user: "dont reavel the brand").
+- **Add one dramatic but factual comparison** ("adha vida adhigam" style). Example: the ₹24,200 crore spent in the first 2 sale days is more than BCCI earns in a full IPL season (IPL 2026 league revenue over $1.8 billion, about ₹17,000 crore, per Houlihan Lokey). Every comparison needs a source.
+- **When there are two sides, end on the link between them.** Arun vs Aavin: "Idhu rendukkum ennadhaan connection?"
+- **When the user dictates the text, use it word for word.** Fix only spelling and facts, and list every change. (The zigzag pass broke this rule once; the dropped words are listed in `nukeit/briefs/longform_openings_user_text.md`.)
+
+**Which NukeIt opening each topic copies (Claude's table, chat 2)**
+
+| Our topic | Copies the opening of | The moves |
+|---|---|---|
+| Sun TV | Pepsi family | everyday things listed (Sun TV in the morning, Suryan FM in the car, Jailer 2 at the weekend, SRH at night), then "all four are one family's business", then ₹478 crore, then "Aanaa, it's not even their main business" |
+| CSK | IPL | "a top performer misses the office for a year but is kept on. What happens?", then the obvious answer, then "Aanaa, that's CSK in 2026", then the numbers |
+| Campa | Kinder Joy | an 80s memory, then 30 years gone, then "Aanaa, ₹2,900 crore in 3 months", then the Reliance reveal, then "which Tamil brand beat them first?" |
+| Diwali discount | Boomer (Shrinkflation) | "nenachingana, adhaan illa", then ₹24,200 crore, 6 times a normal day, then RBI's 2013 line |
+| MRF | GTA 6 | Sachin, Kohli and Gill, then a ₹1,21,905 share, then "Aanaa, it started making balloons in a Chennai shed" |
+| Hatsun / Arun | Kinder Joy and the land video | an Arun ice cream memory, then the ₹13,000 pushcart start, then the #1 private dairy, then Aavin's milk falling from 41 to 28 lakh litres |
+
+**Changes the user made after this table**
+- Sun TV now opens on Jailer's box office (₹604 crore in 2023, then Jailer 2's ₹478 crore in 5 days), then the "chinna side project" turn, then 43% of Sun TV's revenue coming from cricket.
+- Campa hides the owner as a tease instead of revealing Reliance.
+- CSK, Campa, Diwali, MRF and Arun use the user's own dictated text.
+
+**Worked examples:** the six "Opening" boxes in `nukeit/briefs/nukeit_topic_brief.html`. The user's exact dictated text is in `nukeit/briefs/longform_openings_user_text.md`.
 
 ---
 
@@ -837,7 +870,7 @@ The order comes from Instagram shortcodes, which sort by time. It explains the a
 ## Appendix D: data caveats and sources
 - **Audio that couldn't be decoded:** #9, #24, #25, #53, and much of #4, #17, #43 and #65. They are used as evidence about topic and format, not as script templates.
 - **Long-form timestamps:** Who Runs India uses raw timestamps; Pepsi, Kinder, Land and Shrinkflation are approximate ("~").
-- **Not available:** share counts, covers and posting times. Video age is uncontrolled for long-form.
+- **Not available:** share counts and covers. Posting times are decoded in `nukeit/data/reel_post_times_ist.tsv` (not yet analysed). Video age is uncontrolled for long-form.
 - **Hook groupings** (decoy, addressed opener, withheld payoff) were hand-coded from the transcripts.
 - **Sources:**
   - `nukeit/data/reel_stats.json`

@@ -3,6 +3,7 @@
 #   NVIDIA GPU:  pip install torch torchaudio --index-url https://download.pytorch.org/whl/cu128
 #   No GPU/Mac:  pip install torch torchaudio
 # Tested: torch 2.11.0+cu128, demucs 4.1.0, Python 3.14.
+# Exact tested versions are in requirements-demucs-lock.txt (use it only if these ranges break; see tools/README.md).
 demucs==4.1.0
 soundfile>=0.12
 numpy>=1.26

@@ -8,6 +8,12 @@ These numbers were pulled when the work was done. Views keep changing, so re-pul
 - **Long-form:** 13 videos, 775,938 total views, median about 14K.
 - **Shorts:** 154, with a median of 60K views and 26.4M views in total. All of the top 10 are above 740K.
 - **Instagram @nuke.it._:** 68 reels analysed, with 4.87M views in total and a median of 12.4K.
+- **Instagram profile snapshot (20 Oct 2026):**
+  - Verified account, 20.6K followers, 156 posts, 9 following.
+  - Bio name "Nuke It | Marketing | Business"; co-founders @prabha_nick_ and @swethasrinivasan._.
+  - The Reels tab showed 54 reels. 3 are pinned: DY4a2CzPWzz, DY9aIR1PYSW and DYl8WgHOHRw.
+  - 14 of the 68 analysed reels are not on the Reels tab (ranks 4, 21 and 57 to 68). The reason was not checked.
+  - The grid data is in `nukeit/data/instagram_reels_grid_2026-10-20.tsv`. It came from a saved copy of the profile page, which is never pushed because it holds login data.
 
 ## Long-form videos (by upload date)
 
@@ -87,6 +93,73 @@ Policy and debate topics (NEET, RTE) underperform even when trending.
 - **Comment gates** ("comment NUKE"): up to 0.7% comments per view, but they don't lift long-form views.
 - **Same-script reposts:** median about 3.5K. Don't repost.
 
+## Content pillars (68 reels)
+
+Each reel was labelled by hand with a pillar, a format and a timing ("peg"). The labels are in `nukeit/data/reel_labels.tsv`, and the code is `nukeit/research/analysis_scripts/reels_stats.py`.
+
+"Unique scripts" counts each repost group once, using its most-viewed version. This section uses 11 repost groups, which leaves 47 unique scripts.
+
+| Pillar | Name | Reels | Total views | Median views | Unique scripts | Median (unique) |
+|---|---|---|---|---|---|---|
+| P1 | Hidden economics of everyday/taboo objects | 14 | 3,090,221 | 14,150 | 9 | 33,000 |
+| P2 | Your money & the system | 19 | 922,348 | 21,400 | 12 | 38,150 |
+| P3 | India economy/society data contrast | 7 | 361,220 | 21,100 | 6 | 38,200 |
+| P4 | Policy & civic debate | 8 | 96,601 | 10,200 | 5 | 12,900 |
+| P5 | Brand/business strategy & founder stories | 10 | 191,360 | 9,888 | 9 | 10,700 |
+| P6 | Cinema & gaming economics | 4 | 158,410 | 20,800 | 3 | 23,200 |
+| P7 | AI & future | 5 | 45,048 | 3,089 | 2 | 19,400 |
+| X | Other (one dubbed movie clip) | 1 | 6,045 | 6,045 | 1 | 6,045 |
+| **All** | | **68** | **4,871,253** | **12,350** | **47** | **21,100** |
+
+**What it shows:**
+- P1 has about 63% of all views, but mostly from the top 2 reels (Karex 1.7M and the Underwear Index 1.1M). Those 2 alone are 57.5% of all views.
+- P2 and P3 are the steadiest: a median of about 38K per unique script.
+- P4 (policy) and P5 (brand stories) have the lowest medians per unique script: 12,900 and 10,700.
+- P7's raw median is low (3,089) because 4 of its 5 reels are versions of one "AI age" script.
+
+### Timeless vs pegged to a moment
+
+The "peg" label says what ties a reel to a moment:
+- **timeless:** works any time;
+- **trend-framed-timeless:** a timeless idea told through a news hook (only #1, Karex);
+- **trend:** tied to current news;
+- **data-peg:** tied to a new data release (#5 NFHS heights, #14 Big Mac Index);
+- **LF-peg:** promotes a NukeIt long-form video (the 6 Bank reels);
+- **seasonal:** tied to a time of year (#12, income tax notice triggers);
+- **unclear** and **none:** 1 reel each.
+
+| Group | Peg labels | Reels | Total views | Median views | Unique scripts | Median (unique) |
+|---|---|---|---|---|---|---|
+| Timeless | timeless, trend-framed-timeless | 30 | 3,608,233 | 11,250 | 25 | 14,700 |
+| Pegged to a moment | trend, data-peg, LF-peg, seasonal | 36 | 1,235,575 | 15,000 | 20 | 24,000 |
+
+The other 2 reels (peg "unclear" or "none") are left out of this table.
+
+By peg label (unique scripts only):
+
+| Peg | Unique scripts | Total views | Median views |
+|---|---|---|---|
+| timeless | 24 | 1,893,151 | 13,800 |
+| trend | 16 | 601,240 | 20,500 |
+| data-peg | 2 | 190,800 | 95,400 |
+| trend-framed-timeless | 1 | 1,700,000 | 1,700,000 |
+| LF-peg | 1 | 167,000 | 167,000 |
+| seasonal | 1 | 70,400 | 70,400 |
+| unclear | 1 | 21,400 | 21,400 |
+| none | 1 | 6,045 | 6,045 |
+
+**What it shows:**
+- Timeless reels hold about 74% of all views (3.61M of 4.87M), mostly because of the top 2 reels.
+- For a typical reel, pegged reels do better: a median of 24,000 vs 14,700 per unique script.
+
+**Two ways of counting unique scripts.** This section uses 11 repost groups (47 unique scripts, `reels_stats.py`). The playbook and the evidence table above use 8 groups (53 unique scripts, `verify.py`). Both scripts are in `nukeit/research/analysis_scripts/`.
+
+## Reel posting times (68 reels)
+
+- Each reel's posting date and time (IST) was decoded from its shortcode. The reels run from 11 May 2026 to 17 Oct 2026.
+- The data is in `nukeit/data/reel_post_times_ist.tsv`. It was made from `nukeit/research/analysis_scripts/dates_out.txt` (code: `dates.py`).
+- It has not been analysed yet (for example, the best day or hour to post).
+
 ## Think School (earlier project)
 
 - **Transcripts:** 199. The selection was the 200 most recent solo case studies, 10-40 minutes, excluding podcasts, IBP episodes, interviews and masterclasses. Video #164 was unavailable (age-restricted).
@@ -97,3 +170,16 @@ Policy and debate topics (NEET, RTE) underperform even when trending.
   - 185 bring in India;
   - most end with 3 lessons.
 - **Findings:** `thinkschool/findings.md` (short) and `thinkschool/ThinkSchool_Analysis_and_Findings.md` (full).
+- **Channel when pulled (1 Oct 2026):** 477 videos, 375 of them under 25 minutes. The final 200 solo case studies go back about 280 uploads.
+- **Downloads:** 3 runs of the Apify connector inside Claude (actor `johnvc/YoutubeTranscripts`):
+  - 100, 100 and 24 videos. The 24 were the 23 videos added when the list was rebuilt, plus one more try for the age-restricted video;
+  - a $0.10 cap per run;
+  - about $0.00003 per video, so a few cents in total.
+- **File sizes:**
+  - analysis file: about 83,000 words;
+  - transcripts file: about 683,000 words.
+  - An earlier single file of 765,000 words was over NotebookLM's limit of 500,000 words per source. It and its 3 split parts were deleted on purpose in chat 1.
+- **Links the user gave (1 Oct 2026):**
+  - Channel: https://www.youtube.com/@ThinkSchool/videos
+  - GitHub tool (read, not used, because it relies on free proxies): https://github.com/roundyyy/yt-bulk-subtitles-downloader
+  - Reddit post about it: https://www.reddit.com/r/notebooklm/comments/1qgcoxm/free_tool_for_bulk_downloading_transcripts_from/

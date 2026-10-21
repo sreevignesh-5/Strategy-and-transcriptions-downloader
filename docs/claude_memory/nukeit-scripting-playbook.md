@@ -36,4 +36,10 @@ Long-form:
 - Add a vox pop or field check in the first 60s.
 - End on the viewer's power or wallet.
 
-How to use it: score every new script on the checklist (20+/24 means shoot). Copy the formula, then improve it with the enhancement rules. Related: [[nukeit-project-context]], [[nukeit-deliverable-preferences]].
+How to use it: score every new script on the checklist (20+/24 means shoot). Copy the formula, then improve it with the enhancement rules.
+
+Two limits on the checklist:
+- It is where Claude's drafts start. The user has final say: their approved Reel 1 skips most checklist items on purpose (see nukeit/scripts/reels/Reel1_review_notes.md). Never re-add what they cut.
+- Speaker names: Prasanna is NukeIt's own second voice in published reels. In our scripts the speakers are Prabha (never "Host") and Swetha.
+
+Related: [[nukeit-project-context]], [[nukeit-deliverable-preferences]].

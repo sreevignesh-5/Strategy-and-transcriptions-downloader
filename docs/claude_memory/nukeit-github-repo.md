@@ -9,10 +9,16 @@ metadata:
 ---
 
 Since 21 Oct 2026, everything lives in the private repo https://github.com/sreevignesh5/Nuke-strategy-and-transcriptions-downloader (branch main):
-- briefs, playbook, reel scripts, transcripts, stats data, Think School, tools, chat archive;
+- briefs, playbook, reel scripts, transcripts, stats data, research, Think School, tools, chat archive (archive/chats/);
 - start files: CLAUDE.md, docs/MASTER_GUIDE.md, docs/STARTER_PROMPTS.md.
 
-The local Desktop\Transcription download folder may be deleted, so use the repo paths (nukeit/..., tools/..., thinkschool/...).
+The local Desktop\Transcription download folder may be cleaned up, EXCEPT its audio\ and vocals\ folders, which the user keeps (decision 21 Oct 2026). Also keep Downloads\Nuke assets\auidos and every audio or video file. For everything else, use the repo paths (nukeit/..., tools/..., thinkschool/...).
+
+docs/claude_memory/ in the repo is the master copy of these memory notes. The local copy is in ~/.claude/projects/<slug>/memory/ (slug = the opened folder's full path with every character that is not a letter or digit replaced by '-'). When you add or change a memory, make the same edit in docs/claude_memory/ and push.
 
 **Why:** the user pushed it to free laptop space and to work from other Claude accounts. They don't use Git themselves.
-**How to apply:** clone or pull before working, and push after each meaningful change with a one-line confirmation. Never commit venvs, audio, models or tokens. Related: [[nukeit-project-context]].
+**How to apply:**
+- Session start: git pull, read docs/claude_memory/, git status.
+- Session end: add a dated entry to docs/PROJECT_HISTORY.md, copy new user corrections into CLAUDE.md section 3 and docs/claude_memory/, commit, push, confirm in one line.
+- New computer: if git config user.name is empty, ask the user once for the name and email (earlier commits: "Sree Vignesh") and set them for this repo only.
+- Never commit venvs, audio, models or tokens. Related: [[nukeit-project-context]].

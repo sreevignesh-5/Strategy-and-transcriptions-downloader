@@ -18,21 +18,23 @@ Everything Claude Code needs is in this file, including the complete script in S
    - minimum and maximum length in minutes;
    - title words to exclude (e.g. `podcast|shorts|trailer|live`);
    - whether to use Apify (recommended for more than about 30 videos; see Section 3).
-2. **Check Python 3.9 or newer.** Use `python --version`, or `python3` on macOS/Linux. If it's missing, ask the user to install it from python.org. Don't install it silently.
-3. **Create a project folder with a virtual environment** (Section 4), then install exactly two packages: `yt-dlp` and `youtube-transcript-api`.
+2. **Check Python 3.10 to 3.14** (tested on 3.14). Use `python --version`, or `python3` on macOS/Linux. yt-dlp needs 3.10 or newer, and youtube-transcript-api 1.2 does not install on 3.15. If Python is missing or outside that range, ask the user to install Python 3.14 from python.org. Don't install it silently.
+3. **Create a project folder with a virtual environment** (Section 4), then install exactly two packages: `yt-dlp` (always the newest) and `youtube-transcript-api` pinned to `>=1.2.4,<1.3` (the tested version; the script uses its 1.x interface).
 4. **Write the script from Section 5** to `yt_transcripts.py`, exactly as given. Don't rewrite it.
 5. **Dry-run the selection first** with `--list-only`. Show the user how many videos were picked and the first few titles. Adjust the filters until the user is happy.
-6. **Apify (optional).** If the user has an Apify token, set it as the `APIFY_TOKEN` environment variable for the run command only. Never write it into a file and never print it. Before running, state the expected cost (about $0.01–0.05 per 100 videos) and keep `--max-usd` as a spending cap.
-7. **Run the full command** (Section 6). For more than 50 videos without Apify, run it in the background, because the local methods pause 3–7 seconds between videos.
+6. **Apify (optional).** If the user has an Apify token, set it as the `APIFY_TOKEN` environment variable for the run command only. Never write it into a file and never print it. Before running, state the expected cost (about $0.01 to $0.05 per 100 videos) and keep `--max-usd` as a spending cap.
+   - **Test first:** the script's Apify step has only been checked with a fake token (it stopped at HTTP 401, as expected). It has never run with a real token. On the first real use, run with `--limit 5` and confirm that 5 transcripts arrive before a big job.
+   - **No token?** The user can instead connect Apify inside Claude (see Section 3). Then Claude runs the actor itself, after stating the cost and getting a yes.
+7. **Run the full command** (Section 6). For more than 50 videos without Apify, run it in the background, because the local methods pause 3 to 7 seconds between videos.
 8. **If videos are missing at the end,** read `missing.json` and report why. Don't loop retries. Re-running the same command later resumes from the cache.
 9. **Report back** with the output paths, how many videos succeeded vs were selected, word counts, and the missing list.
 
 **Hard rules (these come from real failures, see Section 8):**
-- ❌ Don't use free or public proxy lists. They're untrusted servers handling your traffic.
-- ❌ Don't use browser cookies (`--cookies-from-browser`). That risks the user's Google account.
-- ❌ If YouTube blocks the IP (`IpBlocked`, `RequestBlocked`, `HTTP 429`), stop the local methods. The script does this automatically after 2 blocks. Don't retry in a loop, because hammering makes the ban longer. Use Apify, a different network, or wait a few hours.
-- ❌ Don't start parallel downloads from the local IP.
-- ✅ Age-restricted and caption-less videos are expected failures. List them; don't try to work around them.
+- Don't use free or public proxy lists. They're untrusted servers handling your traffic.
+- Don't use browser cookies (`--cookies-from-browser`). That risks the user's Google account.
+- If YouTube blocks the IP (`IpBlocked`, `RequestBlocked`, `HTTP 429`), stop the local methods. The script does this automatically after 2 blocks. Don't retry in a loop, because hammering makes the ban longer. Use Apify, a different network, or wait a few hours.
+- Don't start parallel downloads from the local IP.
+- Expected failures: age-restricted and caption-less videos. List them; don't try to work around them.
 
 ---
 
@@ -58,7 +60,7 @@ Channel URLs (`youtube.com/@handle`, `/channel/UC…`, `/c/…`, `/user/…`) ar
 | | Free (local + ytdlp) | Apify |
 |---|---|---|
 | Cost | ₹0 | about **$0.00003 per video** plus a small platform fee. 200 videos cost a few cents. Apify's free plan includes monthly credit. |
-| Speed | about 5–10 s per video (deliberate pauses) | 100 videos in about 2 minutes |
+| Speed | about 5 to 10 s per video (deliberate pauses) | 100 videos in about 2 minutes |
 | Risk | YouTube often blocks home IPs after a burst, sometimes before you start | None for your IP |
 | Needs | nothing | free account at apify.com → Settings → **API & Integrations** → copy the Personal API token |
 
@@ -70,6 +72,10 @@ Set the token for one terminal session only:
 - **Windows cmd:** `set APIFY_TOKEN=apify_api_xxxxx`
 - **macOS / Linux:** `export APIFY_TOKEN=apify_api_xxxxx`
 
+The user types the token into their own terminal. Never write it into a file, never print it, never commit it.
+
+**Another way, without a token: the Apify connector in Claude.** This is how the Oct 2026 Think School download was actually done. The user connects their own Apify account in Claude (Settings > Connectors > Apify). The Apify login is separate from the Claude login, so a new Claude account must connect it again. Claude then runs the actor `johnvc/YoutubeTranscripts` itself, with these settings: up to 100 video URLs per run, languages `en` and `hi`, output `text`, and a max charge of $0.10 per run. Claude must state the cost and get a yes before each run, then save the results in the same Markdown layout as this script.
+
 ---
 
 ## 4. Setup (one time)
@@ -79,7 +85,7 @@ Set the token for one terminal session only:
 mkdir yt_transcripts; cd yt_transcripts
 python -m venv .venv
 .\.venv\Scripts\python -m pip install --upgrade pip
-.\.venv\Scripts\python -m pip install yt-dlp youtube-transcript-api
+.\.venv\Scripts\python -m pip install -U yt-dlp "youtube-transcript-api>=1.2.4,<1.3"
 ```
 Run the script with `.\.venv\Scripts\python yt_transcripts.py ...`
 
@@ -88,11 +94,13 @@ Run the script with `.\.venv\Scripts\python yt_transcripts.py ...`
 mkdir yt_transcripts && cd yt_transcripts
 python3 -m venv .venv
 ./.venv/bin/python -m pip install --upgrade pip
-./.venv/bin/python -m pip install yt-dlp youtube-transcript-api
+./.venv/bin/python -m pip install -U yt-dlp "youtube-transcript-api>=1.2.4,<1.3"
 ```
 Run the script with `./.venv/bin/python yt_transcripts.py ...`
 
 If Windows shows garbled titles in the console, set `$env:PYTHONIOENCODING="utf-8"` first. The output files are always UTF-8 either way.
+
+**Tested Oct 2026:** Windows 11, Python 3.14, yt-dlp 2026.08, youtube-transcript-api 1.2.4. Keep yt-dlp upgraded (it must keep up with YouTube changes), but keep youtube-transcript-api on 1.2.x.
 
 ---
 
@@ -470,7 +478,7 @@ python yt_transcripts.py "<URL>" --limit 200 --split-words 400000
 | `--max-usd` | Apify spending cap per run of 100 videos | 1.0 |
 | `--split-words` | split the combined file into parts of about N words | 0 (one file) |
 | `--out` | output folder | `yt_transcripts_output` |
-| `--list-only` | show the selection and stop | — |
+| `--list-only` | show the selection and stop | off |
 
 **Output folder:**
 ```
@@ -496,7 +504,7 @@ python yt_transcripts.py "<URL>" --limit 200 --split-words 400000
 | `no captions found` / `TranscriptsDisabled` | the video has no captions | expected; it needs real speech-to-text (e.g. Whisper), which is outside this runbook |
 | `0 videos found` | private or wrong URL, or a tab URL like `/playlists` | use the channel's main URL or a `playlist?list=` URL |
 | `ModuleNotFoundError: yt_dlp` | packages installed outside the venv | install and run with the venv's Python (Section 4) |
-| listing suddenly fails | YouTube changed its site | `python -m pip install -U yt-dlp youtube-transcript-api` |
+| listing suddenly fails | YouTube changed its site | `python -m pip install -U yt-dlp "youtube-transcript-api>=1.2.4,<1.3"` |
 
 ---
 
@@ -504,9 +512,10 @@ python yt_transcripts.py "<URL>" --limit 200 --split-words 400000
 
 - The GitHub tool we first looked at (`roundyyy/yt-bulk-subtitles-downloader`) works by sending traffic through about 300 scraped free proxies. We rejected it for safety. This script uses the same two core libraries without proxies.
 - The home IP was **already blocked** by YouTube before the first request. That's common, and it's why Apify is the main route for bulk jobs.
-- Apify processed 200 videos in two parallel runs of about 2 minutes each, for a few cents in total. 199 of 200 worked; the one failure was age-restricted.
+- The bulk download used the **Apify connector inside Claude**, not this script. The script was written on 6 Oct 2026, after the download, from that experience. Settings: actor `johnvc/YoutubeTranscripts`, up to 100 video URLs per run, languages `en` and `hi`, output `text`, max charge $0.10 per run. There were 3 runs: two parallel runs of 100 videos (about 2 minutes each), then 24 more videos after the list was rebuilt. The total cost was a few cents. 199 of 200 worked; the one failure was age-restricted.
+- The script's own Apify step has only been checked with a fake token (HTTP 401). Test it with `--limit 5` before a big job.
 - Listing videos with yt-dlp kept working even while transcript downloads were blocked.
-- Filtering on title and length (10–40 min, excluding `podcast|IBP|masterclass|announcement`) separated the case-study videos from podcasts and announcements well. Always dry-run with `--list-only` and check the titles.
+- Filtering on title and length (10 to 40 min, excluding `podcast|IBP|masterclass|announcement`) separated the case-study videos from podcasts and announcements well. Always dry-run with `--list-only` and check the titles.
 - About 680,000 words for 199 videos of around 20 minutes. Claude Projects can hold that because it searches large uploads, but NotebookLM needs `--split-words 400000`.
 
 *Use the transcripts for personal research and analysis, and respect the creators' copyright and YouTube's terms.*

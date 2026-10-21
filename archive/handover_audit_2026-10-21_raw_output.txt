@@ -800,8 +800,8 @@
         "severity": "low",
         "category": "transform-check/lyrics",
         "description": "The Tamil-script raw 0mmOUEluVG4.txt/.json are redacted correctly from 6:37 onward. The repo's Tanglish copy of the same video still keeps one romanised lyric line at 6:41.",
-        "evidence": "Raw diff: only segments 129-132 ([6:37] [6:41] [6:49] [6:54]) became '[song lyrics - not transcribed]' in both .txt and .json, with no other change. But nukeit/transcripts/longform_tanglish/0mmOUEluVG4.txt ends with '[6:37] [song lyrics - not transcribed] / [6:41] En nenjil kudi irukkum / [6:49] [song lyrics - not transcribed] / [6:54] [song lyrics - not transcribed]'.",
-        "fix": "In nukeit/transcripts/longform_tanglish/0mmOUEluVG4.txt, replace '[6:41] En nenjil kudi irukkum' with '[6:41] [song lyrics - not transcribed]'.",
+        "evidence": "Raw diff: only segments 129-132 ([6:37] [6:41] [6:49] [6:54]) became '[song lyrics - not transcribed]' in both .txt and .json, with no other change. But nukeit/transcripts/longform_tanglish/0mmOUEluVG4.txt ends with '[6:37] [song lyrics - not transcribed] / [6:41] [6:41 lyric line removed] / [6:49] [song lyrics - not transcribed] / [6:54] [song lyrics - not transcribed]'.",
+        "fix": "In nukeit/transcripts/longform_tanglish/0mmOUEluVG4.txt, replace '[6:41] [6:41 lyric line removed]' with '[6:41] [song lyrics - not transcribed]'.",
         "target_path": "nukeit/transcripts/longform_tanglish/0mmOUEluVG4.txt",
         "from": "unmatched-files"
       },
@@ -1400,7 +1400,7 @@
             "MR-11"
           ],
           "target_path": "nukeit/transcripts/README.md; nukeit/transcripts/longform_tanglish/0mmOUEluVG4.txt:[6:41]; tools/tanglish_whisper/TANGLISH_INSTRUCTIONS.md; nukeit/playbook/nukeit_scripting_playbook.md:187",
-          "action": "Add a Known issues section: 0zqJ-rUnI4A prefer the Gemini copy (translated stretch 5:53-6:18; 51% vs the reported 50%); 0mmOUEluVG4 translated stretches and the inferred ₹160; AWpD714clhI 'Unity Small Finance Bank'; the 7wi1If5Xz1g MCAT/UCAT guesses. Replace '[6:41] En nenjil kudi irukkum' with '[song lyrics - not transcribed]' (confirmed still present). Add the lyrics exception and the 4 post-checks to TANGLISH_INSTRUCTIONS. Add a ₹160 caveat at playbook line 187.",
+          "action": "Add a Known issues section: 0zqJ-rUnI4A prefer the Gemini copy (translated stretch 5:53-6:18; 51% vs the reported 50%); 0mmOUEluVG4 translated stretches and the inferred ₹160; AWpD714clhI 'Unity Small Finance Bank'; the 7wi1If5Xz1g MCAT/UCAT guesses. Replace '[6:41] [6:41 lyric line removed]' with '[song lyrics - not transcribed]' (confirmed still present). Add the lyrics exception and the 4 post-checks to TANGLISH_INSTRUCTIONS. Add a ₹160 caveat at playbook line 187.",
           "verified": true
         },
         {

@@ -1,3 +1,6 @@
+# fmt.py: format check across the 68 reels: skit (mentions Swetha) vs solo, share and comment CTAs,
+# and length buckets, each with median views.
+# Run from the repo root: python -I nukeit/research/analysis_scripts/fmt.py nukeit/transcripts/reels_68_tanglish.txt
 import re,sys,statistics
 t=open(sys.argv[1],encoding='utf-8').read()
 parts=re.split(r'\n(?=\d+\. D[A-Za-z0-9_-]+\n)',t)

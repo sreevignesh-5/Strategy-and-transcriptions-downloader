@@ -1,3 +1,6 @@
+# oecsum.py: totals an OEC/BACI trade JSON file by year and shows the top 8 partners with their share.
+# Produced the Tirupati hair trade shares (files in nukeit/research/source_documents/tirupati_hair_trade_oec_dgft/).
+# Run from the repo root: python -I nukeit/research/analysis_scripts/oecsum.py <file.json> "Importer Country"   (or "Exporter Country")
 import json, sys, collections
 d = json.load(open(sys.argv[1]))['data']
 key = sys.argv[2]  # column to group by

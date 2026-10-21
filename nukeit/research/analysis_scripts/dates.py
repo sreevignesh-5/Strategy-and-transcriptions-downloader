@@ -1,3 +1,6 @@
+# dates.py: decodes each Instagram reel shortcode into its posting time in IST and lists the reels in posting order.
+# Its saved output is dates_out.txt in this folder (table copy: nukeit/data/reel_post_times_ist.tsv).
+# Run from the repo root: python -I nukeit/research/analysis_scripts/dates.py nukeit/transcripts/reels_68_tanglish.txt
 import re, sys, datetime
 p = sys.argv[1]
 txt = open(p, encoding='utf-8').read()

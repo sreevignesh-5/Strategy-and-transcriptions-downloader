@@ -1,3 +1,7 @@
+# cpv.py: comments per view, plus a search for hook and CTA phrases, across the 68 reels.
+# The rank sets 'withheld', 'gate' and 'offsite' below are HAND-CODED labels that exist only here.
+# They back the playbook's comments-per-view lines (Rule 2) and its Appendix D note on hand-coded hook groups.
+# Run from the repo root: python -I nukeit/research/analysis_scripts/cpv.py nukeit/transcripts/reels_68_tanglish.txt
 import re,sys
 sys.stdout.reconfigure(encoding='utf-8')
 t=open(sys.argv[1],encoding='utf-8').read()

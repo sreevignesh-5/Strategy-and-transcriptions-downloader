@@ -1,3 +1,5 @@
+# pdftext_fitz.py: one-off helper. Prints PDF text page by page (needs PyMuPDF).
+# Run: python -I nukeit/research/analysis_scripts/pdftext_fitz.py <file.pdf>
 import sys, fitz
 doc = fitz.open(sys.argv[1])
 print("PAGES", doc.page_count)

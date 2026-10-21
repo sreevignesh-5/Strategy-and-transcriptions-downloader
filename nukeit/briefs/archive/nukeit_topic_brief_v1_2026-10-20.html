@@ -1,0 +1,598 @@
+<title>NukeIt Topic Brief</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,500..900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column with full-width topic bands; data tables scroll inside their own box */
+:root{
+  --bg:#f5f6f3; --surface:#ffffff; --ink:#16191b; --muted:#5a6266; --rule:#d8dcd6;
+  --accent:#b8600a; --accent-fill:#f1a531; --accent-soft:#fbecd2;
+  --good:#2f7a4f; --warn:#a8641a; --risk:#b23a2a;
+  --display:"Archivo","Arial Narrow",Arial,sans-serif;
+  --body:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121415; --surface:#1b1e20; --ink:#ebece8; --muted:#a3aaad; --rule:#33383a;
+  --accent:#f2b04a; --accent-fill:#e09a2a; --accent-soft:#33291a;
+  --good:#6cc08f; --warn:#e3a457; --risk:#ee7a69; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121415; --surface:#1b1e20; --ink:#ebece8; --muted:#a3aaad; --rule:#33383a;
+  --accent:#f2b04a; --accent-fill:#e09a2a; --accent-soft:#33291a;
+  --good:#6cc08f; --warn:#e3a457; --risk:#ee7a69; color-scheme:dark}
+
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6}
+.wrap{max-width:860px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:40px 64px}
+h1,h2,h3,h4{font-family:var(--display);line-height:1.15;text-wrap:balance;margin:0}
+h1{font-size:clamp(2.1rem,6vw,3.4rem);font-weight:850;font-stretch:88%;letter-spacing:-.01em}
+h2{font-size:clamp(1.5rem,3.6vw,2rem);font-weight:800;font-stretch:92%;margin-top:56px}
+h3{font-size:1.25rem;font-weight:750}
+h4{font-size:.78rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-top:22px}
+p{margin:.6em 0;max-width:68ch}
+a{color:var(--accent);text-underline-offset:2px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:2px}
+.eyebrow{font-family:var(--mono);font-size:.78rem;letter-spacing:.06em;color:var(--muted);text-transform:uppercase}
+.lede{font-size:1.15rem;color:var(--ink);max-width:62ch}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chip{font-family:var(--mono);font-size:.74rem;border:1px solid var(--rule);border-radius:999px;padding:3px 10px;color:var(--muted);background:var(--surface)}
+.note{font-size:.9rem;color:var(--muted)}
+ul,ol{padding-left:1.2em;margin:.5em 0}
+li{margin:.3em 0;max-width:68ch}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+hr{border:0;border-top:1px solid var(--rule);margin:40px 0}
+
+/* summary list of the five */
+.five{display:grid;gap:10px;margin-top:18px;padding:0;list-style:none}
+.five li{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;align-items:baseline;max-width:none;background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:12px 16px}
+.five .tag{font-family:var(--mono);font-size:.72rem;color:var(--accent);text-transform:uppercase;letter-spacing:.05em;grid-column:2}
+.five .slot{font-family:var(--display);font-weight:800;font-size:1.5rem;color:var(--accent);grid-row:1/3}
+.five strong{font-family:var(--display);font-size:1.05rem;font-weight:750}
+.five .when{grid-column:2;font-size:.9rem;color:var(--muted)}
+
+/* rules */
+.rules{counter-reset:r;display:grid;gap:14px;margin-top:16px}
+.rule{display:grid;grid-template-columns:2.2rem 1fr;gap:12px}
+.rule::before{counter-increment:r;content:counter(r);font-family:var(--display);font-weight:850;font-size:1.6rem;color:var(--accent);line-height:1.2}
+.rule p{margin:.2em 0}
+.rule b{font-family:var(--display);font-weight:750;font-size:1.05rem}
+
+/* bar chart */
+.chart{margin-top:16px;display:grid;gap:6px}
+.bar{display:grid;grid-template-columns:minmax(0,15rem) 1fr 4.5rem;gap:10px;align-items:center;font-size:.86rem}
+.bar .lbl{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--ink)}
+.bar .track{background:var(--accent-soft);height:14px;border-radius:3px;overflow:hidden}
+.bar .fill{height:100%;background:var(--accent-fill)}
+.bar .fill.hit{background:var(--accent)}
+.bar .v{font-family:var(--mono);font-variant-numeric:tabular-nums;text-align:right;color:var(--muted)}
+@media (max-width:560px){.bar{grid-template-columns:1fr 3.8rem}.bar .lbl{grid-column:1/3}}
+
+/* tables */
+.tbl{overflow-x:auto;margin-top:14px;border:1px solid var(--rule);border-radius:10px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:.88rem;min-width:560px}
+th,td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-family:var(--display);font-weight:700;font-size:.8rem;letter-spacing:.03em;color:var(--muted)}
+td.n,th.n{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums}
+tr:last-child td{border-bottom:0}
+tr.pick td{background:var(--accent-soft)}
+
+/* topic bands */
+.topic{margin-top:48px;padding-top:28px;border-top:3px solid var(--ink)}
+.topic header{display:grid;gap:6px}
+.topic .kicker{font-family:var(--mono);font-size:.78rem;color:var(--accent);text-transform:uppercase;letter-spacing:.06em}
+.topic h3{font-size:clamp(1.45rem,3.4vw,1.9rem);font-weight:850;font-stretch:90%}
+.titles{margin:10px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+.titles li{font-family:var(--display);font-weight:600;font-size:1rem;background:var(--surface);border:1px solid var(--rule);border-radius:8px;padding:8px 12px;max-width:none}
+.hook{margin-top:14px;background:var(--surface);border-left:4px solid var(--accent-fill);padding:12px 16px;border-radius:0 8px 8px 0}
+.hook .eyebrow{display:block;margin-bottom:4px}
+.hook p{font-style:italic;margin:0}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:4px 28px}
+.cols > div{min-width:0}
+.flow{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:6px}
+.flow li{display:grid;grid-template-columns:3.4rem 1fr;gap:10px;max-width:none}
+.flow .t{font-family:var(--mono);font-size:.82rem;color:var(--muted);padding-top:2px}
+.sys{font-family:var(--mono);font-size:.82rem;background:var(--surface);border:1px solid var(--rule);border-radius:8px;padding:12px 14px;overflow-x:auto;white-space:pre;line-height:1.55;margin-top:8px}
+.facts{font-size:.9rem}
+.facts li{max-width:none}
+.risk{color:var(--ink)}
+.risk::marker{color:var(--risk)}
+.pill{display:inline-block;font-family:var(--mono);font-size:.72rem;padding:2px 8px;border-radius:999px;border:1px solid currentColor}
+.pill.v{color:var(--good)} .pill.p{color:var(--warn)}
+footer{margin-top:56px;font-size:.86rem;color:var(--muted)}
+@media (prefers-reduced-motion:no-preference){a{transition:color .15s}}
+</style>
+
+<div class="wrap">
+
+<!-- ARCHIVED COPY: superseded by ../nukeit_topic_brief.html. See README.md in this folder. -->
+<div role="note" style="border:2px solid var(--risk);background:var(--accent-soft);color:var(--ink);border-radius:10px;padding:12px 16px;margin:0 0 28px">
+  <p style="margin:0 0 6px;font-family:var(--display);font-weight:800;letter-spacing:.02em">SUPERSEDED. This is the old first version (v1).</p>
+  <ul style="margin:0">
+    <li>The current brief is <a href="../nukeit_topic_brief.html">../nukeit_topic_brief.html</a>.</li>
+    <li>Kept only for: the UPI and TN-debt cards, the minute plans (video flow), Shorts to cut, thumbnail ideas and the scoring table.</li>
+    <li>Omni-bus (topic A) = DO NOT PITCH. The founder gave it as his own example on the call.</li>
+    <li>All numbers are as of 20 Oct 2026. Re-check every number before you use it.</li>
+  </ul>
+</div>
+
+<p class="eyebrow">NukeIt · Tamil long-form · topic brief · 20 Oct 2026</p>
+<h1>Five NukeIt videos for Nov–Dec 2026</h1>
+<p class="lede">The brief starts by decoding how the channel picks and builds its long-form videos, using every script and the view data. It then proposes five videos in five different topic areas, each tied to something Tamil Nadu is talking about right now, with the numbers already fact-checked.</p>
+<div class="meta">
+  <span class="chip">12 long-form scripts read in full</span>
+  <span class="chip">13 long-form + 154 Shorts: views analysed</span>
+  <span class="chip">3 live trend scans · 3 fact-checks</span>
+  <span class="chip">4 selection rounds</span>
+</div>
+
+<h2>The five, in posting order</h2>
+<p class="note">They are ordered by when each one has to go live to catch its news peg, not by quality.</p>
+<ol class="five">
+  <li><span class="slot">A</span><strong>Diwali omni-bus fares: who really sets the price</strong><span class="tag">Consumer money × Tamil Nadu governance</span><span class="when">Go live by 1 Nov. Diwali travel is 5–7 Nov.</span></li>
+  <li><span class="slot">B</span><strong>UPI is free, so who pays? The fee coming after Diwali</strong><span class="tag">Money system (continues the bank video)</span><span class="when">Diwali week. The fee was deferred to "post-Diwali" and no date has been announced.</span></li>
+  <li><span class="slot">C</span><strong>CSK's Dhoni problem: from No.1 brand to No.4</strong><span class="tag">Sports business (sequel to the IPL hit)</span><span class="when">10–25 Nov, before the IPL 2027 auction (Goa, ~15–16 Dec).</span></li>
+  <li><span class="slot">D</span><strong>₹2,500 eppo varum? Tamil Nadu's ₹13 lakh crore math</strong><span class="tag">Political economy, explained neutrally</span><span class="when">Late Nov, ahead of the local body polls expected early 2027.</span></li>
+  <li><span class="slot">E</span><strong>Campa Cola: a "dead" brand that made ₹2,900 crore in 90 days</strong><span class="tag">Brand war (sequel to the Pepsi-family hit)</span><span class="when">Any gap week. Evergreen, and the demand is already proven.</span></li>
+</ol>
+
+<h2>1 · How the founder picks a long-form topic</h2>
+<p>The views tell the story before the scripts do. Three videos broke out and ten didn't. The gap isn't explained by effort or editing. It comes from what kind of topic each one is.</p>
+
+<h4>Long-form views (as of 20 Oct 2026)</h4>
+<div class="chart" role="img" aria-label="Bar chart of long-form views: IPL 324K, Pepsi family 198K, Who runs India 106K, GTA 6 48K, Land 21K, Kinder Joy 15K, Gold 14K, Banks 13K, Shrinkflation 10K, Brand quiz 9K, Jana Nayagan 8K, NEET 6K, RTE 4K">
+  <div class="bar"><span class="lbl">IPL is a ₹50,000 cr business</span><span class="track"><span class="fill hit" style="width:100%;display:block"></span></span><span class="v">324,218</span></div>
+  <div class="bar"><span class="lbl">One family controls Pepsi, KFC…</span><span class="track"><span class="fill hit" style="width:60.9%;display:block"></span></span><span class="v">197,539</span></div>
+  <div class="bar"><span class="lbl">Who really runs India (election)</span><span class="track"><span class="fill hit" style="width:32.7%;display:block"></span></span><span class="v">105,913</span></div>
+  <div class="bar"><span class="lbl">GTA 6 business strategy</span><span class="track"><span class="fill" style="width:14.7%;display:block"></span></span><span class="v">47,512</span></div>
+  <div class="bar"><span class="lbl">Don't buy land until…</span><span class="track"><span class="fill" style="width:6.5%;display:block"></span></span><span class="v">20,980</span></div>
+  <div class="bar"><span class="lbl">Kinder Joy banned in US</span><span class="track"><span class="fill" style="width:4.6%;display:block"></span></span><span class="v">14,826</span></div>
+  <div class="bar"><span class="lbl">India's secret gold move</span><span class="track"><span class="fill" style="width:4.3%;display:block"></span></span><span class="v">14,033</span></div>
+  <div class="bar"><span class="lbl">Truth about banks (10 days old)</span><span class="track"><span class="fill" style="width:4%;display:block"></span></span><span class="v">12,843</span></div>
+  <div class="bar"><span class="lbl">Shrinkflation (Boomer ₹1)</span><span class="track"><span class="fill" style="width:3.2%;display:block"></span></span><span class="v">10,438</span></div>
+  <div class="bar"><span class="lbl">Brand quiz</span><span class="track"><span class="fill" style="width:2.8%;display:block"></span></span><span class="v">9,170</span></div>
+  <div class="bar"><span class="lbl">Jana Nayagan ₹1,000 cr?</span><span class="track"><span class="fill" style="width:2.6%;display:block"></span></span><span class="v">8,354</span></div>
+  <div class="bar"><span class="lbl">NEET protest explained</span><span class="track"><span class="fill" style="width:1.9%;display:block"></span></span><span class="v">6,088</span></div>
+  <div class="bar"><span class="lbl">Rich &amp; poor kids (RTE)</span><span class="track"><span class="fill" style="width:1.2%;display:block"></span></span><span class="v">4,024</span></div>
+</div>
+<p class="note">The three hits also have the lowest like-rates (IPL 1.2%, Pepsi 2.5%, against 4–6% for most others). That means they reached far beyond existing subscribers, which is what a mass topic does.</p>
+
+<h4>Seven rules decoded from the scripts and the numbers</h4>
+<div class="rules">
+  <div class="rule"><div><b>Map a whole system, not one trick.</b><p>Each hit lays out a structure with five or more players and the money moving between them. IPL goes BCCI → teams → owners → sponsors → you. Pepsi goes PepsiCo → Varun Beverages → Devyani → RJ Corp. Politics goes ward → MLA → MP → CM → Governor → PM → President. One-trick ideas do well as Shorts but stall in long-form: shrinkflation got 1.1M views as a Short and 10K long, Kinder Joy 786K and 15K, Jana Nayagan 305K and 8K.</p></div></div>
+  <div class="rule"><div><b>Anchor it to a mass Tamil emotion.</b><p>Cricket, CSK and RCB, Vijay, everyday cool drinks and KFC, your vote, your own house. The money breakdown rides on something people already feel strongly about.</p></div></div>
+  <div class="rule"><div><b>Ride the news peg within days, and stay for the mechanism.</b><p>The politics video went up in election week, IPL in mid-season, gold four days after Modi's 10 May appeal, Jana Nayagan two days before release, and GTA 6 in pre-order week. The peg brings people in. The money mechanism is what makes the video last.</p></div></div>
+  <div class="rule"><div><b>Translate every abstract idea into Tamil life.</b><p>Leo characters stand in for a corporate family tree. Tamil actors explain the political hierarchy. A cricket umpire is the RBI. ₹10 tea against ₹15 tea explains the decoy effect. The Sivaji walk shows how land around a new McDonald's appreciates. A Neeya Naana clip, Chandramukhi stickers and net-centre GTA nostalgia all play the same role.</p></div></div>
+  <div class="rule"><div><b>Count it out loud and hold back a reveal.</b><p>Each script has a countable spine: 3 characters, 4 triggers, 3 reasons, 5 rights, 3 safety layers. Each also withholds a reveal. "Team B" turns out to be RCB, McDonald's turns out to be a real-estate company, and RBI turns out to have quietly brought gold home.</p></div></div>
+  <div class="rule"><div><b>End in the viewer's pocket, and stay non-partisan.</b><p>Each video ends with practical advice: the ₹5 lakh deposit cover per bank, the RTE portal link, a four-step land checklist, fractional shares. Then comes a two-option comment question. Politics is explained as structure and power ("the power is with you"), never as opinion. Credibility comes from ground truth: vox pops, a trip to Bengaluru to check ticket prices, doctors consulted, named studies.</p></div></div>
+  <div class="rule"><div><b>Test in Shorts, then go long.</b><p>12 of the 13 long-form videos have one or more Shorts on the same topic. Shorts are where ideas get validated (154 Shorts, median 60K views). Long-form is earned by topics with enough depth for 6–8 minutes.</p></div></div>
+</div>
+
+<h4>Why the misses missed</h4>
+<p>NEET (6K) and RTE (4K) were trending, but they are opinion debates with no money mechanism to reveal. The audience is split or tired of the subject, and the payoff is "comment your view". The Jana Nayagan video (8K) was a pre-release forecast that the release itself overtook: the film finished around ₹325 crore worldwide. The lesson for new topics is to choose a system with a reveal, not a debate and not a forecast.</p>
+
+<h4>The script template, distilled</h4>
+<ol>
+  <li><b>0:00–0:20</b> Shock contrast: a big number against a Tamil anchor, ending in "nambuveengala?"</li>
+  <li><b>~0:30</b> The stakes, two or three promised questions, then "So, let's nuke it."</li>
+  <li><b>Simplifier:</b> a Tamil cinema mapping or a named Indian persona (Priya, Team A and Team B).</li>
+  <li><b>Countable spine</b> packed with local numbers in crore and lakh, plus TN-specific data.</li>
+  <li><b>Withheld reveal</b> and a failure case for stakes (PMC Bank, Sri Lanka 2022, 2.0's thin margins).</li>
+  <li><b>Wallet takeaway</b>, a two-option comment question, subscribe, and a tease of the next video. Total length 5–9 minutes.</li>
+</ol>
+
+<h2>2 · What Tamil Nadu is talking about right now</h2>
+<p class="note">Live scan on 20 Oct 2026, with the facts that matter for topic choice. Sources for each are under the topics below.</p>
+<ul>
+  <li><b>New government.</b> CM C. Joseph Vijay was sworn in on 10 May 2026. TVK won 108 of 234 seats and governs with Congress, VCK, IUML and the Left. It is the first non-DMK, non-AIADMK government in 59 years.</li>
+  <li><b>Money stress.</b> The white paper puts liabilities at ₹13.18 lakh crore. The promised ₹2,500 a month for women is still "under review". The free bus for women launched on 2 Oct.</li>
+  <li><b>Festival travel anger.</b> Omni-bus fares reached ₹6,154 (Chennai–Coimbatore) at Vinayagar Chathurthi, and Ayudha Pooja flights cost ₹12–15K. Diwali falls on Sun 8 Nov.</li>
+  <li><b>Money rules.</b> A UPI merchant fee (0.4% above ₹2,000) was announced and then pushed to after Diwali. RBI raised rates on 7 Oct. Gold is about 19% below its January peak.</li>
+  <li><b>Cricket.</b> CSK finished 8th and Dhoni played zero matches. Zaheer Khan is the new coach. The IPL 2027 auction is in Goa, around 15–16 Dec.</li>
+  <li><b>Cinema.</b> Jailer 2 made about ₹424 crore in its first four days (released 15 Oct). Jana Nayagan's streaming deal fell from a reported ₹120 crore to about ₹50 crore.</li>
+  <li><b>Brands.</b> Campa sold ₹2,900 crore in one quarter, ITC entered colas, and shrinkflation is back in ₹5/₹10 packs.</li>
+</ul>
+
+<!-- ================= TOPIC A ================= -->
+<section class="topic" id="a">
+<header>
+  <span class="kicker">A · Consumer money × TN governance · post by 1 Nov</span>
+  <h3>Diwali omni-bus fares: who really sets the price?</h3>
+</header>
+<ul class="titles">
+  <li>Chennai to Coimbatore ₹6,154?! The Real Reason Omni Bus Fares Explode 😳 #tamil</li>
+  <li>Diwali Bus Ticket Loot: Is It Even Legal? 🤯</li>
+  <li>Government Can Cap Omni Bus Fares. So Why Doesn't It? 😳</li>
+</ul>
+<div class="hook"><span class="eyebrow">Opening, in the channel's voice (draft)</span>
+<p>Chennai to Coimbatore — saadhaarana naal-la omni bus ticket ₹2,000 kitta. Vinayagar Chathurthi weekend-la adhe seat ₹6,154. Flight ₹13,000. Naalu per family Trichy poittu vara ₹34,000 aagum-nu solraanga. Yaar indha vilaiya decide panraanga? Idhu legal-aa? Government-ukku cap panna power irukku — appo yen pannala? So, let's nuke it.</p></div>
+
+<div class="cols">
+<div>
+<h4>Why now</h4>
+<ul>
+  <li>Diwali travel runs 5–7 Nov. Government buses plan 15,659 trips (9,086 of them special) and 11,197 return trips on 9–10 Nov.</li>
+  <li>On 13 Oct the Transport Minister promised squads, seizures and a meeting with operators "to regulate and cap" fares. No cap has been notified.</li>
+  <li>Even the government's ally, Congress, wants a cap, and so do BJP and PMK. Search interest peaks in the week before people travel.</li>
+</ul>
+</div>
+<div>
+<h4>Why the founder will like it</h4>
+<ul>
+  <li>It is a consumer pain with a system behind it, the same instinct as "They're STEALING your food" and "Don't buy land until…".</li>
+  <li>Travel-pricing Shorts are among his biggest: cheap flights 736K, hotel check-out time 460K.</li>
+  <li>The power question ("who can cap it?") is his politics hit (106K) without taking sides.</li>
+</ul>
+</div>
+</div>
+
+<h4>Why it works in Tamil</h4>
+<p>It is a uniquely Tamil Nadu pain. At Diwali 2025, 6.16 lakh people left Chennai on government buses and 1.74 lakh by omni bus in just three days. Every viewer has paid one of these fares. Kilambakkam, the free bus for women and "omni" are household words. Hindi channels won't touch this, so it's a gap only Tamil creators can fill.</p>
+
+<h4>The system to map</h4>
+<div class="sys">Passenger ──▶ booking app (dynamic pricing) ──▶ omni operator
+                                     │  holds a contract-carriage / AITP permit
+                                     │  but sells seat-by-seat (legal grey zone)
+Transport Dept / RTO ── Sec 67 MV Act: power to fix max fares (not used)
+Govt buses (TNSTC/SETC) ── 15,659 Diwali trips · free for women on 12,692 buses
+Courts ── Madras HC 2016 interim order · Kerala HC 2024 · SC 2024 on AITP
+Other states ── Nagaland-registered buses, interstate tax fights</div>
+
+<h4>Video flow (~7–8 min)</h4>
+<ul class="flow">
+  <li><span class="t">0:00</span><span>Hook: ₹6,154 against a usual ~₹2,000, flights at ₹13,000, and the ₹34,000 family-of-four claim.</span></li>
+  <li><span class="t">0:30</span><span>"Let's nuke it" and three questions: who sets the price, is it legal, how do you avoid getting looted?</span></li>
+  <li><span class="t">1:00</span><span>Demand math: the Diwali exodus numbers, and how far government buses fall short of that demand.</span></li>
+  <li><span class="t">2:00</span><span>Three characters: Passenger, Operator, Government. This reuses the founder's own device from the bank video.</span></li>
+  <li><span class="t">2:30</span><span>The loophole: a contract carriage is like a van hired for a wedding, and a stage carriage is like a town bus. Omni buses have the van's permit but sell seats like the bus. The Kerala HC ruled against this in 2024.</span></li>
+  <li><span class="t">3:30</span><span>The pricing engine: the old first-day-first-show "black ticket", now run by an algorithm. Set ₹6,154 against the operators' own agreed fare chart (₹1,730–2,880 to Coimbatore). That's about 2.1× the ceiling.</span></li>
+  <li><span class="t">4:30</span><span>The operators' side, for balance: diesel was ₹64 in 2018 and is ₹99.55 now, plus interstate tax fights. Twist: return trips also surged (Madurai→Chennai ₹4,899), which weakens the "we come back empty" excuse.</span></li>
+  <li><span class="t">5:30</span><span>The reveal: Section 67 already lets the state cap these fares, yet only 11 buses were booked for overcharging out of 1,169 challans.</span></li>
+  <li><span class="t">6:30</span><span>Wallet takeaways: book the government special buses early (14 counters, the Kilambakkam control room), the complaint line 9384808333, travel on a shifted day, and compare trains.</span></li>
+  <li><span class="t">7:15</span><span>Comment question: "Should the government cap omni-bus fares, yes or no?"</span></li>
+</ul>
+
+<div class="cols">
+<div><h4>Shorts to cut</h4><ul><li>"₹6,154 bus ticket: is it legal?"</li><li>"Wedding van vs town bus: the loophole"</li><li>"Overcharged? Call this number"</li></ul></div>
+<div><h4>Thumbnail</h4><p>A red omni bus, a shocked face, "₹6,154" in big type, and a small "LEGAL-AA?" label.</p></div>
+</div>
+
+<h4>Risks and how to handle them</h4>
+<ul><li class="risk">Don't name individual operators without proof. Quote the operators' association too.</li><li class="risk">App fares change by the hour, so screenshot with date and time. The "400+ fined" figure is from a single source; use the official 11 / 1,169.</li></ul>
+
+<h4>Verified data and sources</h4>
+<ul class="facts">
+  <li>₹6,154 / ₹4,000 / ₹3,999 on 11 Sep; the ₹34,000 family claim; party demands: <a href="https://theprint.in/india/oppn-slams-steep-festive-fares-of-pvt-buses-airlines-in-tn-seeks-govt-intervention/3040663/" target="_blank" rel="noopener">ThePrint/PTI</a></li>
+  <li>11 booked, 1,169 e-challans, ₹24.44 lakh in fees, helpline 9384808333: <a href="https://www.dtnext.in/news/tamilnadu/tamil-nadu-11-omni-buses-booked-for-overcharging-for-chaturthi-travel" target="_blank" rel="noopener">DT Next, 16 Sep</a></li>
+  <li>Ayudha Pooja fares (Kodai ₹4,999): <a href="https://www.dtnext.in/news/tamilnadu/omni-bus-fares-surge-ahead-of-ayudha-puja-vijayadashami-holidays-a-ticket-to-kodai-costs-rs-5000" target="_blank" rel="noopener">DT Next, 29 Sep</a> · Minister's 13 Oct plan: <a href="https://www.deccanchronicle.com/southern-states/tamil-nadu/tn-announces-temporary-bus-terminals-special-services-for-ayudha-pooja-deepavali-rush-1995459" target="_blank" rel="noopener">Deccan Chronicle</a> · Diwali trip plan: <a href="https://www.dtnext.in/news/tamilnadu/almost-15000-buses-to-ply-from-chennai-for-4-days-from-october-15" target="_blank" rel="noopener">DT Next, 14 Oct</a></li>
+  <li>Contract vs stage carriage: <a href="https://www.livelaw.in/amp/high-court/kerala-high-court/kerala-high-court-tourist-buses-not-allowed-pick-up-drop-off-passengers-like-stage-carriage-269295" target="_blank" rel="noopener">Kerala HC 2024 (LiveLaw)</a> · State power to fix fares: <a href="https://devgan.in/mva/section/67/" target="_blank" rel="noopener">MV Act s.67</a></li>
+  <li>Diwali 2025 exodus (6.16 lakh govt, 1.74 lakh omni): <a href="https://www.dtnext.in/amp/story/news/chennai/deepavali-rush-over-6-lakh-travel-home-from-chennai-by-bus-850049" target="_blank" rel="noopener">DT Next</a> · Airfares ₹12–15K: <a href="https://www.dtnext.in/news/tamilnadu/ayudha-puja-rush-chennai-coimbatore-flight-fares-nearly-triple-mumbai-tickets-hit-rs-30000" target="_blank" rel="noopener">DT Next, 15 Oct</a></li>
+  <li>Fare chart ₹1,730–2,880: <span class="pill p">partly verified</span> agreed rates cited by IANS; the year is disputed (2022–24).</li>
+</ul>
+</section>
+
+<!-- ================= TOPIC B ================= -->
+<section class="topic" id="b">
+<header>
+  <span class="kicker">B · Money system · Diwali week</span>
+  <h3>UPI is free, so who pays? The fee coming after Diwali</h3>
+</header>
+<ul class="titles">
+  <li>UPI Is FREE… So Who's Paying ₹20,000 Crore a Year? 🤯 #tamil</li>
+  <li>UPI Charges After Diwali: Will Your ₹10 Tea Cost More? 😳</li>
+  <li>PhonePe Lost ₹2,792 Crore Giving You Free UPI. Here's Their Real Business 🤯</li>
+</ul>
+<div class="hook"><span class="eyebrow">Opening, in the channel's voice (draft)</span>
+<p>September-la mattum India 2,407 crore UPI transactions pannirukku — ₹29 lakh crore. Neenga oru rupaa kooda kattala. Aanaa indha system odradhukku varushathukku ₹20,000 crore selavaagudhu-nu industry solludhu. Appo yaar kaasu kattraanga? Diwali mudinjadhum oru pudhu charge varudhu — unga ₹10 tea-ku charge varumaa? So, let's nuke it.</p></div>
+
+<div class="cols">
+<div>
+<h4>Why now</h4>
+<ul>
+  <li>NPCI's 15 Sep circular set a 0.4% merchant fee on payments above ₹2,000, capped at ₹300.</li>
+  <li>On 13 Oct it was deferred to "immediately post-Diwali", with no date. People are confused, and fake forwards are circulating (PIB fact-checked one on 23 Sep).</li>
+  <li>NPCI's 30% market-share cap on any single app is due on 31 Dec 2026.</li>
+</ul>
+</div>
+<div>
+<h4>Why the founder will like it</h4>
+<ul>
+  <li>It follows straight on from his bank video (10 Oct) and his own money series. The credit-card video he has already promised fits right after it.</li>
+  <li>His Short "UPI is free… how do they make money?" (33K) and the bank-locker Short (133K) show the appetite is there.</li>
+  <li>Myth-busting plus a hidden mechanism plus the common man is exactly his sweet spot.</li>
+</ul>
+</div>
+</div>
+
+<h4>Why it works in Tamil</h4>
+<p>Every tea kadai and petti kadai has a QR code and a soundbox calling out "₹500 received". The big reassurance lands well too: shops taking up to ₹1 lakh a month are exempt, and nobody's ₹10 tea gets charged.</p>
+
+<h4>The system to map</h4>
+<div class="sys">You ──▶ UPI app (PhonePe / GPay / Paytm) ──▶ sponsor bank ──▶ NPCI rails
+    ──▶ your bank ──▶ payment gateway ──▶ merchant
+Who paid until now: Govt incentive ₹1,389 cr (FY22) → ₹3,631 cr (FY24) → ₹2,000 cr (FY27 BE)
+New fee split (FM): 40% customer's bank · 30% gateway · 20% app · 10% app's sponsor bank
+How apps really earn: loans · insurance · soundbox rentals · ads</div>
+
+<h4>Video flow (~7 min)</h4>
+<ul class="flow">
+  <li><span class="t">0:00</span><span>Hook: 2,407 crore transactions, ₹0 paid by you, and ~₹20,000 crore a year to run the system. Who pays?</span></li>
+  <li><span class="t">0:30</span><span>"Let's nuke it" and three questions: who pays today, what changes, does it hit you?</span></li>
+  <li><span class="t">1:00</span><span>Myth-bust first: payments of ₹2,000 or less stay free, person-to-person transfers stay free, small merchants are exempt, and shops can't add the fee to your bill. About 96% of merchant payments are unaffected.</span></li>
+  <li><span class="t">2:00</span><span>Follow a ₹2,500 phone purchase at "Ramesh Mobiles": 0.4% is ₹10, split 40/30/20/10.</span></li>
+  <li><span class="t">3:00</span><span>Who paid until now: zero merchant fee since Jan 2020, government incentives year by year, and why banks complain.</span></li>
+  <li><span class="t">4:00</span><span>Free product, paid elsewhere ("the kalyana mandapam is free, the money is in the catering"). PhonePe had FY26 revenue of ₹7,920 cr and a ₹2,792 cr loss; lending revenue was ₹945 cr. Paytm's devices sit in 1.57 crore shops.</span></li>
+  <li><span class="t">5:00</span><span>Twist: PhonePe and GPay together hold 79% of the market, and the 30% cap is due on 31 Dec. What happens next?</span></li>
+  <li><span class="t">6:00</span><span>Wallet takeaways: customers see no change on small payments; for shops above ₹1 lakh a month, here's what 0.4% means; ignore "UPI tax" forwards.</span></li>
+  <li><span class="t">6:45</span><span>Comment question ("Is a UPI charge fair, yes or no?") and a tease of the credit-card video.</span></li>
+</ul>
+
+<div class="cols">
+<div><h4>Shorts to cut</h4><ul><li>"Your ₹10 tea won't be charged. Here's the rule."</li><li>"Who gets your ₹10 fee? 40/30/20/10"</li><li>"PhonePe loses money on UPI. So how does it earn?"</li></ul></div>
+<div><h4>Thumbnail</h4><p>A UPI QR code with "FREE?" crossed out, and "₹20,000 CR" next to a confused tea-shop owner.</p></div>
+</div>
+
+<h4>Risks and how to handle them</h4>
+<ul><li class="risk">The start date is not announced, so say "after Diwali, date to be notified". Update the pinned comment when NPCI names a date.</li><li class="risk">₹20,000 crore is an industry estimate; label it that way. Use only NPCI's combined figure for app market share.</li></ul>
+
+<h4>Verified data and sources</h4>
+<ul class="facts">
+  <li>The fee rules (0.4% above ₹2,000, ₹300 cap, ₹5 flat for rail, telecom and others, no pass-through): <a href="https://inc42.com/buzz/npci-sets-0-4-mdr-on-p2m-upi-transactions-over-%E2%82%B92000/" target="_blank" rel="noopener">Inc42</a> · Deferred to post-Diwali: <a href="https://theprint.in/economy/npci-defers-levy-of-mdr-on-upi-transactions-no-new-date-announced-for-implementation/3070301/" target="_blank" rel="noopener">ThePrint, 13 Oct</a></li>
+  <li>FM: "not a tax"; 40/30/20/10 split: <a href="https://yourstory.com/2026/09/proposed-upi-merchant-discount-rate-not-a-tax-cess-or-surcharge-fm" target="_blank" rel="noopener">YourStory/PTI</a></li>
+  <li>Sep 2026: 24.07 bn transactions, ₹29.37 lakh cr: <a href="https://fintechbiznews.com/fintech-digital-payment-/upi-txn-volume-value-fell-in-sept26-aeps-imps-volume-too-down" target="_blank" rel="noopener">NPCI data via FintechBizNews</a></li>
+  <li>Incentive history (₹1,389 → ₹3,631 cr actual; FY27 ₹2,000 cr budget estimate): <a href="https://www.deccanherald.com/amp/story/india%2Fgovt-not-considering-levying-gst-on-upi-transactions-above-rs-2000-finmin-3500189" target="_blank" rel="noopener">Deccan Herald/FinMin</a></li>
+  <li>PhonePe FY26 financials: <a href="https://www.outlookbusiness.com/corporate/phonepe-fy26-losses-rs-2792-cr-revenue-rises-11-pc-lending-wealth-insurance-grow-ipo-plans" target="_blank" rel="noopener">Outlook Business</a> · 79% combined share: <a href="https://www.outlookbusiness.com/economy-and-policy/phonepe-google-pay-combined-upi-market-share-drops-below-80-for-first-time" target="_blank" rel="noopener">Outlook Business</a> · Fake ATM forward: <a href="https://www.businesstoday.in/india/story/fake-govt-dismisses-reports-suggesting-banks-asked-to-stock-atms-ahead-of-upi-fee-rollout-557285-2026-09-23" target="_blank" rel="noopener">Business Today</a></li>
+  <li>~₹20,000 cr yearly running cost: <span class="pill p">industry estimate</span> (a parliamentary committee cited ₹20,700 cr).</li>
+</ul>
+</section>
+
+<!-- ================= TOPIC C ================= -->
+<section class="topic" id="c">
+<header>
+  <span class="kicker">C · Sports business · 10–25 Nov</span>
+  <h3>CSK's Dhoni problem: from No.1 brand to No.4</h3>
+</header>
+<ul class="titles">
+  <li>Dhoni Didn't Play a Single Match. Why Is CSK Still Paying the Price? 😳 #tamil</li>
+  <li>From No.1 to No.4: CSK's ₹2,300 Crore Dhoni Problem 🤯</li>
+  <li>CSK Without Dhoni: Can Chennai's Biggest Brand Survive? 😳</li>
+</ul>
+<div class="hook"><span class="eyebrow">Opening, in the channel's voice (draft)</span>
+<p>2026 IPL-la Dhoni oru match kooda vilaiyaadala. CSK 8th place. 2024-la India-voda No.1 IPL brand-aa irundha CSK, ippo No.4. Profit ₹229 crore-la irundhu ₹162 crore. Oru team-oda madhippu oru manushan mela evlo depend aagudhu? Avar illaama CSK enna aagum? So, let's nuke it.</p></div>
+
+<div class="cols">
+<div>
+<h4>Why now</h4>
+<ul>
+  <li>Dhoni missed all of IPL 2026 through injury but was still retained. CSK missed the playoffs for a third straight season.</li>
+  <li>Zaheer Khan was named head coach on 21 Sep. The IPL 2027 auction is in Goa, around 15–16 Dec, and retention lists come before it (date not announced yet).</li>
+  <li>Whether Dhoni plays in 2027 is the biggest open question in Tamil cricket.</li>
+</ul>
+</div>
+<div>
+<h4>Why the founder will like it</h4>
+<ul>
+  <li>It is the direct sequel to his best video ever (IPL, 324K). His IPL Shorts back it up: IPL vs La Liga 663K, RCB 37K.</li>
+  <li>His IPL thesis was "visibility is money". This video tests that thesis on the most visible man in Tamil cricket.</li>
+  <li>The business lesson, "build systems, not just stars", speaks to founders too.</li>
+</ul>
+</div>
+</div>
+
+<h4>Why it works in Tamil</h4>
+<p>Thala and Chepauk are part of Chennai's identity, and fans are anxious. Every CSK fan wants the numbers behind the feeling that "something is off" with the team.</p>
+
+<h4>The system to map</h4>
+<div class="sys">BCCI central rights ── part depends on finish (FY26: ₹430 cr, down from ₹468.5 cr after a 10th place)
+Sponsors ── Etihad (front), FedEx (back) · deal values not disclosed
+Retention rules ── "uncapped" clause: Dhoni retained at ₹4 cr (2025), down from ₹12 cr
+Brand value (Houlihan Lokey) ── 2024 #1 $231M · 2025 #3 $235M · 2026 #4 $244M
+Market proof ── RCB agreed sale ₹16,660 cr · RR ~₹15,660 cr
+Auction ── Goa, ~15–16 Dec · one-day mini auction</div>
+
+<h4>Video flow (~7 min)</h4>
+<ul class="flow">
+  <li><span class="t">0:00</span><span>Hook: zero matches, 8th place, brand rank No.1 → No.4, profit ₹229 cr → ₹162 cr.</span></li>
+  <li><span class="t">0:30</span><span>"Let's nuke it": how much is Dhoni worth to CSK, what happens after him, and can the auction fix it?</span></li>
+  <li><span class="t">1:00</span><span>A 60-second recap of how a franchise earns (link the IPL video). Twist: part of the central money depends on where you finish, and CSK's fell by ₹38 crore.</span></li>
+  <li><span class="t">2:00</span><span>The Dhoni effect in numbers: 2.2 crore people watching live during his last-over sixes (Apr 2023), a JioCinema record at the time; 3.2 crore for the 2023 final.</span></li>
+  <li><span class="t">3:00</span><span>The ₹4 crore loophole: the "uncapped" rule lets a ₹12 crore star be kept for ₹4 crore. Houlihan Lokey itself cites "a reduced on-field role for MS Dhoni".</span></li>
+  <li><span class="t">4:00</span><span>Tamil cinema frame: a film series built on one hero, and what happens when the hero retires. Key-person risk and succession: Gaikwad as captain, Zaheer as coach.</span></li>
+  <li><span class="t">5:00</span><span>Market check: RCB is No.1 at $312M after back-to-back titles and agreed to sell for ₹16,660 crore. Trophies now count more than legacy.</span></li>
+  <li><span class="t">6:00</span><span>Auction math: what CSK must buy in Goa.</span></li>
+  <li><span class="t">6:45</span><span>Lesson ("systems outlast stars") and the comment question: "Should Dhoni play in 2027, yes or no?"</span></li>
+</ul>
+
+<div class="cols">
+<div><h4>Shorts to cut</h4><ul><li>"Dhoni's ₹4 crore loophole"</li><li>"What finishing 10th cost CSK"</li><li>"Why RCB is now worth more than CSK"</li></ul></div>
+<div><h4>Thumbnail</h4><p>A Dhoni silhouette in yellow, a cracked CSK crest, and "No.1 → No.4".</p></div>
+</div>
+
+<h4>Risks and how to handle them</h4>
+<ul><li class="risk">Respect Dhoni. Frame it as CSK's business problem, not a criticism of him.</li><li class="risk">Dhoni's 2026 fee wasn't published, so quote the 2025 retention. Say RCB and RR "agreed to sell", because closing isn't confirmed. The retention date isn't announced yet.</li></ul>
+
+<h4>Verified data and sources</h4>
+<ul class="facts">
+  <li>Dhoni injuries, no 2026 games: <a href="https://www.wionews.com/sports/ipl-2026-ms-dhoni-leaves-csk-camp-early-confirmed-to-miss-away-gt-fixture-thumb-injury-calf-strain-1779362491610" target="_blank" rel="noopener">WION</a> · Retained for 2026: <a href="https://www.iplt20.com/news/4247/tata-ipl-2026-player-retentions-announced" target="_blank" rel="noopener">IPL official</a> · ₹4 cr uncapped (2024): <a href="https://www.uniindia.com/csk-retains-dhoni-4-others-for-ipl-2025/cricket/news/3315517.html" target="_blank" rel="noopener">UNI</a> · Rule: <a href="https://www.iplt20.com/news/article/ipl-governing-council-announces-tata-ipl-player-regulations-2025-27" target="_blank" rel="noopener">IPL regulations</a></li>
+  <li>8th place: <a href="https://www.iplt20.com/news/4365/tata-ipl-2026-match-66-gt-v-csk-match-report" target="_blank" rel="noopener">IPL match report</a> · Zaheer coach: <a href="https://www.freepressjournal.in/sports/csk-appoint-zaheer-khan-as-head-coach-for-ipl-2027-after-stephen-fleming-steps-down" target="_blank" rel="noopener">FPJ</a> · Goa auction: <a href="https://www.deccanchronicle.com/sports/ipl-2027-auction-to-be-held-in-goa-in-december-1989949" target="_blank" rel="noopener">Deccan Chronicle</a></li>
+  <li>Brand values 2026: <a href="https://hl.com/media/20mp5jrj/hl-ipl-valuation-study-2026-press-release.pdf" target="_blank" rel="noopener">Houlihan Lokey (primary)</a> · 2024 #1: <a href="https://www.outlookbusiness.com/news/ipl-valuation-soars-65-to-record-164-billion-csk-tops-franchise-list-says-report" target="_blank" rel="noopener">Outlook Business</a> · 2025 #3: <a href="https://www.business-standard.com/cricket/ipl/rcb-dethrones-csk-to-become-ipl-s-most-valuable-franchise-at-269-million-125070801417_1.html" target="_blank" rel="noopener">Business Standard</a></li>
+  <li>Profit FY24 ₹229.2 cr: <a href="https://www.outlookbusiness.com/corporate/chennai-super-kings-fy24-results-net-profit-jumps-340-to-rs-229-crore-revenue-grows-131" target="_blank" rel="noopener">Outlook Business</a> · FY26 ₹161.6 cr, central rights ₹430.4 cr: <a href="https://www.dtnext.in/news/business/chennai-super-kings-sees-net-profit-decline-11-in-fy26" target="_blank" rel="noopener">DT Next</a> · 2.2 cr viewers: <a href="https://www.storyboard18.com/amp/quantum-brief/jiocinema-viewership-touches-2-2-crores-during-csks-match-against-rajasthan-royals-7097.htm" target="_blank" rel="noopener">Storyboard18</a></li>
+  <li>RCB sale agreement: <a href="https://www.diageo.com/en/news-and-media/press-releases/2026/diageo-subsidiary-united-spirits-limited-announces-full-divesture-of-its-stake-in-royal-challengers-sports-pvt-ltd" target="_blank" rel="noopener">Diageo</a> · RR (CCI nod): <a href="https://www.businesstoday.in/sports/story/lakshmi-mittal-family-adar-poonawalla-secures-cci-nod-to-buy-rajasthan-royals-2-other-teams-556797-2026-09-21" target="_blank" rel="noopener">Business Today</a> · ₹2,300 cr = $244M at ~₹95/$ <span class="pill p">conversion</span></li>
+</ul>
+</section>
+
+<!-- ================= TOPIC D ================= -->
+<section class="topic" id="d">
+<header>
+  <span class="kicker">D · Political economy, neutral · late Nov</span>
+  <h3>₹2,500 eppo varum? Tamil Nadu's ₹13 lakh crore math</h3>
+</header>
+<ul class="titles">
+  <li>₹2,500 Eppo Varum? Tamil Nadu's ₹13 Lakh Crore Problem Explained 😳 #tamil</li>
+  <li>Out of Every ₹100 Tamil Nadu Earns, ₹61 Is Already Gone 🤯</li>
+  <li>Can Tamil Nadu Afford Its Promises? The Real Math 😳</li>
+</ul>
+<div class="hook"><span class="eyebrow">Opening, in the channel's voice (draft)</span>
+<p>Tamil Nadu sambaadhikkura ovvoru ₹100-la ₹61 — salary, pension, vatti-kke poyidudhu. Oru scheme-um start aagaradhukku munnaadiye. Mela ₹13 lakh crore kadan. Indha nilamai-la magalir-ukku ₹2,500 kudukkanumnaa varushathukku ₹40,000 crore-ukku mela vendum. Eppadi mudiyum? So, let's nuke it.</p></div>
+
+<div class="cols">
+<div>
+<h4>Why now</h4>
+<ul>
+  <li>Since the new government came in: the white paper (16 Jun), the first budget (5 Aug, with ₹2,500 "under review"), the 100-day report (19 Aug), and the LPG promise cut to 3 cylinders for families earning up to ₹2.5 lakh (24 Aug).</li>
+  <li>The free bus for women launched on 2 Oct, at about ₹6,000 crore a year.</li>
+  <li>Local body polls are expected in early 2027. Every family is asking "₹2,500 eppo?"</li>
+</ul>
+</div>
+<div>
+<h4>Why the founder will like it</h4>
+<ul>
+  <li>It mirrors "Who Really Runs India?" (106K): civic literacy, money and power, with no side taken.</li>
+  <li>He keeps returning to this theme in Shorts: "Dark truth behind govt freebies", and "Track politician spending" twice.</li>
+  <li>Vijay-related content is his biggest Tamil traffic driver: the Jana Nayagan Short got 305K.</li>
+</ul>
+</div>
+</div>
+
+<h4>Why it works in Tamil</h4>
+<p>It's about every Tamil household. Magalir Urimai Thogai is ₹1,000 today and ₹2,500 was promised. It also brings out the TASMAC dilemma: liquor brings in about ₹50,845 crore, yet 717 shops were ordered shut. The frame is ready-made: the old Tamil film title "Varavu Ettana Selavu Pathana" (income eight annas, spending ten).</p>
+
+<h4>The system to map</h4>
+<div class="sys">INCOME  own taxes ₹2.27 L cr (SGST 85,200 · VAT 70,976 · stamp 35,109 · vehicle 14,861 · excise 14,164)
+        + central transfers ₹95,452 cr
+FIXED   salaries ₹91,032 · pensions ₹47,240 · interest ₹76,456  = 61% of revenue receipts
+SCHEMES women ₹1,000 = ₹14,414 cr · free bus ~₹6,000 cr · 200 units ₹1,730 cr · LPG ₹4,000 cr
+GAP     fiscal deficit ₹1,21,819 cr (3% of GSDP) ──▶ borrowing
+DEBT    liabilities ₹13.18 L cr · 28.3% of GSDP (Karnataka 23.4 · Maharashtra 19.7 · Gujarat 17.6)</div>
+
+<h4>Video flow (~7–8 min)</h4>
+<ul class="flow">
+  <li><span class="t">0:00</span><span>Hook: of every ₹100, ₹61 is gone before any scheme; ₹13.18 lakh crore of liabilities; ₹2,500 would cost an estimated ₹39–47K crore a year.</span></li>
+  <li><span class="t">0:30</span><span>"Let's nuke it": where the money comes from, where it goes, and can ₹2,500 happen?</span></li>
+  <li><span class="t">1:00</span><span>The family-budget frame ("Varavu Ettana Selavu Pathana"): Appa's salary against the EMIs.</span></li>
+  <li><span class="t">2:00</span><span>The income map, with TASMAC at about 26% of the state's own tax revenue. The dilemma: closing shops costs income.</span></li>
+  <li><span class="t">3:00</span><span>The reveal: interest alone (₹76,456 cr) is bigger than stamp duty, vehicle tax and liquor excise combined (₹64,134 cr).</span></li>
+  <li><span class="t">4:00</span><span>How we got here: direct debt went from ₹5.13 lakh crore (2021) to about ₹10 lakh crore, and the power sector owes ₹2.47 lakh crore. Show both governments' share of this.</span></li>
+  <li><span class="t">5:00</span><span>Delivered vs pending: 200 free units, the free bus and the breakfast scheme are done; ₹2,500 is pending; LPG was diluted.</span></li>
+  <li><span class="t">5:45</span><span>Other states fell into the same trap. Maharashtra cut its Ladki Bahin budget by 31% and its ₹2,100 is still pending. Karnataka's guarantees cost ₹51,286 crore and leave it at the fiscal limit.</span></li>
+  <li><span class="t">6:30</span><span>Ways it could be funded (options, not opinions): growth in GST, targeting by income, phasing it in, fixing power-sector losses. Give the cost of each.</span></li>
+  <li><span class="t">7:15</span><span>Comment question ("Pay ₹2,500, or cut the debt first?") and a close that calls back to "the power is with you".</span></li>
+</ul>
+
+<div class="cols">
+<div><h4>Shorts to cut</h4><ul><li>"₹61 of every ₹100 is already gone"</li><li>"Interest &gt; stamp duty + vehicle tax + liquor excise"</li><li>"What other states did with women's cash schemes"</li></ul></div>
+<div><h4>Thumbnail</h4><p>A Tamil Nadu map split in two, "₹2,500?" on one side and "₹13 LAKH CR" on the other. Use no caricature of any leader.</p></div>
+</div>
+
+<h4>Risks and how to handle them</h4>
+<ul><li class="risk">This is the most sensitive of the five. Source every figure from the white paper, PRS or RBI. Show the previous government's role in the debt. Keep the founder's usual neutral tone and give no verdict on any party.</li><li class="risk">Label the cost of ₹2,500 as an economists' estimate. The widely quoted "₹70,000 crore of promises" has no published method, so leave it out.</li></ul>
+
+<h4>Verified data and sources</h4>
+<ul class="facts">
+  <li>Sworn in 10 May, coalition of ~120: <a href="https://www.etvbharat.com/en/bharat/vijay-sworn-in-as-tamil-nadu-with-ministers-enn26051001093" target="_blank" rel="noopener">ETV Bharat</a> · White paper figures: <a href="https://www.theweek.in/news/india/2026/06/17/tamil-nadu-finance-white-paper-report.html" target="_blank" rel="noopener">The Week</a>, <a href="https://thesouthfirst.com/tamilnadu/tamil-nadus-debt-burden-crosses-rs-13-lakh-crore-says-white-paper-on-finances/" target="_blank" rel="noopener">South First</a></li>
+  <li>Budget 2026-27 income, committed spending and deficits: <a href="https://prsindia.org/budgets/states/tamil-nadu-budget-analysis-2026-27" target="_blank" rel="noopener">PRS India</a> · Highest state debt: <a href="https://www.dtnext.in/news/tamilnadu/tamil-nadus-debts-cross-rs-10-lakh-cr-mark-tops-states" target="_blank" rel="noopener">DT Next/RBI</a> · TASMAC ₹50,845 cr: <a href="https://www.dtnext.in/news/tamilnadu/tasmac-earnings-cross-rs-50000-crore" target="_blank" rel="noopener">DT Next</a></li>
+  <li>₹2,500 not in budget: <a href="https://thesouthfirst.com/tamilnadu/tvks-first-budget-tight-on-spending-big-on-justification/" target="_blank" rel="noopener">South First</a> · 100-day report: <a href="https://theprint.in/politics/hits-misses-criticism-100-day-report-card-of-vijays-tvk-govt-in-tamil-nadu/3019069/" target="_blank" rel="noopener">ThePrint</a> · LPG diluted: <a href="https://www.dtnext.in/news/tamilnadu/cm-vijay-announces-two-new-sops-worth-rs-10000-crore-for-women" target="_blank" rel="noopener">DT Next</a> · Free bus: <a href="https://thesouthfirst.com/tamilnadu/vettri-payanam-cm-vijay-launches-the-expanded-free-bus-travel-scheme/" target="_blank" rel="noopener">South First</a></li>
+  <li>Karnataka ₹51,286 cr: <a href="https://theprint.in/india/karnataka-finance-dept-cautions-against-new-major-projects-amid-fiscal-constraints/3050205/" target="_blank" rel="noopener">ThePrint/PTI</a> · Ladki Bahin: <a href="https://prsindia.org/budgets/states/maharashtra-budget-analysis-2026-27" target="_blank" rel="noopener">PRS</a> · Ladli Behna: <a href="https://www.outlookindia.com/national/why-mp-cm-mohan-yadav-is-calling-ladli-behna-a-heavy-financial-burden-now" target="_blank" rel="noopener">Outlook</a></li>
+  <li>₹2,500 annual cost ₹39,000–47,100 cr: <span class="pill p">economists' estimate</span></li>
+</ul>
+</section>
+
+<!-- ================= TOPIC E ================= -->
+<section class="topic" id="e">
+<header>
+  <span class="kicker">E · Brand war · any gap week</span>
+  <h3>Campa Cola: a "dead" brand that made ₹2,900 crore in 90 days</h3>
+</header>
+<ul class="titles">
+  <li>₹22 Crore "Dead Brand" Made ₹2,900 Crore in 90 Days 😳 Campa Cola Explained #tamil</li>
+  <li>How Reliance's ₹10 Campa Is Shaking Coke &amp; Pepsi 🤯</li>
+  <li>Before Campa, This Tamil Brand Beat Coke &amp; Pepsi (Bovonto Story) 😳</li>
+</ul>
+<div class="hook"><span class="eyebrow">Opening, in the channel's voice (draft)</span>
+<p>Kittathatta ₹22 crore-ku vaangina oru "dead brand". Moonu maasathula ₹2,900 crore vitthirukku. 30 varushamaa Coke, Pepsi aatchi panna market-la, ₹10 bottle-a vechu Reliance enna panraanga? Aanaa idha munnaadiye panna oru Tamil brand irukku — Virudhunagar-la irundhu. So, let's nuke it.</p></div>
+
+<div class="cols">
+<div>
+<h4>Why now</h4>
+<ul>
+  <li>Campa sold ₹2,900 crore in Q1 FY27 (reported 18 Jul). That's more than 60% of its whole FY26 (₹4,700 crore) in a single quarter.</li>
+  <li>ITC entered colas in July 2026. NielsenIQ shows Coke and Pepsi's combined share fell from 93% to about 85%.</li>
+  <li>It's evergreen, so it works as a filler between news pegs.</li>
+</ul>
+</div>
+<div>
+<h4>Why the founder will like it</h4>
+<ul>
+  <li>It's the sequel to his Pepsi-family video (198K), which already introduced Varun Beverages and RJ Corp.</li>
+  <li>His Short "Why Campa Cola is suddenly everywhere?" got 775K, a top-10 Short with no long-form yet. The demand is proven.</li>
+  <li>₹10 price psychology is his home turf: the decoy effect, price anchoring.</li>
+</ul>
+</div>
+</div>
+
+<h4>Why it works in Tamil</h4>
+<p>Bovonto (Kalimark, Virudhunagar, a group founded in 1916) survived Coke and Pepsi for decades. In 2017, during the Jallikattu protests, Tamil Nadu traders boycotted Coke and Pepsi. Reliance even reportedly talked to Kalimark about making Campa (2023, unconfirmed). It gives Tamil viewers a home-team angle.</p>
+
+<h4>The system to map</h4>
+<div class="sys">Campa brand ──▶ Reliance Consumer Products ──▶ manufacturing partners
+   ──▶ distributors (higher margins, an industry claim) ──▶ retailers (₹10 200ml) ──▶ you
+Rivals: Coke (launched its own ₹10 packs) · PepsiCo/Varun (India volumes +14.4%, Q2 CY26)
+        ITC Coconut Cola ₹60/250ml · Lahori Zeera · Bovonto (TN)
+Weapons: price · retailer margin · IPL co-sponsor (JioStar 2025) · Ram Charan · nostalgia</div>
+
+<h4>Video flow (~7 min)</h4>
+<ul class="flow">
+  <li><span class="t">0:00</span><span>Hook: bought for about ₹22 crore (reported), sold ₹2,900 crore in 90 days. Coke and Pepsi lost about 8 points of share.</span></li>
+  <li><span class="t">0:30</span><span>"Let's nuke it": how a dead brand came back, how Coke and Pepsi are hitting back, and who wins.</span></li>
+  <li><span class="t">1:00</span><span>History: Coke left India in 1977 under FERA (George Fernandes), Campa was born from Coke's old bottler, Coke returned in 1993 and Campa faded, Reliance bought it in 2022 and relaunched it in 2023. Cinema frame: Vikram (2022), an old hero coming back with a new strategy.</span></li>
+  <li><span class="t">2:30</span><span>Four weapons: the ₹10 200ml bottle (about 50% cheaper), retailer margins, Reliance distribution plus the IPL broadcast deal and Ram Charan, and nostalgia.</span></li>
+  <li><span class="t">4:30</span><span>Twist: Coke answered with ₹10 packs, and Pepsi's bottler grew India volumes 14.4%. The market is growing, not only shifting.</span></li>
+  <li><span class="t">5:30</span><span>Tamil reveal: Bovonto, the grape-soda niche that held on, the 2017 boycott, and Reliance's reported Kalimark talks.</span></li>
+  <li><span class="t">6:30</span><span>Lesson for small brands: own a niche or a region. Comment question: "Campa, Coke, Pepsi or Bovonto, which is yours?"</span></li>
+</ul>
+
+<div class="cols">
+<div><h4>Shorts to cut</h4><ul><li>"Why Campa costs only ₹10"</li><li>"How Bovonto beat Coke in Tamil Nadu"</li><li>"Why Coke left India in 1977"</li></ul></div>
+<div><h4>Thumbnail</h4><p>A Campa bottle squaring up to Coke and Pepsi, a "₹10" price tag, and a small Bovonto bottle in the corner.</p></div>
+</div>
+
+<h4>Risks and how to handle them</h4>
+<ul><li class="risk">"Double-digit share" is Reliance's own claim, so use NielsenIQ's numbers. ₹22 crore is a reported estimate, not an official disclosure.</li><li class="risk">Bovonto's latest public revenue is from FY2020 (₹167 crore). Don't present it as a current figure.</li></ul>
+
+<h4>Verified data and sources</h4>
+<ul class="facts">
+  <li>₹2,900 cr in Q1 FY27: <a href="https://indianretailer.com/news/reliances-campa-posts-rs-2900-cr-sales-q1-fy27-gains-double-digit-market-share" target="_blank" rel="noopener">Indian Retailer</a> · FY26 ₹4,700 cr: <a href="https://indiantelevision.com/mam/campa-crosses-rs-4700-crore-sales-as-reliance-scales-fmcg-push/" target="_blank" rel="noopener">IndianTelevision</a></li>
+  <li>₹10 200ml pricing: <a href="https://www.globaldata.com/media/consumer/campa-colas-aggressive-pricing-disrupts-indian-soft-drinks-sector-says-globaldata/" target="_blank" rel="noopener">GlobalData</a> · Share 93% → ~85% and ₹10 packs: <a href="https://www.storyboard18.com/brand-marketing/campa-and-lahori-zeera-disrupt-coca-cola-and-pepsico-as-market-share-shifts-84736.htm" target="_blank" rel="noopener">Storyboard18/NielsenIQ</a> · Retailer margins: <a href="https://www.indiaretailing.com/2024/10/21/higher-margin-to-retailer-aggressive-pricing-by-reliances-campa-disrupted-beverage-market-tcpl" target="_blank" rel="noopener">IndiaRetailing</a></li>
+  <li>1977 exit: <a href="https://www.wionews.com/india-news/george-fernandes-minister-who-drove-coca-cola-out-of-india-193654" target="_blank" rel="noopener">WION</a> · IPL deal: <a href="https://www.exchange4media.com/ipl-news/campa-partners-with-jiostar-as-co-powered-by-sponsor-on-tata-ipl-2025-140973.html" target="_blank" rel="noopener">exchange4media</a> · Varun +14.4%: <a href="https://indianretailer.com/news/varun-beverages-net-profit-crosses-rs-1525-cr-q2-cy2026" target="_blank" rel="noopener">Indian Retailer</a> · ITC: <a href="https://bwretailworld.com/fmcg/itc-enters-premium-cola-segment-with-b-natural-coconut-cola" target="_blank" rel="noopener">BW Retail</a></li>
+  <li>Bovonto and Kalimark history: <a href="https://www.icra.in/Rating/ShowRationalReportFilePdf/99349" target="_blank" rel="noopener">ICRA</a> · 2017 boycott: <a href="https://www.thenewsminute.com/amp/story/tamil-nadu/fizz-king-tamil-nadu-story-humble-bovonto-pepsi-coke-lose-charm-56350" target="_blank" rel="noopener">The News Minute</a> · ₹22 cr purchase: <span class="pill p">reported estimate</span> · Kalimark talks: <span class="pill p">2023 report, unconfirmed</span></li>
+</ul>
+</section>
+
+<h2>3 · How the five were chosen</h2>
+<p>Round 1 listed 20 candidates from the live scan. Round 2 scored each 1–5 on eight tests taken from the decode. Round 3 kept one per topic area so the five match the channel's own mix: sports business, money system, brand, politics, consumer. Round 4 fact-checked every hook number and rewrote any angle a fact broke. For example, the UPI fee turned out to be postponed rather than started, so the video now leads on the fee that is coming.</p>
+<div class="tbl"><table>
+<thead><tr><th>Topic</th><th class="n">Mass hook</th><th class="n">System</th><th class="n">Timing</th><th class="n">Data</th><th class="n">Wallet</th><th class="n">Founder fit</th><th class="n">Safety</th><th class="n">Novelty</th><th class="n">Total /40</th></tr></thead>
+<tbody>
+<tr class="pick"><td>A · Omni-bus fares</td><td class="n">5</td><td class="n">5</td><td class="n">5</td><td class="n">4</td><td class="n">5</td><td class="n">5</td><td class="n">4</td><td class="n">5</td><td class="n">38</td></tr>
+<tr class="pick"><td>B · Who pays for UPI</td><td class="n">5</td><td class="n">5</td><td class="n">5</td><td class="n">5</td><td class="n">4</td><td class="n">5</td><td class="n">5</td><td class="n">4</td><td class="n">38</td></tr>
+<tr class="pick"><td>D · ₹2,500 &amp; TN debt</td><td class="n">5</td><td class="n">5</td><td class="n">4</td><td class="n">5</td><td class="n">5</td><td class="n">4</td><td class="n">2</td><td class="n">5</td><td class="n">35</td></tr>
+<tr class="pick"><td>C · CSK's Dhoni problem</td><td class="n">5</td><td class="n">5</td><td class="n">4</td><td class="n">5</td><td class="n">3</td><td class="n">5</td><td class="n">4</td><td class="n">3</td><td class="n">34</td></tr>
+<tr class="pick"><td>E · Campa vs Coke &amp; Pepsi</td><td class="n">5</td><td class="n">4</td><td class="n">3</td><td class="n">4</td><td class="n">4</td><td class="n">5</td><td class="n">5</td><td class="n">4</td><td class="n">34</td></tr>
+<tr><td>Jio IPO (needs 5-day turnaround)</td><td class="n">5</td><td class="n">4</td><td class="n">3</td><td class="n">5</td><td class="n">4</td><td class="n">5</td><td class="n">3</td><td class="n">5</td><td class="n">34</td></tr>
+<tr><td>Lalithaa Jewellery for Dhanteras</td><td class="n">4</td><td class="n">3</td><td class="n">5</td><td class="n">4</td><td class="n">4</td><td class="n">5</td><td class="n">4</td><td class="n">4</td><td class="n">33</td></tr>
+<tr><td>Sivakasi fireworks economy</td><td class="n">4</td><td class="n">4</td><td class="n">5</td><td class="n">4</td><td class="n">3</td><td class="n">4</td><td class="n">3</td><td class="n">5</td><td class="n">32</td></tr>
+<tr><td>Jailer 2 vs Jana Nayagan box office</td><td class="n">5</td><td class="n">4</td><td class="n">5</td><td class="n">3</td><td class="n">2</td><td class="n">3</td><td class="n">2</td><td class="n">2</td><td class="n">26</td></tr>
+</tbody></table></div>
+
+<h4>Reserve bench, if a slot opens</h4>
+<ul>
+  <li><b>Jio IPO</b> (opens 21–23 Oct, listing ~28 Oct). India's biggest IPO, with free-data nostalgia and a Breaking Money collab angle. It only works if it can ship within a week.</li>
+  <li><b>Lalithaa Jewellery</b> (the Chennai jeweller whose shares listed 31.8% above issue price; FY26 profit ₹1,010 cr) for Dhanteras, 6 Nov. A local-brand marketing story with making charges explained.</li>
+  <li><b>Sivakasi</b> (~₹5,100 cr, about 80% of sales at Diwali, prices up 30–50%). Strong Tamil Nadu pride, but it needs care because of the 25 deaths in April, and it competes with A for the Diwali slot.</li>
+  <li><b>Jailer 2 vs Jana Nayagan.</b> The hottest topic of the month, but it carries fan-war risk, the figures are only tracker estimates, and the channel's last film-economics video got 8K.</li>
+</ul>
+
+<footer>
+  <p><b>Method and caveats.</b> All 12 available long-form scripts were read in full. The 13th, a brand quiz, had no transcript. Seven scripts were transcribed from audio with Whisper large-v3 and converted to Tanglish; five came from a second transcript source. View counts are a snapshot from 20 Oct 2026, so newer videos have had less time to collect views. Trend facts were checked against named outlets on 20 Oct 2026. Anything single-source or estimated is marked "partly verified" or "estimate" next to its link. Re-check dates that move (the UPI fee start, the IPL retention deadline, omni-bus caps) before recording.</p>
+</footer>
+
+</div>

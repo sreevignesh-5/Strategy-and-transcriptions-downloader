@@ -1,3 +1,6 @@
+# condense.py: one-off reading helper. Removes [cite: N] markers and turns SRT-style transcripts
+# (the Gemini files) into one '[m:ss] text' line per caption.
+# Run from the repo root: python -I nukeit/research/analysis_scripts/condense.py <transcript.txt> [more files]
 import re,sys
 sys.stdout.reconfigure(encoding='utf-8')
 for f in sys.argv[1:]:

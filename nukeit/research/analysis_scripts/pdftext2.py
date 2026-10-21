@@ -1,3 +1,5 @@
+# pdftext2.py: one-off helper. Writes the text of every PDF page to a UTF-8 file (needs pypdf).
+# Made the TNAU .txt files. Run: python -I nukeit/research/analysis_scripts/pdftext2.py <file.pdf> <out.txt>
 import sys
 from pypdf import PdfReader
 r = PdfReader(sys.argv[1])

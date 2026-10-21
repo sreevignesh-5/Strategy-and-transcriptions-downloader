@@ -14,6 +14,20 @@ vocals/
 *.wav
 *.webm
 *.mp4
+*.opus
+*.ogg
+*.flac
+*.aac
+*.wma
+*.aiff
+*.mkv
+*.mov
+*.avi
+*.m4v
+
+# Claude Code local files
+.claude/settings.local.json
+.claude/worktrees/
 
 # Model caches (download automatically on first run)
 .cache/

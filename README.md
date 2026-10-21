@@ -2,12 +2,12 @@
 
 This is everything from our content-strategy work, saved in one place:
 - **NukeIt:** the Tamil business-explainer channel. Topic briefs, a scripting playbook, reel scripts, and all the transcripts and stats.
-- **Think School research:** 199 case-study transcripts and their analysis.
+- **Think School research:** 199 case-study transcripts, their analysis, and the research-engine blueprint.
 - **The tools** that downloaded and transcribed it all.
 
 > **New here, or on a new computer or Claude account?**
 > 1. Read [`docs/MASTER_GUIDE.md`](docs/MASTER_GUIDE.md). It explains everything step by step, for a complete beginner.
-> 2. Copy a prompt from [`docs/STARTER_PROMPTS.md`](docs/STARTER_PROMPTS.md) and paste it into Claude.
+> 2. Copy a prompt from [`docs/STARTER_PROMPTS.md`](docs/STARTER_PROMPTS.md) and paste it into Claude. On a new computer, start with Prompt 1 in an empty folder.
 
 ## What's inside
 
@@ -15,28 +15,35 @@ This is everything from our content-strategy work, saved in one place:
 |---|---|
 | [`CLAUDE.md`](CLAUDE.md) | Rules that Claude Code follows automatically in this repo (how to act, do's and don'ts) |
 | [`docs/`](docs) | [Master guide](docs/MASTER_GUIDE.md), [starter prompts](docs/STARTER_PROMPTS.md), [project history](docs/PROJECT_HISTORY.md), [stats](docs/STATS.md), [file inventory](docs/DATA_INVENTORY.md), Claude's memory notes |
-| [`nukeit/briefs/`](nukeit/briefs) | Long-form topic brief (6 picks) and reels topic brief (6 picks), as HTML pages |
+| [`nukeit/briefs/`](nukeit/briefs) | Long-form topic brief (6 picks) and reels topic brief (6 picks), as HTML pages. Older versions are in `archive/` |
 | [`nukeit/playbook/`](nukeit/playbook) | The decoded NukeIt scripting playbook: hooks, curiosity, payoff, CTA, a 24-point checklist |
-| [`nukeit/scripts/reels/`](nukeit/scripts/reels) | Finished reel scripts: Reel 1 Anirudh/Hukum (final, plus PDF) and Reel 2 Zoho (draft) |
-| [`nukeit/transcripts/`](nukeit/transcripts) | 13 long-form transcripts (Tanglish and raw Tamil-script Whisper) plus all 68 reel transcripts |
+| [`nukeit/scripts/reels/`](nukeit/scripts/reels) | Reel scripts: Reel 1 Anirudh/Hukum (final, plus PDF) and Reel 2 Zoho (draft) |
+| [`nukeit/transcripts/`](nukeit/transcripts) | 12 long-form transcripts (Tanglish and raw Tamil-script Whisper; the 13th video is a quiz with no speech to transcribe) plus all 68 reel transcripts |
 | [`nukeit/data/`](nukeit/data) | Views, likes, comments and dates for long-form videos, Shorts and reels |
-| [`nukeit/research/`](nukeit/research) | Research and fact-check output behind the reels brief |
+| [`nukeit/research/`](nukeit/research) | Fact-check logs behind the reels AND long-form briefs (with a DO NOT SAY list), the topic backlog, the reels decode, the original source documents (`source_documents/`) and the small scripts that worked out the numbers (`analysis_scripts/`) |
 | [`nukeit/source_files/`](nukeit/source_files) | The original PDFs and HTML copies from the Downloads folder |
-| [`thinkschool/`](thinkschool) | Think School analysis, 199 transcripts, per-batch notes |
-| [`tools/`](tools) | `youtube_captions` (YouTube caption downloader + runbook), `tanglish_whisper` (Demucs + Whisper Tamil pipeline), setup and cleanup scripts. See [`tools/README.md`](tools/README.md) |
-| [`archive/`](archive) | The full exported chat (zip) and a readable copy of the conversation |
+| [`thinkschool/`](thinkschool) | Think School analysis, 199 transcripts, per-batch notes, and the "Case Study Machine" page (`research_engine/`) |
+| [`other/`](other) | One-off items, such as the Instagram reel `DeLw2M6mx8n` transcript |
+| [`tools/`](tools) | `youtube_captions` (YouTube caption downloader + runbook), `tanglish_whisper` (Demucs + Whisper Tamil pipeline), `transcribe_skill` (any single video or reel), `make_script_pdf.py` (script to PDF, Reel 1 style), setup and cleanup scripts. See [`tools/README.md`](tools/README.md) |
+| [`archive/`](archive) | All 3 chats: readable copies (`archive/chats/`) and raw exports (zips), plus chat 1's working files |
 
-## Live pages (open only from the Claude account that made them)
+## Live pages (links from the old Claude account)
 
 - Long-form brief: https://claude.ai/artifact/3SnHc6sWvrtTCShXUDquBR
 - Reels brief: https://claude.ai/artifact/SDTHyRgXJN3i74oycje1iA
 
-From any other account, open the HTML copies in `nukeit/briefs/` instead: download the file, then double-click it.
+These links belong to the **original** Claude account:
+- Only that account can update them, and they stop working if that account is closed.
+- From any other account, open the HTML copies in `nukeit/briefs/` instead: download the file, then double-click it.
+- To change a brief from another account: Claude edits the HTML in `nukeit/briefs/`, publishes it as a **new** page, puts the new link here, and pushes. Then share the new link with the founder again, because the old link will not update.
 
 ## Not stored here (on purpose)
 
-- **Python environments, downloaded audio and AI models.** They are big (about 12 GB in total), and they rebuild or re-download automatically. See [`tools/README.md`](tools/README.md).
-- **The reel MP3s and the saved Instagram HTML pages** from the Downloads folder. They are big, and the HTML pages can contain login session data.
+- **Python environments and AI models.** They are big and rebuild or re-download automatically: `.venv` about 2.4 GB, `.venv-demucs` about 4.4 GB, and the models (Whisper large-v3 about 3 GB + HTDemucs about 80 MB, + Whisper medium about 1.5 GB, used only by tools/transcribe_skill; cache total 4.4 GB). See [`tools/README.md`](tools/README.md).
+- **Your audio and vocals.** They stay on the original laptop by your choice (21 Oct 2026), and must never be deleted:
+  - `Desktop\Transcription download\audio` and `Desktop\Transcription download\vocals`;
+  - the long-form video MP3s in `Downloads\Nuke assets\auidos`.
+- **The saved Instagram HTML pages** from the Downloads folder. They can contain login session data.
 - **Passwords, API tokens and keys.** Never put these in this repo.
 
 This repo is **private**. Keep it that way: it holds third-party transcripts for research use only.

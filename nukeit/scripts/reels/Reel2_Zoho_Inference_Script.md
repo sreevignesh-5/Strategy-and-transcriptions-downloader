@@ -4,6 +4,8 @@
 
 ---
 
+**Hook**
+
 *[Screen: Zoho logo + headline "No usual pay increase this year"]*
 
 **Prabha:** Swetha, Chennai-oda Zoho, indha varusham salary hike kudukkala. Yen theriyumaa?
@@ -113,3 +115,8 @@ Appraisal letter-ku wait panra andha IT friend-ku, indha reel-a share pannunga.
 - Server prices up 4x and AI costs rising (per Vembu), plus industry margins of 80% vs 52%: [Inc42, 16 Oct 2026](https://inc42.com/features/rising-ais-costs-put-saas-companies-between-a-rock-and-a-hard-place/)
 - FY25 profit of ₹3,191.5 crore: [Medianama](https://www.medianama.com/2026/04/223-zoho-revenue-crosses-rs-12000-crore-fy25-profit-slips/)
 - September slowdown and customers building their own tools: from an internal email reported by ET Now via Business Today. Only one outlet reported it, so the script says "internal email padi".
+
+## Earlier version and one suggestion
+
+- **v1 ("AI-oda bill!")** is saved in `drafts/Reel2_v1_AI_oda_bill.md`, with Claude's reasons for switching to "Inference". The user asked for a technical word that makes people stay till the end.
+- **Suggestion for the user to approve (not applied):** v1 had a screen note in Layer 1 that this version dropped: *[Screen: "Server prices 4x · Sridhar Vembu, Oct 2026"]*. It would go after "Data center server vilai, 4 madangu yeriduchu." Add it back only if the user agrees.
