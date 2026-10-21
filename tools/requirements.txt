@@ -1,0 +1,14 @@
+# Main environment (.venv): YouTube captions tool + Whisper transcription + PDF helpers.
+# Versions are the ones tested in Oct 2026 on Windows 11, Python 3.14, RTX 4050 (6 GB).
+yt-dlp>=2026.8.19
+youtube-transcript-api>=1.2.4,<1.3
+requests>=2.32
+faster-whisper==1.2.1
+av>=14,<16                      # PyAV 16 breaks faster-whisper 1.2.1 ("metadata_errors")
+ctranslate2>=4.6
+# NVIDIA GPU libraries for Whisper on CUDA (skipped on Mac; harmless without a GPU)
+nvidia-cublas-cu12; sys_platform != "darwin"
+nvidia-cudnn-cu12>=9,<10; sys_platform != "darwin"
+# Reading PDFs and making script PDFs
+pypdf>=6
+reportlab>=4

@@ -1,0 +1,259 @@
+<title>NukeIt Reels Brief</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,500..900&family=Source+Sans+3:wght@400;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one column of short reel cards: topic, angle, why this, why now, story flow, checked numbers */
+:root{
+  --bg:#f4f5f2; --surface:#ffffff; --ink:#15181a; --muted:#5b6367; --rule:#d7dbd5;
+  --accent:#b55e08; --accent-fill:#f0a32e; --accent-soft:#fbecd3;
+  --now:#b23a2a; --now-soft:#f8e1dd; --time:#2c6e8f; --time-soft:#dcebf2;
+  --display:"Archivo","Arial Narrow",Arial,sans-serif;
+  --body:"Source Sans 3","Segoe UI",Roboto,Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121415; --surface:#1b1e20; --ink:#eceeea; --muted:#a3abae; --rule:#343a3c;
+  --accent:#f2b04a; --accent-fill:#d9921f; --accent-soft:#33291a;
+  --now:#f0806f; --now-soft:#3a201c; --time:#7cc0e0; --time-soft:#16303c; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121415; --surface:#1b1e20; --ink:#eceeea; --muted:#a3abae; --rule:#343a3c;
+  --accent:#f2b04a; --accent-fill:#d9921f; --accent-soft:#33291a;
+  --now:#f0806f; --now-soft:#3a201c; --time:#7cc0e0; --time-soft:#16303c; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16.5px;line-height:1.5}
+.wrap{max-width:880px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:32px 56px}
+h1,h3,h4{font-family:var(--display);line-height:1.15;text-wrap:balance;margin:0}
+h1{font-size:clamp(1.9rem,5vw,2.7rem);font-weight:850;font-stretch:88%}
+h4{font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin:14px 0 4px}
+p{margin:.4em 0;max-width:70ch}
+a{color:var(--accent);text-underline-offset:2px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:2px}
+ul{margin:.2em 0;padding-left:1.1em}
+li{margin:.18em 0}
+.sub{color:var(--muted);margin-top:6px}
+.tag{font-family:var(--mono);font-size:.68rem;padding:3px 8px;border-radius:999px;white-space:nowrap}
+.tag.now{background:var(--now-soft);color:var(--now)}
+.tag.time{background:var(--time-soft);color:var(--time)}
+.index{display:grid;gap:6px;margin-top:18px;list-style:none;padding:0}
+.index a{display:grid;grid-template-columns:1.8rem 1fr auto;gap:10px;align-items:center;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:9px 14px}
+.index a:hover{border-color:var(--accent)}
+.index .n{font-family:var(--display);font-weight:850;font-size:1.2rem;color:var(--accent)}
+.index .t{font-family:var(--display);font-weight:700;min-width:0}
+@media (max-width:560px){.index a{grid-template-columns:1.8rem 1fr}.index .tag{grid-column:2;justify-self:start}}
+.card{margin-top:28px;background:var(--surface);border:1px solid var(--rule);border-radius:14px;padding:18px clamp(16px,3vw,24px) 20px}
+.head{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.head .num{font-family:var(--display);font-weight:900;color:var(--accent)}
+.head .pillar{font-family:var(--mono);font-size:.7rem;color:var(--muted)}
+.card h3{font-size:clamp(1.3rem,3.2vw,1.7rem);font-weight:850;font-stretch:90%;margin-top:6px}
+.angle{margin-top:10px;border-left:4px solid var(--accent-fill);padding:7px 12px;background:var(--accent-soft);border-radius:0 10px 10px 0;font-weight:600}
+.angle small{display:block;font-family:var(--mono);font-size:.68rem;font-weight:400;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:8px;margin-top:10px}
+.why > div{background:var(--bg);border-radius:10px;padding:8px 11px;min-width:0;font-size:.94rem}
+.why h4{margin:0 0 2px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2px 24px}
+.two > div{min-width:0}
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:5px;counter-reset:s}
+.steps li{display:block;position:relative;padding-left:2.2rem;min-height:1.5rem;font-size:.95rem}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:.05rem;width:1.6rem;font-family:var(--display);font-weight:800;color:var(--accent);background:var(--accent-soft);border-radius:6px;text-align:center;line-height:1.55;font-size:.85rem}
+.steps em{font-style:normal;color:var(--accent);font-weight:600}
+.nums{list-style:none;padding:0;margin:0;display:grid;gap:4px;font-size:.9rem}
+.nums li{display:grid;grid-template-columns:minmax(0,8.6rem) 1fr;gap:10px;align-items:baseline;border-bottom:1px solid var(--rule);padding-bottom:4px}
+.nums li:last-child{border-bottom:0}
+.nums b{font-family:var(--mono);font-weight:500;font-variant-numeric:tabular-nums}
+.nums a{font-size:.78rem;white-space:nowrap}
+.est{font-family:var(--mono);font-size:.64rem;color:var(--muted);border:1px solid var(--rule);border-radius:999px;padding:0 6px;margin-left:4px;white-space:nowrap}
+@media (max-width:520px){.nums li{grid-template-columns:1fr}}
+.careful{margin-top:10px;font-size:.88rem;color:var(--muted)}
+.careful b{color:var(--now)}
+</style>
+
+<div class="wrap">
+<h1>NukeIt: 6 reel picks</h1>
+<p class="sub">Built from all 68 of our reels. 4 tied to news right now, 2 timeless. Every number checked on 20 Oct 2026.</p>
+
+<ol class="index">
+  <li><a href="#r1"><span class="n">1</span><span class="t">Who really owns Anirudh's hit songs?</span><span class="tag now">NOW · reception 21 Nov</span></a></li>
+  <li><a href="#r2"><span class="n">2</span><span class="t">Why Zoho gave no hike this year</span><span class="tag now">NOW · appraisal season</span></a></li>
+  <li><a href="#r3"><span class="n">3</span><span class="t">The "wastage" line on your jewellery bill</span><span class="tag now">NOW · Dhanteras 6 Nov</span></a></li>
+  <li><a href="#r4"><span class="n">4</span><span class="t">Where your Tirupati hair goes</span><span class="tag time">TIMELESS</span></a></li>
+  <li><a href="#r5"><span class="n">5</span><span class="t">Pink tax: real or myth?</span><span class="tag time">TIMELESS</span></a></li>
+  <li><a href="#r6"><span class="n">6</span><span class="t">One wedding = 2x a child's education</span><span class="tag now">NOW · muhurtham season</span></a></li>
+</ol>
+
+<!-- 1 -->
+<section class="card" id="r1">
+  <div class="head"><span class="num">1</span><span class="tag now">NOW</span><span class="pillar">Cinema &amp; music money · Swetha skit</span></div>
+  <h3>Who really owns Anirudh's hit songs?</h3>
+  <div class="angle"><small>Angle</small>Anirudh made Hukum. But the recording belongs to the company that paid for it, Sun Pictures. That's the bride's family company.</div>
+  <div class="why">
+    <div><h4>Why this</h4>Our Thalapathy cinema clip did 112K. This uses that fan pull, plus a hidden rule, the same mix as our condom reel (1.7M).</div>
+    <div><h4>Why now</h4>The Anirudh-Kaviya Maran reception is announced for 21 Nov in Chennai. Jailer 2 is in theatres.</div>
+  </div>
+  <div class="two">
+    <div><h4>Story flow</h4><ol class="steps">
+      <li>The reception is on 21 Nov. <em>But</em> Hukum already belongs to the bride's family company.</li>
+      <li><em>Why?</em> In India, the producer who pays owns the song recording.</li>
+      <li><em>But</em> a producer can sell it. Petta was a Sun film, yet its songs went to Sony Music.</li>
+      <li><em>Proof:</em> CSK used Jailer and Coolie songs in a promo. Sun TV went to court, and CSK had to stop.</li>
+      <li><em>So what does Anirudh get?</em> A royalty share the law protects. And in Feb 2026 he started his own label.</li>
+      <li><em>Payoff:</em> Hukum at your wedding is legal. Hukum in your shop's Insta ad needs a licence.</li>
+    </ol></div>
+    <div><h4>Numbers (checked)</h4><ul class="nums">
+      <li><b>21 Nov 2026</b><span>reception in Chennai, announced via the Telangana CMO · <a href="https://www.dtnext.in/entertainment/cinema/anirudh-to-wed-kavya-maran-reception-to-be-held-in-chennai-on-november-21" target="_blank" rel="noopener">DT Next</a></span></li>
+      <li><b>₹1 crore</b><span>Sun TV sued CSK over the songs (13 Mar 2026) · <a href="https://www.livelawbiz.com/copyright/sun-tv-moves-madras-high-court-against-unauthorised-usage-of-its-songs-from-coolie-jailer-movies-by-csk-526326" target="_blank" rel="noopener">LiveLaw</a></span></li>
+      <li><b>16 Mar 2026</b><span>CSK promised not to use them without a licence · <a href="https://www.livelawbiz.com/ipr/madras-high-court-disposes-sun-tv-interim-plea-after-csk-undertakes-not-to-use-its-film-songs-for-promotion-without-licence-526534" target="_blank" rel="noopener">LiveLaw</a></span></li>
+      <li><b>Petta</b><span>Sun film, songs on Sony Music · <a href="https://en.wikipedia.org/wiki/Petta_(soundtrack)" target="_blank" rel="noopener">Wikipedia</a></span></li>
+      <li><b>16 Feb 2026</b><span>Anirudh launched Albuquerque Records · <a href="https://www.dtnext.in/entertainment/cinema/music-composer-anirudh-announces-own-music-label" target="_blank" rel="noopener">DT Next</a></span></li>
+      <li><b>s.52(1)(za)</b><span>songs at weddings don't break copyright · <a href="https://www.wipo.int/edocs/lexdocs/laws/en/in/in107en.pdf" target="_blank" rel="noopener">Copyright Act</a></span></li>
+    </ul></div>
+  </div>
+  <p class="careful"><b>Careful:</b> the couple haven't confirmed it themselves, so we say "announced". We say the recording belongs to the producer, not the whole song. Anirudh's own deal terms aren't public.</p>
+</section>
+
+<!-- 2 -->
+<section class="card" id="r2">
+  <div class="head"><span class="num">2</span><span class="tag now">NOW</span><span class="pillar">AI &amp; jobs · 3-option quiz</span></div>
+  <h3>Why Zoho gave no hike this year</h3>
+  <div class="angle"><small>Angle</small>AI was supposed to make software cheaper. At Zoho, AI's first hit was the appraisal, not the job.</div>
+  <div class="why">
+    <div><h4>Why this</h4>Our TOTO quiz (119K) showed AI's surprise winner. This is AI's surprise victim. Our burnout reel (118K) shows IT people watch.</div>
+    <div><h4>Why now</h4>Sridhar Vembu posted it on 12-13 Oct 2026. It's appraisal season.</div>
+  </div>
+  <div class="two">
+    <div><h4>Story flow</h4><ol class="steps">
+      <li>Zoho is a Chennai company with 19,000+ staff, and it gave no usual hike this year. Why? A) AI replaced people B) loss C) the AI bill.</li>
+      <li><em>Answer:</em> mostly costs. Server prices went up about 4x, and AI usage costs are rising fast.</li>
+      <li><em>Old software:</em> build once, sell to lakhs, and each extra user costs almost nothing.</li>
+      <li><em>AI software:</em> every question a user asks costs money to run. <em>So</em> profit per user falls.</li>
+      <li><em>And</em> growth slowed in September. <em>So</em> first hiring stopped, and now the hike.</li>
+      <li><em>Payoff:</em> AI hit the appraisal before the job. Comment: did you get a hike this year?</li>
+    </ol></div>
+    <div><h4>Numbers (checked)</h4><ul class="nums">
+      <li><b>No hike</b><span>"cannot have our usual pay increase this year" · <a href="https://www.businesstoday.in/latest/corporate/story/will-try-to-avoid-mass-layoffs-no-pay-increase-zohos-sridhar-vembu-says-outlook-for-software-jobs-is-grim-561145-2026-10-13" target="_blank" rel="noopener">Business Today</a></span></li>
+      <li><b>4x</b><span>data-centre server prices (Vembu) · <a href="https://inc42.com/features/rising-ais-costs-put-saas-companies-between-a-rock-and-a-hard-place/" target="_blank" rel="noopener">Inc42</a></span></li>
+      <li><b>18 months</b><span>no growth in headcount · <a href="https://www.businesstoday.in/latest/corporate/story/will-try-to-avoid-mass-layoffs-no-pay-increase-zohos-sridhar-vembu-says-outlook-for-software-jobs-is-grim-561145-2026-10-13" target="_blank" rel="noopener">Business Today</a></span></li>
+      <li><b>19,000+</b><span>Zoho employees · <a href="https://theprint.in/feature/sridhar-vembu-says-no-salary-hikes-at-zoho-ai-costs-are-soaring/3070123/" target="_blank" rel="noopener">ThePrint</a></span></li>
+      <li><b>~52% vs ~80%</b><span>margins: AI products vs old software <span class="est">industry avg</span> · <a href="https://inc42.com/features/rising-ais-costs-put-saas-companies-between-a-rock-and-a-hard-place/" target="_blank" rel="noopener">Inc42</a></span></li>
+    </ul></div>
+  </div>
+  <p class="careful"><b>Careful:</b> Vembu gave several reasons (server costs, AI bills, slower growth), so we don't say it's one cause. We don't claim other companies froze hikes.</p>
+</section>
+
+<!-- 3 -->
+<section class="card" id="r3">
+  <div class="head"><span class="num">3</span><span class="tag now">NOW</span><span class="pillar">Your money · bill breakdown</span></div>
+  <h3>The "wastage" line on your jewellery bill</h3>
+  <div class="angle"><small>Angle</small>Wastage is charged as a % of the gold price, not the work. Gold went up about 4x, so you pay about 4x more for the same chain.</div>
+  <div class="why">
+    <div><h4>Why this</h4>A hidden rule inside a habit everyone has, like our income-tax-notice reel (70.4K) and the bank locker reel (28.7K).</div>
+    <div><h4>Why now</h4>Dhanteras is 6 Nov, Deepavali week follows, and wedding season starts. Gold is about ₹1.08 lakh a pavun.</div>
+  </div>
+  <div class="two">
+    <div><h4>Story flow</h4><ol class="steps">
+      <li>Your bill has 3 lines: gold value, wastage (VA), and 3% GST.</li>
+      <li>Wastage is a % of the gold value. <em>So</em> when gold rises, wastage rises too.</li>
+      <li>2019: one pavun was about ₹25,800, so 12% wastage was about ₹3,100. <em>Today:</em> about ₹12,950. Same chain, same work.</li>
+      <li>Some shops charge up to 18%. That's about ₹19,400 on one pavun today.</li>
+      <li><em>But</em> wastage is negotiable. Jewellers themselves run "20% off VA" offers.</li>
+      <li><em>Payoff:</em> don't ask the gram rate. Ask the final price in rupees, at 2-3 shops.</li>
+    </ol></div>
+    <div><h4>Numbers (checked)</h4><ul class="nums">
+      <li><b>₹1,07,920</b><span>one pavun (22K, Chennai, 20 Oct 2026) · <a href="https://www.goodreturns.in/gold-rates/chennai.html" target="_blank" rel="noopener">Goodreturns</a></span></li>
+      <li><b>~₹25,800</b><span>one pavun in 2019 <span class="est">our calc</span> · <a href="https://www.bankbazaar.com/gold-rate/gold-rate-trend-in-india.html" target="_blank" rel="noopener">BankBazaar avg</a></span></li>
+      <li><b>Up to 18%</b><span>wastage waived in a big Chennai jeweller's 11-month plan · <a href="https://www.grtjewels.com/jewellery-purchase-plan/golden-eleven-flexi/terms-conditions/" target="_blank" rel="noopener">plan terms</a></span></li>
+      <li><b>20% off VA</b><span>an offer jewellers advertise · <a href="https://www.grtjewels.com/" target="_blank" rel="noopener">jeweller site</a></span></li>
+      <li><b>6 Nov</b><span>Dhanteras 2026 · <a href="https://en.wikipedia.org/wiki/Diwali" target="_blank" rel="noopener">Diwali 2026</a></span></li>
+    </ul></div>
+  </div>
+  <p class="careful"><b>Careful:</b> we don't call wastage a scam or say jewellers earn 4x. We say you pay about 4x more. We don't name any jeweller, and we add a "not investment advice" line.</p>
+</section>
+
+<!-- 4 -->
+<section class="card" id="r4">
+  <div class="head"><span class="num">4</span><span class="tag time">TIMELESS</span><span class="pillar">Hidden economics of everyday things · Prasanna skit</span></div>
+  <h3>Where your Tirupati hair goes</h3>
+  <div class="angle"><small>Angle</small>India ships the hair. China ships the wigs. The real money is made where the wig is made.</div>
+  <div class="why">
+    <div><h4>Why this</h4>A personal, slightly taboo object with a global twist. It's the exact mould of our condom (1.7M) and underwear (1.1M) reels.</div>
+    <div><h4>Why now</h4>Timeless. About 3 lakh people gave hair in this year's 9-day Brahmotsavam, and pilgrimage season runs Nov to Jan.</div>
+  </div>
+  <div class="two">
+    <div><h4>Story flow</h4><ol class="steps">
+      <li>Same temple, same razor. Long hair sold for ₹22,494 a kg, and short motta hair for ₹24 a kg.</li>
+      <li><em>Why?</em> Long temple hair is untreated and runs in one direction. Wig makers pay the most for it.</li>
+      <li>About 1.3 crore people give hair at Tirupati every year. TTD auctions it every month.</li>
+      <li>India sends about 84% of the world's raw hair, and 98% of it goes to Myanmar, then to China.</li>
+      <li><em>Twist:</em> China sells $2.58 bn of wigs a year. India sells only about $7 mn.</li>
+      <li><em>So</em> in Feb 2025, India banned cheap raw hair exports to keep the jobs here.</li>
+    </ol></div>
+    <div><h4>Numbers (checked)</h4><ul class="nums">
+      <li><b>₹22,494 vs ₹24</b><span>per kg, long vs short hair (TTD auction, Jan 2018) · <a href="https://news.tirumala.org/human-hair/" target="_blank" rel="noopener">TTD</a></span></li>
+      <li><b>1.3 crore</b><span>pilgrims a year give hair · <a href="https://news.tirumala.org/tonsured-a-major-revenue-source-for-ttd/" target="_blank" rel="noopener">TTD</a></span></li>
+      <li><b>~3 lakh</b><span>tonsures in the 2026 Brahmotsavam · <a href="https://news.tirumala.org/extensive-arrangements-for-tonsure-services-at-tirumala-_-%e0%b0%a4%e0%b0%bf%e0%b0%b0%e0%b1%81%e0%b0%ae%e0%b0%b2%e0%b0%b2%e0%b1%8b-%e0%b0%ad%e0%b0%95%e0%b1%8d%e0%b0%a4%e0%b1%81%e0%b0%b2-%e0%b0%a4/" target="_blank" rel="noopener">TTD</a></span></li>
+      <li><b>84% · 98%</b><span>India's share of world raw hair exports · share going to Myanmar (2024) · <a href="https://oec.world/en/profile/hs/human-hair" target="_blank" rel="noopener">OEC</a></span></li>
+      <li><b>$2.58 bn vs $7 mn</b><span>wig exports: China vs India (2024) · <a href="https://oec.world/en/profile/hs/human-hair" target="_blank" rel="noopener">OEC</a></span></li>
+      <li><b>$65/kg</b><span>minimum price for raw hair exports (10 Feb 2025) · <a href="https://content.dgft.gov.in/Website/dgftprod/cda30880-9f9f-45b7-92d9-797596eae47f/Notification%2059%20-English.pdf" target="_blank" rel="noopener">DGFT</a></span></li>
+    </ul></div>
+  </div>
+  <p class="careful"><b>Careful:</b> we keep it respectful. The hair is a devotee's offering, and the business starts after the temple sells it. The auction prices are from 2018, so we say so.</p>
+</section>
+
+<!-- 5 -->
+<section class="card" id="r5">
+  <div class="head"><span class="num">5</span><span class="tag time">TIMELESS</span><span class="pillar">Hidden economics of everyday things · Swetha vs Prasanna</span></div>
+  <h3>Pink tax: real or myth?</h3>
+  <div class="angle"><small>Angle</small>There's no simple "women pay more" rule. The real trick is splitting one product into "his" and "hers" so you can't compare prices.</div>
+  <div class="why">
+    <div><h4>Why this</h4>The mirror of our Men's Underwear Index, our best like rate (7.2%, 1.1M). A Swetha-led reel balances the "pasanga" one.</div>
+    <div><h4>Why now</h4>Timeless. Fits Deepavali shopping for personal-care products and gifts.</div>
+  </div>
+  <div class="two">
+    <div><h4>Story flow</h4><ol class="steps">
+      <li>Swetha: a New York study of 794 products found women's versions cost 7% more, and shampoo 48% more.</li>
+      <li>Prasanna: the same study says men's underwear costs 29% more. (A callback to our underwear reel.)</li>
+      <li><em>Then</em> US auditors checked real sales: women paid more in 5 of 10 categories, men in 2.</li>
+      <li><em>So</em> it's not a tax on women. Brands change the colour, smell, pack size and aisle, so you can't compare per-ml prices.</li>
+      <li>India's one real "pink tax", 12% GST on sanitary pads, was removed in 2018.</li>
+      <li><em>Payoff:</em> read the unit price, not the colour.</li>
+    </ol></div>
+    <div><h4>Numbers (checked)</h4><ul class="nums">
+      <li><b>794 · 7%</b><span>products checked · women's average premium (NYC, 2015) · <a href="https://www.nyc.gov/assets/dca/downloads/pdf/partners/Study-of-Gender-Pricing-in-NYC.pdf" target="_blank" rel="noopener">NYC study</a></span></li>
+      <li><b>48% · 29%</b><span>women's shampoo extra · men's underwear extra · <a href="https://www.nyc.gov/assets/dca/downloads/pdf/partners/Study-of-Gender-Pricing-in-NYC.pdf" target="_blank" rel="noopener">NYC study</a></span></li>
+      <li><b>5 vs 2</b><span>of 10 categories: women higher vs men higher (US GAO, 2018) · <a href="https://www.gao.gov/assets/gao-18-500.pdf" target="_blank" rel="noopener">GAO</a></span></li>
+      <li><b>12% → 0</b><span>GST on sanitary pads, July 2018 · <a href="https://www.bbc.com/news/world-asia-india-44912742" target="_blank" rel="noopener">BBC</a></span></li>
+    </ul></div>
+  </div>
+  <p class="careful"><b>Careful:</b> for an Indian example, we check 2-3 same-brand men's vs women's pairs on shoot day and show the per-ml price, whichever way it comes out.</p>
+</section>
+
+<!-- 6 -->
+<section class="card" id="r6">
+  <div class="head"><span class="num">6</span><span class="tag now">NOW</span><span class="pillar">India in one number · Swetha skit</span></div>
+  <h3>One wedding = 2x a child's education</h3>
+  <div class="angle"><small>Angle</small>A big wedding isn't for the couple. It's a message to the whole oor, and it only works because it's expensive.</div>
+  <div class="why">
+    <div><h4>Why this</h4>One shocking number about "you", with an appa-amma share line, like our height reel (131K) and burnout reel (118K).</div>
+    <div><h4>Why now</h4>Muhurtham season starts right after Deepavali.</div>
+  </div>
+  <div class="two">
+    <div><h4>Story flow</h4><ol class="steps">
+      <li>Swetha, how much does an average Indian wedding cost? About ₹12 lakh.</li>
+      <li>That's about 2x the cost of educating one child from pre-KG to degree. In the US, it's the opposite.</li>
+      <li>All together, Indian weddings are about ₹10 lakh crore a year. As a shopping category, only food and groceries are bigger.</li>
+      <li><em>So why do sane families do it?</em> Signalling: people believe a signal only when it costs a lot.</li>
+      <li>A study of South Indian villages found a big wedding tells the oor about your family's status.</li>
+      <li><em>Payoff:</em> the guest list is the real audience. Share to appa and amma.</li>
+    </ol></div>
+    <div><h4>Numbers (checked)</h4><ul class="nums">
+      <li><b>₹12 lakh</b><span>average wedding, more than 3x a family's yearly income · <a href="https://www.theweek.in/news/biz-tech/2024/06/25/weddings-now-a-dollar130-billion-industry-expenses-only-seen-going-up-disproportionately-in-most-cases.amp.html" target="_blank" rel="noopener">Jefferies via The Week</a></span></li>
+      <li><b>2x</b><span>one wedding vs one child's full education · <a href="https://www.theweek.in/news/biz-tech/2024/06/25/weddings-now-a-dollar130-billion-industry-expenses-only-seen-going-up-disproportionately-in-most-cases.amp.html" target="_blank" rel="noopener">Jefferies</a></span></li>
+      <li><b>₹10 lakh crore</b><span>wedding industry a year · 80 lakh to 1 crore weddings · <a href="https://www.dtnext.in/news/business/big-fat-indian-wedding-at-rs-10-trn-expenses-2nd-only-to-food-grocery-792660" target="_blank" rel="noopener">PTI</a></span></li>
+      <li><b>2004</b><span>South Indian village study: weddings signal status · <a href="https://ideas.repec.org/a/uwp/jhriss/v39y2004i3p675-695.html" target="_blank" rel="noopener">Bloch, Rao &amp; Desai</a></span></li>
+      <li><b>Nobel 2001</b><span>Spence's signalling theory · <a href="https://en.wikipedia.org/wiki/Signalling_(economics)" target="_blank" rel="noopener">Signalling</a></span></li>
+    </ul></div>
+  </div>
+  <p class="careful"><b>Careful:</b> the "2x" compares one wedding with one child's education, not national totals. We don't use the Anirudh wedding here, because reel 1 already does.</p>
+</section>
+
+</div>

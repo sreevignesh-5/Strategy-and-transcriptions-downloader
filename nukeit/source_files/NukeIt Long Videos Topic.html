@@ -1,0 +1,492 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>NukeIt Topic Brief</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,500..900&family=Source+Sans+3:wght@400;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one column of topic cards; each card = quick reasons, angle, a story-style money map, flow, checked numbers */
+:root{
+  --bg:#f4f5f2; --surface:#ffffff; --ink:#15181a; --muted:#5b6367; --rule:#d7dbd5;
+  --accent:#b55e08; --accent-fill:#f0a32e; --accent-soft:#fbecd3;
+  --now:#b23a2a; --now-soft:#f8e1dd; --time:#2c6e8f; --time-soft:#dcebf2;
+  --up:#2f7a4f; --down:#b23a2a;
+  --display:"Archivo","Arial Narrow",Arial,sans-serif;
+  --body:"Source Sans 3","Segoe UI",Roboto,Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121415; --surface:#1b1e20; --ink:#eceeea; --muted:#a3abae; --rule:#343a3c;
+  --accent:#f2b04a; --accent-fill:#d9921f; --accent-soft:#33291a;
+  --now:#f0806f; --now-soft:#3a201c; --time:#7cc0e0; --time-soft:#16303c;
+  --up:#6cc08f; --down:#f0806f; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121415; --surface:#1b1e20; --ink:#eceeea; --muted:#a3abae; --rule:#343a3c;
+  --accent:#f2b04a; --accent-fill:#d9921f; --accent-soft:#33291a;
+  --now:#f0806f; --now-soft:#3a201c; --time:#7cc0e0; --time-soft:#16303c;
+  --up:#6cc08f; --down:#f0806f; color-scheme:dark}
+
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55}
+.wrap{max-width:900px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:36px 64px}
+h1,h2,h3,h4{font-family:var(--display);line-height:1.15;text-wrap:balance;margin:0}
+h1{font-size:clamp(2rem,5.5vw,3rem);font-weight:850;font-stretch:88%}
+h2{font-size:clamp(1.35rem,3.2vw,1.7rem);font-weight:800;font-stretch:92%;margin-top:44px}
+h4{font-size:.74rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin:20px 0 6px}
+p{margin:.5em 0;max-width:70ch}
+a{color:var(--accent);text-underline-offset:2px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:2px}
+ul,ol{margin:.3em 0;padding-left:1.15em}
+li{margin:.22em 0}
+.sub{color:var(--muted);margin-top:6px}
+
+/* index */
+.index{display:grid;gap:8px;margin-top:20px;list-style:none;padding:0}
+.index a{display:grid;grid-template-columns:2rem 1fr auto;gap:10px;align-items:center;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:10px 14px}
+.index a:hover{border-color:var(--accent)}
+.index .n{font-family:var(--display);font-weight:850;font-size:1.3rem;color:var(--accent)}
+.index .t{font-family:var(--display);font-weight:700;min-width:0}
+.tag{font-family:var(--mono);font-size:.7rem;padding:3px 8px;border-radius:999px;white-space:nowrap}
+.tag.now{background:var(--now-soft);color:var(--now)}
+.tag.time{background:var(--time-soft);color:var(--time)}
+@media (max-width:560px){.index a{grid-template-columns:2rem 1fr}.index .tag{grid-column:2;justify-self:start}}
+
+/* card */
+.card{margin-top:40px;background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:22px clamp(16px,3vw,28px) 26px}
+.card-head{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.card-head .num{font-family:var(--display);font-weight:900;font-size:1.1rem;color:var(--accent)}
+.card-head .when{font-family:var(--mono);font-size:.72rem;color:var(--muted)}
+.card h3{font-size:clamp(1.45rem,3.6vw,2rem);font-weight:850;font-stretch:90%;margin-top:6px}
+.yt{margin-top:10px;display:grid;gap:6px}
+.yt span{font-family:var(--display);font-weight:650;font-size:.98rem;background:var(--bg);border-radius:8px;padding:6px 10px}
+.yt span::before{content:"▶ ";color:var(--now)}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:16px}
+.why > div{background:var(--bg);border-radius:10px;padding:10px 12px;min-width:0}
+.why h4{margin:0 0 4px}
+.why ul{padding-left:1em;font-size:.95rem}
+.why .strat{display:block;font-family:var(--mono);font-size:.72rem;color:var(--accent);margin-bottom:2px}
+.angle{margin-top:14px;border-left:4px solid var(--accent-fill);padding:8px 14px;background:var(--accent-soft);border-radius:0 10px 10px 0;font-weight:600}
+.angle small{display:block;font-family:var(--mono);font-size:.7rem;font-weight:400;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.hook{margin-top:10px;font-size:.95rem;background:var(--bg);border-radius:10px;padding:10px 12px}
+.hook b{display:block;font-family:var(--mono);font-size:.7rem;font-weight:400;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.hook i{color:var(--ink)}
+
+/* story maps */
+.map{margin-top:6px;border:1px dashed var(--rule);border-radius:12px;padding:14px;background:var(--bg)}
+.box{background:var(--surface);border:1.5px solid var(--rule);border-radius:12px;padding:12px 10px;min-width:0;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.box .k{font-family:var(--display);font-weight:750;font-size:1rem;line-height:1.25;text-align:center}
+.box .v{font-family:var(--mono);font-size:.8rem;color:var(--muted);margin-top:4px;text-align:center;line-height:1.4}
+.box.hub{border-color:var(--accent);background:var(--accent-soft)}
+.box.end{border-color:var(--now)}
+.box.end .v{color:var(--now)}
+.up{color:var(--up);font-weight:600}
+.down{color:var(--down);font-weight:600}
+.arr{text-align:center;font-size:1.4rem;color:var(--accent);font-weight:700;line-height:1}
+.arr::before{content:"→"}
+.chain{display:flex;flex-wrap:wrap;align-items:stretch;gap:6px}
+.chain .box{flex:1 1 112px}
+.chain .arr{align-self:center;flex:0 0 auto;padding:0 2px}
+.tree{display:grid;gap:10px;justify-items:center}
+.tree > .box.hub{max-width:320px;text-align:center}
+.tree .downarr{color:var(--accent);font-size:1.4rem;font-weight:700;line-height:1}
+.tree .kids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;width:100%}
+.note{font-family:var(--mono);font-size:.74rem;color:var(--muted);margin-top:10px;text-align:center}
+.bars{display:grid;gap:6px;margin-top:12px}
+.bar{display:grid;grid-template-columns:minmax(0,10rem) 1fr 5.8rem;gap:8px;align-items:center;font-size:.84rem}
+.bar .track{height:12px;background:var(--accent-soft);border-radius:3px;overflow:hidden}
+.bar .fill{display:block;height:100%;background:var(--accent-fill)}
+.bar .fill.alt{background:var(--time)}
+.bar .val{font-family:var(--mono);font-variant-numeric:tabular-nums;text-align:right;color:var(--muted);white-space:nowrap}
+@media (max-width:640px){
+  .chain{flex-direction:column}
+  .chain .arr::before{content:"↓"}
+  .tree .kids{grid-template-columns:1fr}
+  .bar{grid-template-columns:1fr 5.8rem}.bar .lbl{grid-column:1/3}
+}
+
+/* flow steps */
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:6px;counter-reset:s}
+.steps li{display:block;position:relative;padding-left:2.4rem;min-height:1.6rem}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:.05rem;width:1.8rem;font-family:var(--display);font-weight:800;color:var(--accent);background:var(--accent-soft);border-radius:6px;text-align:center;line-height:1.6;font-size:.9rem}
+.steps em{font-style:normal;color:var(--accent);font-weight:600}
+/* numbers */
+.nums{list-style:none;padding:0;margin:0;display:grid;gap:5px;font-size:.93rem}
+.nums li{display:grid;grid-template-columns:minmax(0,9.5rem) 1fr;gap:10px;align-items:baseline;border-bottom:1px solid var(--rule);padding-bottom:5px}
+.nums li:last-child{border-bottom:0}
+.nums b{font-family:var(--mono);font-weight:500;font-variant-numeric:tabular-nums;color:var(--ink)}
+.nums a{font-size:.8rem;white-space:nowrap}
+.est{font-family:var(--mono);font-size:.66rem;color:var(--muted);border:1px solid var(--rule);border-radius:999px;padding:0 6px;margin-left:4px;white-space:nowrap}
+@media (max-width:520px){.nums li{grid-template-columns:1fr}}
+.careful{margin-top:12px;font-size:.9rem;color:var(--muted)}
+.careful b{color:var(--now)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:4px 26px}
+.two > div{min-width:0}
+.res{list-style:none;padding:0;display:grid;gap:8px}
+.res li{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:10px 14px}
+.res b{font-family:var(--display)}
+</style>
+
+<div class="wrap">
+
+<h1>NukeIt: 6 long-form picks</h1>
+<p class="sub">3 tied to this month's news, 3 timeless. Every number checked on 20 Oct 2026.</p>
+
+<ol class="index">
+  <li><a href="#t1"><span class="n">1</span><span class="t">Sun TV: one family owns Jailer 2 &amp; 3 cricket teams</span><span class="tag now">NOW · Jailer 2 in theatres</span></a></li>
+  <li><a href="#t2"><span class="n">2</span><span class="t">CSK without Dhoni: No.1 brand to No.4</span><span class="tag now">NOW · before 15-16 Dec auction</span></a></li>
+  <li><a href="#t3"><span class="n">3</span><span class="t">Campa Cola vs Coke &amp; Pepsi (and Bovonto)</span><span class="tag time">TIMELESS</span></a></li>
+  <li><a href="#t4"><span class="n">4</span><span class="t">Who pays for your Diwali sale discount?</span><span class="tag now">NOW · before 8 Nov</span></a></li>
+  <li><a href="#t5"><span class="n">5</span><span class="t">MRF: from a balloon shed to a ₹1.2 lakh share</span><span class="tag time">TIMELESS</span></a></li>
+  <li><a href="#t6"><span class="n">6</span><span class="t">Arun Ice Cream vs Aavin: the Hatsun story</span><span class="tag time">TIMELESS</span></a></li>
+</ol>
+
+<!-- ========== 1 SUN ========== -->
+<section class="card" id="t1">
+  <div class="card-head"><span class="num">1</span><span class="tag now">NOW</span><span class="when">post in the next 2 weeks · Jailer 2 is in theatres</span></div>
+  <h3>Sun TV: one family owns Jailer 2 &amp; 3 cricket teams</h3>
+  <div class="yt"><span>Sun TV Is NOT a TV Company 😳 It's a ₹25,000 Crore Cricket Empire #tamil</span><span>This One Family Owns Jailer 2, Sun TV &amp; 3 Cricket Teams!</span></div>
+
+  <div class="why">
+    <div><h4>Why this topic</h4><span class="strat">Strategy: proven format + hottest film</span><ul><li>Our "This One Family Controls Pepsi, KFC…" got 198K.</li><li>We use the same format, with Jailer 2 as the hook.</li></ul></div>
+    <div><h4>Why now</h4><ul><li>Jailer 2: ₹478 cr worldwide in 5 days, the biggest Monday ever for a Tamil film.</li><li>On 30 Sep, Sun TV's share jumped ~20% in a day on an SRH rumour (denied). IPL auction in Dec.</li></ul></div>
+    <div><h4>Why Tamil people will click</h4><ul><li>Sun TV: 37 channels, 7 languages, 140M+ homes (company figure).</li><li>Rajini's film + SRH, the IPL's #5 brand at $168M.</li></ul></div>
+  </div>
+
+  <div class="angle"><small>The angle</small>Sun TV is NOT a TV company any more. Cricket now brings ~43% of its revenue, and Jailer 2 is a side business.</div>
+  <div class="hook"><b>Opening</b><i>"2023-la Jailer ₹604 crore collect pannuchu. Aana Jailer 2? Verum 5 naal-la ₹478 crore!<br>Tamil cinema-vae shake pannura numbers.<br>Aana indha padam, Sun Group-ku oru chinna side project-na nambuveengala?<br>Because Sun Group-oda real game cinema illa. Cricket!<br>Sun TV-oda revenue-la 43% kitta cricket-la irundhu varudhu. IPL-la SRH. South Africa-la SA20. UK-la The Hundred.<br>Moonu countries. Moonu cricket teams. Oru media empire!<br>Aana oru TV company-ku cricket teams edhuku?<br>Just cricket mela irukkura interest-ah? Illa, idhukku pinnadi oru periya business strategy irukka?<br>Let's Nuke It!"</i></div>
+
+  <h4>Money map: TV slows, so the family bets on cricket</h4>
+  <div class="map">
+    <div class="tree">
+      <div class="box hub"><div class="k">Maran family</div><div class="v">owns 75% of Sun TV</div></div>
+      <div class="downarr" aria-hidden="true">↓</div>
+      <div class="kids">
+        <div class="box"><div class="k">TV &amp; FM</div><div class="v">profit <span class="down">↓ 15%</span></div></div>
+        <div class="box"><div class="k">Movies</div><div class="v">Jailer 2 ₹478 cr in 5 days</div></div>
+        <div class="box"><div class="k">Cricket · 3 teams</div><div class="v">IPL · SA20 · The Hundred <span class="up">↑</span></div></div>
+      </div>
+    </div>
+    <div class="bars" aria-label="Sun TV quarterly revenue: cricket vs total">
+      <div class="bar"><span class="lbl">Cricket income (Q1 FY27)</span><span class="track"><span class="fill" style="width:43%"></span></span><span class="val">₹630 cr</span></div>
+      <div class="bar"><span class="lbl">Total revenue (Q1 FY27)</span><span class="track"><span class="fill alt" style="width:100%"></span></span><span class="val">₹1,458 cr</span></div>
+    </div>
+  </div>
+
+  <div class="two">
+    <div><h4>Video flow</h4><ol class="steps">
+      <li>Jailer 2 made ₹478 cr in 5 days. Huge, right?</li>
+      <li><em>But</em> for the family that made it, it's a side business. Who are they? The Marans.</li>
+      <li>Their main business is Sun TV. Ads and subscriptions pay for it.</li>
+      <li><em>But</em> TV profit fell 15% last year.</li>
+      <li><em>So</em> they bought what people never stop watching: cricket. SRH in the IPL (2012), Sunrisers Eastern Cape in South Africa's SA20 league, and Sunrisers Leeds in England's The Hundred league.</li>
+      <li><em>That bet worked:</em> cricket is now ~43% of Sun TV's revenue.</li>
+      <li><em>Lesson:</em> when your old business slows, buy what people will always watch.</li>
+    </ol></div>
+    <div><h4>Numbers (checked)</h4><ul class="nums">
+      <li><b>₹604.5 cr</b><span>Jailer (2023), worldwide <span class="est">tracker</span> · <a href="https://www.sacnilk.com/quicknews/Thalaivar_169_2023_Box_Office_Collection_Day_Wise_Worldwide" target="_blank" rel="noopener">Sacnilk</a></span></li>
+      <li><b>₹477.75 cr</b><span>Jailer 2, worldwide, first 5 days <span class="est">tracker</span> · <a href="https://www.sacnilk.com/quicknews/Jailer_2_2026_Box_Office_Collection_Day_5" target="_blank" rel="noopener">Sacnilk</a></span></li>
+      <li><b>₹4,335 cr</b><span>Sun TV revenue FY26 · profit ₹1,441 cr (down 15%) · <a href="https://bestmediainfo.com/mediainfo/mediainfo-marketing/sun-tv-q4-pat-drops-374-to-rs-232-crore-fy26-revenue-rises-8-11861249" target="_blank" rel="noopener">BestMediaInfo</a></span></li>
+      <li><b>₹630 cr</b><span>cricket income in Q1 FY27, ~43% of revenue <span class="est">partly</span> · <a href="https://www.sahi.com/news/sun-tv-network-posts-q1-consolidated-net-profit-of-6-2b-vs-5-29b-yoy-3060-PE1_COR" target="_blank" rel="noopener">report</a></span></li>
+      <li><b>₹85 cr/yr</b><span>price to win SRH in 2012 · <a href="https://www.medianama.com/2012/10/223-sun-tv-network-wins-hyderabad-franchise-bid/" target="_blank" rel="noopener">Medianama</a></span></li>
+      <li><b>£100M+</b><span>Northern Superchargers, now Sunrisers Leeds (2025) · <a href="https://www.sportcal.com/financial/indias-sun-group-takes-full-control-of-hundreds-superchargers/" target="_blank" rel="noopener">Sportcal</a></span></li>
+      <li><b>3 titles</b><span>Sunrisers Eastern Cape, SA20 (2023, 2024, 2026) · <a href="https://www.espncricinfo.com/series/sa20-2025-26-1494252/pretoria-capitals-vs-sunrisers-eastern-cape-final-1494286/full-scorecard" target="_blank" rel="noopener">ESPNcricinfo</a></span></li>
+      <li><b>₹25,219 cr</b><span>Sun TV market value · promoter owns 75% · <a href="https://www.screener.in/company/SUNTV/consolidated/" target="_blank" rel="noopener">Screener</a></span></li>
+      <li><b>$2.6 bn</b><span>Kalanithi Maran, Forbes real-time · <a href="https://www.forbes.com/profile/kalanithi-maran/" target="_blank" rel="noopener">Forbes</a></span></li>
+    </ul></div>
+  </div>
+  <p class="careful"><b>Careful:</b> we should keep it about business only, because the family has political links. Box office numbers are tracker data. The ₹160 cr OTT deal isn't confirmed, so we leave it out.</p>
+</section>
+
+<!-- ========== 2 CSK ========== -->
+<section class="card" id="t2">
+  <div class="card-head"><span class="num">2</span><span class="tag now">NOW</span><span class="when">post mid-Nov to early Dec · IPL auction likely on 15-16 Dec 2026, Goa</span></div>
+  <h3>CSK without Dhoni: No.1 brand to No.4</h3>
+  <div class="yt"><span>Can CSK REALLY Survive Without Dhoni? 😳 #tamil</span><span>CSK Is NOT Selling Cricket 😳 It's Selling Dhoni #tamil</span></div>
+
+  <div class="why">
+    <div><h4>Why this topic</h4><span class="strat">Strategy: sequel to our biggest video</span><ul><li>"IPL Is NOT Cricket" got 324K, our best ever.</li><li>That video said visibility is money. CSK puts that to the test with Dhoni.</li></ul></div>
+    <div><h4>Why now</h4><ul><li>Dhoni played 0 matches in 2026. CSK finished 8th. Zaheer Khan is the new coach.</li><li>The auction for next IPL season is likely on 15-16 December 2026 in Goa (IPL chairman, 23 Sep). Will Dhoni play next season?</li></ul></div>
+    <div><h4>Why Tamil people will click</h4><ul><li>2.2 crore people watched live when Dhoni hit his last-over sixes (2023).</li><li>CSK was the IPL's No.1 brand in 2024. It is Chennai's team.</li></ul></div>
+  </div>
+
+  <div class="angle"><small>The angle</small>CSK was never only selling cricket. It was selling Dhoni. So what happens when the product retires?</div>
+  <div class="hook"><b>Opening</b><i>"Oru company-la top performer oru varusham fulla office-ke varala. Aanaalum company avarai velaiyila vechirukku.<br>Andha company-ku enna aagum?<br>Kandippaa value kuraiyum. Aanaa idhu thaan 2026-la CSK-ku nadandhuchu.<br>Dhoni? Oru match kooda vilaiyaadala. Team? 8th place.<br>2024-la IPL-laye No.1 brand CSK. Ippo No.4. Profit ₹229 crore-la irundhu ₹162 crore!<br>Appo CSK-oda value mothama Dhoni mela dhan depend aagudha?<br>Dhoni illaama CSK enna aagum?<br>Adha, Let's Nuke It!"</i></div>
+
+  <h4>Money map: one missing player, five falling numbers</h4>
+  <div class="map">
+    <div class="chain">
+      <div class="box"><div class="k">Dhoni</div><div class="v">0 matches</div></div>
+      <div class="arr" aria-hidden="true"></div>
+      <div class="box"><div class="k">CSK</div><div class="v">8th place</div></div>
+      <div class="arr" aria-hidden="true"></div>
+      <div class="box"><div class="k">BCCI money</div><div class="v"><span class="down">↓ ₹38 cr</span></div></div>
+      <div class="arr" aria-hidden="true"></div>
+      <div class="box"><div class="k">Profit</div><div class="v">₹229 → ₹162 cr</div></div>
+      <div class="arr" aria-hidden="true"></div>
+      <div class="box end"><div class="k">Brand rank</div><div class="v">#1 → #4</div></div>
+    </div>
+    <p class="note">Meanwhile RCB won 2 titles in a row and became #1 ($312M)</p>
+  </div>
+
+  <div class="two">
+    <div><h4>Video flow</h4><ol class="steps">
+      <li>Dhoni didn't play a single match. CSK finished 8th.</li>
+      <li><em>Finishing low means</em> less BCCI money. CSK got ₹38 cr less.</li>
+      <li><em>Less money and no wins, so</em> profit fell from ₹229 cr to ₹162 cr.</li>
+      <li><em>Fans felt it too:</em> brand rank fell from No.1 to No.4.</li>
+      <li><em>Then why keep Dhoni?</em> Because people watch him: 2.2 crore at once. And the "uncapped" rule let CSK keep him for just ₹4 cr.</li>
+      <li><em>But</em> RCB won titles and became No.1. Trophies now beat legacy.</li>
+      <li><em>So</em> what must CSK buy at the Goa auction on 15-16 December? Comment: "Should Dhoni play next season?"</li>
+    </ol></div>
+    <div><h4>Numbers (checked)</h4><ul class="nums">
+      <li><b>0</b><span>matches Dhoni played in IPL 2026, out injured · <a href="https://www.wionews.com/sports/ipl-2026-ms-dhoni-leaves-csk-camp-early-confirmed-to-miss-away-gt-fixture-thumb-injury-calf-strain-1779362491610" target="_blank" rel="noopener">WION</a></span></li>
+      <li><b>8th</b><span>CSK in 2026 · 3rd year in a row out of the playoffs · <a href="https://www.iplt20.com/news/4365/tata-ipl-2026-match-66-gt-v-csk-match-report" target="_blank" rel="noopener">IPL</a></span></li>
+      <li><b>#1 → #4</b><span>brand rank 2024 → 2026, now $244M · <a href="https://hl.com/media/20mp5jrj/hl-ipl-valuation-study-2026-press-release.pdf" target="_blank" rel="noopener">Houlihan Lokey</a></span></li>
+      <li><b>₹229 → ₹162 cr</b><span>profit FY24 → FY26 · BCCI money ₹468.5 → ₹430.4 cr · <a href="https://www.dtnext.in/news/business/chennai-super-kings-sees-net-profit-decline-11-in-fy26" target="_blank" rel="noopener">DT Next</a></span></li>
+      <li><b>₹4 cr</b><span>Dhoni kept as "uncapped" (Oct 2024), down from ₹12 cr · <a href="https://www.uniindia.com/csk-retains-dhoni-4-others-for-ipl-2025/cricket/news/3315517.html" target="_blank" rel="noopener">UNI</a></span></li>
+      <li><b>2.2 cr</b><span>live viewers during Dhoni's sixes (Apr 2023) · <a href="https://www.storyboard18.com/amp/quantum-brief/jiocinema-viewership-touches-2-2-crores-during-csks-match-against-rajasthan-royals-7097.htm" target="_blank" rel="noopener">Storyboard18</a></span></li>
+      <li><b>15-16 Dec 2026</b><span>likely IPL auction dates, Goa · <a href="https://www.deccanchronicle.com/sports/ipl-2027-auction-to-be-held-in-goa-in-december-1989949" target="_blank" rel="noopener">Deccan Chronicle</a></span></li>
+      <li><b>₹16,660 cr</b><span>agreed price for RCB, now the #1 brand · <a href="https://www.diageo.com/en/news-and-media/press-releases/2026/diageo-subsidiary-united-spirits-limited-announces-full-divesture-of-its-stake-in-royal-challengers-sports-pvt-ltd" target="_blank" rel="noopener">Diageo</a></span></li>
+    </ul></div>
+  </div>
+  <p class="careful"><b>Careful:</b> we should respect Dhoni and keep it as CSK's business problem. The retention date isn't announced yet, and Dhoni's 2026 fee wasn't published.</p>
+</section>
+
+<!-- ========== 3 CAMPA ========== -->
+<section class="card" id="t3">
+  <div class="card-head"><span class="num">3</span><span class="tag time">TIMELESS</span><span class="when">any week</span></div>
+  <h3>Campa Cola vs Coke &amp; Pepsi (and Bovonto)</h3>
+  <div class="yt"><span>This Cola Was DEAD for 30 Years but Is Now Beating Coke &amp; Pepsi!</span><span>The Genius Business Strategy Behind Campa Cola 🤯 #tamil</span></div>
+
+  <div class="why">
+    <div><h4>Why this topic</h4><span class="strat">Strategy: turn a proven Short into a long video</span><ul><li>Our Short "Why Campa Cola Is Suddenly Everywhere?" got 775K, with no long video yet.</li><li>It continues our Pepsi-family video (198K).</li></ul></div>
+    <div><h4>Why now</h4><ul><li>Campa sold ₹2,900 cr in one quarter, more than 60% of its whole last year.</li><li>Coke + Pepsi's share fell from 93% to ~85%. ITC entered colas in July 2026.</li></ul></div>
+    <div><h4>Why Tamil people will click</h4><ul><li>Bovonto, from Virudhunagar, has survived Coke and Pepsi since 1958.</li><li>In 2017, Tamil Nadu traders boycotted Coke and Pepsi.</li></ul></div>
+  </div>
+
+  <div class="angle"><small>The angle</small>The cola war is NOT fought in your mouth. It's fought in the shopkeeper's fridge. Reliance wins the shopkeeper first.</div>
+  <div class="hook"><b>Opening</b><i>"80s-la Coke illaadha India-la famous-aana cola, Campa Cola. Aprom 30 varushamaa kadaiyila kaanaame poyiduchu.<br>Aana ippo? Verum 3 maasathula ₹2,900 crore!<br>Coke, Pepsi-oda market share-e kuraiya aarambichiduchu.<br>Indha comeback-ku pinnaadi irukkura company yaarunu theriyumaa? India-voda biggest company-la onnu.<br>Campa-va avanga vaangunadhu verum ₹22 crore-ku-nu solraanga.<br>₹10 bottle-a vechu appadi enna pannaanga?<br>Idha munnaadiye Coke, Pepsi-a Tamil Nadu-la jeyicha andha Tamil brand yaaru?<br>Let's Nuke It!"</i></div>
+
+  <h4>Money map: how Reliance won the fridge</h4>
+  <div class="map">
+    <div class="chain">
+      <div class="box hub"><div class="k">Reliance</div><div class="v">buys a dead brand (~₹22 cr)</div></div>
+      <div class="arr" aria-hidden="true"></div>
+      <div class="box"><div class="k">₹10 bottle</div><div class="v">half the rivals' price</div></div>
+      <div class="arr" aria-hidden="true"></div>
+      <div class="box"><div class="k">Shopkeeper</div><div class="v">earns more per bottle</div></div>
+      <div class="arr" aria-hidden="true"></div>
+      <div class="box"><div class="k">Shop pushes Campa</div><div class="v">₹2,900 cr in 90 days</div></div>
+      <div class="arr" aria-hidden="true"></div>
+      <div class="box end"><div class="k">Coke + Pepsi</div><div class="v">93% → ~85%</div></div>
+    </div>
+  </div>
+
+  <div class="two">
+    <div><h4>Video flow</h4><ol class="steps">
+      <li>Coke left India in 1977. <em>So</em> India needed a cola, and Campa was born.</li>
+      <li>Coke came back in 1993. <em>So</em> Campa slowly died.</li>
+      <li>In 2022, Reliance bought the dead brand for a reported ~₹22 cr.</li>
+      <li><em>Their trick:</em> a ₹10 bottle for you, more margin for the shopkeeper. <em>So</em> the shopkeeper pushes Campa.</li>
+      <li><em>Then cinema value:</em> Ram Charan for Campa during IPL 2025. In Tamil Nadu, Ajith Kumar fronts Campa Energy: his racing team's partner since Nov 2025, a TV ad in Mar 2026, and a giant mural in Chennai in Sep 2026.</li>
+      <li><em>Result:</em> ₹2,900 cr in 3 months. Coke + Pepsi lost ~8 points of share.</li>
+      <li>Coke and Pepsi hit back with ₹10 packs, and Pepsi's bottler still grew 14%. <em>So</em> the whole market grew.</li>
+      <li><em>But</em> in Tamil Nadu, Bovonto did this first: local taste and local love.</li>
+      <li><em>Lesson:</em> you don't beat giants at their game. Win the shopkeeper, or win the region.</li>
+    </ol></div>
+    <div><h4>Numbers (checked)</h4><ul class="nums">
+      <li><b>₹2,900 cr</b><span>Campa sales in Q1 FY27 · <a href="https://indianretailer.com/news/reliances-campa-posts-rs-2900-cr-sales-q1-fy27-gains-double-digit-market-share" target="_blank" rel="noopener">Indian Retailer</a></span></li>
+      <li><b>₹4,700 cr</b><span>Campa sales in FY26 · <a href="https://indiantelevision.com/mam/campa-crosses-rs-4700-crore-sales-as-reliance-scales-fmcg-push/" target="_blank" rel="noopener">IndianTelevision</a></span></li>
+      <li><b>93% → ~85%</b><span>Coke + Pepsi share of a ₹60,000 cr market · <a href="https://www.storyboard18.com/brand-marketing/campa-and-lahori-zeera-disrupt-coca-cola-and-pepsico-as-market-share-shifts-84736.htm" target="_blank" rel="noopener">NielsenIQ via Storyboard18</a></span></li>
+      <li><b>₹10 / 200 ml</b><span>Campa price, about 50% below rivals · <a href="https://www.globaldata.com/media/consumer/campa-colas-aggressive-pricing-disrupts-indian-soft-drinks-sector-says-globaldata/" target="_blank" rel="noopener">GlobalData</a></span></li>
+      <li><b>Higher margin</b><span>for retailers, per Tata Consumer (2024) · <a href="https://www.indiaretailing.com/2024/10/21/higher-margin-to-retailer-aggressive-pricing-by-reliances-campa-disrupted-beverage-market-tcpl" target="_blank" rel="noopener">IndiaRetailing</a></span></li>
+      <li><b>Ajith Kumar</b><span>Campa Energy partners Ajith Kumar Racing (Nov 2025) · <a href="https://www.storyboard18.com/brand-marketing/reliance-consumer-products-partners-with-ajith-kumar-racing-84106.htm" target="_blank" rel="noopener">Storyboard18</a> · ad (Mar 2026) <a href="https://www.medianews4u.com/ajith-kumar-sets-responsible-benchmark-with-campa-energy-ad-disclaimer/" target="_blank" rel="noopener">MediaNews4U</a> · Chennai mural <a href="https://www.medianews4u.com/campa-energy-turns-ajith-kumar-racing-fandom-into-a-large-scale-cultural-experience/" target="_blank" rel="noopener">MediaNews4U</a></span></li>
+      <li><b>1977</b><span>Coke left India (FERA, George Fernandes) · <a href="https://www.wionews.com/india-news/george-fernandes-minister-who-drove-coca-cola-out-of-india-193654" target="_blank" rel="noopener">WION</a></span></li>
+      <li><b>+14.4%</b><span>Pepsi bottler Varun's India volumes, Q2 2026 · <a href="https://indianretailer.com/news/varun-beverages-net-profit-crosses-rs-1525-cr-q2-cy2026" target="_blank" rel="noopener">Indian Retailer</a></span></li>
+      <li><b>1916 · 1958</b><span>Kalimark started · Bovonto launched · <a href="https://www.icra.in/Rating/ShowRationalReportFilePdf/99349" target="_blank" rel="noopener">ICRA</a> · 2017 boycott <a href="https://www.thenewsminute.com/amp/story/tamil-nadu/fizz-king-tamil-nadu-story-humble-bovonto-pepsi-coke-lose-charm-56350" target="_blank" rel="noopener">TNM</a></span></li>
+    </ul></div>
+  </div>
+  <p class="careful"><b>Careful:</b> ₹22 cr is a reported price, not official. "Double-digit share" is Reliance's own claim, so we use the NielsenIQ numbers. Bovonto's launch year is given as 1958 or 1959 in different sources. Ajith promotes Campa Energy (the energy drink), not Campa Cola, and there is no Tamil Nadu sales figure, so we don't say his ads raised sales.</p>
+</section>
+
+<!-- ========== 4 DIWALI ========== -->
+<section class="card" id="t4">
+  <div class="card-head"><span class="num">4</span><span class="tag now">NOW</span><span class="when">post by 1 Nov · Diwali is Sun 8 Nov</span></div>
+  <h3>Who pays for your Diwali sale discount?</h3>
+  <div class="yt"><span>Don't Buy Anything This Diwali Sale Until You Know This One Thing</span><span>They're FOOLING You With No-Cost EMI! REAL TRUTH Explained #diwalisale</span></div>
+
+  <div class="why">
+    <div><h4>Why this topic</h4><span class="strat">Strategy: our "trick" Shorts, as a long video</span><ul><li>Our trick Shorts are some of our biggest: Apple store 789K, Zomato 50% off 299K, decoy effect 150K.</li><li>We time the long version for the biggest sale of the year.</li></ul></div>
+    <div><h4>Why now</h4><ul><li>Big Billion Days and Great Indian Festival are on now. Diwali is 8 Nov.</li><li>It's the last Diwali before a new rule: from 1 Jan 2027, every discount must show the lowest price of the last 30 days.</li></ul></div>
+    <div><h4>Why Tamil people will click</h4><ul><li>~2 of every 3 shoppers are from Tier-2 cities and rural areas.</li><li>Mobiles were 38-40% of all sales in the first 2 days.</li></ul></div>
+  </div>
+
+  <div class="angle"><small>The angle</small>Flipkart and Amazon don't pay for your discount. Your bank and the brand do, and the platforms earn from ads.</div>
+  <div class="hook"><b>Opening</b><i>"Diwali sale-la oru ₹20,000 phone. 10% bank offer. Adhoda no-cost EMI.<br>Flipkart, Amazon namakku evlo nallavanga-nu nenachingana? Adhaan illa.<br>Sale aarambicha first 2 naal-laye India ₹24,200 crore-ku shopping pannirukku. Saadhaarana naala vida 6 madangu!<br>BCCI oru full IPL season-la sambaadhikkuradha vida adhigam. Adhuvum verum 2 naal-la!<br>Aana RBI 2013-laye clear-aa sollirukku: zero percent interest-nu onnu kidaiyaadhu.<br>Appo unga discount-ku yaar kaasu kattraanga? EMI interest-a yaar kattraanga?<br>Indha sale-la Flipkart, Amazon-ku enna laabam?<br>Let's Nuke It!"</i></div>
+
+  <h4>Money map: follow your "discount"</h4>
+  <div class="map">
+    <div class="chain">
+      <div class="box hub"><div class="k">You see</div><div class="v">10% off + no-cost EMI</div></div>
+      <div class="arr" aria-hidden="true"></div>
+      <div class="box"><div class="k">Bank pays the 10%</div><div class="v">often shared with the brand</div></div>
+      <div class="arr" aria-hidden="true"></div>
+      <div class="box"><div class="k">Brand pays the EMI interest</div><div class="v">to the bank, for you</div></div>
+      <div class="arr" aria-hidden="true"></div>
+      <div class="box"><div class="k">You still pay</div><div class="v">18% GST on interest + fees</div></div>
+      <div class="arr" aria-hidden="true"></div>
+      <div class="box end"><div class="k">Platform earns</div><div class="v">ads: Amazon ₹6,649 cr/yr</div></div>
+    </div>
+  </div>
+
+  <div class="two">
+    <div><h4>Video flow</h4><ol class="steps">
+      <li>You see "10% off + no-cost EMI" and think Flipkart is being kind.</li>
+      <li><em>But</em> the 10% is usually paid by your bank, often with the brand.</li>
+      <li><em>And</em> "no-cost EMI" still has interest. The brand pays it to the bank for you.</li>
+      <li><em>Still,</em> you pay 18% GST on that interest, plus a processing fee.</li>
+      <li><em>So why do platforms run sales?</em> Ads. Amazon earned ₹6,649 cr from ads in a year.</li>
+      <li><em>Plus the tricks:</em> countdown timers, items sneaked into your cart. The government banned 13 tricks in 2023 and fined Zepto ₹7 lakh in 2026.</li>
+      <li><em>From 2027,</em> every discount must show the 30-day lowest price. <em>So</em> this is the last Diwali without it.</li>
+      <li><em>Before you buy:</em> check the real price, read the EMI fees, and don't trust the timer.</li>
+    </ol></div>
+    <div><h4>Numbers (checked)</h4><ul class="nums">
+      <li><b>₹24,200 cr</b><span>sales in the first 2 days · 6-6.5 cr shoppers · <a href="https://www.storyboard18.com/amp/brand-marketing/festive-e-commerce-sales-hit-rs-24000-crore-in-2-days-gen-z-accounts-for-a-third-of-shoppers-redseer-112354.htm" target="_blank" rel="noopener">Redseer</a></span></li>
+      <li><b>~2/3</b><span>shoppers from Tier-2 cities and rural areas · first-time shoppers doubled · <a href="https://www.ibtimes.co.in/e-commerce-festive-sales-touch-rs-24000-crore-first-two-days-mobiles-lead-907408" target="_blank" rel="noopener">IBTimes</a></span></li>
+      <li><b>$1.8 bn+</b><span>IPL 2026 league revenue (~₹17,000 cr), less than these 2 days · <a href="https://hl.com/media/20mp5jrj/hl-ipl-valuation-study-2026-press-release.pdf" target="_blank" rel="noopener">Houlihan Lokey</a></span></li>
+      <li><b>38-40%</b><span>of sales were mobiles · <a href="https://telanganatoday.com/festive-sales-e-commerce-platforms-clock-rs-24000-crore-in-two-days" target="_blank" rel="noopener">IANS</a></span></li>
+      <li><b>2013</b><span>RBI: "zero percent interest is non-existent" · <a href="https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=8461" target="_blank" rel="noopener">RBI</a></span></li>
+      <li><b>Brand pays</b><span>"sellers and brands fund No Cost EMI" · <a href="https://www.kotak.bank.in/en/stories-in-focus/cards/credit-cards/how-to-avail-amazon-no-cost-emi-on-credit-cards.html" target="_blank" rel="noopener">Kotak Bank</a></span></li>
+      <li><b>₹6,649 cr</b><span>Amazon ad revenue · Flipkart ₹4,972 cr (FY24) · <a href="https://www.storyboard18.com/how-it-works/amazon-and-flipkart-threaten-google-metas-duopoly-in-india-80897.htm" target="_blank" rel="noopener">Storyboard18</a></span></li>
+      <li><b>13 · ₹7 lakh</b><span>dark patterns banned (2023) · Zepto fine (2026) · <a href="https://www.outlookbusiness.com/corporate/ccpa-fines-9-digital-platforms-including-zepto-indigo-over-dark-patterns" target="_blank" rel="noopener">Outlook</a></span></li>
+      <li><b>1 Jan 2027</b><span>discounts must show the 30-day lowest price · <a href="https://www.moneylife.in/article/new-ecommerce-rules-to-rein-in-dark-patterns-misleading-listings-and-hidden-charges-from-1st-january/81643.html" target="_blank" rel="noopener">Moneylife</a></span></li>
+    </ul></div>
+  </div>
+  <p class="careful"><b>Careful:</b> no one has published how much the bank, the brand and the platform each pay, so we show "who pays", not percentages. Amazon and Flipkart haven't been fined, so we don't say they were.</p>
+</section>
+
+<!-- ========== 5 MRF ========== -->
+<section class="card" id="t5">
+  <div class="card-head"><span class="num">5</span><span class="tag time">TIMELESS</span><span class="when">any week · good for a Breaking Money collab</span></div>
+  <h3>MRF: from a balloon shed to a ₹1.2 lakh share</h3>
+  <div class="yt"><span>Why Does ONE MRF Share Cost ₹1.2 Lakh? 😳 #tamil</span><span>This Chennai Balloon Shop Became India's Costliest Share! 🤯 #tamil</span></div>
+
+  <div class="why">
+    <div><h4>Why this topic</h4><span class="strat">Strategy: shock number + cricket + a stock angle</span><ul><li>Like the GTA video ending on how to buy Take-Two shares, this one has a ready stock angle.</li><li>The bat sticker is something every cricket fan has seen.</li></ul></div>
+    <div><h4>Why now</h4><ul><li>The share fell ~21% in a year and sits near its 52-week low. Is India's costliest share falling?</li><li>Shubman Gill became the new MRF face in 2025.</li></ul></div>
+    <div><h4>Why Tamil people will click</h4><ul><li>It started in a shed in Tiruvottiyur, Chennai, in 1946.</li><li>The MRF Pace Foundation in Chennai (1987) trained Brett Lee, McGrath and Zaheer.</li></ul></div>
+  </div>
+
+  <div class="angle"><small>The angle</small>MRF's best salesman was never a showroom. It was a cricket bat.</div>
+  <div class="hook"><b>Opening</b><i>"Sachin, Kohli, Gill. Periya periya cricketers bat-la irukka ore sticker.<br>Andha sticker thaan innikku India-voda costliest share!<br>Oru share value? ₹1,21,905. Oru share-ukku ivlo kaasaa?<br>2023-la ₹1 lakh-a cross panna India-voda first share-um idhu thaan.<br>Aana MRF start aanadhu tyre-la illa. 1946-la Chennai Tiruvottiyur-la oru chinna shed-la, kuzhandhainga vilaiyaadura balloon!<br>Balloon seiyya aarambicha company-oda share eppadi India-laye costly share aachu?<br>Let's Nuke It!"</i></div>
+
+  <h4>Money map: balloon to ₹1.2 lakh</h4>
+  <div class="map">
+    <div class="chain">
+      <div class="box"><div class="k">1946</div><div class="v">balloons in a shed</div></div>
+      <div class="arr" aria-hidden="true"></div>
+      <div class="box"><div class="k">1961</div><div class="v">first tyre</div></div>
+      <div class="arr" aria-hidden="true"></div>
+      <div class="box"><div class="k">1996</div><div class="v">Sachin's bat sticker</div></div>
+      <div class="arr" aria-hidden="true"></div>
+      <div class="box"><div class="k">2023</div><div class="v">first ₹1 lakh share</div></div>
+      <div class="arr" aria-hidden="true"></div>
+      <div class="box hub"><div class="k">Today</div><div class="v">₹1,21,905</div></div>
+    </div>
+    <p class="note">Why so costly? Only 42 lakh shares, and never split.</p>
+  </div>
+
+  <div class="two">
+    <div><h4>Video flow</h4><ol class="steps">
+      <li>One MRF share costs ₹1,21,905. Why so much?</li>
+      <li>The story starts in 1946: toy balloons in a Chennai shed.</li>
+      <li>Balloons led to rubber, and rubber led to tyres (first tyre in 1961).</li>
+      <li><em>But</em> how do you make people trust a tyre? Put it on a cricket bat. Sachin, Kohli, now Gill.</li>
+      <li><em>So</em> when people change their tyres, they pick the name they saw on the bat.</li>
+      <li><em>That trust pays:</em> ₹2,426 cr profit last year.</li>
+      <li><em>Now the share:</em> only 42 lakh shares exist, and MRF never split them. Few shares means a high price per share.</li>
+      <li><em>But</em> a costly share isn't the biggest company. And this year it fell ~21%.</li>
+    </ol></div>
+    <div><h4>Numbers (checked)</h4><ul class="nums">
+      <li><b>1946</b><span>toy balloon unit, Tiruvottiyur · <a href="https://www.mrftyres.com/milestones" target="_blank" rel="noopener">MRF</a></span></li>
+      <li><b>₹1,21,905</b><span>share price, 19 Oct 2026 · value ₹51,702 cr · <a href="https://www.screener.in/company/MRF/consolidated/" target="_blank" rel="noopener">Screener</a></span></li>
+      <li><b>13 Jun 2023</b><span>first Indian stock to cross ₹1 lakh · <a href="https://www.business-standard.com/amp/markets/news/mrf-hits-rs-100-000-mark-stock-touches-record-high-123061300277_1.html" target="_blank" rel="noopener">Business Standard</a></span></li>
+      <li><b>42,41,143</b><span>total shares · <a href="https://www.tipranks.com/stocks/IN:MRF" target="_blank" rel="noopener">TipRanks</a></span></li>
+      <li><b>₹2,426 cr</b><span>FY26 profit on ₹31,149 cr revenue · <a href="https://www.outlookbusiness.com/corporate/mrf-q4-net-profit-up-38-pc-at-702-cr" target="_blank" rel="noopener">Outlook</a></span></li>
+      <li><b>1996-2009</b><span>Sachin's MRF bat deal · <a href="https://www.wisden.com/series/england-vs-india-m-2025/cricket-news/before-gill-list-of-india-players-who-used-mrf-bat" target="_blank" rel="noopener">Wisden</a></span></li>
+      <li><b>#12</b><span>tyre maker in the world (2024 sales) · <a href="https://www.tyrepress.com/2025/06/michelin-extends-lead-pirelli-returns-to-top-5-mrf-leads-rise-of-indian-tyremakers/" target="_blank" rel="noopener">Tyrepress</a></span></li>
+      <li><b>1987</b><span>MRF Pace Foundation, Chennai · <a href="https://www.mrftyres.com/pace-foundation" target="_blank" rel="noopener">MRF</a></span></li>
+    </ul></div>
+  </div>
+  <p class="careful"><b>Careful:</b> MRF never said why it doesn't split its shares, so we call that a theory. Kohli's ₹100 cr deal (2017) was reported, not official. We add a "not investment advice" line.</p>
+</section>
+
+<!-- ========== 6 HATSUN ========== -->
+<section class="card" id="t6">
+  <div class="card-head"><span class="num">6</span><span class="tag time">TIMELESS</span><span class="when">any week · Aavin is in the news</span></div>
+  <h3>Arun Ice Cream vs Aavin: the Hatsun story</h3>
+  <div class="yt"><span>This One Chennai Company Owns Arun, Hatsun, Arokya &amp; Ibaco!</span><span>The Truth About Aavin Nobody Explains | In Tamil</span></div>
+
+  <div class="why">
+    <div><h4>Why this topic</h4><span class="strat">Strategy: childhood brands work for us</span><ul><li>Our Kinder Joy Short got 786K, and the Boomer Short got 1.1M.</li><li>Arun is the Tamil version of that childhood memory, with a private vs government twist.</li></ul></div>
+    <div><h4>Why now</h4><ul><li>The government raised Aavin's farmer price twice in Aug 2026: ₹38 → ₹44 a litre.</li><li>Hatsun said on 16 Oct its revenue could grow up to 50% in 2 years.</li></ul></div>
+    <div><h4>Why Tamil people will click</h4><ul><li>It started in Royapuram, Chennai, in 1970 with ₹13,000.</li><li>~55% of Hatsun's revenue comes from Tamil Nadu.</li></ul></div>
+  </div>
+
+  <div class="angle"><small>The angle</small>The milk war is NOT won in your fridge. It's won at the farmer's doorstep. Whoever pays the farmer more gets the milk.</div>
+  <div class="hook"><b>Opening</b><i>"Chinna vayasula Arun ice cream saappitta nyaabagam irukkaa?<br>Adhu start aanadhu 1970-la Royapuram-la. Verum ₹13,000. Oru thalluvandi. Ice candy business!<br>Innikku? India-voda biggest private dairy. Varushathukku ₹9,959 crore business.<br>Aana adhe time-la government-oda Aavin-ku paal kidaikkaama kurainjuttu varudhu.<br>Dhinamum farmers kitta irundhu 41 lakh litre paal vaangina Aavin, ippo 28 lakh litre thaan vaangudhu.<br>Rendum dairy business thaan. Onnu mela poyitte irukku. Innonnu keezha vandhutte irukku.<br>Idhu rendukkum ennadhaan connection?<br>Adha therinjukka, Let's Nuke It!"</i></div>
+
+  <h4>Money map: cart to India's #1 private dairy</h4>
+  <div class="map">
+    <div class="chain">
+      <div class="box"><div class="k">1970</div><div class="v">ice candy carts</div></div>
+      <div class="arr" aria-hidden="true"></div>
+      <div class="box"><div class="k">1981</div><div class="v">first Arun parlour</div></div>
+      <div class="arr" aria-hidden="true"></div>
+      <div class="box"><div class="k">Private dairies</div><div class="v">pay farmers ₹45-50</div></div>
+      <div class="arr" aria-hidden="true"></div>
+      <div class="box"><div class="k">Farmers move</div><div class="v">Aavin paid ₹38</div></div>
+      <div class="arr" aria-hidden="true"></div>
+      <div class="box hub"><div class="k">Hatsun</div><div class="v">#1 private dairy</div></div>
+    </div>
+    <div class="bars" aria-label="Milk collected per day">
+      <div class="bar"><span class="lbl">Hatsun (all states)</span><span class="track"><span class="fill" style="width:100%"></span></span><span class="val">43 lakh L</span></div>
+      <div class="bar"><span class="lbl">Aavin, 2022-23</span><span class="track"><span class="fill alt" style="width:95%"></span></span><span class="val">~41 lakh L</span></div>
+      <div class="bar"><span class="lbl">Aavin, 2026</span><span class="track"><span class="fill alt" style="width:65%"></span></span><span class="val">~28 lakh L</span></div>
+    </div>
+  </div>
+
+  <div class="two">
+    <div><h4>Video flow</h4><ol class="steps">
+      <li>Arun ice cream started in 1970 with ₹13,000 and pushcarts in Royapuram.</li>
+      <li>The first Arun parlour opened in 1981, and Arun led Madras ice cream by 1983.</li>
+      <li><em>But</em> ice cream needs milk. <em>So</em> the real game became milk.</li>
+      <li><em>Simple rule:</em> whoever pays farmers more gets the milk. Private dairies paid ₹45-50 a litre. Aavin paid ₹38.</li>
+      <li><em>So</em> farmers moved. Aavin's milk fell from ~41 to ~28 lakh litres a day.</li>
+      <li><em>Meanwhile</em> Hatsun grew to 43 lakh litres a day and ₹9,959 cr revenue.</li>
+      <li><em>Now</em> the government raised Aavin's price twice, to ₹44. Will farmers come back?</li>
+      <li><em>Lesson:</em> control the supply, and you control the market.</li>
+    </ol></div>
+    <div><h4>Numbers (checked)</h4><ul class="nums">
+      <li><b>1970 · ₹13,000</b><span>start: 250 sq ft in Royapuram, ice candy · <a href="https://www.businesstoday.in/latest/trends/story/meet-rg-chandramogan-the-entrepreneur-who-turned-rs13000-into-a-nearly-rs20000-crore-dairy-business-542132-2026-07-10" target="_blank" rel="noopener">Business Today</a></span></li>
+      <li><b>₹9,959 cr</b><span>FY26 revenue (+14.5%) · profit ₹356 cr · <a href="https://www.freepressjournal.in/business/hatsun-agro-q4-net-profit-rises-18-per-cent-to-51-crore-fy26-pat-jumps-28-pc" target="_blank" rel="noopener">FPJ</a></span></li>
+      <li><b>#1 private</b><span>largest private dairy in India · ~55% of revenue from TN · <a href="https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/HatsunAgroProductLimited_January%2014_%202026_RR_384806.html" target="_blank" rel="noopener">CRISIL</a></span></li>
+      <li><b>43 lakh L/day</b><span>milk bought · target 50 lakh · up to +50% revenue in 2 years · <a href="https://www.thedairysite.com/news/hatsun-agro-expects-revenue-to-rise-up-to-50-in-two-years" target="_blank" rel="noopener">Reuters via TheDairySite</a></span></li>
+      <li><b>₹38 → ₹44</b><span>Aavin farmer price, two hikes in Aug 2026 · <a href="https://www.dtnext.in/news/tamilnadu/cm-vijay-announces-another-rs-3-hike-in-aavin-milk-procurement-price" target="_blank" rel="noopener">DT Next</a></span></li>
+      <li><b>~41 → ~28 lakh L</b><span>Aavin daily milk · private dairies pay ₹45-50 · <a href="https://thefederal.com/category/states/south/tamil-nadu/milk-procurement-price-hiked-rs-3-per-litre-aavin-cm-vijay-254023" target="_blank" rel="noopener">The Federal</a></span></li>
+      <li><b>1981 · 1983</b><span>first Arun parlour · led Madras ice cream <span class="est">book review</span> · <a href="https://aesanetwork.org/broke-to-breakthrough-the-rise-of-indias-largest-private-dairy-company/" target="_blank" rel="noopener">AESA</a></span></li>
+    </ul></div>
+  </div>
+  <p class="careful"><b>Careful:</b> Hatsun's 43 lakh litres covers all states, and Aavin's 28 lakh is Tamil Nadu only, so we say that on screen. The ₹45-50 is what private dairies pay in general, not Hatsun alone.</p>
+</section>
+
+<h2>Also checked (backups)</h2>
+<ul class="res">
+  <li><b>UPI fee: real and current.</b> Finance Ministry FAQ (15 Sep 2026): 0.4% on shop payments above ₹2,000, and payments of ₹2,000 or less stay free. Pushed to "after Diwali" on 13 Oct, date not fixed. It is not the old 2025 rumour. We keep it as a backup because the date isn't fixed and our bank video just went up.</li>
+  <li><b>Zoho.</b> Froze pay rises on 13 Oct 2026, citing AI costs. FY25 revenue ₹12,313 cr, profit ₹3,192 cr. Never took investor money.</li>
+  <li><b>Sivakasi.</b> ~₹5,100 cr, ~80% of it sold at Diwali, and prices up 30-50% this year. Needs care because of the factory deaths, and the latest Supreme Court outcome isn't reported yet.</li>
+  <li><b>Lalithaa Jewellery</b> for Dhanteras (6 Nov). The Chennai jeweller's shares listed 31.8% above issue price, and FY26 profit was ₹1,010 cr.</li>
+</ul>
+
+</div>
+
+</body></html>

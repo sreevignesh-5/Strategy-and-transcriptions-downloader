@@ -1,0 +1,3 @@
+- [NukeIt project context](nukeit-project-context.md) — Tamil channel NukeIt: what we're building, where briefs and data live
+- [NukeIt deliverable preferences](nukeit-deliverable-preferences.md) — voice, length, titles, openings, no dashes/emojis rules from user corrections
+- [NukeIt scripting playbook](nukeit-scripting-playbook.md) — decoded hook/knot/payoff/CTA formula + path to full 10.6K-word playbook; read before writing scripts

@@ -1,0 +1,29 @@
+# Python environments (rebuild with tools/setup_*.ps1 or .sh)
+.venv/
+.venv-demucs/
+venv/
+__pycache__/
+*.pyc
+
+# Downloaded media and working audio (re-download any time)
+work/
+audio/
+vocals/
+*.m4a
+*.mp3
+*.wav
+*.webm
+*.mp4
+
+# Model caches (download automatically on first run)
+.cache/
+models/
+
+# Logs and OS junk
+*.log
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+*.token
