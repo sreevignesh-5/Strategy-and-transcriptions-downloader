@@ -1,2 +1,2 @@
-# Nuke-strategy-and-transcriptions-downloader
-For Nuke strategy and transcriptions downloader
+strategy-and-transcriptions-downloader
+strategy and transcriptions downloader
