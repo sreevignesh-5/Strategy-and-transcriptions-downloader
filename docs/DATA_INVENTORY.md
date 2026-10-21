@@ -4,14 +4,14 @@
 
 | File | Size | What it is |
 |---|---|---|
-| `.gitattributes` | 1 KB |  |
+| `.gitattributes` | 1 KB | Keeps PDFs and zips byte-exact on every computer |
 | `.gitignore` | 1 KB | Tells Git never to upload environments, audio, models or secrets |
 | `archive/conversation_readable.md` | 297 KB | Readable copy of the whole NukeIt chat (206 messages) |
 | `archive/session-export-2026-10-21.zip` | 28.6 MB | Raw export of the chat session |
 | `CLAUDE.md` | 6 KB | Rules Claude Code loads automatically: how to act, do's and don'ts |
 | `docs/claude_memory/MEMORY.md` | 1 KB | Index of the Claude memory notes |
 | `docs/claude_memory/nukeit-deliverable-preferences.md` | 2 KB | Memory: the user's writing and layout rules |
-| `docs/claude_memory/nukeit-github-repo.md` | 1 KB |  |
+| `docs/claude_memory/nukeit-github-repo.md` | 1 KB | Memory: all work lives in this GitHub repo |
 | `docs/claude_memory/nukeit-project-context.md` | 2 KB | Memory: what the NukeIt project is and where things live |
 | `docs/claude_memory/nukeit-scripting-playbook.md` | 3 KB | Memory: the script formula in short |
 | `docs/DATA_INVENTORY.md` | - | This file |
