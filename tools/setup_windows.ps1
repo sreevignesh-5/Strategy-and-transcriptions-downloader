@@ -8,8 +8,12 @@ $root = Split-Path $PSScriptRoot -Parent
 Set-Location $root
 
 Write-Host "Checking Python..."
+if ($null -eq (Get-Command python -ErrorAction SilentlyContinue)) {
+    Write-Host "Python not found. Install Python 3.10+ from https://www.python.org/downloads/ (tick 'Add python.exe to PATH'), or run: winget install Python.Python.3.12"
+    Write-Host "Then close and reopen the terminal (or the Claude app) and run this script again."
+    exit 1
+}
 python --version
-if (-not $?) { Write-Host "Install Python 3.10+ from https://www.python.org/downloads/ (tick 'Add to PATH'), then run this again."; exit 1 }
 
 Write-Host "Checking ffmpeg..."
 $ff = Get-Command ffmpeg -ErrorAction SilentlyContinue
