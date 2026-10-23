@@ -303,7 +303,7 @@
 | `.venv/`, `.venv-demucs/` | about 2.4 GB + 4.4 GB | Deleted in the 21 Oct 2026 cleanup | `tools/setup_windows.ps1` or `tools/setup_mac_linux.sh` |
 | `~/.cache/huggingface/hub` models | about 4.4 GB | Deleted in the cleanup | Whisper large-v3 (about 3 GB) and HTDemucs (about 80 MB) download on first run; Whisper medium (about 1.5 GB) on first use of tools/transcribe_skill |
 | pip download cache | about 4.8 GB | Emptied in the cleanup | Refills automatically during setup |
-| `Downloads\Nuke assets\Insta saved html\` | about 39 MB | Contains the logged-in viewer's session tokens and personal feed, so it is **NEVER pushed, not even cleaned**. Moved to the Recycle Bin in the cleanup. Its useful content is in `nukeit/data/instagram_reels_grid_2026-10-20.tsv` and `docs/STATS.md`. | Restore from the Recycle Bin, or save the page again |
+| `Downloads\Nuke assets\Insta saved html\` | about 39 MB | Contains the logged-in viewer's session tokens and personal feed, so it is **NEVER pushed, not even cleaned**. Moved to the Recycle Bin in the cleanup. Its useful content is in `channels/nukeit/data/instagram_reels_grid_2026-10-20.tsv` and `docs/STATS.md`. | Restore from the Recycle Bin, or save the page again |
 | Passwords, API tokens, keys | - | Never stored here | - |
 
 See `archive/cleanup_log_2026-10-21.md` for the exact list of what was deleted, moved to the Recycle Bin and kept.
