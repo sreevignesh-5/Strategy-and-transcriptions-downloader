@@ -5,7 +5,7 @@
 # Usage (inside the cloud machine, from the repo folder):
 #   bash tools/cloud_gpu/run_cloud.sh <channel> [batch_size]
 # Example:
-#   bash tools/cloud_gpu/run_cloud.sh epaphraa 16
+#   bash tools/cloud_gpu/run_cloud.sh epaphraa
 #
 # Expects:
 #   work/<channel>/audio/*.m4a|*.mp3|*.webm   audio you uploaded (download it on your own PC: YouTube often blocks cloud IPs)
@@ -16,7 +16,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/../.."
 CH="${1:?channel name, e.g. epaphraa}"
-BATCH="${2:-16}"
+BATCH="${2:-0}"   # 0 = normal mode (recommended; batched mode lost words on Tamil in testing)
 W="work/$CH"
 OUT="channels/$CH/transcripts/longform_tamil_script_whisper"
 [ -d "$W/audio" ] || { echo "Put the audio in $W/audio first"; exit 1; }

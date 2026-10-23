@@ -18,7 +18,7 @@ Pick the tool by the job:
 
 ---
 
-**No NVIDIA card (for example an AMD PC)?** Rent a cloud GPU for under $5 a run: see [`cloud_gpu/README.md`](cloud_gpu/README.md). **Faster on NVIDIA:** set `WHISPER_BATCH=8` before running `transcribe_tamil.py` (batched mode).
+**No NVIDIA card (for example an AMD PC)?** Rent a cloud GPU for under $5 a run: see [`cloud_gpu/README.md`](cloud_gpu/README.md). Batched mode (`WHISPER_BATCH`) was tested on 23 Oct 2026 and **lost words on Tamil speech**, so keep normal mode. For speed, use a bigger GPU (RunPod) instead.
 
 ## 0. One-time setup
 

@@ -6,8 +6,12 @@ Run with the main environment:
 videos.tsv rows: id <TAB> duration_seconds <TAB> title
 No prompt/hotwords are used: an English prompt makes Whisper translate the Tamil into English.
 Writes <raw_dir>/<id>.json (segments) and <raw_dir>/<id>.txt ([m:ss] lines, Tamil script + English words).
-Faster mode: set WHISPER_BATCH=8 (environment variable) to transcribe 8 speech chunks at once on the GPU
-(about 2-3x faster, same model and settings; loop repair and gap fill still run). Default 0 = one at a time.
+NOT RECOMMENDED for Tamil (tested 23 Oct 2026): batched mode (WHISPER_BATCH=4) was 2-3.5x faster but lost words
+(30 s chunks: 37-50% fewer words; 12 s chunks: 9% fewer, 6x more loop repairs). Keep the default 0 (normal mode).
+Batched mode: set WHISPER_BATCH=N to transcribe N speech chunks at once on the GPU
+(faster, same model and settings; loop repair and gap fill still run). Default 0 = one at a time.
+WHISPER_CHUNK (default 12 s) keeps each batched chunk short: 30 s chunks of fast Tamil speech hit Whisper's
+output-length limit and lost about 40% of the words in testing (23 Oct 2026). Use batch 4 on a 6 GB card.
 """
 import json
 import os
@@ -119,7 +123,8 @@ def main(vocals_dir, tsv, raw_dir):
         t0 = time.time()
         audio = decode_audio(str(wav), sampling_rate=SR)
         if batched:
-            segs, info = batched.transcribe(audio, **BASE, vad_filter=True, vad_parameters=VAD, batch_size=batch)
+            segs, info = batched.transcribe(audio, **BASE, vad_filter=True, vad_parameters=VAD, batch_size=batch,
+                                            chunk_length=int(os.environ.get("WHISPER_CHUNK", "12")))
         else:
             segs, info = model.transcribe(audio, **BASE, vad_filter=True, vad_parameters=VAD)
         segments, repaired = [], 0

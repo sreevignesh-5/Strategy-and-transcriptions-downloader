@@ -24,7 +24,7 @@ Use this when the only computer available has an AMD graphics card. On Windows, 
    - In Jupyter, open a Terminal and run `git clone https://github.com/sreevignesh5/Nuke-strategy-and-transcriptions-downloader repo`.
    - The repo is private, so GitHub asks you to sign in. Use a personal access token you create on GitHub (Settings, then Developer settings, then Fine-grained token, read and write access to this one repo). You type it yourself; never paste it into a chat.
    - Drag your audio zip into Jupyter, then run `cd repo && mkdir -p work/<name> && unzip ../audio.zip -d work/<name>/`.
-6. **Run:** `bash tools/cloud_gpu/run_cloud.sh <name> 16`
+6. **Run:** `bash tools/cloud_gpu/run_cloud.sh <name>` (normal mode; batched mode lost words on Tamil in testing). On an RTX 4090, 15 hours of audio takes about 1.5 to 2 hours.
 7. **Save the result:** either `git add channels/<name>/transcripts && git commit -m "Raw transcripts" && git push`, or download `work/<name>/results.zip` from Jupyter.
 8. **TERMINATE the pod** (the trash-can icon). **Stop is not enough:** a stopped pod still charges for its disk. Check that Billing shows no running pods.
 
@@ -39,7 +39,7 @@ Use this when the only computer available has an AMD graphics card. On Windows, 
   2. Runtime, then Change runtime type, then **T4 GPU**.
   3. Upload the audio zip with the Files panel.
   4. In a cell: `!git clone https://github.com/sreevignesh5/Nuke-strategy-and-transcriptions-downloader repo` (sign in as above).
-  5. Then: `!cd repo && mkdir -p work/<name> && unzip -q /content/audio.zip -d work/<name>/ && bash tools/cloud_gpu/run_cloud.sh <name> 8`
+  5. Then: `!cd repo && mkdir -p work/<name> && unzip -q /content/audio.zip -d work/<name>/ && bash tools/cloud_gpu/run_cloud.sh <name>`
   6. Download `repo/work/<name>/results.zip`.
 - Don't pay for Colab Pro just for this. At $10 a month it is over the per-run budget; RunPod is cheaper for one-off runs.
 
