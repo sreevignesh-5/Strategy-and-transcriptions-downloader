@@ -8,6 +8,7 @@ No prompt/hotwords are used: an English prompt makes Whisper translate the Tamil
 Writes <raw_dir>/<id>.json (segments) and <raw_dir>/<id>.txt ([m:ss] lines, Tamil script + English words).
 NOT RECOMMENDED for Tamil (tested 23 Oct 2026): batched mode (WHISPER_BATCH=4) was 2-3.5x faster but lost words
 (30 s chunks: 37-50% fewer words; 12 s chunks: 9% fewer, 6x more loop repairs). Keep the default 0 (normal mode).
+WHISPER_COMPUTE=int8_float16 uses about half the GPU memory (lets 2 copies run at once on a 6 GB card).
 Batched mode: set WHISPER_BATCH=N to transcribe N speech chunks at once on the GPU
 (faster, same model and settings; loop repair and gap fill still run). Default 0 = one at a time.
 WHISPER_CHUNK (default 12 s) keeps each batched chunk short: 30 s chunks of fast Tamil speech hit Whisper's
@@ -107,7 +108,7 @@ def main(vocals_dir, tsv, raw_dir):
     raw_dir.mkdir(parents=True, exist_ok=True)
     rows = [l.split("\t", 2) for l in tsv.read_text(encoding="utf-8").splitlines() if l.strip()]
     try:
-        model = WhisperModel("large-v3", device="cuda", compute_type="float16")
+        model = WhisperModel("large-v3", device="cuda", compute_type=os.environ.get("WHISPER_COMPUTE", "float16"))
     except Exception as e:  # no NVIDIA GPU: works, but roughly 10x slower
         print(f"GPU not available ({e}); using CPU", flush=True)
         model = WhisperModel("large-v3", device="cpu", compute_type="int8")
