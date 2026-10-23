@@ -169,6 +169,12 @@ The readable copies leave out tool calls and tool output. The raw zips have ever
     - User rule: after every change, push to GitHub, including the chat history and memory. Added `tools/export_chat.py` (writes readable chat copies to `archive/chats/`) and the rule to CLAUDE.md and `docs/claude_memory/nukeit-github-repo.md`.
     - Answered: to use GitHub directly without a local folder, use Claude Code on the web (claude.ai/code); desktop chats always work in a local folder.
 
+17. **New channel: Epaphra (@epaphraa), step 1: transcripts (23 Oct 2026, Chat 3).**
+    - 106 long-form videos listed and classified (`channels/epaphraa/data/longform_all_106_classified.tsv`): 41 case studies / explainers, 16 self-help / how-to, 49 left out (podcasts, interviews, personal, Q&A).
+    - The user chose to transcribe only the 41 case studies. Pipeline rebuilt with the setup script (first real test: worked), audio downloaded, Demucs + Whisper large-v3 in normal mode on the RTX 4050.
+    - Tested batched Whisper for speed: 2-3.5x faster but lost words on Tamil, so normal mode stays the default. Wrote `tools/cloud_gpu/` (RunPod / Colab guide, under $5 per run) for the AMD PC; the user decided not to spend for now.
+    - Next (after transcripts): the user will send the next prompt for the strategy page (HTML) and the scripting mastermind.
+
 ## Decisions to keep
 
 | Decision | Reason |

@@ -8,7 +8,9 @@
 
 ## Step 1: which long-form videos (done)
 
-106 long-form videos on the channel (the /videos tab). Selected **57**:
+106 long-form videos on the channel (the /videos tab). Classified **57** as case study or informative; **the user chose to transcribe only the 41 case studies / explainers (A)** on 23 Oct 2026. The 16 self-help videos (B) are listed but not transcribed.
+
+Classified:
 - **41 case studies / explainers** (A)
 - **16 informative how-to / self-help** (B)
 
@@ -60,7 +62,7 @@ The full list with category, reason, date, weekday, views, likes and comments is
 | 40 | 2024-05-29 | 17,648 | 10:36 | [$1.4 Billion by Selling Water / Marketing Masterclass in Tamil](https://www.youtube.com/watch?v=mN8ZJef6fhA) |
 | 41 | 2023-02-28 | 9,317 | 4:18 | [The Surprising Truth About Money and Wealth / in TAMIL](https://www.youtube.com/watch?v=VI5kWyxfpTc) |
 
-### B. Informative how-to / self-help (16)
+### B. Informative how-to / self-help (16, NOT transcribed by user decision)
 | # | Date | Views | Length | Title |
 |---|---|---|---|---|
 | 1 | 2025-10-15 | 41,115 | 29:44 | [How to Land a Job Using AI (No Code Tutorial) / n8n tutorial](https://www.youtube.com/watch?v=HSpTMr1bxjY) |
@@ -80,7 +82,9 @@ The full list with category, reason, date, weekday, views, likes and comments is
 | 15 | 2023-03-07 | 13,449 | 6:01 | [Take Control of Your Money Today: Follow These 3 Easy Steps](https://www.youtube.com/watch?v=A37OgwNKzpk) |
 | 16 | 2023-02-13 | 23,117 | 2:12 | [3 Reasons to Start an Youtube Channel in 2023](https://www.youtube.com/watch?v=0OoUVCNZ4zE) |
 
-## Step 2: transcripts (in progress)
+## Step 2: transcripts of the 41 case studies (in progress)
+
+`data/selected_videos.tsv` = the 41 videos being transcribed. Run on the RTX 4050 laptop, normal Whisper mode (batched mode lost words on Tamil in testing).
 
 Our Tanglish Whisper pipeline (`tools/tanglish_whisper/`): audio, Demucs music removal, Whisper large-v3 Tamil, loop repair and gap fill, then Tamil script to Tanglish.
 YouTube's own "ta" subtitles on this channel are English translations, so they were not used.
