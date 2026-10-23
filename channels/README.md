@@ -6,6 +6,7 @@ One folder per channel. All strategy, research, scripts and data for a channel l
 |---|---|---|
 | `nukeit/` | NukeIt (YouTube @NukeIt_Official, Instagram @nuke.it._) | Briefs, scripting playbook, reel scripts, transcripts, stats, research |
 | `thinkschool/` | Think School (YouTube @ThinkSchool) | 199 transcripts, analysis of how they build case studies, research engine |
+| `epaphraa/` | Epaphra (YouTube @epaphraa) | 57 selected case study / informative videos, transcripts (in progress), strategy and scripting decode (next) |
 | `_template/` | (starter) | Empty structure to copy for a new channel |
 
 ## Adding a new channel
