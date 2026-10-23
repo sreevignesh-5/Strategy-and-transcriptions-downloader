@@ -6,6 +6,8 @@ Run with the main environment:
 videos.tsv rows: id <TAB> duration_seconds <TAB> title
 No prompt/hotwords are used: an English prompt makes Whisper translate the Tamil into English.
 Writes <raw_dir>/<id>.json (segments) and <raw_dir>/<id>.txt ([m:ss] lines, Tamil script + English words).
+Faster mode: set WHISPER_BATCH=8 (environment variable) to transcribe 8 speech chunks at once on the GPU
+(about 2-3x faster, same model and settings; loop repair and gap fill still run). Default 0 = one at a time.
 """
 import json
 import os
@@ -22,7 +24,7 @@ for sub in ("cublas", "cudnn"):
         os.add_dll_directory(str(d))
         os.environ["PATH"] = str(d) + os.pathsep + os.environ["PATH"]
 
-from faster_whisper import WhisperModel, decode_audio  # noqa: E402
+from faster_whisper import BatchedInferencePipeline, WhisperModel, decode_audio  # noqa: E402
 from faster_whisper.vad import VadOptions, get_speech_timestamps  # noqa: E402
 
 SR = 16000
@@ -105,6 +107,10 @@ def main(vocals_dir, tsv, raw_dir):
     except Exception as e:  # no NVIDIA GPU: works, but roughly 10x slower
         print(f"GPU not available ({e}); using CPU", flush=True)
         model = WhisperModel("large-v3", device="cpu", compute_type="int8")
+    batch = int(os.environ.get("WHISPER_BATCH", "0") or 0)
+    batched = BatchedInferencePipeline(model=model) if batch > 0 else None
+    if batched:
+        print(f"Batched mode: {batch} chunks at a time", flush=True)
     for vid, _dur, title in rows:
         wav = vocals_dir / f"{vid}.wav"
         out_json = raw_dir / f"{vid}.json"
@@ -112,7 +118,10 @@ def main(vocals_dir, tsv, raw_dir):
             continue
         t0 = time.time()
         audio = decode_audio(str(wav), sampling_rate=SR)
-        segs, info = model.transcribe(audio, **BASE, vad_filter=True, vad_parameters=VAD)
+        if batched:
+            segs, info = batched.transcribe(audio, **BASE, vad_filter=True, vad_parameters=VAD, batch_size=batch)
+        else:
+            segs, info = model.transcribe(audio, **BASE, vad_filter=True, vad_parameters=VAD)
         segments, repaired = [], 0
         for s in segs:
             text = s.text.strip()

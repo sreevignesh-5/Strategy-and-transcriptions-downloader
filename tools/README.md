@@ -18,6 +18,8 @@ Pick the tool by the job:
 
 ---
 
+**No NVIDIA card (for example an AMD PC)?** Rent a cloud GPU for under $5 a run: see [`cloud_gpu/README.md`](cloud_gpu/README.md). **Faster on NVIDIA:** set `WHISPER_BATCH=8` before running `transcribe_tamil.py` (batched mode).
+
 ## 0. One-time setup
 
 | Computer | Command |
