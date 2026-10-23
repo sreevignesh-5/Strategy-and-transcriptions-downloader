@@ -1,0 +1,280 @@
+[0:00] naan recent-aa paatha oru interview-la delta value appadingra oru concept-a patthi
+[0:03] explain panniyiruppaanga.
+[0:04] and indha delta value appadinna ennanna,
+[0:06] It is the gap between where you are right now and where you could be.
+[0:09] And business-la oru product successful aaganum appadinna,
+[0:12] indha delta value maximum-aa irukkanum.
+[0:14] simple-aa sollanum appadinna innaikku namma ellaarume smartphones use panrom
+[0:17] but it is impossible for someone to go back to using regular phones
+[0:20] yenna munnaadi namakkirundha behaviour-um ippo smartphones moolamaa namakkirukkura behaviour-um romba different
+[0:25] so idhula delta value semma adhigam
+[0:27] it is almost impossible for me to go back to the previous stage
+[0:30] which means andha smartphones appadinna the product highly successful
+[0:33] andru smartphones-a pola innaikku appadi irukkura oru product [?] dhaan AI
+[0:37] innaikku smartphones idha Second Machine Age-nu solgiraargal [unclear]
+[0:40] yenendraal tech-naala seiya mudiyaadhu-nu nenacha niraiya vishayangal
+[0:42] illa humans mattum dhaan panna mudiyum-nu nenacha niraiya vishayangala innaikku indha AI pannittu irukku
+[0:47] And 2 years munnaadi AI patthi suthamaa skeptical-aa irundha naane
+[0:51] innaikku I could never imagine a day of me without using AI
+[0:55] And idhula best part ennavendraal
+[0:56] You do not have to be an expert to use AI
+[0:59] But sadly innume niraiya per indha AI-oda potential-a suthamaa tap pannaama irukkaanga
+[1:03] innum naatkalukku indha thozhilaiyai indha mudhalaaliyai mudhalaaliyaaga vidaadhu. [unclear]
+[1:08] mirundhudan economy padippadaiyil seigirandhu, [unclear]
+[1:10] piragu, Asia velaiyai velaiyinargalukkum [unclear]
+[1:13] Asia velaiyai velaiyai velaiyinargalukkum [unclear]
+[1:14] mudhalaaliyai mudivu matrume 4.5 murai seidhu kondirukkiraargal. [unclear]
+[1:18] And it will keep increasing year after year. And if you don't have to struggle in this, I am making this video for you. By the end of this video, I am going to tell you how you can integrate AI into your workflow and which AI tools you can use. solla poren. so that once neenga idha start panna aarambicha piragu, I strongly believe it is
+[1:33] ungalin pala velaigalai pin mudiyum endru ellaam koorugirom. [unclear]
+[1:36] yenendraal, indha kuzhuvil udhavi ellaam ninaikkum. [unclear]
+[1:40] vaazhkaiyai paarkkalaam. [unclear]
+[1:41] naan mudhalil koorum, Google mudhalai niruvanam ketkum. [unclear]
+[1:44] ippozhudhu naangal pala seyalgalukku paadhugam ulladhu. [unclear]
+[1:47] ennaala oru click-la namakku adhu kedaikkum, aanaalum innum innum niraiya per sariyaaga idhai tholim seigirom [unclear]
+[1:53] idhukkaana kaaranam adhe CIA thuppunnam dhaan alladhu edho thuppunnam thervaiye paadhugiraargal [unclear]
+[2:00] idhai dhaan The wealth of information creates a poverty of attention
+[2:04] idha seiyradhukku namakku NotebookLM irukku
+[2:06] idhula ungalukku marketing patthi katthukkanum-naa
+[2:09] internet-la irukkura ella articles, videos, ella videos neengalaa poi ovvonnaa paakkuradhukku badhilaa
+[2:14] ellaam you just want to understand how performance marketing works
+[2:17] marketing related unga favourite articles ellaame eduthu vechu
+[2:21] adhu ellaame indha NotebookLM-la neenga upload pannalaam
+[2:24] For example, Seth Godin-oda oru article
+[2:26] and Tim Ferriss-oda oru article
+[2:27] and innum niraiya industry experts-oda article ellaam eduthu idhula upload pannittu
+[2:31] idhula irukkura ella content-um neenga consume pannidanum-nu paathaa
+[2:33] You can ask very specific questions like
+[2:36] What key principles do all these experts agree on?
+[2:39] or How would I apply these concepts to my specific company?
+[2:42] indha maadhiri questions kettu ungalukku thevaiyaana information mattum neenga synthesize pannittu
+[2:47] idhula next tab-la poi generate audio appadinu kodutheenganna
+[2:49] ungalukku thevaiyaana information vechi indha AI will create a podcast for you
+[2:54] it is king as they say [unclear]
+[2:55] but here's the catch consumers are a lot more protective of their privacy these days [unclear]
+[2:59] and enakku personal-aa read panni notes eduthu katthukkiradhukku badhilaa
+[3:01] rendu per podcast-la pesinaanga appadinnaa, enakku adhu purinjikkiradhu romba easy-aa irukkum
+[3:05] so adhanaala, whenever I want to learn about something new
+[3:07] naan adhula thevaiyaana questions-laam idhula kettu
+[3:09] illa verum sources mattum upload pannittu
+[3:11] adhula oru podcast generate panni, andha podcast-a naan gym pogumbodho, walking pogumbodho, illa travel pannumbodho kettuttu naan poyittu iruppen
+[3:18] This is actually like having a best teacher in the world, personally tutoring you on what you exactly wanted to hear
+[3:24] And indha type of learning-aiyum thaandi, maybe unga business report, illa unga class notes, research papers, interview transcripts-nu
+[3:32] edha venumnaalum neenga source-aa upload panni, adhula AI-kitta [?] kettu kettu answer kandupidikkalaam, illa you can generate a podcast and listen to them passively.
+[3:39] And ippadi oru conversation-la neenga adha ketkumbodhu, ungaludaiya brain retention romba nallaa irukkum.
+[3:43] oru pudhu periya kaippaatt seiya pinnabodhu, indha mudhalgu vaaivil idam varappum karuthamaaga irukkum [unclear]
+[3:47] nammuraiyil irukkum problem patha solkkan enmadhu porutkalaagum [unclear]
+[3:50] idhu Google maadhiri endraal aanaal endha sirappadum [unclear]
+[3:53] innaikkum niraiya perukku Google dhaan go to search engine-aa irukku
+[3:56] namakku oru veedu venumnaalum alladhu pakkathula restaurant irukkumnaalum ellaame Google-la dhaan naama poi paakkurom
+[4:00] prachanai ennanna, niraiya companies Google-la ads run pannirukkaradhunaala
+[4:03] namakku venum appadingradhavida, yaaru niraiya ads-la spend [?] seidhirukkiraargalo,
+[4:07] avangaloda result dhaan dhaan top-la varudhu.
+[4:08] idhanaala Google-la search pannumbodhu,
+[4:10] namakku thevaiyaana result-a vida,
+[4:12] andha companies-ku thevaiyaana result dhaan namakku varudhu.
+[4:15] so oru basic information paakkanum endraal kooda avlo sites-la poi [?] seiya vendiyadhaan irukku
+[4:19] and andha sites-la ulla content-ume namma endha maadhiri ezhudhinaal namma site vandhu top-la irukkum enbadhukku etha maadhiri ezhudhuradhunaala
+[4:25] actually user-ukku adhu useful-aaga irukkudhaanu theriyala
+[4:28] aanaal indha virumbathai paarthukkolvadharkku naangal Perplexity AI-yil irukkirom. [unclear]
+[4:31] idhil neengal ovvoru website-aaga paarthu, neengal adhai analyse-thukkolvadharkku oru virumbathai kandupidikkireergal. [unclear]
+[4:36] ungalukku enna vendum endru appadiye type pannikkireergal
+[4:39] Perplexity AI will give you the answer
+[4:41] and munnaadi [?] romba hours edukkum research-a
+[4:43] Perplexity AI moolam you can do it in minutes
+[4:46] naan indha vishayathai ketkalaam endraal naan indha vishayathai ketkiren [unclear]
+[4:52] indha vishayathai ketkiren endraal naan indha vishayathai ketkiren [unclear]
+[4:55] indha vishayathai ketkiren endraal naan indha vishayathai ketkiren [unclear]
+[4:59] And what are the government projections for the next 5 years.
+[5:02] And usually, Google has answers for all of these.
+[5:04] But, they are different.
+[5:05] And I don't know if it is correct or wrong.
+[5:07] But if I Perplexity it [?], 5 seconds,
+[5:10] I'll know the complete market size with sources.
+[5:12] And current government incentives,
+[5:14] what policies are there?
+[5:16] and what is the projected growth rate of this market?
+[5:19] And if I do deep research on it,
+[5:21] then it gives me the perplexes as it gives the links. [unclear]
+[5:24] And one of the Stanford studies,
+[5:25] this AI tool,
+[5:26] complex research velaikku 74% mukkiyamaaga maatriyirukkiradhu. [unclear]
+[5:30] aanaal idhu migavum kuzhumbamaaga irukkiradhu. [unclear]
+[5:32] indha kuzhumbam ungal kutrugalukku verum mudhalil andru seiyaamal [unclear]
+[5:35] neengal previous-aa ketta kutrugal ellaam memory-la vaithu [unclear]
+[5:38] neenga pudhusaa oru question ketkumbodhu adhellaam consider panni indha question-ku answer pannumbodhu
+[5:42] The answer that you get will be more precise than Google's answer
+[5:45] And innum neenga adhula niraiya question ketka ketka
+[5:47] unga research innum strong aagitte irukkum
+[5:50] ungalukku thevaiyaana information to the point accurately ungalukku kedaikkum
+[5:54] and after using this tool for really long time
+[5:56] especially for my YouTube content creation
+[5:58] or to do some market research
+[6:00] I think it is impossible for me to research without this tool
+[6:03] and third-aa naan use seiyum tool dhaan
+[6:04] Whisper and AudioPen
+[6:06] since I run an agency naan niraiya per kitta
+[6:08] communicate seiyum situation irukkum
+[6:10] and most of the communication happens through WhatsApp text
+[6:12] or emails
+[6:13] and idhu ellaathulaiyume I will have to sit and type what I think
+[6:16] and I find it really really difficult
+[6:18] yenendraal naan kurippadharkku edhaavadhu thirumanam irundhadhu endraal [unclear]
+[6:21] naan kurippadharkku voice [?] seidhu kolvadhai thayaar seiyavendum [unclear]
+[6:23] aanaal kurippadharkku voice [?] seidhu kolla mudiyaadhu [unclear]
+[6:26] ennudaiya vaadikkaiyaalaridamum kurippadharkku voice [?] seidhu kolla mudiyaadhu. [unclear]
+[6:29] idharkaaga dhaan indha Voice to Text AI irukku
+[6:31] ippodhu naan team kitta edhaavadhu periya message seiyavendumnaalum
+[6:34] naan type seivadharkku badhilaa
+[6:36] naan Whisper seivadharkku paarthadhaala [unclear]
+[6:37] illa ennudaiya WhatsApp, Notes, Email irundhaalum
+[6:40] I just have to say what I want
+[6:42] and adhu automatically text seiyavendum
+[6:44] and I have no idea how much time it saved for me
+[6:48] idhe maadhiri, enakku melum AudioPen-ukku mudhalil irundhukondu irukkiren [unclear]
+[6:51] idhu rendukkum naan paathavaraikkum irukkura oru prachanai ennanna
+[6:53] Whisper vandhu namma sollum vishayathai appadiye capture panni namakku text-aa koduthurum
+[6:57] adhula namma sila words repeat panni irukkalaam, illa adhula sila mistakes irukkalaam, konjam grammar errors irundhirukkalaam, adhu edhuvume perusaa correct pannaama andha voice appadiye text-aa maathi koduthurum.
+[7:05] aanaal AudioPen naan oru vishayam solvadhai kettu, enakku endha maadhiri vendumo adhu maadhiri adhai organised-aa maathi, adhai oru prachanaiyaana pathiriyaana pathiriyaaga maathi, enakku yendru tonality-la customise panni oru vishayam kodukkum. [unclear]
+[7:18] indha AudioPen naan ennudaiya LinkedIn post-ku, newsletters-ku, email-ku naan use seiven
+[7:24] idhanaala naan eppovume laptop munnaadiye ukkaandhu type seiyaamal I can just put on my earphones and just talk what is in my mind
+[7:30] adhu oru proper text-ku convert aagi ennudaiya content-aa publish aagikitte irukkum
+[7:34] I find both of these really useful
+[7:37] idhaiyum thaandi indha maadhiri voice to text neengal enna seiyalaam endraal
+[7:39] let's say oru conference-la irukkireenga alladhu oru webinar-la irukkireenga endraal
+[7:42] indha voice to text mattum neenga on panni vechirundheenga appadiyendraal
+[7:45] avanga pesinadhellaam oru notes-aa ungakitta irukkum
+[7:47] idhanaala indha text neenga eppovume unga reference-ku use pannikkalaam
+[7:50] idhaiyum thaandi jogging-o, workout pannittu irukkumbodhu
+[7:53] ungalukku notes edukkanum appadiyendraal
+[7:54] illa sudden-aa edhaavadhu oru bayangaramaana idea vandhu
+[7:56] idha naama ezhudhiyaaganum-nu nenacheenganaa
+[7:58] andha maadhiriyil indha voice to text vechu indha idea-va neenga store panni vechikkalaam
+[8:01] next tool poradhukku munnaadi AI patthi innum niraiya therinjukkanum appadi nenacheenganaa
+[8:05] Drishti CPS IIT Indore is teaching AI and Data Science program
+[8:09] idhula live classes from IIT faculties and certificates from Drishti CPS IIT Indore and Microsoft thaaraanga
+[8:15] indha program-la unga curriculum up to date-aa irukkaradhunaala
+[8:19] ivargalin 3000 niruvanathinargalil ungalin prachanaiyai paarthadhu mukkiyamaaga irukkum. [unclear]
+[8:22] ivargalin prachanaiyin mukkiyamaaga irukkum 30 lakh-thirkum. [unclear]
+[8:26] indha eduthangalilum neengalum veliyil padiyilum neengal prachanai thanikkadaadum, adhaiyum munnottum [unclear]
+[8:32] idhai patri niraiya therindhukolla vendum endraal, padikkadiyaliriyilin kandaiyai patri pidithurungal [unclear]
+[8:35] avargal indha video-kku vaarugiraar [unclear]
+[8:37] ippodhu paarthukkollungal [unclear]
+[8:38] namma next-aa paakka pora oru tool dhaan
+[8:39] HeyGen & ElevenLabs
+[8:41] innaikku-laam niraiya per wants to become content creator
+[8:43] munnaadi-laam verum content creation mattum seiyanum-nu nenaikkiradhu thaandi
+[8:47] innaikku oruthar doctor-aa irundhaalum
+[8:48] They want to become a Content Creator
+[8:50] oru real estate agent-aa irukkuravangalum wanted to become a Content Creator
+[8:53] and someone who runs an agency like me also wants to become a Content Creator
+[8:56] idhukkaana reason ennanna
+[8:57] irrespective of their industry
+[8:59] the content creation appadingradhu
+[9:01] help the individual in number of different ways
+[9:03] but idhula prachanai ennanna
+[9:04] everyone can talk in front of camera, not everyone can
+[9:07] write scripts that keeps people engaging and not
+[9:09] everybody has the ability or the team to edit the video or
+[9:13] not everyone has the time to do all of these things and in
+[9:16] the problem you have this combination which is
+[9:19] so in the video
+[9:24] ungala maadhiriye pesura oru AI avatar idhu create panni koduthudum
+[9:28] and andha video-oda quality and duration poruthu
+[9:30] andha AI avatar ungala maadhiriye irukkum
+[9:33] so that it is very hard for people to differentiate between
+[9:36] who is real and who is AI
+[9:37] and once indha avatar neenga create pannadhukku piragu
+[9:39] you can use ElevenLabs and idhula ungaloda voice appadiye clone pannalaam
+[9:44] idhula best part ennanna unga voice-aiyum thaandi neenga endha maadhiri words-a pronounce panreenga
+[9:48] ungaloda tonality enna, idhu maadhiri ella data-vum adhukku kodutheenga, adha train panninga appadinna
+[9:52] unga best friend-naala kooda adhu neenga pesineengala illa AI voice-aa-nu theriyaadhu
+[9:56] and once indha AI avatar which is created by HeyGen-aiyum
+[9:59] ElevenLabs-la create panna unga AI clone voice-aiyum combine panninga appadinna
+[10:03] You have an AI avatar which can create content
+[10:06] idhukku oru best example-naa Varun Mayya
+[10:08] ivaru series of business build pannaalum
+[10:10] last few years
+[10:12] bayangaramaana news vandhaalum adutha oru 2 to 3 hours-la
+[10:15] ivarudaiya page-la adha patthi oru video irukkum
+[10:17] idharkaana vishayam ennavendraal avarudaiya page-la irukkura paadhi videos AI generated-aa irukku
+[10:21] ippodhu neengal avarudaiya Instagram page paatheenganaa kooda
+[10:23] edhu Varun Mayya, edhu avarudaiya AI-nu kandupidikka mudiyaadhu
+[10:27] idhanaala avarukku time mattum save aagala
+[10:29] but avarudaiya business exponential aagum
+[10:31] and how fascinating is that
+[10:33] next-aa naama paakka pora tool dhaan Gamma
+[10:35] innaikku niraiya working professionals
+[10:36] avanga evlo experts-aa, evlo skilled-aa irundhaalum
+[10:39] 41% of their time goes into activities that could be eliminated or automated
+[10:44] and presentation designing is one of the biggest culprits
+[10:47] yenna indha maadhiri skilled people kooda
+[10:48] andha PPT-a create panradhula niraiya time spend panraanga
+[10:51] so idha proper-aa notice panni they built Gamma
+[10:54] and idhula avlo hours spend panni namma slides ready panna vendaam
+[10:57] adha format panna vendaam
+[10:58] and enna content podalaam-nu mandaiya pichukka vendaam
+[11:00] because indha Gamma-la neenga verum oru prompt adhaavadhu oru text kodutheenganaale
+[11:04] it will create the complete presentation for you
+[11:07] innaikku niraiya working professionals-ku presentation appadingradhu part of their day to day job.
+[11:11] indha task-a, indha Gamma, simple-aa maathinadhu thaandi,
+[11:14] romba oru interesting-aana process-aa maathiduchu.
+[11:16] And last-aa, indha tool innum eppadi free-aa irukku-nu enakku suthamaa theriyala,
+[11:20] because designers innaikku romba mukkiyam,
+[11:21] design appadingradhu, 80% [?] companies-ku oru periya bottleneck-aa irukku,
+[11:25] viraiyaaga ninaividuvidugiraargal, [unclear]
+[11:28] avargal miga badhilnaanaa blat manikkiraargal. [unclear]
+[11:29] enave avargalidam edhirpaarkkum velaigalai vaanguvadhu migavum kashtam.
+[11:31] aanaal Napkin AI, indha tool
+[11:34] meithu seidhukku migavum suvaaram [unclear]
+[11:37] nirosiyaanil matrum [unclear]
+[11:38] niruvangal vishayalgalai anaithum petrum adiyovillai [unclear]
+[11:41] idhai nandraaga purindhukondu
+[11:43] Napkin AI indha visuals-kku [?] paarthadhaala [unclear]
+[11:45] ungalukku endha maadhiri oru design venum idhula sonnaa mattum podhum
+[11:48] it will prepare it for you
+[11:49] for example, let's say
+[11:50] create a modern minimalistic graphic
+[11:52] showing a smartphone with a fitness app interface
+[11:55] and a person exercising in the background
+[11:57] and once indha prompt kodutthadhukkappuram
+[11:59] rendu naalo, rendu vaaramo [?] aaga poradhula
+[12:01] within 2 seconds
+[12:02] indha Napkin AI oru professional quality design-o
+[12:05] ungalukku adhu create panni koduthudum
+[12:07] idhaiyum thaandi niraiya variations kodukkum
+[12:09] idhanaala ungalukku enna design venumo adha neenga choose panni
+[12:12] you can use it for your business, presentation or even in a keynote speech
+[12:16] indha tool innum develop aaga aaga
+[12:18] endha oru small business owner-o
+[12:20] illa someone who just wants to design
+[12:22] someone who has no idea about design
+[12:24] could actually create a professional looking design
+[12:26] ippadi dhaan indha AI tools-a naan regular-aa use pannadhunaala
+[12:29] ennudaiya personal life-um sari ennudaiya business-um sari
+[12:31] I could actually save a massive amount of time
+[12:34] and naan initial-aa sonna maadhiri the delta value is so high here
+[12:38] because imagine if you can create a design just like that
+[12:40] if you can do a research as quick as possible
+[12:43] or if you can actually create an avatar for you
+[12:45] that creates content for you and brings in money
+[12:48] ippadi oru product use pannittu namma pazhaiya state-ku poradhu
+[12:50] romba romba romba kashtam
+[12:51] and indha time-la AI-aala nadakkura changes
+[12:53] settle aagavum kooda illa, ovvoru naal thoongi ezhundhirukkumbodhu,
+[12:56] indha AI space-la edhaavadhu prachanai [?] irukkiradhu.
+[12:58] idha paathu naama yaarum bayappada vendaam.
+[13:01] yenendraal, idhu vaazhkaiyai mudiyum mudiyum. [unclear]
+[13:04] appadiye prachanaiyaaga irundhu thalaichi ellaarum edukkappattadhu [unclear]
+[13:07] AI naam eduthave illai [unclear]
+[13:09] aanaal naam ungalukku parisaadhara irundhu [unclear]
+[13:12] niraiya vi banker thuvai edukka pogirom [unclear]
+[13:14] idhaiyum ungaludaiya eduthuvaiyum sollikkum [unclear]
+[13:16] vera edhaachu AI tools use pannikkureenganaa comments-la sollunga
+[13:18] so that others would find it very useful
+[13:20] and it might also help me
+[13:22] and next time idhe maadhiri useful-aa irundhaa
+[13:23] mattum ungakitta share panna varren
+[13:25] and adha neenga paakkanum-nu nenacheenganaa
+[13:26] make sure you subscribe to
+[13:27] Explore with Epaphra
+[13:28] it's one day or day one
