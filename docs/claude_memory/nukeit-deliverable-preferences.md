@@ -24,16 +24,16 @@ Topics:
 - Angles must flip a familiar thing the way NukeIt does ("X is not Y, it's Z"), told in layman terms.
 
 Briefs:
-- Long-form (model nukeit/briefs/nukeit_topic_brief.html): top line "N tied to this month's news, N timeless. Every number checked on <date>." Each card: 2 titles, Why this topic ("Strategy:" first line), Why now, Why Tamil people will click, The angle, Opening, Money map (4-6 plain boxes as cause and effect, one number each, no icons), Video flow (7-8 steps linked by But/So), Numbers (checked), Careful ("we should..."). End with "Also checked (backups)".
-- Reels (model nukeit/briefs/nukeit_reels_brief.html): topic, angle, why this, why now, story flow, checked numbers, careful line. No titles, no money map. 2-3 pages in total.
+- Long-form (model channels/nukeit/briefs/nukeit_topic_brief.html): top line "N tied to this month's news, N timeless. Every number checked on <date>." Each card: 2 titles, Why this topic ("Strategy:" first line), Why now, Why Tamil people will click, The angle, Opening, Money map (4-6 plain boxes as cause and effect, one number each, no icons), Video flow (7-8 steps linked by But/So), Numbers (checked), Careful ("we should..."). End with "Also checked (backups)".
+- Reels (model channels/nukeit/briefs/nukeit_reels_brief.html): topic, angle, why this, why now, story flow, checked numbers, careful line. No titles, no money map. 2-3 pages in total.
 - Each deliverable type gets its own new page. When revising, keep the same size and layout. Render at desktop and phone width before publishing.
 - Openings: replicate NukeIt's opening structure and words (Tanglish), one punchy line per row with zigzag line lengths, end "Let's Nuke It!". Zigzag = join the first two short sentences into one long line, then a short punch line, alternating. The user often rewrites openings.
 
 Scripts:
-- Headings: Hook, then "Layer 1: <short name>" to "Layer N: <short name>", then Payoff. Crisp, info-packed, NukeIt's own wording. Reference: nukeit/scripts/reels/Reel1_Anirudh_Hukum_Script.md.
+- Headings: Hook, then "Layer 1: <short name>" to "Layer N: <short name>", then Payoff. Crisp, info-packed, NukeIt's own wording. Reference: channels/nukeit/scripts/reels/Reel1_Anirudh_Hukum_Script.md.
 - Speakers: Prabha (never "Host"; user correction, 20 Oct 2026) and Swetha. NukeIt's own published reels use Swetha and Prasanna; still use Prabha + Swetha in new scripts, including "Prasanna skit" cards, unless the user says otherwise.
 - Natural Tanglish: check wording against how Tamil people write online (Tamil Reddit, Instagram comments).
-- Claude's drafts start from the playbook checklist, but the user has final say. Never re-add items they cut. Approved scripts (Reel 1) stay exactly as written; see nukeit/scripts/reels/Reel1_review_notes.md.
+- Claude's drafts start from the playbook checklist, but the user has final say. Never re-add items they cut. Approved scripts (Reel 1) stay exactly as written; see channels/nukeit/scripts/reels/Reel1_review_notes.md.
 
 **Why:** the brief is handed to the NukeIt founder, so it must read like the channel and be instantly explainable.
 **How to apply:** follow these on every NukeIt brief/script; ask before adding sections the user removed. Related: [[nukeit-project-context]], [[nukeit-scripting-playbook]].

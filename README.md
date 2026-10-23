@@ -15,14 +15,14 @@ This is everything from our content-strategy work, saved in one place:
 |---|---|
 | [`CLAUDE.md`](CLAUDE.md) | Rules that Claude Code follows automatically in this repo (how to act, do's and don'ts) |
 | [`docs/`](docs) | [Master guide](docs/MASTER_GUIDE.md), [starter prompts](docs/STARTER_PROMPTS.md), [project history](docs/PROJECT_HISTORY.md), [stats](docs/STATS.md), [file inventory](docs/DATA_INVENTORY.md), Claude's memory notes |
-| [`nukeit/briefs/`](nukeit/briefs) | Long-form topic brief (6 picks) and reels topic brief (6 picks), as HTML pages. Older versions are in `archive/` |
-| [`nukeit/playbook/`](nukeit/playbook) | The decoded NukeIt scripting playbook: hooks, curiosity, payoff, CTA, a 24-point checklist |
-| [`nukeit/scripts/reels/`](nukeit/scripts/reels) | Reel scripts: Reel 1 Anirudh/Hukum (final, plus PDF) and Reel 2 Zoho (draft) |
-| [`nukeit/transcripts/`](nukeit/transcripts) | 12 long-form transcripts (Tanglish and raw Tamil-script Whisper; the 13th video is a quiz with no speech to transcribe) plus all 68 reel transcripts |
-| [`nukeit/data/`](nukeit/data) | Views, likes, comments and dates for long-form videos, Shorts and reels |
-| [`nukeit/research/`](nukeit/research) | Fact-check logs behind the reels AND long-form briefs (with a DO NOT SAY list), the topic backlog, the reels decode, the original source documents (`source_documents/`) and the small scripts that worked out the numbers (`analysis_scripts/`) |
-| [`nukeit/source_files/`](nukeit/source_files) | The original PDFs and HTML copies from the Downloads folder |
-| [`thinkschool/`](thinkschool) | Think School analysis, 199 transcripts, per-batch notes, and the "Case Study Machine" page (`research_engine/`) |
+| [`channels/nukeit/briefs/`](channels/nukeit/briefs) | Long-form topic brief (6 picks) and reels topic brief (6 picks), as HTML pages. Older versions are in `archive/` |
+| [`channels/nukeit/playbook/`](channels/nukeit/playbook) | The decoded NukeIt scripting playbook: hooks, curiosity, payoff, CTA, a 24-point checklist |
+| [`channels/nukeit/scripts/reels/`](channels/nukeit/scripts/reels) | Reel scripts: Reel 1 Anirudh/Hukum (final, plus PDF) and Reel 2 Zoho (draft) |
+| [`channels/nukeit/transcripts/`](channels/nukeit/transcripts) | 12 long-form transcripts (Tanglish and raw Tamil-script Whisper; the 13th video is a quiz with no speech to transcribe) plus all 68 reel transcripts |
+| [`channels/nukeit/data/`](channels/nukeit/data) | Views, likes, comments and dates for long-form videos, Shorts and reels |
+| [`channels/nukeit/research/`](channels/nukeit/research) | Fact-check logs behind the reels AND long-form briefs (with a DO NOT SAY list), the topic backlog, the reels decode, the original source documents (`source_documents/`) and the small scripts that worked out the numbers (`analysis_scripts/`) |
+| [`channels/nukeit/source_files/`](channels/nukeit/source_files) | The original PDFs and HTML copies from the Downloads folder |
+| [`channels/thinkschool/`](thinkschool) | Think School analysis, 199 transcripts, per-batch notes, and the "Case Study Machine" page (`research_engine/`) |
 | [`other/`](other) | One-off items, such as the Instagram reel `DeLw2M6mx8n` transcript |
 | [`tools/`](tools) | `youtube_captions` (YouTube caption downloader + runbook), `tanglish_whisper` (Demucs + Whisper Tamil pipeline), `transcribe_skill` (any single video or reel), `make_script_pdf.py` (script to PDF, Reel 1 style), setup and cleanup scripts. See [`tools/README.md`](tools/README.md) |
 | [`archive/`](archive) | All 3 chats: readable copies (`archive/chats/`) and raw exports (zips), plus chat 1's working files |
@@ -34,8 +34,8 @@ This is everything from our content-strategy work, saved in one place:
 
 These links belong to the **original** Claude account:
 - Only that account can update them, and they stop working if that account is closed.
-- From any other account, open the HTML copies in `nukeit/briefs/` instead: download the file, then double-click it.
-- To change a brief from another account: Claude edits the HTML in `nukeit/briefs/`, publishes it as a **new** page, puts the new link here, and pushes. Then share the new link with the founder again, because the old link will not update.
+- From any other account, open the HTML copies in `channels/nukeit/briefs/` instead: download the file, then double-click it.
+- To change a brief from another account: Claude edits the HTML in `channels/nukeit/briefs/`, publishes it as a **new** page, puts the new link here, and pushes. Then share the new link with the founder again, because the old link will not update.
 
 ## Not stored here (on purpose)
 

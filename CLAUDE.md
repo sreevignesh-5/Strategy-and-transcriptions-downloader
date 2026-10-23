@@ -9,10 +9,13 @@ Claude Code loads this file automatically at the start of a session when the fol
 2. Read the memory notes in `docs/claude_memory/` (they also load through the import lines in section 2).
 3. Run `git status`. If anything is unsaved, tell the user in one line.
 
-**At the end** (after any meaningful work):
-1. Add a dated entry to `docs/PROJECT_HISTORY.md`: what the user asked, what was made (with file paths), and the open tasks.
-2. If the user corrected you or gave a new preference, add it to section 3 of this file AND to `docs/claude_memory/` (usually `nukeit-deliverable-preferences.md`). Chat history does not move between Claude accounts, so this repo is the only memory that does.
-3. Commit and push (section 5), then confirm in one line, for example: "Saved to GitHub."
+**After EVERY change** (user's standing rule, 23 Oct 2026; do not wait for "the end", do not ask):
+1. Save the change in the right file. Add a dated entry to `docs/PROJECT_HISTORY.md` for anything meaningful: what the user asked, what was made (with file paths), and the open tasks.
+2. If the user corrected you or gave a new preference, add it to section 3 of this file AND to `docs/claude_memory/` (and to your local memory folder). Chat history does not move between Claude accounts, so this repo is the only memory that does.
+3. Refresh the chat copies: `python tools/export_chat.py` (add `--sessions-dir ~/.claude/projects/<slug>` if the opened folder is not the repo). This writes readable copies of the chats into `archive/chats/`.
+4. Commit and push (section 5), then confirm in one line, for example: "Saved to GitHub."
+
+**Channels:** every channel has its own folder in `channels/` (`nukeit/`, `thinkschool/`, ...). When the user gives a new channel, copy `channels/_template/` to `channels/<channel-name>/`, fill its README, add a row to `channels/README.md`, and keep all of that channel's files inside its folder. Shared tools stay in `tools/`, shared docs in `docs/`.
 
 ## 1. What this repo is
 
@@ -31,24 +34,25 @@ This is the cloud home of one person's content-strategy work, so the work surviv
 The user is not technical and does not use Git. **You (Claude) handle all Git and setup work for them**, explain things in very simple words, and guide them step by step.
 
 **Where things are** (the full map is in `docs/MASTER_GUIDE.md` Part 2):
-- `nukeit/briefs/`: the long-form and reels briefs (HTML). Older versions are in `nukeit/briefs/archive/`.
-- `nukeit/playbook/`: the scripting playbook and the long-form decode notes.
-- `nukeit/scripts/reels/`: reel scripts (Reel 1 final, Reel 2 draft).
-- `nukeit/transcripts/` and `nukeit/data/`: the channel's transcripts and numbers.
-- `nukeit/research/`: fact-check logs, the full reels workflow output, `source_documents/` (downloaded PDFs and data behind the research) and `analysis_scripts/`.
-- `thinkschool/`: the Think School files (see `docs/claude_memory/thinkschool-research.md`).
+- `channels/nukeit/briefs/`: the long-form and reels briefs (HTML). Older versions are in `channels/nukeit/briefs/archive/`.
+- `channels/nukeit/playbook/`: the scripting playbook and the long-form decode notes.
+- `channels/nukeit/scripts/reels/`: reel scripts (Reel 1 final, Reel 2 draft).
+- `channels/nukeit/transcripts/` and `channels/nukeit/data/`: the channel's transcripts and numbers.
+- `channels/nukeit/research/`: fact-check logs, the full reels workflow output, `source_documents/` (downloaded PDFs and data behind the research) and `analysis_scripts/`.
+- `channels/thinkschool/`: the Think School files (see `docs/claude_memory/thinkschool-research.md`).
 - `other/`: the recovered Instagram reel transcript (`DeLw2M6mx8n`).
-- `archive/chats/`: readable copies of the past chats. `archive/*.zip`: the raw session exports.
+- `channels/README.md` and `channels/_template/`: the channel list and the starter folder for new channels.
+- `archive/chats/`: readable copies of every chat (refreshed on every save by `tools/export_chat.py`). `archive/*.zip`: the raw session exports.
 - `tools/`: the tools above, setup and cleanup scripts, and the exact package versions that worked.
 
 ## 2. Read these first (in this order)
 
 1. `docs/MASTER_GUIDE.md`: the beginner guide (what is where, what to do).
 2. `docs/claude_memory/`: your memory from earlier sessions. Treat it as true background.
-3. `nukeit/playbook/nukeit_scripting_playbook.md`: read before writing ANY NukeIt script.
+3. `channels/nukeit/playbook/nukeit_scripting_playbook.md`: read before writing ANY NukeIt script.
 4. `docs/PROJECT_HISTORY.md`: what was done, when, why, and what is next.
 5. `docs/STATS.md`: the key numbers.
-6. For Think School work: `thinkschool/ThinkSchool_Analysis_and_Findings.md` first.
+6. For Think School work: `channels/thinkschool/ThinkSchool_Analysis_and_Findings.md` first.
 
 ### Memory: keep the repo copy and your local copy in sync
 
@@ -99,7 +103,7 @@ These import lines load the notes into every session, even when auto-memory is o
 ### Topics
 - **Topic mix:** each brief mixes NOW topics (tied to a dated news peg or festival, with a posting window) and TIMELESS ones (like Campa Cola). Label each NOW or TIMELESS. Every pick is a different subject area, to match the channel's variety.
 - **No repeats:** don't redo a subject NukeIt already made, unless it comes with a clearly new angle or a fresh news hook (e.g. Sun TV through the Anirudh and Kaviya Maran wedding). Check `docs/STATS.md` and the transcripts.
-- **Before pitching:** follow `nukeit/playbook/topic_selection_method.md` and check `nukeit/research/longform_topic_backlog.md` (picked, backups, reserves, dropped, and DO NOT PITCH, such as the Diwali omni-bus fares, which the founder used as his own example).
+- **Before pitching:** follow `channels/nukeit/playbook/topic_selection_method.md` and check `channels/nukeit/research/longform_topic_backlog.md` (picked, backups, reserves, dropped, and DO NOT PITCH, such as the Diwali omni-bus fares, which the founder used as his own example).
 - **Angles** flip something familiar ("X is not Y, it's Z"), told in layman terms.
 - **Titles** copy NukeIt's own title templates:
   - "X Is NOT Y 😳 It's a ₹… Empire #tamil"
@@ -109,7 +113,7 @@ These import lines load the notes into every session, even when auto-memory is o
   - "The Truth About X Nobody Explains | In Tamil"
 
 ### Briefs
-- **Long-form brief** (model: `nukeit/briefs/nukeit_topic_brief.html`):
+- **Long-form brief** (model: `channels/nukeit/briefs/nukeit_topic_brief.html`):
   - Top line: "N tied to this month's news, N timeless. Every number checked on <date>." Then a numbered list, each pick tagged NOW (with its posting window) or TIMELESS.
   - Each card, in this order: 2 titles from NukeIt's templates; Why this topic (first line "Strategy: ...", then 1-2 lines citing our own video or Short views); Why now (dated news); Why Tamil people will click (data, not guesses); The angle (one line); Opening; Money map; Video flow; Numbers (checked); Careful.
   - **Opening:** Tanglish, NukeIt's opening rhythm line by line, zigzag, ending "Let's Nuke It!".
@@ -117,13 +121,13 @@ These import lines load the notes into every session, even when auto-memory is o
   - **Video flow:** 7-8 one-line steps joined by "But" and "So", so a 10-year-old sees how each step leads to the next.
   - **Numbers:** each with a source link and a tracker, estimate or single-source tag. **Careful:** one line in "we should..." voice.
   - End the page with an "Also checked (backups)" section.
-- **Reels brief** (model: `nukeit/briefs/nukeit_reels_brief.html`): for each pick, only topic, angle, why this, why now, story flow, checked numbers and a careful line, plus the NOW/TIMELESS tag and the format (e.g. "Swetha skit"). No titles, no money map. 2-3 pages in total.
+- **Reels brief** (model: `channels/nukeit/briefs/nukeit_reels_brief.html`): for each pick, only topic, angle, why this, why now, story flow, checked numbers and a careful line, plus the NOW/TIMELESS tag and the format (e.g. "Swetha skit"). No titles, no money map. 2-3 pages in total.
 - **Revising a brief:** keep the same size and layout. Change only what was asked.
 - **Before publishing:** render the page at desktop width and phone width and look at it (bold "But / So" words once broke the video-flow layout). If you cannot preview it, say so.
 - **Zigzag** means: join the first two short sentences into one long line, then a short punch line, and keep alternating long and short lines.
 
 ### Scripts
-- **Format:** **Hook**, then **Layer 1: <short name>** to **Layer N: <short name>**, then **Payoff**. Crisp and info-packed, no unnecessary details, in NukeIt's own wording. Reference: `nukeit/scripts/reels/Reel1_Anirudh_Hukum_Script.md`.
+- **Format:** **Hook**, then **Layer 1: <short name>** to **Layer N: <short name>**, then **Payoff**. Crisp and info-packed, no unnecessary details, in NukeIt's own wording. Reference: `channels/nukeit/scripts/reels/Reel1_Anirudh_Hukum_Script.md`.
 - **Lines:** Tanglish, one punchy line per row, zigzag line lengths, blank lines between beats.
 - **Natural Tanglish:** check the wording against how Tamil people really write online (Tamil Reddit, Instagram comments). Avoid literal translations.
 - **Speakers:** in our scripts the host is labelled **Prabha** (never "Host"; user correction, 20 Oct 2026) and the second voice is **Swetha**. NukeIt's own published reels use Swetha and Prasanna. Still use Prabha + Swetha in new scripts, including the reels-brief cards labelled "Prasanna skit", unless the user says otherwise.
@@ -136,23 +140,23 @@ These import lines load the notes into every session, even when auto-memory is o
   - a value payoff before the jokes;
   - a "share to that friend who…" line.
 - **The user has final say.** When they cut something, never add it back unasked. Mention it once, in a "what's missing" list, only if they ask.
-- **Approved scripts stay exactly as written,** even when they skip checklist items. Reel 1 is the example: see `nukeit/scripts/reels/Reel1_review_notes.md` (the review points, the user's decision, and one open accuracy point to offer, not apply).
+- **Approved scripts stay exactly as written,** even when they skip checklist items. Reel 1 is the example: see `channels/nukeit/scripts/reels/Reel1_review_notes.md` (the review points, the user's decision, and one open accuracy point to offer, not apply).
 - **Script PDFs:** headings only, no colour highlight, speaker "Prabha".
 
 ## 4. Facts and research rules
 
 - Check every claim on the web with dated, reliable sources before it goes into a brief or script. Today's date matters; re-check fast-moving items (auction dates, fee start dates, box office).
 - Keep a short fact log (claim, number, date, source URL, status). The logs so far:
-  - **Reels:** `nukeit/research/reels_topic_research_and_factcheck.json` (the full workflow output is `reels_workflow_full_result_2026-10-20.json`).
-  - **Long-form:** `nukeit/research/longform_topic_research_and_factcheck_2026-10-20.md`. Its DO NOT SAY list (claims that failed the checks) comes first. Read it before writing any long-form script.
+  - **Reels:** `channels/nukeit/research/reels_topic_research_and_factcheck.json` (the full workflow output is `reels_workflow_full_result_2026-10-20.json`).
+  - **Long-form:** `channels/nukeit/research/longform_topic_research_and_factcheck_2026-10-20.md`. Its DO NOT SAY list (claims that failed the checks) comes first. Read it before writing any long-form script.
   - **Each script** keeps its own "Fact notes" section.
-- Downloaded source documents are in `nukeit/research/source_documents/`. The scripts that analysed them are in `nukeit/research/analysis_scripts/`.
+- Downloaded source documents are in `channels/nukeit/research/source_documents/`. The scripts that analysed them are in `channels/nukeit/research/analysis_scripts/`.
 - Use the user's own transcripts as the reference for NukeIt's voice.
 - **The method that worked (Oct 2026), reuse it for big topic work:**
-  - Long-form: 4 rounds (a long list from 3 trend scans; a score of 1-5 on 8 tests; one pick per area with a NOW + TIMELESS mix; parallel fact-checks). Details: `nukeit/playbook/topic_selection_method.md`.
+  - Long-form: 4 rounds (a long list from 3 trend scans; a score of 1-5 on 8 tests; one pick per area with a NOW + TIMELESS mix; parallel fact-checks). Details: `channels/nukeit/playbook/topic_selection_method.md`.
   - Reels: 23 agents (4 research scans, 4 ideation teams, 3 judges and a final pick, then a skeptical fact-check of the 6 picks and 5 reserves).
 
-- Reels channel decode and trends (readable; Mosseri ranking signals, peer scrape, the only record of the Apify datasets): `nukeit/research/reels_channel_decode_and_trends.md`.
+- Reels channel decode and trends (readable; Mosseri ranking signals, peer scrape, the only record of the Apify datasets): `channels/nukeit/research/reels_channel_decode_and_trends.md`.
 
 ## 5. Git rules (you do this for the user)
 
@@ -174,8 +178,8 @@ These import lines load the notes into every session, even when auto-memory is o
 
 ### Published pages (claude.ai artifacts)
 - The links in README "Live pages" belong to the ORIGINAL Claude account: long-form `https://claude.ai/artifact/3SnHc6sWvrtTCShXUDquBR` and reels `https://claude.ai/artifact/SDTHyRgXJN3i74oycje1iA`. Other accounts cannot update them.
-- The HTML in `nukeit/briefs/` is the source of truth. To change a brief from another account:
-  1. edit the HTML in `nukeit/briefs/` and push;
+- The HTML in `channels/nukeit/briefs/` is the source of truth. To change a brief from another account:
+  1. edit the HTML in `channels/nukeit/briefs/` and push;
   2. publish it as a NEW artifact;
   3. put the new link in README "Live pages" and in `docs/claude_memory/nukeit-project-context.md`, then push again;
   4. remind the user to share the new page with the founder from the page's Share menu. The founder's old link will not update, and it stops working if the old account is closed.
@@ -195,7 +199,7 @@ Full steps are in `tools/README.md`. In short:
   - HTDemucs: about 80 MB.
 
   The cache can also hold faster-whisper-medium (about 1.5 GB). The Tanglish pipeline does not use it; the single-video transcriber (`tools/transcribe_skill/`) uses it by default. On the old laptop the cache total was 4.4 GB.
-- **Working files** go in `work/` (Git ignores it): audio in `work/audio/`, music-free vocals in `work/vocals/`. Final text goes in `nukeit/transcripts/`.
+- **Working files** go in `work/` (Git ignores it): audio in `work/audio/`, music-free vocals in `work/vocals/`. Final text goes in `channels/nukeit/transcripts/`.
 - **One video or reel:** use `tools/transcribe_skill/` (see `tools/README.md`).
 - **Cleanup when done:** `tools/cleanup_windows.ps1` or `tools/cleanup_mac_linux.sh`. Push the work first.
   - By default they delete only `.venv`, `.venv-demucs`, the scratch files in `work/` (never `work/audio/` or `work/vocals/`) and `__pycache__`.

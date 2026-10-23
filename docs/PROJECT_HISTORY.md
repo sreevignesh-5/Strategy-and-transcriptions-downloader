@@ -45,7 +45,7 @@ The readable copies leave out tool calls and tool output. The raw zips have ever
   4. finished scripts.
 - Think School came first. It's the gold standard for Indian business case studies, so we studied how they research and structure episodes.
 - **The user's Think School goal:** decode Think School's research pattern to build their own "research engine like Think School", and ask questions of one transcripts file.
-  - The blueprint is `thinkschool/findings.md` section 1.9 (a 13-step research brief).
+  - The blueprint is `channels/thinkschool/findings.md` section 1.9 (a 13-step research brief).
   - Section 1.10 lists useful questions to ask.
 
 ## Timeline
@@ -75,13 +75,13 @@ The readable copies leave out tool calls and tool output. The raw zips have ever
 2. **Scope changed:** the latest 200 *solo case studies*, 10-40 minutes, no podcasts. The result is 199 transcripts (#164 is age-restricted).
 3. **Analysis:**
    - Ten parallel readers took 20 transcripts each, then the notes were merged.
-   - The output is `thinkschool/ThinkSchool_Analysis_and_Findings.md` and `findings.md`.
+   - The output is `channels/thinkschool/ThinkSchool_Analysis_and_Findings.md` and `findings.md`.
 4. **Claude Project files:** the user asked for 2 full files (one for transcripts, one for analysis and findings), with no new research. The result:
-   - `thinkschool/ThinkSchool_Analysis_and_Findings.md`: findings, index of all 200 videos and per-video notes (about 83,000 words). Start here.
-   - `thinkschool/ThinkSchool_Transcripts_199.md`: all 199 transcripts (about 683,000 words). Ask about one video by its number.
+   - `channels/thinkschool/ThinkSchool_Analysis_and_Findings.md`: findings, index of all 200 videos and per-video notes (about 83,000 words). Start here.
+   - `channels/thinkschool/ThinkSchool_Transcripts_199.md`: all 199 transcripts (about 683,000 words). Ask about one video by its number.
    - The 765,000-word combined file and its 3 NotebookLM split files were deleted on purpose.
-   - `thinkschool/extra_versions/`: the 40K and "context optimized" files were **not made in these chats**. They were found in Downloads, dated 4 Oct 2026, and their origin is unknown. The `_2026-10-01_first_version.md` file there is the 1 Oct first build of the analysis file.
-   - `thinkschool/research_engine/Case_Study_Machine.html`: the user's own "Case Study Machine" page, found in Downloads (8 Oct). It was made outside these 3 chats.
+   - `channels/thinkschool/extra_versions/`: the 40K and "context optimized" files were **not made in these chats**. They were found in Downloads, dated 4 Oct 2026, and their origin is unknown. The `_2026-10-01_first_version.md` file there is the 1 Oct first build of the analysis file.
+   - `channels/thinkschool/research_engine/Case_Study_Machine.html`: the user's own "Case Study Machine" page, found in Downloads (8 Oct). It was made outside these 3 chats.
 5. **Runbook for a senior:** `tools/youtube_captions/YouTube_Transcript_Runbook.md`, so anyone can re-run the download from Claude Code.
 6. **Instagram reel transcript** (`DeLw2M6mx8n`):
    - It's a 29-second English reel by Griffin Wooldridge about Claude Opus 5.5 making motion graphics, and the "Prompt Motion" gallery.
@@ -98,7 +98,7 @@ The readable copies leave out tool calls and tool output. The raw zips have ever
    - Claude then converts the text to Tanglish.
    - **Key lessons:** English hints make Whisper translate; Whisper's default thresholds drop Tamil speech.
 
-   The user stopped it after 6-7 videos because they already had 6 transcripts from Gemini. Together these cover all 12 talking videos (see `nukeit/transcripts/README.md`).
+   The user stopped it after 6-7 videos because they already had 6 transcripts from Gemini. Together these cover all 12 talking videos (see `channels/nukeit/transcripts/README.md`).
 9. **Long-form topic brief** (Chat 2; the zigzag openings were finished in Chat 3). We analysed all 12 transcripts plus the stats, then went through many revisions with the user. The **final 6, in the user's order**:
    1. Sun TV: one family owns Jailer 2 & 3 cricket teams.
    2. CSK without Dhoni: No.1 brand to No.4.
@@ -106,7 +106,7 @@ The readable copies leave out tool calls and tool output. The raw zips have ever
    4. Who pays for your Diwali sale discount?
    5. MRF: from a balloon shed to a ₹1.2 lakh share.
    6. Arun Ice Cream vs Aavin: the Hatsun story.
-   - Page: `nukeit/briefs/nukeit_topic_brief.html`, published at https://claude.ai/artifact/3SnHc6sWvrtTCShXUDquBR.
+   - Page: `channels/nukeit/briefs/nukeit_topic_brief.html`, published at https://claude.ai/artifact/3SnHc6sWvrtTCShXUDquBR.
    - **User decisions:**
      - Drop "Diwali omni bus", because the founder had used it as an example.
      - Use exact NukeIt title templates.
@@ -116,8 +116,8 @@ The readable copies leave out tool calls and tool output. The raw zips have ever
      - "We" voice.
    - **Openings:** the user dictated their own openings, then a line-by-line Sun TV opening, then asked for all openings in that style with zigzag lines. Chat 2 was interrupted at that last request, and chat 3 finished it.
      - The zigzag pass also trimmed a few of the user's words (for example "varala-nu vechukkonga" in CSK and "Indha varusham" in Diwali).
-     - The user's exact text and the full list of dropped words are in `nukeit/briefs/longform_openings_user_text.md`. Ask the user whether to restore them.
-   - **Brief v1** (5 topics, including UPI and the ₹2,500 / Tamil Nadu debt topic, with minute-by-minute video plans, Shorts to cut, thumbnail ideas and a scoring table) is archived at `nukeit/briefs/archive/nukeit_topic_brief_v1_2026-10-20.html`. It is superseded. Its omni-bus topic is DO NOT PITCH.
+     - The user's exact text and the full list of dropped words are in `channels/nukeit/briefs/longform_openings_user_text.md`. Ask the user whether to restore them.
+   - **Brief v1** (5 topics, including UPI and the ₹2,500 / Tamil Nadu debt topic, with minute-by-minute video plans, Shorts to cut, thumbnail ideas and a scoring table) is archived at `channels/nukeit/briefs/archive/nukeit_topic_brief_v1_2026-10-20.html`. It is superseded. Its omni-bus topic is DO NOT PITCH.
 10. **Reels topic brief** (Chat 3; a NEW page, separate from long-form). We studied all 68 reels, then picked 6 fresh topics:
     1. Who really owns Anirudh's hit songs? (Sun/Kaviya Maran wedding hook)
     2. Why Zoho gave no hike this year.
@@ -125,29 +125,29 @@ The readable copies leave out tool calls and tool output. The raw zips have ever
     4. Where your Tirupati hair goes.
     5. Pink tax: real or myth?
     6. One wedding = 2x a child's education.
-    - Page: `nukeit/briefs/nukeit_reels_brief.html`, published at https://claude.ai/artifact/SDTHyRgXJN3i74oycje1iA.
-    - Research and fact-checks: `nukeit/research/`. The full research workflow result is `nukeit/research/reels_workflow_full_result_2026-10-20.json`, and the downloaded sources are in `nukeit/research/source_documents/`.
+    - Page: `channels/nukeit/briefs/nukeit_reels_brief.html`, published at https://claude.ai/artifact/SDTHyRgXJN3i74oycje1iA.
+    - Research and fact-checks: `channels/nukeit/research/`. The full research workflow result is `channels/nukeit/research/reels_workflow_full_result_2026-10-20.json`, and the downloaded sources are in `channels/nukeit/research/source_documents/`.
     - **Verified examples:**
       - The UPI fee news was confirmed through the Finance Ministry FAQ.
       - The reception on 21 Nov 2026 in Chennai was reported via the Telangana CMO. The couple had not personally confirmed it, and the Greece ceremony is unverified.
-11. **Scripting decode** (Chat 3). A line-by-line study of 68 reels and 12 long-form scripts produced `nukeit/playbook/nukeit_scripting_playbook.md` (10.6K words). It covers:
+11. **Scripting decode** (Chat 3). A line-by-line study of 68 reels and 12 long-form scripts produced `channels/nukeit/playbook/nukeit_scripting_playbook.md` (10.6K words). It covers:
     - the formula and hook library;
     - curiosity knots and payoffs;
     - the CTA library and common fails;
     - 15 enhancement rules and a 24-point checklist.
 
     It's also saved as Claude memory (`docs/claude_memory/`). The evidence behind its numbers:
-    - `nukeit/data/reel_labels.tsv`: the hand-coded pillar, format and timing of every reel (see the content pillars in `STATS.md`);
-    - `nukeit/data/reel_post_times_ist.tsv`: posting date and time of every reel;
-    - `nukeit/research/analysis_scripts/`: the scripts that made the numbers;
-    - `nukeit/playbook/playbook_workflow_result_with_v1_critique.json`: the full workflow result, with the critique of the first draft.
+    - `channels/nukeit/data/reel_labels.tsv`: the hand-coded pillar, format and timing of every reel (see the content pillars in `STATS.md`);
+    - `channels/nukeit/data/reel_post_times_ist.tsv`: posting date and time of every reel;
+    - `channels/nukeit/research/analysis_scripts/`: the scripts that made the numbers;
+    - `channels/nukeit/playbook/playbook_workflow_result_with_v1_critique.json`: the full workflow result, with the critique of the first draft.
 12. **Reel 1 script (Anirudh/Hukum)** (Chat 3):
     - Many rounds: add layers, make it crisp, the user's own rewrite, "what's missing vs NukeIt", fix all.
     - **The user's final version** became a PDF: headings only, no colour highlight, speaker "Prabha" not "Host".
-    - Files: `nukeit/scripts/reels/Reel1_Anirudh_Hukum_Script.pdf` and `.md`.
+    - Files: `channels/nukeit/scripts/reels/Reel1_Anirudh_Hukum_Script.pdf` and `.md`.
 13. **Reel 2 script (Zoho)** (Chat 3):
     - The user asked for a technical word to keep viewers watching to the end, so the reveal became "Inference!".
-    - It's a draft and not yet approved: `nukeit/scripts/reels/Reel2_Zoho_Inference_Script.md`.
+    - It's a draft and not yet approved: `channels/nukeit/scripts/reels/Reel2_Zoho_Inference_Script.md`.
 14. **GitHub push (21 Oct 2026, Chat 3).** Everything was organised into this repo, with guides for a new device or account, so the local copies can be deleted to free space.
 15. **Deep audit and local cleanup (21 Oct 2026, Chat 3).**
     - The user asked for one deep check, before deleting anything: is everything they asked for, every file and every chat on GitHub, and can a new Claude account set up from it? The user's rule: **don't delete the audios, don't delete the vocals.**
@@ -163,6 +163,11 @@ The readable copies leave out tool calls and tool output. The raw zips have ever
     - **Never deleted as a whole:** Downloads, Desktop and `Temp\claude`, because they also hold other projects and personal files.
     - The old chat folders in `~/.claude/projects` go last, only after all 3 chats are on GitHub.
     - Chat 3 is re-exported as the very last step, after the cleanup, so `archive/chats/03_nukeit_chat_2026-10-20_to_10-21.md` and `archive/session-export-chat3-29da89a2-final.zip` include the audit and the cleanup.
+
+16. **One folder per channel + save-everything rule (23 Oct 2026, Chat 3).**
+    - Moved `nukeit/` and `thinkschool/` into `channels/nukeit/` and `channels/thinkschool/`; updated every path in the docs and scripts. Added `channels/README.md` and `channels/_template/` so each new channel gets the same folder layout.
+    - User rule: after every change, push to GitHub, including the chat history and memory. Added `tools/export_chat.py` (writes readable chat copies to `archive/chats/`) and the rule to CLAUDE.md and `docs/claude_memory/nukeit-github-repo.md`.
+    - Answered: to use GitHub directly without a local folder, use Claude Code on the web (claude.ai/code); desktop chats always work in a local folder.
 
 ## Decisions to keep
 
@@ -190,7 +195,7 @@ See [`MASTER_GUIDE.md` Part 10](MASTER_GUIDE.md#part-10-whats-next-open-tasks). 
    - Before scripting, re-check the Jailer 2 numbers, the auction date, the MRF share price and the Aavin farmer price.
 3. Review and finish the Reel 2 (Zoho) script.
 4. Write scripts for reels 3-6.
-5. **Backup reel topics** (already fact-checked; dates need refreshing). They are in the `verified` list of `nukeit/research/reels_topic_research_and_factcheck.json`:
+5. **Backup reel topics** (already fact-checked; dates need refreshing). They are in the `verified` list of `channels/nukeit/research/reels_topic_research_and_factcheck.json`:
    - RBI hike and your EMI tenure (`tre-04`);
    - Purattasi chicken prices (`tam-01`);
    - tomato price swings (`tre-08`);

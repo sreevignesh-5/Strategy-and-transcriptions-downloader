@@ -4,7 +4,7 @@ description: Decoded NukeIt reel/long-form scripting formula (hooks, curiosity k
 metadata:
   type: reference
 ---
-Full playbook (from 68 reels + 12 long-form scripts, line by line, Oct 2026): nukeit/playbook/nukeit_scripting_playbook.md in the GitHub repo (sections: formula + beat map, hook library H1-H5+, curiosity mechanics, narration, payoff, CTA library, formats, fails, 15 enhancement rules, 24-point pre-shoot checklist, fact-check log). Read it before writing any NukeIt script.
+Full playbook (from 68 reels + 12 long-form scripts, line by line, Oct 2026): channels/nukeit/playbook/nukeit_scripting_playbook.md in the GitHub repo (sections: formula + beat map, hook library H1-H5+, curiosity mechanics, narration, payoff, CTA library, formats, fails, 15 enhancement rules, 24-point pre-shoot checklist, fact-check log). Read it before writing any NukeIt script.
 
 Core formula (reels): something the viewer owns, uses, does or worships (or an embarrassing object everyone has) + a private task in line 1 (guess, self-check, compare two prices) + say the obvious guess and kill it by ~8s ("[Guess]-aa? Illa,") + 2-3 knots, each answered in 1-2 lines with house connectors (Aana / Actually / Inga dhaan / Yenna / So) + one payoff the viewer can repeat (a number twist, a named idea like "moat", a secret, a feeling) + a CTA chosen for the goal.
 
@@ -39,7 +39,7 @@ Long-form:
 How to use it: score every new script on the checklist (20+/24 means shoot). Copy the formula, then improve it with the enhancement rules.
 
 Two limits on the checklist:
-- It is where Claude's drafts start. The user has final say: their approved Reel 1 skips most checklist items on purpose (see nukeit/scripts/reels/Reel1_review_notes.md). Never re-add what they cut.
+- It is where Claude's drafts start. The user has final say: their approved Reel 1 skips most checklist items on purpose (see channels/nukeit/scripts/reels/Reel1_review_notes.md). Never re-add what they cut.
 - Speaker names: Prasanna is NukeIt's own second voice in published reels. In our scripts the speakers are Prabha (never "Host") and Swetha.
 
 Related: [[nukeit-project-context]], [[nukeit-deliverable-preferences]].

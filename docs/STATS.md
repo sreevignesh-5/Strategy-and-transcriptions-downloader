@@ -1,6 +1,6 @@
 # Key stats (snapshot, October 2026)
 
-These numbers were pulled when the work was done. Views keep changing, so re-pull fresh numbers before quoting them in a pitch. The raw data is in `nukeit/data/`.
+These numbers were pulled when the work was done. Views keep changing, so re-pull fresh numbers before quoting them in a pitch. The raw data is in `channels/nukeit/data/`.
 
 ## NukeIt channel
 
@@ -13,7 +13,7 @@ These numbers were pulled when the work was done. Views keep changing, so re-pul
   - Bio name "Nuke It | Marketing | Business"; co-founders @prabha_nick_ and @swethasrinivasan._.
   - The Reels tab showed 54 reels. 3 are pinned: DY4a2CzPWzz, DY9aIR1PYSW and DYl8WgHOHRw.
   - 14 of the 68 analysed reels are not on the Reels tab (ranks 4, 21 and 57 to 68). The reason was not checked.
-  - The grid data is in `nukeit/data/instagram_reels_grid_2026-10-20.tsv`. It came from a saved copy of the profile page, which is never pushed because it holds login data.
+  - The grid data is in `channels/nukeit/data/instagram_reels_grid_2026-10-20.tsv`. It came from a saved copy of the profile page, which is never pushed because it holds login data.
 
 ## Long-form videos (by upload date)
 
@@ -95,7 +95,7 @@ Policy and debate topics (NEET, RTE) underperform even when trending.
 
 ## Content pillars (68 reels)
 
-Each reel was labelled by hand with a pillar, a format and a timing ("peg"). The labels are in `nukeit/data/reel_labels.tsv`, and the code is `nukeit/research/analysis_scripts/reels_stats.py`.
+Each reel was labelled by hand with a pillar, a format and a timing ("peg"). The labels are in `channels/nukeit/data/reel_labels.tsv`, and the code is `channels/nukeit/research/analysis_scripts/reels_stats.py`.
 
 "Unique scripts" counts each repost group once, using its most-viewed version. This section uses 11 repost groups, which leaves 47 unique scripts.
 
@@ -152,12 +152,12 @@ By peg label (unique scripts only):
 - Timeless reels hold about 74% of all views (3.61M of 4.87M), mostly because of the top 2 reels.
 - For a typical reel, pegged reels do better: a median of 24,000 vs 14,700 per unique script.
 
-**Two ways of counting unique scripts.** This section uses 11 repost groups (47 unique scripts, `reels_stats.py`). The playbook and the evidence table above use 8 groups (53 unique scripts, `verify.py`). Both scripts are in `nukeit/research/analysis_scripts/`.
+**Two ways of counting unique scripts.** This section uses 11 repost groups (47 unique scripts, `reels_stats.py`). The playbook and the evidence table above use 8 groups (53 unique scripts, `verify.py`). Both scripts are in `channels/nukeit/research/analysis_scripts/`.
 
 ## Reel posting times (68 reels)
 
 - Each reel's posting date and time (IST) was decoded from its shortcode. The reels run from 11 May 2026 to 17 Oct 2026.
-- The data is in `nukeit/data/reel_post_times_ist.tsv`. It was made from `nukeit/research/analysis_scripts/dates_out.txt` (code: `dates.py`).
+- The data is in `channels/nukeit/data/reel_post_times_ist.tsv`. It was made from `channels/nukeit/research/analysis_scripts/dates_out.txt` (code: `dates.py`).
 - It has not been analysed yet (for example, the best day or hour to post).
 
 ## Think School (earlier project)
@@ -169,7 +169,7 @@ By peg label (unique scripts only):
   - 187 use numbered points;
   - 185 bring in India;
   - most end with 3 lessons.
-- **Findings:** `thinkschool/findings.md` (short) and `thinkschool/ThinkSchool_Analysis_and_Findings.md` (full).
+- **Findings:** `channels/thinkschool/findings.md` (short) and `channels/thinkschool/ThinkSchool_Analysis_and_Findings.md` (full).
 - **Channel when pulled (1 Oct 2026):** 477 videos, 375 of them under 25 minutes. The final 200 solo case studies go back about 280 uploads.
 - **Downloads:** 3 runs of the Apify connector inside Claude (actor `johnvc/YoutubeTranscripts`):
   - 100, 100 and 24 videos. The 24 were the 23 videos added when the list was rebuilt, plus one more try for the age-restricted video;

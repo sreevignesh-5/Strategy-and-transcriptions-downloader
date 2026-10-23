@@ -120,7 +120,7 @@ Apify is a paid cloud service (a few cents per 200 videos). It needs the user's 
 
 **Why this pipeline exists:** NukeIt's videos have background music and Tamil-English mixing. Plain Whisper either translated the speech into English, looped ("Naan Naan Naan…"), or silently dropped speech. Each step below fixes one of those problems.
 
-Working files go in `work/`, which Git ignores. Final text goes in `nukeit/transcripts/`.
+Working files go in `work/`, which Git ignores. Final text goes in `channels/nukeit/transcripts/`.
 
 ### Step 1: List the videos and download the audio
 
@@ -137,8 +137,8 @@ PYTHONIOENCODING=utf-8 .venv/Scripts/python -m yt_dlp -f "bestaudio[ext=m4a]/bes
 
 Notes:
 - The separator inside `--print` is a real TAB character.
-- `nukeit/data/longform_video_list.tsv` is the list we used in Oct 2026.
-- `work/videos.tsv` is scratch, and the cleanup deletes it. To keep a list, copy it into `nukeit/data/`.
+- `channels/nukeit/data/longform_video_list.tsv` is the list we used in Oct 2026.
+- `work/videos.tsv` is scratch, and the cleanup deletes it. To keep a list, copy it into `channels/nukeit/data/`.
 
 ### Step 2: Remove the background music (Demucs)
 
@@ -151,7 +151,7 @@ This writes a clean, voice-only `work/vocals/<id>.wav`. It takes about 30-60 s p
 ### Step 3: Transcribe the Tamil (Whisper large-v3)
 
 ```bash
-.venv/Scripts/python tools/tanglish_whisper/transcribe_tamil.py work/vocals work/videos.tsv nukeit/transcripts/longform_tamil_script_whisper
+.venv/Scripts/python tools/tanglish_whisper/transcribe_tamil.py work/vocals work/videos.tsv channels/nukeit/transcripts/longform_tamil_script_whisper
 ```
 
 This writes `<id>.json` (segments) and `<id>.txt` (`[m:ss]` lines in Tamil script). Each run prints how many seconds of speech are still uncovered; it should be 0.
@@ -169,7 +169,7 @@ On Linux with an NVIDIA GPU, set `LD_LIBRARY_PATH` first (see "Known pitfalls").
 
 Ask Claude:
 
-> "Convert each new file in nukeit/transcripts/longform_tamil_script_whisper/ to Tanglish, following tools/tanglish_whisper/TANGLISH_INSTRUCTIONS.md. Write the results to nukeit/transcripts/longform_tanglish/<id>.txt."
+> "Convert each new file in channels/nukeit/transcripts/longform_tamil_script_whisper/ to Tanglish, following tools/tanglish_whisper/TANGLISH_INSTRUCTIONS.md. Write the results to channels/nukeit/transcripts/longform_tanglish/<id>.txt."
 
 Notes:
 - In the instructions file, `raw/` means the Whisper folder and `tanglish/` means the Tanglish folder.
@@ -177,16 +177,16 @@ Notes:
 - Then ask Claude to run the 4 checks in "Check before saving" on each file. This script does checks (a) to (c) and prints the counts for (d):
 
 ```bash
-.venv/Scripts/python tools/tanglish_whisper/check_tanglish.py nukeit/transcripts/longform_tamil_script_whisper nukeit/transcripts/longform_tanglish
+.venv/Scripts/python tools/tanglish_whisper/check_tanglish.py channels/nukeit/transcripts/longform_tamil_script_whisper channels/nukeit/transcripts/longform_tanglish
 ```
 
 ### Step 5 (optional): Build combined Markdown files
 
 ```bash
-.venv/Scripts/python tools/tanglish_whisper/build_md.py work/videos.tsv nukeit/transcripts/longform_tamil_script_whisper nukeit/transcripts/longform_tanglish nukeit/transcripts/combined "NukeIt"
+.venv/Scripts/python tools/tanglish_whisper/build_md.py work/videos.tsv channels/nukeit/transcripts/longform_tamil_script_whisper channels/nukeit/transcripts/longform_tanglish channels/nukeit/transcripts/combined "NukeIt"
 ```
 
-The output goes to `nukeit/transcripts/combined/` so that it is saved to GitHub. Never put a finished file in `work/`: Git ignores that folder and the cleanup deletes scratch files there. (`build_md.py` has not been run yet; see "Testing status".)
+The output goes to `channels/nukeit/transcripts/combined/` so that it is saved to GitHub. Never put a finished file in `work/`: Git ignores that folder and the cleanup deletes scratch files there. (`build_md.py` has not been run yet; see "Testing status".)
 
 ### Step 6: Save, then clean up
 
@@ -231,9 +231,9 @@ Makes a PDF of a reel script that looks exactly like the approved Reel 1 PDF. Ma
 ```bash
 # Check: rebuild Reel 1 into a test file (same 2 pages as the approved PDF).
 # Never overwrite the approved Reel1_Anirudh_Hukum_Script.pdf.
-.venv/Scripts/python tools/make_script_pdf.py nukeit/scripts/reels/Reel1_Anirudh_Hukum_Script.md work/Reel1_check.pdf --title "Reel 1: Who owns Hukum?"
+.venv/Scripts/python tools/make_script_pdf.py channels/nukeit/scripts/reels/Reel1_Anirudh_Hukum_Script.md work/Reel1_check.pdf --title "Reel 1: Who owns Hukum?"
 # A new script:
-.venv/Scripts/python tools/make_script_pdf.py nukeit/scripts/reels/<Script>.md nukeit/scripts/reels/<Script>.pdf --title "Reel N: <short title>"
+.venv/Scripts/python tools/make_script_pdf.py channels/nukeit/scripts/reels/<Script>.md channels/nukeit/scripts/reels/<Script>.pdf --title "Reel N: <short title>"
 ```
 
 **What it does with the script file:**
@@ -262,10 +262,10 @@ Makes a PDF of a reel script that looks exactly like the approved Reel 1 PDF. Ma
 PYTHONIOENCODING=utf-8 .venv/Scripts/python tools/refresh_youtube_stats.py
 ```
 
-- It reads the video ids from `nukeit/data/longform_video_list.tsv`.
+- It reads the video ids from `channels/nukeit/data/longform_video_list.tsv`.
 - It asks YouTube for each video's details with yt-dlp (nothing is downloaded), waiting 3 to 7 s between videos.
 - It stops at once if YouTube starts blocking (HTTP 429).
-- It writes a new file, `nukeit/data/video_meta_<today>.json`. The Oct 2026 snapshot `video_meta.json` is never overwritten.
+- It writes a new file, `channels/nukeit/data/video_meta_<today>.json`. The Oct 2026 snapshot `video_meta.json` is never overwritten.
 - Then ask Claude to update `docs/STATS.md` from the new file, and save to GitHub.
 
 ---

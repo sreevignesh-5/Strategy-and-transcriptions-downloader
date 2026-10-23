@@ -12,9 +12,15 @@ Since 21 Oct 2026, everything lives in the private repo https://github.com/sreev
 - briefs, playbook, reel scripts, transcripts, stats data, research, Think School, tools, chat archive (archive/chats/);
 - start files: CLAUDE.md, docs/MASTER_GUIDE.md, docs/STARTER_PROMPTS.md.
 
-The local Desktop\Transcription download folder may be cleaned up, EXCEPT its audio\ and vocals\ folders, which the user keeps (decision 21 Oct 2026). Also keep Downloads\Nuke assets\auidos and every audio or video file. For everything else, use the repo paths (nukeit/..., tools/..., thinkschool/...).
+The local Desktop\Transcription download folder may be cleaned up, EXCEPT its audio\ and vocals\ folders, which the user keeps (decision 21 Oct 2026). Also keep Downloads\Nuke assets\auidos and every audio or video file. For everything else, use the repo paths (channels/nukeit/..., tools/..., channels/thinkschool/...).
 
 docs/claude_memory/ in the repo is the master copy of these memory notes. The local copy is in ~/.claude/projects/<slug>/memory/ (slug = the opened folder's full path with every character that is not a letter or digit replaced by '-'). When you add or change a memory, make the same edit in docs/claude_memory/ and push.
+
+**Save rule (user, 23 Oct 2026):** after EVERY change, push to GitHub without asking: the changed files, a PROJECT_HISTORY entry, any new preference in CLAUDE.md + docs/claude_memory (+ local memory), and fresh chat copies via `python tools/export_chat.py` (archive/chats/). The user wants the chat history and memory on GitHub so another computer can pull everything.
+
+**Channels:** one folder per channel in channels/ (nukeit/, thinkschool/). A new channel = copy channels/_template/ to channels/<name>/, fill its README, add it to channels/README.md.
+
+**Working copy:** this desktop chat's folder (Desktop\Transcription download) is NOT the repo (it only keeps audio/ and vocals/). Work in a clone: if none exists, `git clone -c core.longpaths=true https://github.com/sreevignesh5/Nuke-strategy-and-transcriptions-downloader <scratchpad>/repo`, then pull, edit, push there. Direct GitHub use without a local folder: Claude Code on the web (claude.ai/code).
 
 **Why:** the user pushed it to free laptop space and to work from other Claude accounts. They don't use Git themselves.
 **How to apply:**

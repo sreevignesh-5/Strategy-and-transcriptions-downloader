@@ -34,5 +34,5 @@ Do these 4 checks on every converted file. A file that fails (a), (b) or (c) is 
 The script `tools/tanglish_whisper/check_tanglish.py` runs (a) to (c) and prints the counts for (d):
 
 ```bash
-.venv/Scripts/python tools/tanglish_whisper/check_tanglish.py nukeit/transcripts/longform_tamil_script_whisper nukeit/transcripts/longform_tanglish <id>
+.venv/Scripts/python tools/tanglish_whisper/check_tanglish.py channels/nukeit/transcripts/longform_tamil_script_whisper channels/nukeit/transcripts/longform_tanglish <id>
 ```

@@ -1,7 +1,7 @@
 """Step 4 check: compare each Tanglish file with its raw Whisper file before saving.
 
 Run from the repo root:
-  .venv/Scripts/python tools/tanglish_whisper/check_tanglish.py nukeit/transcripts/longform_tamil_script_whisper nukeit/transcripts/longform_tanglish [id ...]
+  .venv/Scripts/python tools/tanglish_whisper/check_tanglish.py channels/nukeit/transcripts/longform_tamil_script_whisper channels/nukeit/transcripts/longform_tanglish [id ...]
 
 With no ids it checks every <id>.txt that exists in both folders. For each file it checks:
   (a) the same number of lines as the raw file;

@@ -90,21 +90,23 @@ Nuke-strategy-and-transcriptions-downloader/
 │   ├── STATS.md           key numbers (channel, videos, reels, Shorts)
 │   ├── DATA_INVENTORY.md  every file and what it is
 │   └── claude_memory/     Claude's memory notes (copied into a new account by Prompt 1)
-├── nukeit/
-│   ├── briefs/            long-form brief + reels brief (HTML pages)
-│   │   └── archive/       older brief versions (long-form v1)
-│   ├── playbook/          how NukeIt writes scripts (read before writing any script)
-│   ├── scripts/reels/     reel scripts (Reel 1 final + PDF, Reel 2 draft)
-│   ├── transcripts/       12 long-form videos (the quiz has none) + 68 reels, in Tanglish
-│   ├── data/              views, likes, comments for all videos/reels/Shorts
-│   ├── research/          fact-check logs for reels AND long-form (DO NOT SAY list), backlog, reels decode
-│   │   ├── source_documents/  original sources (PVR Inox, pink tax, Tirupati hair,
-│   │   │                      TN electricity tariff, TNAU vegetable prices, UPI MDR, CSK/IPL, Campa/Kali)
-│   │   └── analysis_scripts/  small scripts that worked out the numbers
-│   └── source_files/      original PDFs and HTML we were given
-├── thinkschool/           Think School: 199 transcripts + analysis
-│   ├── research_engine/   your "Case Study Machine" page (research blueprint)
-│   └── extra_versions/    older and compressed copies (see Part 8)
+├── channels/              one folder per channel (all strategy lives here)
+│   ├── nukeit/
+│   │   ├── briefs/            long-form brief + reels brief (HTML pages)
+│   │   │   └── archive/       older brief versions (long-form v1)
+│   │   ├── playbook/          how NukeIt writes scripts (read before writing any script)
+│   │   ├── scripts/reels/     reel scripts (Reel 1 final + PDF, Reel 2 draft)
+│   │   ├── transcripts/       12 long-form videos (the quiz has none) + 68 reels, in Tanglish
+│   │   ├── data/              views, likes, comments for all videos/reels/Shorts
+│   │   ├── research/          fact-check logs for reels AND long-form (DO NOT SAY list), backlog, reels decode
+│   │   │   ├── source_documents/  original sources (PVR Inox, pink tax, Tirupati hair,
+│   │   │   │                      TN electricity tariff, TNAU vegetable prices, UPI MDR, CSK/IPL, Campa/Kali)
+│   │   │   └── analysis_scripts/  small scripts that worked out the numbers
+│   │   └── source_files/      original PDFs and HTML we were given
+│   ├── thinkschool/       Think School: 199 transcripts + analysis
+│   │   ├── research_engine/   your "Case Study Machine" page (research blueprint)
+│   │   └── extra_versions/    older and compressed copies (see Part 8)
+│   └── _template/         empty starter: copied to channels/<new-channel>/ for each new channel
 ├── other/                 one-off items (Instagram reel DeLw2M6mx8n transcript)
 ├── tools/
 │   ├── youtube_captions/  YouTube caption downloader (any channel)
@@ -115,7 +117,7 @@ Nuke-strategy-and-transcriptions-downloader/
 │   ├── setup_*.ps1/.sh    installs everything the tools need
 │   └── cleanup_*.ps1/.sh  deletes the big rebuildable stuff (keeps your audio)
 └── archive/
-    ├── chats/             readable copies of all 3 chats (see Part 3)
+    ├── chats/             readable copies of every chat (kept up to date on every save)
     ├── session-export-*.zip            raw exports of the chats
     ├── chat1_thinkschool_working_files/ chat 1 scratch files (history only)
     ├── conversation_readable.md        older readable copy (stops on 21 Oct)
@@ -143,16 +145,16 @@ Nuke-strategy-and-transcriptions-downloader/
 
 | Phase | Chat | Goal | Result (where it is now) |
 |---|---|---|---|
-| **1. Think School transcripts** | 1 | Download transcripts of Think School's 200 latest solo case studies (10-40 min, no podcasts) safely | 199 transcripts: `thinkschool/ThinkSchool_Transcripts_199.md` (#164 is age-restricted, see Part 10) |
-| **2. Think School analysis** | 1 | Find the research and storytelling patterns behind Think School case studies, so you can build your own "research engine like Think School" | `thinkschool/ThinkSchool_Analysis_and_Findings.md`, `findings.md` (section 1.9 is the research-engine blueprint), `analysis_notes/` |
-| **3. Claude Project files** | 1 | Pack everything into 2 full files for a Claude Project: 1 for transcripts, 1 for analysis and findings | `thinkschool/ThinkSchool_Analysis_and_Findings.md` (findings + index + per-video notes, about 83,000 words) and `thinkschool/ThinkSchool_Transcripts_199.md` (all 199 transcripts, about 683,000 words) |
+| **1. Think School transcripts** | 1 | Download transcripts of Think School's 200 latest solo case studies (10-40 min, no podcasts) safely | 199 transcripts: `channels/thinkschool/ThinkSchool_Transcripts_199.md` (#164 is age-restricted, see Part 10) |
+| **2. Think School analysis** | 1 | Find the research and storytelling patterns behind Think School case studies, so you can build your own "research engine like Think School" | `channels/thinkschool/ThinkSchool_Analysis_and_Findings.md`, `findings.md` (section 1.9 is the research-engine blueprint), `analysis_notes/` |
+| **3. Claude Project files** | 1 | Pack everything into 2 full files for a Claude Project: 1 for transcripts, 1 for analysis and findings | `channels/thinkschool/ThinkSchool_Analysis_and_Findings.md` (findings + index + per-video notes, about 83,000 words) and `channels/thinkschool/ThinkSchool_Transcripts_199.md` (all 199 transcripts, about 683,000 words) |
 | **4. Runbook for a senior** | 1 | A file that lets anyone re-run the caption download from Claude Code without failing | `tools/youtube_captions/YouTube_Transcript_Runbook.md` |
 | **Extra: Instagram reel** | 1 | Transcript of reel `DeLw2M6mx8n` | `other/instagram_reel_DeLw2M6mx8n_transcript.md` (lost with the old folder, recovered from the chat history on 21 Oct 2026) |
-| **5. NukeIt long-form transcripts** | 2 | Accurate Tanglish transcripts of NukeIt's long videos (YouTube has no Tamil captions, so we built a Whisper pipeline) | All 12 talking videos covered (7 from our pipeline + 6 from Gemini, with 1 overlap): `nukeit/transcripts/` (see its README) |
-| **6. Long-form topic brief** | 2, finished in 3 | 6 new long-form topics the founder will love, in NukeIt style, fact-checked | `nukeit/briefs/nukeit_topic_brief.html` (first version: `nukeit/briefs/archive/`) |
-| **7. Reels topic brief** | 3 | Study all 68 reels, then 6 fresh short-form topics | `nukeit/briefs/nukeit_reels_brief.html` |
-| **8. Scripting decode** | 3 | Line-by-line decode of how NukeIt writes: hook, curiosity, payoff, CTA | `nukeit/playbook/nukeit_scripting_playbook.md` |
-| **9. Reel scripts** | 3 | Reel 1 (Anirudh/Hukum) final; Reel 2 (Zoho) draft | `nukeit/scripts/reels/` |
+| **5. NukeIt long-form transcripts** | 2 | Accurate Tanglish transcripts of NukeIt's long videos (YouTube has no Tamil captions, so we built a Whisper pipeline) | All 12 talking videos covered (7 from our pipeline + 6 from Gemini, with 1 overlap): `channels/nukeit/transcripts/` (see its README) |
+| **6. Long-form topic brief** | 2, finished in 3 | 6 new long-form topics the founder will love, in NukeIt style, fact-checked | `channels/nukeit/briefs/nukeit_topic_brief.html` (first version: `channels/nukeit/briefs/archive/`) |
+| **7. Reels topic brief** | 3 | Study all 68 reels, then 6 fresh short-form topics | `channels/nukeit/briefs/nukeit_reels_brief.html` |
+| **8. Scripting decode** | 3 | Line-by-line decode of how NukeIt writes: hook, curiosity, payoff, CTA | `channels/nukeit/playbook/nukeit_scripting_playbook.md` |
+| **9. Reel scripts** | 3 | Reel 1 (Anirudh/Hukum) final; Reel 2 (Zoho) draft | `channels/nukeit/scripts/reels/` |
 | **10. GitHub push** | 3 | Save everything here, free laptop space, make it usable from any account | This repo |
 | **11. Final check (21 Oct)** | 3 | Check every request, every file and the new-device steps before local cleanup | The fixes in these guides; raw notes in `archive/handover_audit_2026-10-21_raw_output.txt` |
 
@@ -173,7 +175,7 @@ The full story with dates and decisions is in [`PROJECT_HISTORY.md`](PROJECT_HIS
 **Claude should NOT:**
 - Use em dashes or en dashes, or emojis or icons in page layouts.
 - Invent numbers or present rumours as facts.
-- Repeat topics NukeIt already covered, unless it is a clearly new angle or news hook (check `docs/STATS.md`, the transcripts and `nukeit/research/longform_topic_backlog.md`).
+- Repeat topics NukeIt already covered, unless it is a clearly new angle or news hook (check `docs/STATS.md`, the transcripts and `channels/nukeit/research/longform_topic_backlog.md`).
 - Reproduce song lyrics.
 - Push passwords, API tokens, audio, or the big environments to GitHub.
 - Delete anything on the laptop without asking you first.
@@ -205,7 +207,7 @@ Python: use **3.14** (tested on 3.14.2). On a Mac, install Homebrew first (https
 | AI models | Whisper large-v3 about 3 GB + HTDemucs about 80 MB (+ Whisper medium about 1.5 GB, used only by tools/transcribe_skill; cache total 4.4 GB) | `C:\Users\<you>\.cache\huggingface` (Mac: `~/.cache/huggingface`) | No (downloads by itself on first run) |
 | Downloaded video audio | about 7 MB per video | `work/audio/` inside the repo folder | No (kept on your computer) |
 | Music-free vocals (WAV) | about 490 MB for 13 videos | `work/vocals/` inside the repo folder | No (kept on your computer) |
-| **Transcripts (the result)** | small | `nukeit/transcripts/` | **Yes**, save these to GitHub |
+| **Transcripts (the result)** | small | `channels/nukeit/transcripts/` | **Yes**, save these to GitHub |
 
 - Everything big lives **on your computer only**. GitHub stores just the small text results.
 - The Oct 2026 audio and vocals (13 videos) are on the original laptop at `Desktop\Transcription download\audio` and `Desktop\Transcription download\vocals`. You chose to keep them. They are not on GitHub.
@@ -240,7 +242,7 @@ They are **not** on GitHub. If they are deleted, they are gone.
 2. **Build the list, file by file.** A file goes on the list only if Claude has confirmed that the same content is on GitHub (an exact copy, or the same text). The big rebuildable items can also go on it: `.venv`, `.venv-demucs`, the model cache and the pip cache.
 3. **Show you the final list** (each path and its size), and get a clear **yes** from you.
 4. **Delete only the paths on the list.** Nothing else, and never a whole parent folder.
-5. **Special case:** `Downloads\Nuke assets\Insta saved html` (about 40 MB) must never go to GitHub, because it holds Instagram login data. Its useful content is saved in `nukeit/data/instagram_reels_grid_2026-10-20.tsv` and the profile snapshot in `docs/STATS.md`. Delete it only if you say yes to it by name.
+5. **Special case:** `Downloads\Nuke assets\Insta saved html` (about 40 MB) must never go to GitHub, because it holds Instagram login data. Its useful content is saved in `channels/nukeit/data/instagram_reels_grid_2026-10-20.tsv` and the profile snapshot in `docs/STATS.md`. Delete it only if you say yes to it by name.
 
 ### The steps
 
@@ -283,16 +285,16 @@ Always open **the same repo folder** (the one with `CLAUDE.md`) in the Code tab.
    - **If GitHub is not offered:** download each file from the GitHub website, then upload it.
 
    The files:
-   - `nukeit/playbook/nukeit_scripting_playbook.md` (most important);
+   - `channels/nukeit/playbook/nukeit_scripting_playbook.md` (most important);
    - `docs/claude_memory/nukeit-deliverable-preferences.md`;
    - `docs/STATS.md`;
-   - `nukeit/transcripts/reels_68_tanglish.txt`;
-   - the long-form transcripts you need (in `nukeit/transcripts/longform_tanglish/`);
-   - the scripts in `nukeit/scripts/reels/`, as examples of the voice.
+   - `channels/nukeit/transcripts/reels_68_tanglish.txt`;
+   - the long-form transcripts you need (in `channels/nukeit/transcripts/longform_tanglish/`);
+   - the scripts in `channels/nukeit/scripts/reels/`, as examples of the voice.
 4. **For Think School work** (a separate Project is best):
-   - Add `thinkschool/ThinkSchool_Analysis_and_Findings.md` first, and start every question there. It already sums up every video.
-   - Then add `thinkschool/ThinkSchool_Transcripts_199.md`. It is very big (about 683,000 words), so ask about one video at a time, by its number or title (for example "video #057").
-   - Use `thinkschool/extra_versions/` only if the Project refuses the big file. Its `_40K` and `_context_optimized` files were not made in these chats (origin unknown; found in Downloads, dated 4 Oct 2026). Its `_first_version` file is an earlier copy of the analysis file.
+   - Add `channels/thinkschool/ThinkSchool_Analysis_and_Findings.md` first, and start every question there. It already sums up every video.
+   - Then add `channels/thinkschool/ThinkSchool_Transcripts_199.md`. It is very big (about 683,000 words), so ask about one video at a time, by its number or title (for example "video #057").
+   - Use `channels/thinkschool/extra_versions/` only if the Project refuses the big file. Its `_40K` and `_context_optimized` files were not made in these chats (origin unknown; found in Downloads, dated 4 Oct 2026). Its `_first_version` file is an earlier copy of the analysis file.
 
 ---
 
@@ -308,7 +310,7 @@ Always open **the same repo folder** (the one with `CLAUDE.md`) in the Code tab.
 | "Author identity unknown" or "Please tell me who you are" when saving | Git doesn't know your name on this computer. Claude asks you once for your name and email, and sets them for this repo only (Part 1, Step 3). |
 | "git is not recognized" | Git isn't installed. See Part 1, Step 1, then restart the Claude app. |
 | Claude can't find `CLAUDE.md`, or `git pull` says "not a git repository" | You opened the wrong folder. Open the folder that contains `CLAUDE.md`. |
-| Claude says it **can't update a brief link**, or the link won't open | The claude.ai/artifact links (`3SnHc6sWvrtTCShXUDquBR`, `SDTHyRgXJN3i74oycje1iA`) belong to your **old** Claude account. From another account, Claude edits `nukeit/briefs/*.html`, publishes it as a **new** page, updates `README.md` and the memory note, and pushes. Then **share the new link with the founder again**: the old link will not update, and it stops working if the old account is closed. Optional, before closing the old account: save the long-form page's older versions from its version history. |
+| Claude says it **can't update a brief link**, or the link won't open | The claude.ai/artifact links (`3SnHc6sWvrtTCShXUDquBR`, `SDTHyRgXJN3i74oycje1iA`) belong to your **old** Claude account. From another account, Claude edits `channels/nukeit/briefs/*.html`, publishes it as a **new** page, updates `README.md` and the memory note, and pushes. Then **share the new link with the founder again**: the old link will not update, and it stops working if the old account is closed. Optional, before closing the old account: save the long-form page's older versions from its version history. |
 | YouTube says "IpBlocked" or "429 Too Many Requests" | YouTube blocked your internet for a while. Stop. Wait a few hours, use another network, or use Apify (cloud). **Never** use free proxies or browser cookies. |
 | Whisper is very slow | There's no NVIDIA GPU, so it runs on the CPU (about 10x slower). It should work (not yet tested). Run it overnight or use fewer videos. |
 | "CUDA" or "cudnn" errors | Run the setup script again. It installs the GPU libraries inside `.venv`. |
@@ -328,9 +330,9 @@ Always open **the same repo folder** (the one with `CLAUDE.md`) in the Code tab.
 2. **Reel 2 (Zoho):** this is a draft. Read it, edit it, then ask Claude to make the PDF with the script PDF maker (same style as Reel 1, with Prabha as speaker and no colour highlight):
    `python tools/make_script_pdf.py <in.md> <out.pdf> --title "..." --subtitle "..."`
    (Claude runs it with the `.venv` Python, because it needs the reportlab package from setup.)
-3. **Reel 1 open accuracy point:** Layer 1 says "So, Sun pictures dhan hukum ku owner." Sun Pictures owns the **recording** (the master), not the composition. Ask the user if they want a small wording fix, for example "So, Hukum recording-ku owner Sun Pictures." Never change the approved script without their yes. Claude's full Reel 1 review and the decision are in `nukeit/scripts/reels/Reel1_review_notes.md` (earlier drafts: `nukeit/scripts/reels/drafts/`).
-4. **Reels 3-6:** write scripts for the remaining reels-brief topics (jewellery "wastage" line, Tirupati hair, pink tax, wedding cost vs education). Use the playbook and score each script on its 24-point checklist (20 or more to shoot). The original sources for pink tax and Tirupati hair are in `nukeit/research/source_documents/`.
-5. **Reserve reel topics** (already fact-checked; refresh the dates and numbers before use). Details are in the `verified` list of `nukeit/research/reels_topic_research_and_factcheck.json`:
+3. **Reel 1 open accuracy point:** Layer 1 says "So, Sun pictures dhan hukum ku owner." Sun Pictures owns the **recording** (the master), not the composition. Ask the user if they want a small wording fix, for example "So, Hukum recording-ku owner Sun Pictures." Never change the approved script without their yes. Claude's full Reel 1 review and the decision are in `channels/nukeit/scripts/reels/Reel1_review_notes.md` (earlier drafts: `channels/nukeit/scripts/reels/drafts/`).
+4. **Reels 3-6:** write scripts for the remaining reels-brief topics (jewellery "wastage" line, Tirupati hair, pink tax, wedding cost vs education). Use the playbook and score each script on its 24-point checklist (20 or more to shoot). The original sources for pink tax and Tirupati hair are in `channels/nukeit/research/source_documents/`.
+5. **Reserve reel topics** (already fact-checked; refresh the dates and numbers before use). Details are in the `verified` list of `channels/nukeit/research/reels_topic_research_and_factcheck.json`:
    - `tre-04`: an EMI that doesn't change isn't safe. If you don't choose, the bank keeps the EMI and extends the loan (about 11 more EMIs on a 20-year loan). It is disclosed, but easy to miss.
    - `tam-01`: why chicken prices crash during Purattasi and jump the week after.
    - `tre-08`: why tomato prices swing (the Cobweb Theorem: farmers sow from today's price, and the crop reaches the market months later). Pull fresh Agmarknet prices before quoting any number.
@@ -338,11 +340,11 @@ Always open **the same repo folder** (the one with `CLAUDE.md`) in the Code tab.
    - **Do not use `tre-02`** (Deepavali omni-bus fares): you dropped it because the founder had used it as an example.
 6. **Long-form scripts:** expand the approved long-form picks (Sun TV, CSK, Campa, Diwali discount, MRF, Hatsun) into full scripts.
 7. **Re-check fast-moving facts before shooting:** for example, the Anirudh and Kaviya Maran reception (21 Nov 2026) and any auction or fee dates.
-8. **Think School (optional):** use the 13-step blueprint in `thinkschool/findings.md` section 1.9 as the research engine for new topics (Prompt 12). Your "Case Study Machine" page is now in `thinkschool/research_engine/Case_Study_Machine.html`.
-9. **Before moving to a Claude account outside your current organisation:** export the two account-level skills `case-study-research-engine` and `case-study-script-writer`. They live in this Claude account, not on the laptop or in this repo, so they will not follow you. Save their text in `thinkschool/research_engine/` and push.
-10. **Opening words:** ask whether to restore the words the zigzag pass dropped from your dictated openings (see `nukeit/briefs/longform_openings_user_text.md`).
+8. **Think School (optional):** use the 13-step blueprint in `channels/thinkschool/findings.md` section 1.9 as the research engine for new topics (Prompt 12). Your "Case Study Machine" page is now in `channels/thinkschool/research_engine/Case_Study_Machine.html`.
+9. **Before moving to a Claude account outside your current organisation:** export the two account-level skills `case-study-research-engine` and `case-study-script-writer`. They live in this Claude account, not on the laptop or in this repo, so they will not follow you. Save their text in `channels/thinkschool/research_engine/` and push.
+10. **Opening words:** ask whether to restore the words the zigzag pass dropped from your dictated openings (see `channels/nukeit/briefs/longform_openings_user_text.md`).
 11. **Missing items:**
     - Instagram reel `DeLw2M6mx8n` transcript: recovered 21 Oct 2026, see `other/instagram_reel_DeLw2M6mx8n_transcript.md`. Nothing to do.
     - The brand-quiz video `Y2C-jaKBiFU` has no transcript (it's a game format).
-    - Think School **#164**, "How Israel-Palestine War could Shake the World Economy?" (https://www.youtube.com/watch?v=cT93a0ENcqg), has no transcript because it is age-restricted. The only way: open it while signed in to YouTube, click **...more**, then **Show transcript**, and copy the text. Then ask Claude to add it as #164 in `thinkschool/ThinkSchool_Transcripts_199.md`. Never use cookies.
+    - Think School **#164**, "How Israel-Palestine War could Shake the World Economy?" (https://www.youtube.com/watch?v=cT93a0ENcqg), has no transcript because it is age-restricted. The only way: open it while signed in to YouTube, click **...more**, then **Show transcript**, and copy the text. Then ask Claude to add it as #164 in `channels/thinkschool/ThinkSchool_Transcripts_199.md`. Never use cookies.
 11. **Keep this repo updated:** after each new brief or script, say "save to GitHub".

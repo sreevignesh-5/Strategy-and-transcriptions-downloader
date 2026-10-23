@@ -4,17 +4,17 @@
 Run from the repo root with the main environment (Windows shown; Mac/Linux use .venv/bin/python):
   PYTHONIOENCODING=utf-8 .venv/Scripts/python tools/refresh_youtube_stats.py
 
-It reads the video ids from nukeit/data/longform_video_list.tsv (id <TAB> seconds <TAB> title),
+It reads the video ids from channels/nukeit/data/longform_video_list.tsv (id <TAB> seconds <TAB> title),
 asks YouTube for each video's details with yt-dlp (nothing is downloaded), waits 3 to 7 seconds
 between videos, and stops at once if YouTube starts blocking (HTTP 429).
 
-It writes a NEW file, nukeit/data/video_meta_<today>.json, with the same fields as the Oct 2026
-snapshot (nukeit/data/video_meta.json), which it never overwrites. Afterwards, ask Claude to
+It writes a NEW file, channels/nukeit/data/video_meta_<today>.json, with the same fields as the Oct 2026
+snapshot (channels/nukeit/data/video_meta.json), which it never overwrites. Afterwards, ask Claude to
 update docs/STATS.md from the new file.
 
 Options:
-  --list FILE   the id list to read (default: nukeit/data/longform_video_list.tsv)
-  --out FILE    where to write (default: nukeit/data/video_meta_<today>.json)
+  --list FILE   the id list to read (default: channels/nukeit/data/longform_video_list.tsv)
+  --out FILE    where to write (default: channels/nukeit/data/video_meta_<today>.json)
 """
 import argparse
 import json
