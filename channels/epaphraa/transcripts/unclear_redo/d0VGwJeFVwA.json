@@ -1,0 +1,112 @@
+{
+ "id": "d0VGwJeFVwA",
+ "windows": [
+  {
+   "start": 168.38,
+   "end": 172.46,
+   "lines": [
+    76
+   ],
+   "detected": "ta",
+   "p_en": 0.013,
+   "p_ta": 0.968,
+   "used": "ta",
+   "text": "அவங்களும் நம்மை மாதிரி ஒரு உயிர் அப்படின்கு புரிதல் இல்லாமல் இருக்குற ஒரு பான் அடிக்டு"
+  },
+  {
+   "start": 246.46,
+   "end": 248.68,
+   "lines": [
+    101
+   ],
+   "detected": "ta",
+   "p_en": 0.005,
+   "p_ta": 0.991,
+   "used": "ta",
+   "text": "மேகா கேக்கிறான் ரொம்பவே அதைப் பாத்து வியப்பாகிறான்"
+  },
+  {
+   "start": 319.74,
+   "end": 322.3,
+   "lines": [
+    117
+   ],
+   "detected": "ta",
+   "p_en": 0.006,
+   "p_ta": 0.987,
+   "used": "ta",
+   "text": "அதாவது அஞ்சில ஒரு பெண்ணாட்டி தாங்க ரொம்ப நார்மல்"
+  },
+  {
+   "start": 522.72,
+   "end": 524.48,
+   "lines": [
+    179
+   ],
+   "detected": "ta",
+   "p_en": 0.002,
+   "p_ta": 0.993,
+   "used": "ta",
+   "text": "பாவ்புள்ளா இருக்குற இரண்டு பேருமே பாத்துறோம்"
+  },
+  {
+   "start": 622.11,
+   "end": 625.01,
+   "lines": [
+    218
+   ],
+   "detected": "ta",
+   "p_en": 0.003,
+   "p_ta": 0.989,
+   "used": "ta",
+   "text": "இளந்து, அந்த ஒரு தப்பான விஷயத்தில் action எடுக்கிறாம்."
+  },
+  {
+   "start": 662.99,
+   "end": 666.89,
+   "lines": [
+    230
+   ],
+   "detected": "ta",
+   "p_en": 0.011,
+   "p_ta": 0.973,
+   "used": "ta",
+   "text": "நான் யூஜுலாவே அவங்களோட பிஹேவியர் அப்புசிஸ் ஜெண்டர் கிட்ட மும்ப அக்கரிசிவாதா இருந்துக்கு"
+  },
+  {
+   "start": 701.49,
+   "end": 713.44,
+   "lines": [
+    241,
+    242,
+    243,
+    244,
+    245
+   ],
+   "detected": "ur",
+   "p_en": 0.066,
+   "p_ta": 0.001,
+   "used": "en",
+   "text": "They never clap with one hand, they clap with both hands. If there is a single girl at night at 9 o'clock, it means that there is a new girl. Boys are more responsible for the rape than girls."
+  },
+  {
+   "start": 730.08,
+   "end": 748.12,
+   "lines": [
+    255,
+    256,
+    257,
+    258,
+    259,
+    260,
+    261,
+    262
+   ],
+   "detected": "ur",
+   "p_en": 0.129,
+   "p_ta": 0.001,
+   "used": "en",
+   "text": "If she was a 12-year-old or 15-year-old girl, she wouldn't have been a rapist. What does he say then? Then, both of them would have been Raza Bandi. It's a saying that a good party doesn't end, both of them end in a bad way. Men and women make mistakes. Yes, and in rape cases, girls make mistakes. Girls also make mistakes, that's why rape happens."
+  }
+ ]
+}

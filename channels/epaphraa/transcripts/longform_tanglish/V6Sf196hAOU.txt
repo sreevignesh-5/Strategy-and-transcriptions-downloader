@@ -15,9 +15,9 @@
 [0:26] by 2030 it will be completely irrelevant appadinu naa sollala
 [0:30] but World Economic Forum release panna indha report-la mention pannirukkaanga
 [0:34] so AI unga job replace pannaadhu
-[0:36] aanaal ungal vilakkil irukkum thavaraana sikkalgal kattippaar seiyavendum [unclear]
-[0:39] 2015 job market-ingalil andha seyal seyal seidhirukkeergalaa? [unclear]
-[0:43] 2025 job market-ingalil andha seyal seyal seyal seidhirukkeergalaa? [unclear]
+[0:36] But unga resume-la irukkum thappaana skills kandippaa replace pannum. so idhu request [?] ennanna, 2015-la irundha andha job market-ukku neenga prepare aayittu irukkeengalaa, illa 2025-la innaikku irukkira time-ku unga skillset prepare aayittu irukkaa [re-transcribed]
+[0:39] [merged into previous line]
+[0:43] [merged into previous line]
 [0:47] indha video-oda end-la you will have an answer to this question
 [0:50] because I am going to break down the outdated skill that is quietly killing your potential career
 [0:54] and top companies edhirpaakkura 7 future proof skills
@@ -60,14 +60,14 @@
 [2:37] yenna indha lunch prepare panradhukkulla irukkura ovvoru task-oda timing, andha sequence-a purinjukittu
 [2:41] adhukku etha maadhiri ovvonnaiyum 1st, 2nd-nu organise panni
 [2:45] eventually-la usual-aa maathi maathi pannumbodhu oru one hour edukkura process-a ivanga regular-aa panradhunaala 30 minutes-la [?] mudichukoduppaanga.
-[2:51] yaarum anaithum prachanaigalai nendru badhil therivittuviduvaargal. [unclear]
+[2:51] because they knew the entire process. [re-transcribed]
 [2:53] ippo idhe skill-a oru billion dollar company-ku apply panni vandha oru product dhaan
 [2:57] OYO by Ritesh Agarwal
 [2:59] avar nenachirundhaa verum oru hotel booking app mattum pannirukkalaam
 [3:01] hotel booking app yaaru venaalum pannirukkalaam
 [3:03] but the reason why OYO stood out is because of so many other reasons
 [3:07] customers eppadi oru room [?] search panraanga, book panraanga, stay panraanga, review panraanga-nu idha oru set-aa analyse pannaanga.
-[3:13] indha idathula ellaar koduthukondu innoru search poyum niraiya hotels-oda [?] partnership pottu, [unclear]
+[3:13] And indha idaththil ellaarum stop pannumbodhu innoru step poy niraiya hotels-oda partnership vaiththu, [re-transcribed]
 [3:18] andha hotel-la irukkura staff-ku training kodukkuradhu
 [3:21] pricing, cleanliness ellaam anga irukkura experience-ku overall-aa guide panradhu-nu
 [3:25] andha entire process-ku he built the system
@@ -80,16 +80,16 @@
 [3:43] neengal seidhadhukku munnaal enna nadandhadhu?
 [3:46] neengal seidhadhukku appuram andha velai enge sella pogiradhu endru purindhu kollungal.
 [3:49] unnudaiya niruvanathirku indha vishayam eppadi udhavi seiyavendum endru therindhukollungal.
-[3:54] neengal oru niruvanathil neengal oru vaaganamaaga irukkaamal ungal niruvanathil ungalai vaaichikkiren. [unclear]
-[4:00] andha unavum AI & Big Data Fluency. [unclear]
-[4:03] McDonald's-um AI vaaichinil anaithum adhudhaan ulladhu. [unclear]
-[4:06] and indha AI-a sariyaa [?] use panna therinjavanga [unclear]
-[4:08] naangu avargal migavum vaazhndhu vaazhkaiyaanathai maatrugiraargal [unclear]
+[3:54] neengal oru kuzhuvil udhaviyaaga irukkaadhaal neengal oru parisaanathirkaaga irukkaamal ungal kuzhuviyai ungalai anuppugira porulil iruppeergal. prachanaiyaaga irukkum thayaarththirukkum AI & Big Data Fluency. aamaam AI vilaiyil illai, adhu unmaiyil irukkiradhu. And indha AI-a proper-aa [?] use panna therinjavanga, efficient-aa maaruradha thaandi, I think they will be 10x more valuable than what they are today. [unclear] [re-transcribed]
+[4:00] [merged into previous line]
+[4:03] [merged into previous line]
+[4:06] [merged into previous line]
+[4:08] [merged into previous line]
 [4:12] oru unmaiyaana vishayam kodukkanum appadinnaa
 [4:14] AI-a appadi nenachaa ellaarum tech company-la irukkum-nu naama nenaikkirom
-[4:17] aana McDonald's-la kooda AI-a bayangara efficient-aa udhavi seidhu, avanga migavum prachanaiyaaga irukkiraargal [unclear]
+[4:17] aanaa McDonald's-la kooda AI-a bayangara efficient-aa use panni, avargal migavum sariyaaga irukkiraargal. [unclear] [re-transcribed]
 [4:22] 2020-la McDonald's Dynamic Yield appadingra oru AI company-a acquire panni, AI udhavi seidhu digital menu board vaikka aarambichaanga
-[4:30] indha board-um andha vaadikkaiyaalargalin paadhukaadu porul, andha neram, andru irukkum weather [?], andha kuruppu, idhai ellaam paathukittu andha menu-va avangalukku etha maadhiri thaanaaga anumaiyaaga vaadikkaiyaal seivaamaa [unclear]
+[4:30] indha board andha customer-oda historic buying behaviour, andha time of the day, andru irukkura weather, andha traffic, idhellaam base panni andha menu-va avarukku etha maadhiri dynamic-aa display pannumaam, so [re-transcribed]
 [4:40] oru cold morning-la neenga adha poi visit pannumbodhu maybe-aa andha menu ungalukku oru hot coffee and nalla oru burger-a kaattalaam
 [4:45] illa oru hot day-la oru nalla oru cool drink-a avanga kaattalaam
 [4:48] idha Canada-la test pannumbodhu avangaludaiya sales-la nalla thirumbatha avangalukku therinjiduchu.
@@ -152,10 +152,10 @@
 [7:57] but conversions adhe maadhiri dhaan irundhuchu
 [7:59] but naanga ellaarum inga focus pannumbodhu
 [8:01] en team-la irundha oru paiyan
-[8:02] leads vaangum poruliyil kudhudhiyalaaga payanpaduthadhaiyirundhu koora vendum [unclear]
-[8:09] virumbugalai leads prachanai endru sonnavargalai pondrana [unclear]
-[8:13] adhanaala migavum puthiyamaaga payanpaduthadhaiyirundhu koorinom [unclear]
-[8:17] idhudhaan angaiyum adhuvom [unclear]
+[8:02] leads varum endra Google padhil [?] kandupidichaan. Are you interested in buying the product any time soon? appadindru ketkum padhil [?] irukkiradhu. ingu 'No' [?] endru kannupikkum mudhal leads varum endru kandupidichaan. adhanaalthaan ingu thevaiyillaamal niraiya leads-RIA matrum kaankiyaththu kandupiththom. idhudhaan analytical thinking ulladhu. [unclear] [re-transcribed]
+[8:09] [merged into previous line]
+[8:13] [merged into previous line]
+[8:17] [merged into previous line]
 [8:19] adhaavadhu oru question ketta udane thakkunu react panni idhudhaan conclusion appadinu jump pannaama
 [8:23] en team-la irukkura indha person yen problem veru engaiyaavadhu irukkakoodaadhu
 [8:27] yen namma inga mattum dhaan paakkurom-nu thakkunu react pannaama
@@ -167,7 +167,7 @@
 [9:07] But unfortunately, niraiya per system 2-a activate panradhu illa.
 [9:11] aanaal neengal appadi irukkakkoodaadhu enbadharkaaga, naan ungalukku migavum theriyamaana vishayam kodukkiren [unclear]
 [9:14] neengal oru nigazhchiyai social media-la padikkireergal
-[9:17] oru mukkiyaalar 100 million veliyil veliyirukkiraar endru pottirukkiraar [unclear]
+[9:17] oru startup 100 million dollars raise pannirukkaa-nu pottirukkaanga ippa [re-transcribed]
 [9:20] ippo system 1 idha paathu, 100 million dollars it's such a big number
 [9:23] so andha startup romba successful-aa aagittu irukkum
 [9:25] they must be a winner-nu assume pannuvaanga
@@ -182,33 +182,33 @@
 [10:13] adhukku apram prices-a ethikkalaam-nu ninaikkiraargal
 [10:15] ippo neengal adhe 100 million dollar
 [10:17] headline-a thiruppi paatheenga appadinna
-[10:19] poruthukkum andha mudhalaaliyai matrum seiyavendum [unclear]
+[10:19] perception about the same headline will be changed. [re-transcribed]
 [10:22] aanaal naama edhuvume pannala, naama yen sonnom
 [10:25] andha velai 30 seconds-la mothha picture-aiyum [?] thalaikeezha maathirukku.
-[10:28] andha velai andhirokkiya paarkkam [unclear]
-[10:31] indru irukkum ulagil yaar ennai muyarchi kuzhumbugiraal, 1. endha evidence pudhi perugiraan endru kelungal [unclear]
+[10:28] and that's the power of analytical thinking. so, innaikku irukkura world-la yaar edhanai claim pannaalum, first, enna evidence appadinnu kelunga, and [re-transcribed]
+[10:31] [merged into previous line]
 [10:36] 2. 5 whys kelungal
-[10:38] uyarvaiyai ethu ezhithuvam vittaal, uyarvaiyai 2 varaiyil ezhithaal, uruvaagum. [unclear]
+[10:38] and make sure system 1-a vaiththu oru react mattum pannaamal system 2-ku switch aagi try to think and give answer [re-transcribed]
 [10:44] indha report padi next 5 years-la nalla answer panravangaloda indha maadhiri sharp-aa questions ketkira people will be ahead of a lot of people
 [10:51] fourth-aa namma list-la irukkura skill dhaan leadership and social influence
-[10:54] naam puthuvargal or koorinu kettomnaa niraiya pero, [unclear]
+[10:54] Let's be honest, namma leadership appadingra oru word-a kettomnaa niraiya per oru [re-transcribed]
 [10:58] TED talk kodukkura CEO, alladhu oru periya niruvanathin seyalpaar endru ninaithukkondiruppom.
-[11:02] aanaal 2025 naam puthuvargal koorinu kettomnaa niraiya pero, [unclear]
-[11:06] ungalukku periya veliye migavum azhaithadhu. [unclear]
-[11:08] ungalukku migavum ungalukku paarthirukkiradhu. [unclear]
+[11:02] But 2025-la leadership appadingra word-kkaana meaning romba change aayiduchu. And it's no longer about the title or designation. It's mostly about your influence. [re-transcribed]
+[11:06] [merged into previous line]
+[11:08] [merged into previous line]
 [11:10] ungalaal oruvaridam oru nalla sandhippadhai vaikka mudiyudhaa?
-[11:13] ungalaal oru ninaikkam peyar seiya mudiyudhaa? [unclear]
-[11:15] ungalaal oru niruvanathai ninaikka mudiyudhaa? [unclear]
-[11:19] adhu migavum prachanaiyaaga irukkum. [unclear]
+[11:13] ungalaal oru trust build panna mudiyudhaa? ungalaal oru group of people-a ellaam emotionally or strategically move panna vaikka mudiyudhaa? that matters more. [re-transcribed]
+[11:15] [merged into previous line]
+[11:19] [merged into previous line]
 [11:20] innum konjam naalgal evlovukku evlo AI-um niraiya tech vandhu indha maadhiri logical and repetitive task ellaam capture pannumbodhu
 [11:25] idhu maadhiri human influence will become more and more valuable
 [11:29] innaikkum naan thiruppi solren niraiya per indha AI use pannanum, use pannanum, technical skills dhaan important-nu nenachuttu irukkaanga
-[11:34] aanaal AI indha kurippugalai mukkiyamaaga maatruvidum [unclear]
-[11:37] aanaal oru niruvanaiyai vithukkolvadhu, andha niruvanaiyin vishayam seidhu [unclear]
-[11:40] avargalai niruvanathirku seivadhu idhai ellaam mattum manathirukkiraargal [unclear]
-[11:44] kaalaiyil, neengal AI edhu aserigam edhuvum suthiyaaga varugiradhu? [unclear]
-[11:48] aanaal athil adhai edhum suthiyaaga enni uyar edhum koppul thervadhu? [unclear]
-[11:51] andha suthiyai vaithu vision seivadhu, adhu vision-ai, ungal niruvanathirkaana niruvanargalikku paarthukkolvadhu, [unclear]
+[11:34] aanaal actually AI indha technical execution appaaththaa [?] maathirum, aanaal oru team-a guide panradho alladhu team-ku vision set panradho, avargalai influence panradhu idhellaame only humans can do. for example neenga AI-tta oru prompt kodutheenga, it will give you 20 strategies, but adhula edhu right strategy appadinnu oru human dhaan decide [?] pannuvaanga. andha strategy vaiththu vision seidhu seivadho, andha vision avanga team-la irukkura employees-ku transfer seivadho, [re-transcribed]
+[11:37] [merged into previous line]
+[11:40] [merged into previous line]
+[11:44] [merged into previous line]
+[11:48] [merged into previous line]
+[11:51] [merged into previous line]
 [11:57] ellaam andha team employees-a inspire panradhu
 [11:59] idhellaame AI panradhu romba kashtam
 [12:01] and only a true leader with influence can do all of these
@@ -218,7 +218,7 @@
 [12:14] veliya vandhu Tinder-a vida oru better-aana app create pannanum-ngradhukkaaga adha vida technically-aa niraiya vishayangal ellaam kondu vandhu oru app create pannala
 [12:21] adhukku badhilaa adhe maadhiri oru app, aana oru chinna change
 [12:24] inga rendu perukku match aanaalum onnu women ketkum mudhalil, ore oru kutti change-a kondu varaanga
-[12:30] idhu kondu vandhadhukkaana reason women theriyavillai [unclear]
+[12:30] andha rule [?] kondu vandhadhukkaana reason women don't feel safe where [unclear] [re-transcribed]
 [12:34] adha solve pannadhukku periya tech-laam vendaam, indha maadhiri oru chinna change kondu vandhaale podhum
 [12:39] andha appadi vandha app dhaan Bumble
 [12:42] 2021-la she became the youngest woman to take the company public at the age of 31
@@ -228,9 +228,9 @@
 [12:54] try to make yourself visible online
 [12:56] neenga enna katthukkureenga, neenga enna problem solve pannureenga appadingradhellaam
 [12:59] online-la edhaachu oru format-la it could be writing or it could be video
-[13:03] aanaal vilaiyaadiyaaga purindhu konde payirchiyai payirchiyai online [unclear]
-[13:06] indru kurai niraiya virumbugal oruvendum mattum vaarathulla [unclear]
-[13:10] LinkedIn post-a paathirundhaa yaaraavadhu kuzhu seidhu kondirukkalaam [unclear]
+[13:03] but some way or the other try to document it and share it online. innaikku time-la niraiya opportunities oru job portals-la mattum varadhilla. maybe unga LinkedIn post paaththu yaaraavadhu DM pannirukkalaam [re-transcribed]
+[13:06] [merged into previous line]
+[13:10] [merged into previous line]
 [13:12] neenga potta oru video paathu ungala pidichu
 [13:15] He would like to work with you
 [13:16] And unga podcast guest-um ungaludaiya client-aa kooda maaralaam

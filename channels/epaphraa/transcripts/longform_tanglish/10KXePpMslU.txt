@@ -5,17 +5,17 @@
 [0:15] oru product-kku neenga pay pannala appadinna anga product-e neenga
 [0:18] August 2026-la mattum UPI-la 2,400 crore transaction nadandhirukku ore oru maasathula
 [0:27] general-aa andha oru platform-a oru varushathukku run panradhukku mattume approximately ₹20,700 crore selavu thevaippadudhu
-[0:35] siriya thalaivukku velai mudhavu mudhalaaga velai indha bayam arumaikkaarargalirkaargal [unclear]
-[0:42] villin niruvanam avar engalidam indha perukkum metraaga irukkaayaa? [unclear]
-[0:45] enendraal kaatchiyaaraa ennai velai seiyavum theriyavillai. [unclear]
-[0:48] adharkku ellaarukkum oru mukkalaana seyaluvaagivittadhu. [unclear]
+[0:35] Mukkiyamaana [?] kelvi vandhu yaar indha selava paathukkiraan, yenna customer-aa naanume pay pannala [?], kadaikaarangalum adha pay pannala, ellaarukkume best option GPay-aa maarivittadhu [re-transcribed]
+[0:42] [merged into previous line]
+[0:45] [merged into previous line]
+[0:48] [merged into previous line]
 [0:49] vaarithu kaasa use panradhula avvalavu yaar thaan 20,700 [?] crore pay panraar appadingradhu thaan kelvi. Mottham vandhu oru aal idha thaangala, moonu periya aalunga thaangaraanga. Adhula mudhal vandhu Government. So 2020-kku munnaadiyume Government vandhu 0.3% oru transaction-ukku eduthu eduthirundhaan irundhirukkaanga. Ellaarukkum illa, naan ungalukku anuppitten-naa adhu prachanai illa [unclear]
 [1:05] oru merchant, adhaavadhu oru kadaikaarangitta, andha kaasa koduthaanga, appadinna, eduthirundhaan irundhirukkaanga, aanaal 2020-kku appuram suthamaa edukkradhe illa, adhukkappuram avanga eppadi vandhu idha samaalichirukkaanga appadinna, ovvoru varushamum banks-kku kaasa koduthirukkaanga,
-[1:35] indha vishayathil koduthirukkiraargal. [unclear]
-[1:37] indha vishayathil koduthirukkiraargal endraal [unclear]
-[1:39] indha vishayathil koduthirukkiraargal endraal [unclear]
-[1:41] indha vishayathil koduthirukkiraargal endraal [unclear]
-[1:43] indha vishayathil koduthirukkiraargal endraal [unclear]
+[1:35] Oru one tenth of the part vandhu government ippo koduthuttaanga. So second yaarum idhula vandhu ulla varaanga appadinna, bank and fintech companies. Fintech companies-naa, financial technology adhaavadhu, Google Pay, PhonePe, idhellaam [re-transcribed]
+[1:37] [merged into previous line]
+[1:39] [merged into previous line]
+[1:41] [merged into previous line]
+[1:43] [merged into previous line]
 [1:45] rendaavadhu [?] Fintech thaan ivangalume konjam andha cost vandhu ivanga bear pannikittaanga
 [1:49] andha 20,700 crore-la ivanga sila kaasaiyum ivanga spend pannirukkaanga
 [1:52] aanaa ivanga spend pannadhunaala ivanga periya thiyaagiyaa appadinna adhu illa
@@ -26,7 +26,7 @@
 [2:04] aanaa idhu enga irundhu aarambichadhu
 [2:05] enna matha country-laam indha maadhiri kidaiyaadhu
 [2:06] India-la mattum indha alavukku UPI vechu panrom
-[2:08] ulagathil nadakkum anaithaiyum-la 50% kaandippadhu Indians thaan [unclear]
+[2:08] In fact ulagathula nadakkura online transaction-la 50% contribute panradhu Indians thaan [re-transcribed]
 [2:13] ulagathilaye
 [2:14] indha UPI vandhu sudden-aa oru naal varala, idhukku moonu layer irundhirukku
 [2:18] idhula mudhal kaaranam Aadhaar appadingra andha Digital ID thaan, matter-u [?]
@@ -116,10 +116,10 @@
 [6:13] aanaa ivangaloda main product-um UPI-a facilitate panradhu thaan,
 [6:16] aanaa adhilirundhu oru kaasu kooda ivangalukku revenue-um illa,
 [6:19] appo ivangalukku eppadi thaan sambaadhikkiraan,
-[6:20] indha trick-u mudiyum. [unclear]
+[6:20] Paththiyungal pannum [?] oru trick ketnaan [?], free parking trick appadinnu naan sollalaam, adhu ippodhu [unclear] [re-transcribed]
 [6:28] ippodhu indha pakkathula Geetham irukku.
-[6:30] indha roadum arimaana otpanai irukkum [unclear]
-[6:31] mandi car-laam inga nippaattavum mudiyaadhu [unclear]
+[6:30] Andha road-um bayangara traffic-aa irukkum, vandi, car ellaam inga nippaattave mudiyaadhu [re-transcribed]
+[6:31] [merged into previous line]
 [6:33] aanaal Geetham-kku poneenga nichayam ulla,
 [6:35] valet [?] car parking irukkum
 [6:36] appadiye vandiya [?] eduthu ungalukku nippaatti koduthuduvaan
@@ -180,7 +180,7 @@
 [9:03] avanoda product-e nee thaane? Ippo ivvalavu pesinom correct-aa? Ippo yaaraavadhu oruvar idhukku pay panni thaane aaganum
 [9:08] andha oru mudivukku vandhu Government [?] vandhirundhaanga adhukku vandhu oru press release page appadingra maadhiri ondru koduthaanga
 [9:14] andha oru page-naala thaan indru mottha India-vume pechu nadandhuttu irukku.
-[9:19] transactions above rupees 2 thousand happen in anaalm [unclear]
+[9:19] Transactions above ₹2,000 have been announced. [re-transcribed]
 [9:22] starting [?] October 15, 2026 padi 0.4
 [9:26] indha alavil andha kattanam nirnayam seiyappattullathu.
 [9:29] adhula enna irukku appadingradha naan clear-aa solren
@@ -221,9 +221,9 @@
 [11:44] So, idhu vandhu periya kavalaippada vendiya vishayam illaiyaa?
 [11:47] niraiya selavazhikkravanga kitta thaan vandhu naanga ketkrom
 [11:49] engira maadhiri thaan oru positioning irundhuchu.
-[11:51] 4% aalaaru munnathaiyum 67% vinnidukkiradhu. [unclear]
-[11:54] mithuvarkku 33% andha 96% periyargaludaya panni peruttan vidikkiradhu. [unclear]
-[11:59] enna matter-nnaa naama ivangalukku periya periya poruttugalum ethanai ubavaaraadam ondril irukkum [unclear]
+[11:51] 4%-la transfer aagura overall amount-u thaan 67% irukkudhu, micham irukkura 33% thaan 96% people-oda money transfer irukku, ivanga periya periya amount-la ivanga transfer panradhu [re-transcribed]
+[11:54] [merged into previous line]
+[11:59] [merged into previous line]
 [12:02] ivangalaala thaan andha digital idhulaye niraiya kaasu pulangittu irukku correct-aa
 [12:06] ippo indha maadhiri government vandhu incentivize pannumbodhu
 [12:08] let's say oru billionaire irukkaannu vechukonga
@@ -259,7 +259,7 @@
 [13:15] merchant-kku thaan benefit aagudhu
 [13:16] adhanaal idha thakka vechukkanum endru kaakkum merchant ellaam idhukku OK solluvaanga
 [13:20] avangalukku indha oru charge-um
-[13:21] naan idha rivit kanniriyaaga seiven endraal, indha oru idhuvume illa [unclear]
+[13:21] Naan idha friend-kku anuppuren [?] endraal, adhula endha oru edhuvume illa [re-transcribed]
 [13:24] vilaiyai naam edhaavadhu seidhuvittom endraal
 [13:26] vaadikkaiyaalargal takkunu veru payment mode-kke poyiruvaanga.
 [13:28] avargalidam kaasu vaanguvadharkkum ivargalidam vaanguvadhu thaan sariyaa.

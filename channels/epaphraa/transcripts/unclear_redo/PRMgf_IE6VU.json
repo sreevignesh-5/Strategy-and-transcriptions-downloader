@@ -1,0 +1,53 @@
+{
+ "id": "PRMgf_IE6VU",
+ "windows": [
+  {
+   "start": 0.0,
+   "end": 4.36,
+   "lines": [
+    1
+   ],
+   "detected": "ur",
+   "p_en": 0.019,
+   "p_ta": 0.001,
+   "used": "en",
+   "text": "If there is any problem in the house or any problem in the house,"
+  },
+  {
+   "start": 168.91,
+   "end": 172.59,
+   "lines": [
+    46
+   ],
+   "detected": "ta",
+   "p_en": 0.01,
+   "p_ta": 0.932,
+   "used": "ta",
+   "text": "ஏன்னா ஒன் லேக் வைச்சு ஜுவல்ரி வாங்காது எல்லாம் எனக்கு பெருசா இன்டர்ஸ்டு இல்லை பிரோ"
+  },
+  {
+   "start": 481.56,
+   "end": 484.88,
+   "lines": [
+    153
+   ],
+   "detected": "es",
+   "p_en": 0.114,
+   "p_ta": 0.003,
+   "used": "en",
+   "text": "You're killing a lot of people, but I don't know what I'm going to do."
+  },
+  {
+   "start": 541.02,
+   "end": 544.8,
+   "lines": [
+    166
+   ],
+   "detected": "ta",
+   "p_en": 0.005,
+   "p_ta": 0.981,
+   "used": "ta",
+   "text": "லிட்டரலா நான் சொன்ன இந்த பீரியடுல gold வந்து nifty fifty உடை higher returns கொடுத்திருக்கு. இந்த"
+  }
+ ]
+}

@@ -49,7 +49,7 @@
 [2:32] So, let's get right into the system.
 [2:33] Adharku munnaadi, I am very very happy to say,
 [2:35] Indha video-vai sponsor panduradhu, Zoho Workplace.
-[2:37] Oru velai, namakku indha maadhiri kuzhandhaiyai koduppadharku migavum mukkiyamaana oru kaaranam vandhu, angu systems ellaame set aagiyirukkum. [unclear]
+[2:37] Oru velai namakku indha maadhiri clear-aana oru structure kodukkuradhukku romba mukkiyamaana oru kaaranam vandhu anga systems ellaame correctly set aagiyirukkum [re-transcribed]
 [2:44] Team chat panduradhu, email anuppuradhu, files ellaam store panni vaikkiradhu, ellaame ore place-la, seamless-aa nadakkum.
 [2:49] Once idhellaam namma thaniyaaga handle panni paarthaal theriyum idhellaam maatri maatri manage seivadhu evvalavu periya kashtam appadinnu
 [2:54] Nammathaan manager, nammathaan executive, nammathaan salesperson, nammathaan computer support endru ella idathilum ore aalaa handle seiyavendum.
@@ -235,11 +235,11 @@
 [12:53] Kittaththatta ellaarume innoruththar kazhuththila [?] kaththiyai pidichuttuththaan nikkiraargal
 [12:56] Appa indha oru kaththi irukkudhaa appadinga oru kelvi varugiradhaa
 [12:59] Appa India-vum yaaru kazhuththiliyaachu indha maadhiri oru kaththi vachu nikkudhaanu paarthaa
-[13:02] Kaththiye illa. Semiconductor vandhu etha ella naatkalaiyum [unclear]
-[13:06] Idhu migavum anbiyamaaga irukkiradhu. Gavanaththukkum adhukkum [unclear]
+[13:02] Nammakitta kaththiye illa. Semiconductor vandhu ella naadugalilum [?] idhu highly unregulated, government-ukkum adhukkum [re-transcribed]
+[13:06] [merged into previous line]
 [13:08] Sambandhame illa. Silicon Valley-la paartheergalaam
 [13:10] Sariyaa? Japan-ai paarthaargal sariyaa? Individual
-[13:12] companies vandhu avargaloda need kaap pannikkirom mudhallaam vandhu andha [unclear]
+[13:12] companies vandhu avargaloda need-ukkaaga pannittu dhaan, mudhallaam vandhu andha [re-transcribed]
 [13:16] Periya periya company like Siemens edukkalaam alladhu
 [13:18] Toshiba indha maadhiri periya periya companies ellaam vandhu
 [13:20] Avargale vandhu semiconductor avargalukkaa pannikkiraanga
@@ -284,7 +284,7 @@
 [15:05] Aanaal adhukku oru sambalam mattum thaan naam kidaikkiradhu.
 [15:07] Ippodhu indha oru concept-ai naan sollavilla,
 [15:08] Reserve Bank of India-vudan munnaal governor Raghuram Rajan solliyirukkaar.
-[15:12] Indha oru smile curve-ai vaithu paarkkumbodhu, enakku prachanaiyil migavum sandhoshamaaga irundhadhu. [unclear]
+[15:12] So, indha oru smile curve-a vachu paarkkumbodhu enakku first romba sandhoshamaa irundhadhu, yennaa [re-transcribed]
 [15:15] Indha ulagathil irukkura ella chip companies-layum oru Indian irukkaanga
 [15:18] Adhu yen appadinnaa, 5-la oru chip-ai design pannadhu Indian thaan
 [15:21] Namma makkaloda talent-u muzhum ve jaasin [unclear]
@@ -312,10 +312,10 @@
 [16:36] Aanaal oru unfortunate-aana fire [?] incident-aala
 [16:38] 1989-la adhu slow down aagittadhu.
 [16:39] Ippodhu inga unfortunate-aana vishayam andha fire-la
-[16:41] Yennaa oru manufacturing factory-kku pillaattil fire varugiradhu [unclear]
-[16:43] Endreergal pattukkaala kaamalaana vishayam pattundhukkaappirandu andha billi pannaiyum pannaalum adhileye [unclear]
-[16:47] Endhavar periya growth-udaiyo illa competitive-inach suvaiyil paandhubin irundhi [unclear]
-[16:51] Inga naalu prachanai munne indha binnukku kaanpettai vandhu kaawny, avar manikkam [unclear]
+[16:41] Yennaa oru manufacturing plant-la fire varugiradhu, appuragu inga prachanaigalukku vishayam. But andha incident-kku apram [?] andha plant-a rebuild pannaalum adhula endha oru periya growth-o illa, competitiveness-o illa. So andha fire incident thaandi inga naalu prachanai onnu, indha plant vandhu government [unclear] [re-transcribed]
+[16:43] [merged into previous line]
+[16:47] [merged into previous line]
+[16:51] [merged into previous line]
 [16:54] oru public sector. So, idhukku competitor-um yaarum illa. Customer-kkum idhu illa appadinnaa, veru aalidam povadhukkaana competition-um illa. Second, semiconductor manufacturing, rombave long term process. Andha process kaththukkiradhukke pala varudangal aagum. Adhukkuppiragu, adhil kaasu paarkkiradhu oru thani game. Idhukku government-nu niraya time investment-aa irundhirukkanum appodhaaga veru one time investment-aa thaan paathirukkaanga Nvidia kadhaiyai paatheengannaa avar bankrupt alavukku poyittaar andha
 [17:13] Andhaalum survive panni vandhuttaar. Naan ippodhu indha third generation, fourth generation-oda family business ellaam naan meet panniren.
 [17:19] Aanaal avargalaal vandhu failure they cannot accept. Failure-naa aatchinaa vandhu othukka maattaanga.
@@ -348,7 +348,7 @@
 [19:08] Assam-la vandhu, adhu kaadum idhumaadhaa irukkum.
 [19:10] Oru beautiful place,
 [19:12] Aanaal industries kidaiyaadhu.
-[19:13] Kaavalthuraiyil ninaithirukkalaam. [unclear]
+[19:13] Maybe government ninaichirukkalaam, adhu [re-transcribed]
 [19:14] Assam-la pottom endraal
 [19:15] Adhu oru anchor-aaga irukkum.
 [19:18] Idhu mudhal industry.
@@ -368,8 +368,8 @@
 [19:49] Aanaa indha maadhiri oru delicate-aana chip-ai manufacture panradhukku
 [19:52] Romba suththamaana thanni venum
 [19:53] Interruption-e illaadha current venum
-[19:55] Indha process seiya muzhushvaiyai muzhuttukkondu... [unclear]
-[19:58] Ulishchiyinargal seidhadhai paarkka mudikka vendum [unclear]
+[19:55] Indha process-ai andha factory-la irukkuravangal muzhusaaga katthukkira varaikku andha state adharkaana selavugalai thaangikkira maadhiri irukkanum [re-transcribed]
+[19:58] [merged into previous line]
 [20:00] Gujarat-il indha maadhiri oru industry varattum enakku ninaikkudhaana...
 [20:03] Dholera-ngira idaththai payanpaduththiyirukkinaargal
 [20:05] Gujarat-in sidhamaana sirappai suththiththukku irasinaiyai kudiyittaargal. [unclear]

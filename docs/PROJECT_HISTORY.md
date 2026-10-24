@@ -173,7 +173,8 @@ The readable copies leave out tool calls and tool output. The raw zips have ever
     - 106 long-form videos listed and classified (`channels/epaphraa/data/longform_all_106_classified.tsv`): 41 case studies / explainers, 16 self-help / how-to, 49 left out (podcasts, interviews, personal, Q&A).
     - The user chose to transcribe only the 41 case studies. Pipeline rebuilt with the setup script (first real test: worked), audio downloaded, Demucs + Whisper large-v3 in normal mode on the RTX 4050.
     - Tested batched Whisper for speed: 2-3.5x faster but lost words on Tamil, so normal mode stays the default. Wrote `tools/cloud_gpu/` (RunPod / Colab guide, under $5 per run) for the AMD PC; the user decided not to spend for now.
-    - Next (after transcripts): the user will send the next prompt for the strategy page (HTML) and the scripting mastermind.
+    - Done 24 Oct 2026: all 41 transcribed (11.1 h speech) and converted to Tanglish by 14 parallel agents; a repair pass re-did the 686 unclear stretches in the spoken language and 7 agents merged the better ones, cutting unclear lines from 11.3% to 6.8%. Files in `channels/epaphraa/transcripts/`.
+    - Next: the user will send the next prompt for the strategy page (HTML) and the scripting mastermind.
 
 ## Decisions to keep
 

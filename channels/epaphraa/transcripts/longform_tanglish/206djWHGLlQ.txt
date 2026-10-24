@@ -141,8 +141,8 @@
 [7:56] Collect panna indha mothha charges-aiyum onnaa serthu
 [7:58] Idhukku mela oru GST amount
 [8:00] 18% pottu namma bank-kku pay pannanum
-[8:02] Adha avan kaavalthuraikku peyar seivaan [unclear]
-[8:04] Nalla velai idha avan kaavalthuraikku peyar seivaan [unclear]
+[8:02] Adhai avan government-ukku pay panniruvaan. Nalla velai idhu avan government-ukku pay panraan [re-transcribed]
+[8:04] [merged into previous line]
 [8:06] Appadi illai appadiyendraal indha GST mela oru GST pottu kooda
 [8:08] Nammakitta innoru oru fee-a charge panni collect panniruppaan
 [8:10] And last, namma enga niraiya kaasa izhakkurom apdinna, finance charges.
@@ -318,7 +318,7 @@
 [18:43] And, over time-um namma bank-la irundhu kadan vaangina kaasa namma spend pannumbodhu, adhu oru nalla vishayam maadhiri,
 [18:48] Namma milestone-la, namma bar vandhu, goal-a nokki poikitte irukkum.
 [18:51] Idhanaala namma kadana thaan spend panrom apdingradha realise pannaama
-[18:54] Nammudaiya spending velocity-aiyum senjukittu irukkirom [unclear]
+[18:54] Aamaam nammudaiya spending velocity increase aagitte irukkum [re-transcribed]
 [18:57] Niraiya thevaiyillaadha purchases, indha milestones-naala namma adha justify pannikittu irukkom
 [19:01] Ippodhu naama munnaadi minimum due patthi naama pesinom, nyaabagam irukkudhaa
 [19:04] Oru meta analysis-la enna solraanga apdinna
@@ -327,8 +327,8 @@
 [19:09] Total amount due and minimum amount due apdinnu
 [19:11] But just in case andha minimum amount due mattum angirundhu namma remove pannuvom apdinna
 [19:15] Ivargal total amount-a repay panradhukkaana chances 70% increase aagudhu endru solraanga.
-[19:20] Indha orae oru putriya putriyai remove pannadhaala 70% norgal andha porkkalaam [unclear]
-[19:26] Aanaal idhaiyum maadhiri indha ippadiyaa appadiyaadhaal bankargalnaaga muttaal [unclear]
+[19:20] Indha ore oru option-a remove pannadhunaala 70% people-um andha maadhiri oru trap-la irundhu veliya poraanga. But unfortunately idhe maadhiri continue aachunaa appadinnaa, bank-aala game win panna mudiyaadhu [re-transcribed]
+[19:26] [merged into previous line]
 [19:30] Adhanaala MAD apdingra indha oru option avanga win panradhukku bayangaramaa help aagudhu
 [19:35] So, end of the day, banks avanga win panradhukku idha eppadi design pannirukkaanga apdinna
 [19:38] Namma kadan vaanguradhaiye sambaadhikkura maadhiri nambura [?] alavukku design pannirukkaanga
@@ -355,8 +355,8 @@
 [21:23] Andha month-kaana existing interest-oda neenga idha close panna mudiyum
 [21:26] Yenna once indha total outstanding amount and andha month-kaana revolving interest-oda neenga close panneenga apdinna thaan
 [21:32] Next month-la irundhu again ungalaala interest illaama [?] credit edukka mudiyum
-[21:35] Aanaal solla virumbu edhuvum kondavun oruvazhil therndha badhilaikkaaga neethikka murai elloraiyaaga maatravendum. [unclear]
-[21:39] Aanaal, panjaalaiyil oru aalil thekkku variyaaga neethi kidaikka mudiyaadhu endraal, [unclear]
+[21:35] But again, make sure never ever miss paying the total amount due. But by any chance, edhaavadhu oru technical error naala, ungalaala andha TAD pay panna mudiyala appadinaa, thakkunu [re-transcribed]
+[21:39] [merged into previous line]
 [21:44] Neenga bayappadaama customer care-kku call pannunga
 [21:46] Illa unga oru email raise panni
 [21:47] Unga actual problem enna
@@ -455,8 +455,8 @@
 [26:16] Which means technically idhu no cost EMI kidaiyaadhu
 [26:19] Namma game-la, number 5 [?] baagappadaiyathirukkiren [unclear]
 [26:22] We should read the MITC
-[26:24] Prachanai piragu, veettu visaiyai maatra vaarthukkondu iruppadhaa kurivaaga therivaaga theriyavendum [unclear]
-[26:29] Oru veettu seidhulladhukku matra thanippaniyathu, naanbittum poruthiriyam [unclear]
+[26:24] Namakku ennadhaan banks eppadi work aagudhu [?] appadiyum therindhaalum, ovvoru credit card-ume thaniththani rules-udan operate aagum. So oru card-ukku apply panradhukku munnaadiyum adhuvudaiya benefits brochure [?] enna, adhuvudaiya fee schedule enna [re-transcribed]
+[26:29] [merged into previous line]
 [26:33] and especially MITC which is most important terms and conditions
 [26:37] Full thorough-aa read pannirukkanum
 [26:39] And honestly naan ippo sonna indha 3 vishayathaiyum neenga padippeenga apdinna
@@ -525,4 +525,4 @@
 [30:17] Romba kashtamaa irundhuchu, adha fix panradhukku ennudaiya side-la irundhu naan edutha
 [30:21] First step [?]-u thaan idhu. Idhe maadhiri next time edhaavadhu useful-aa irundhaa mattum naan
 [30:24] Share panna varugiren. Andha video-va neenga paakkanum-nu nenachukkinaa make sure you
-[30:27] Epaphra-vukku [?] kaanbithukkollungal. Idhu oru naal alladhu oru naal. [unclear]
+[30:27] subscribe to Explore With Epaphra. It's one day or day one. [re-transcribed]

@@ -82,16 +82,12 @@ The full list with category, reason, date, weekday, views, likes and comments is
 | 15 | 2023-03-07 | 13,449 | 6:01 | [Take Control of Your Money Today: Follow These 3 Easy Steps](https://www.youtube.com/watch?v=A37OgwNKzpk) |
 | 16 | 2023-02-13 | 23,117 | 2:12 | [3 Reasons to Start an Youtube Channel in 2023](https://www.youtube.com/watch?v=0OoUVCNZ4zE) |
 
-## Step 2: transcripts of the 41 case studies (done, v1; repair pass running)
+## Step 2: transcripts of the 41 case studies (done, v2, 24 Oct 2026)
 
-- **Raw (Tamil script):** `transcripts/longform_tamil_script_whisper/` (41 files, 11.1 h of speech, 0 s of detected speech left untranscribed; 150 loop repairs, 53 gap fills).
-- **Tanglish:** `transcripts/longform_tanglish/` (41 files, 12,004 lines). All pass the check: same lines and timestamps as raw, no Tamil script left. Report: `transcripts/tanglish_check_report_v1.txt`.
-- **Quality note:** 11.3% of lines are `[unclear]`. Epaphra talks much more English than NukeIt; the pipeline forces Tamil, so on English stretches Whisper sometimes invents formal Tamil (tagged `[unclear]`, never quote those). 24 files are under 10% unclear; the English-heavy ones are worst: Kv_0a7_6HWA 41%, 1PtRiRbdQ2s 39%, oaFX4bIWuQk 35%, dKWVHO8x-Bg 35%, rQ-E9ero8ZU 33%. A repair pass (`tools/tanglish_whisper/retranscribe_unclear.py`) re-transcribes only the unclear stretches in the language actually spoken; v2 will merge it.
-- `[?]` = a number or name corrected from context: check the audio before quoting.
-
-
-`data/selected_videos.tsv` = the 41 videos being transcribed. Run on the RTX 4050 laptop, normal Whisper mode (batched mode lost words on Tamil in testing).
-
-Our Tanglish Whisper pipeline (`tools/tanglish_whisper/`): audio, Demucs music removal, Whisper large-v3 Tamil, loop repair and gap fill, then Tamil script to Tanglish.
-YouTube's own "ta" subtitles on this channel are English translations, so they were not used.
-Output: `transcripts/longform_tamil_script_whisper/` (raw) and `transcripts/longform_tanglish/` (final).
+- **Raw (Tamil script):** `transcripts/longform_tamil_script_whisper/` (41 files, 11.1 h of speech, 0 s of detected speech left untranscribed; 150 loop repairs, 53 gap fills). Whisper large-v3, normal mode, RTX 4050.
+- **Tanglish (use these):** `transcripts/longform_tanglish/` (41 files, 12,004 lines). All pass the check (same lines and timestamps as raw, no Tamil script left). Report: `transcripts/tanglish_check_report_v2.txt` (v1 report kept for comparison).
+- **Quality:** 6.8% of lines are `[unclear]` (v1 was 11.3%); 29 of 41 files are under 10%.
+  - Why there were unclear lines: Epaphra talks a lot of English; the pipeline forces Tamil, so on English stretches Whisper sometimes invented formal Tamil.
+  - The fix (v2): `tools/tanglish_whisper/retranscribe_unclear.py` re-transcribed only the 686 unclear stretches in the language actually spoken (`transcripts/unclear_redo/`). Claude merged a new text only where it was clearly better: 309 lines carry ` [re-transcribed]`; neighbouring lines it absorbed say `[merged into previous line]`.
+  - Still weakest: 1PtRiRbdQ2s 32%, rQ-E9ero8ZU 26%, oaFX4bIWuQk 24%, dKWVHO8x-Bg 24%, Kv_0a7_6HWA 21%, sWBezjmUttc 20%. Hindi news clips (PM speeches, documentaries) are not reliably transcribed.
+- **How to read the tags:** `[unclear]` = never quote; `[?]` = a number or name corrected from context, check the audio first; some English lines may be Whisper's translation of Tanglish (flagged in the check report as "raw lines already in English").

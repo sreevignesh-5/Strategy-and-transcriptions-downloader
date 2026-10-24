@@ -1,0 +1,54 @@
+{
+ "id": "trw_V6MEDuA",
+ "windows": [
+  {
+   "start": 22.44,
+   "end": 33.1,
+   "lines": [
+    6,
+    7
+   ],
+   "detected": "ta",
+   "p_en": 0.312,
+   "p_ta": 0.641,
+   "used": "ta",
+   "text": "எப்படி ஒரு SIM காடுக்கு இவ்வளவு demand அப்படின்னு கொஞ்சம் திரும்பி பார்த்தோம்னா"
+  },
+  {
+   "start": 48.56,
+   "end": 50.96,
+   "lines": [
+    12
+   ],
+   "detected": "ta",
+   "p_en": 0.032,
+   "p_ta": 0.955,
+   "used": "ta",
+   "text": "கிட்ட தட்ட ஆரு வருஷன் இதுக்காக groundwork பண்ணியத்தாங்க"
+  },
+  {
+   "start": 650.17,
+   "end": 653.61,
+   "lines": [
+    195
+   ],
+   "detected": "ta",
+   "p_en": 0.034,
+   "p_ta": 0.96,
+   "used": "ta",
+   "text": "இருக்கு. And moving on, இவர்களோட own group of satellitesம் build பண்ணும் இருக்காங்க."
+  },
+  {
+   "start": 700.11,
+   "end": 702.47,
+   "lines": [
+    209
+   ],
+   "detected": "ta",
+   "p_en": 0.052,
+   "p_ta": 0.928,
+   "used": "ta",
+   "text": "அப்படின்னா அதுக்கு computing power ரொம்பவே தேவைப்போடும்"
+  }
+ ]
+}

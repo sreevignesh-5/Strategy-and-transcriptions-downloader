@@ -1,0 +1,91 @@
+{
+ "id": "Q9Jw_QdRd5I",
+ "windows": [
+  {
+   "start": 22.64,
+   "end": 23.4,
+   "lines": [
+    9
+   ],
+   "detected": "ta",
+   "p_en": 0.008,
+   "p_ta": 0.925,
+   "used": "ta",
+   "text": "பெரிசாகுடன் இல்ல"
+  },
+  {
+   "start": 48.7,
+   "end": 50.7,
+   "lines": [
+    22
+   ],
+   "detected": "en",
+   "p_en": 0.719,
+   "p_ta": 0.013,
+   "used": "en",
+   "text": "with your host, Epavra. Let's see how it goes."
+  },
+  {
+   "start": 217.58,
+   "end": 219.92,
+   "lines": [
+    87
+   ],
+   "detected": "ta",
+   "p_en": 0.016,
+   "p_ta": 0.931,
+   "used": "ta",
+   "text": "இதோ ஒரு ட்ரைவு மோட்டிவேஷன் இல்ல ஒரு வெறின்னு சொல்லலாம் நான் இது"
+  },
+  {
+   "start": 302.79,
+   "end": 304.77,
+   "lines": [
+    113
+   ],
+   "detected": "ta",
+   "p_en": 0.011,
+   "p_ta": 0.97,
+   "used": "ta",
+   "text": "அது பண்றோமோ இல்லையோ என்கிறது இரண்டாது விஷயம்"
+  },
+  {
+   "start": 402.61,
+   "end": 404.79,
+   "lines": [
+    155
+   ],
+   "detected": "ta",
+   "p_en": 0.011,
+   "p_ta": 0.985,
+   "used": "ta",
+   "text": "Even top performers நம்ம consider பண்டிரச்சர்"
+  },
+  {
+   "start": 407.91,
+   "end": 422.23,
+   "lines": [
+    157,
+    158,
+    159
+   ],
+   "detected": "ta",
+   "p_en": 0.016,
+   "p_ta": 0.978,
+   "used": "ta",
+   "text": "இங்கு எல்லாருமே multiple nap எடுக்குறது openாவே சொல்லியிருக்காங்க and இன்னைக்கு இந்த உலகத்தில நாம வந்து ஒரு 10-15 மண்ணார நம்ம hustle பண்ணி வேலை பாக்கணும் 9 to 6 இதெல்லாத்தில்லைமே நம்ம natureக்கு against ஆதான் போறும் so இதை fight பண்ணுறது ரொம்ப difficult but just in case உங்களோட work அலவு பண்ணிச்சா பிடினாம் correct"
+  },
+  {
+   "start": 489.26,
+   "end": 491.8,
+   "lines": [
+    187
+   ],
+   "detected": "ta",
+   "p_en": 0.04,
+   "p_ta": 0.939,
+   "used": "ta",
+   "text": "and once battery down ஆகுமோது நல்லா தூங்கவும் முடியும்"
+  }
+ ]
+}

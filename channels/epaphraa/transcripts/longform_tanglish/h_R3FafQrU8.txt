@@ -11,7 +11,7 @@
 [0:27] it is almost impossible for me to go back to the previous stage
 [0:30] which means andha smartphones appadinna the product highly successful
 [0:33] andru smartphones-a pola innaikku appadi irukkura oru product [?] dhaan AI
-[0:37] innaikku smartphones idha Second Machine Age-nu solgiraargal [unclear]
+[0:37] And innaikku experts idhai Second Machine Age endru solraanga [re-transcribed]
 [0:40] yenendraal tech-naala seiya mudiyaadhu-nu nenacha niraiya vishayangal
 [0:42] illa humans mattum dhaan panna mudiyum-nu nenacha niraiya vishayangala innaikku indha AI pannittu irukku
 [0:47] And 2 years munnaadi AI patthi suthamaa skeptical-aa irundha naane
@@ -19,11 +19,11 @@
 [0:55] And idhula best part ennavendraal
 [0:56] You do not have to be an expert to use AI
 [0:59] But sadly innume niraiya per indha AI-oda potential-a suthamaa tap pannaama irukkaanga
-[1:03] innum naatkalukku indha thozhilaiyai indha mudhalaaliyai mudhalaaliyaaga vidaadhu. [unclear]
-[1:08] mirundhudan economy padippadaiyil seigirandhu, [unclear]
-[1:10] piragu, Asia velaiyai velaiyinargalukkum [unclear]
-[1:13] Asia velaiyai velaiyai velaiyinargalukkum [unclear]
-[1:14] mudhalaaliyai mudivu matrume 4.5 murai seidhu kondirukkiraargal. [unclear]
+[1:03] Andha innaikku age-la it feels like a crime to not use such a technology in your day to day life. And World Economic Forum oru survey padi by 2026 AI use panra people-kkum AI use pannaadha people-kkum productivity gap mattume 4.5 times increase aagum-nu solraanga [re-transcribed]
+[1:08] [merged into previous line]
+[1:10] [merged into previous line]
+[1:13] [merged into previous line]
+[1:14] [merged into previous line]
 [1:18] And it will keep increasing year after year. And if you don't have to struggle in this, I am making this video for you. By the end of this video, I am going to tell you how you can integrate AI into your workflow and which AI tools you can use. solla poren. so that once neenga idha start panna aarambicha piragu, I strongly believe it is
 [1:33] ungalin pala velaigalai pin mudiyum endru ellaam koorugirom. [unclear]
 [1:36] yenendraal, indha kuzhuvil udhavi ellaam ninaikkum. [unclear]
@@ -31,7 +31,7 @@
 [1:41] naan mudhalil koorum, Google mudhalai niruvanam ketkum. [unclear]
 [1:44] ippozhudhu naangal pala seyalgalukku paadhugam ulladhu. [unclear]
 [1:47] ennaala oru click-la namakku adhu kedaikkum, aanaalum innum innum niraiya per sariyaaga idhai tholim seigirom [unclear]
-[1:53] idhukkaana kaaranam adhe CIA thuppunnam dhaan alladhu edho thuppunnam thervaiye paadhugiraargal [unclear]
+[1:53] Idhukkaana kaaranamum adhe information-um because it is abundant and it is very hard to consume ivvalavu informations at the same time. [re-transcribed]
 [2:00] idhai dhaan The wealth of information creates a poverty of attention
 [2:04] idha seiyradhukku namakku NotebookLM irukku
 [2:06] idhula ungalukku marketing patthi katthukkanum-naa
@@ -49,8 +49,8 @@
 [2:42] indha maadhiri questions kettu ungalukku thevaiyaana information mattum neenga synthesize pannittu
 [2:47] idhula next tab-la poi generate audio appadinu kodutheenganna
 [2:49] ungalukku thevaiyaana information vechi indha AI will create a podcast for you
-[2:54] it is king as they say [unclear]
-[2:55] but here's the catch consumers are a lot more protective of their privacy these days [unclear]
+[2:54] Data is king as they say, but here's the catch: consumers are a lot more protective of their privacy these days [re-transcribed]
+[2:55] [merged into previous line]
 [2:59] and enakku personal-aa read panni notes eduthu katthukkiradhukku badhilaa
 [3:01] rendu per podcast-la pesinaanga appadinnaa, enakku adhu purinjikkiradhu romba easy-aa irukkum
 [3:05] so adhanaala, whenever I want to learn about something new
@@ -61,9 +61,9 @@
 [3:24] And indha type of learning-aiyum thaandi, maybe unga business report, illa unga class notes, research papers, interview transcripts-nu
 [3:32] edha venumnaalum neenga source-aa upload panni, adhula AI-kitta [?] kettu kettu answer kandupidikkalaam, illa you can generate a podcast and listen to them passively.
 [3:39] And ippadi oru conversation-la neenga adha ketkumbodhu, ungaludaiya brain retention romba nallaa irukkum.
-[3:43] oru pudhu periya kaippaatt seiya pinnabodhu, indha mudhalgu vaaivil idam varappum karuthamaaga irukkum [unclear]
-[3:47] nammuraiyil irukkum problem patha solkkan enmadhu porutkalaagum [unclear]
-[3:50] idhu Google maadhiri endraal aanaal endha sirappadum [unclear]
+[3:43] Mudhalil oru pudhu sikkal theriyavendum endru ninaitheergal indha nigazhchiyil paarkkalaam miga vendum namma veettil irukkum Perplexity AI, idhu Google maadhiri-thaan aanaal on steroids [?] [unclear] [re-transcribed]
+[3:47] [merged into previous line]
+[3:50] [merged into previous line]
 [3:53] innaikkum niraiya perukku Google dhaan go to search engine-aa irukku
 [3:56] namakku oru veedu venumnaalum alladhu pakkathula restaurant irukkumnaalum ellaame Google-la dhaan naama poi paakkurom
 [4:00] prachanai ennanna, niraiya companies Google-la ads run pannirukkaradhunaala
@@ -81,9 +81,9 @@
 [4:39] Perplexity AI will give you the answer
 [4:41] and munnaadi [?] romba hours edukkum research-a
 [4:43] Perplexity AI moolam you can do it in minutes
-[4:46] naan indha vishayathai ketkalaam endraal naan indha vishayathai ketkiren [unclear]
-[4:52] indha vishayathai ketkiren endraal naan indha vishayathai ketkiren [unclear]
-[4:55] indha vishayathai ketkiren endraal naan indha vishayathai ketkiren [unclear]
+[4:46] For example, let's take a scenario. Let's see what happens when I ask about the Indian electric vehicle market. So I'm [?] the question of Perplexity: what's the current market size for electric vehicles in India, who are the top manufacturers, what government incentives exist [re-transcribed]
+[4:52] [merged into previous line]
+[4:55] [merged into previous line]
 [4:59] And what are the government projections for the next 5 years.
 [5:02] And usually, Google has answers for all of these.
 [5:04] But, they are different.
@@ -94,13 +94,13 @@
 [5:14] what policies are there?
 [5:16] and what is the projected growth rate of this market?
 [5:19] And if I do deep research on it,
-[5:21] then it gives me the perplexes as it gives the links. [unclear]
+[5:21] Adhoda links modhakkondu indha Perplexity namakku kudutthurum. [re-transcribed]
 [5:24] And one of the Stanford studies,
 [5:25] this AI tool,
-[5:26] complex research velaikku 74% mukkiyamaaga maatriyirukkiradhu. [unclear]
-[5:30] aanaal idhu migavum kuzhumbamaaga irukkiradhu. [unclear]
-[5:32] indha kuzhumbam ungal kutrugalukku verum mudhalil andru seiyaamal [unclear]
-[5:35] neengal previous-aa ketta kutrugal ellaam memory-la vaithu [unclear]
+[5:26] Complex research work-laam 74% efficient-aa maathiyirukku. But here is where it gets really powerful. And in the Perplexity, unga questions-kku verum answer mattum pannaame neenga previous-aa ketta questions ellaame memory-la vechu [re-transcribed]
+[5:30] [merged into previous line]
+[5:32] [merged into previous line]
+[5:35] [merged into previous line]
 [5:38] neenga pudhusaa oru question ketkumbodhu adhellaam consider panni indha question-ku answer pannumbodhu
 [5:42] The answer that you get will be more precise than Google's answer
 [5:45] And innum neenga adhula niraiya question ketka ketka
@@ -118,23 +118,23 @@
 [6:12] or emails
 [6:13] and idhu ellaathulaiyume I will have to sit and type what I think
 [6:16] and I find it really really difficult
-[6:18] yenendraal naan kurippadharkku edhaavadhu thirumanam irundhadhu endraal [unclear]
-[6:21] naan kurippadharkku voice [?] seidhu kolvadhai thayaar seiyavendum [unclear]
-[6:23] aanaal kurippadharkku voice [?] seidhu kolla mudiyaadhu [unclear]
-[6:26] ennudaiya vaadikkaiyaalaridamum kurippadharkku voice [?] seidhu kolla mudiyaadhu. [unclear]
+[6:18] Because more than just typing, enakku edhaavadhu oru thought irundhadhu appadiyendraal adhai voice message-aa poduvadhai prefer [?] pannuven. But problem ennanna, email-la naan over time voice message poda mudiyaadhu. And ennudaiya clients-kittayum voice message pannuvadhu professional-aa irukkaadhu [re-transcribed]
+[6:21] [merged into previous line]
+[6:23] [merged into previous line]
+[6:26] [merged into previous line]
 [6:29] idharkaaga dhaan indha Voice to Text AI irukku
 [6:31] ippodhu naan team kitta edhaavadhu periya message seiyavendumnaalum
 [6:34] naan type seivadharkku badhilaa
-[6:36] naan Whisper seivadharkku paarthadhaala [unclear]
+[6:36] Naan Whisper use panradhunaala [re-transcribed]
 [6:37] illa ennudaiya WhatsApp, Notes, Email irundhaalum
 [6:40] I just have to say what I want
 [6:42] and adhu automatically text seiyavendum
 [6:44] and I have no idea how much time it saved for me
-[6:48] idhe maadhiri, enakku melum AudioPen-ukku mudhalil irundhukondu irukkiren [unclear]
+[6:48] And similarly, I also have another subscription for AudioPen. [re-transcribed]
 [6:51] idhu rendukkum naan paathavaraikkum irukkura oru prachanai ennanna
 [6:53] Whisper vandhu namma sollum vishayathai appadiye capture panni namakku text-aa koduthurum
 [6:57] adhula namma sila words repeat panni irukkalaam, illa adhula sila mistakes irukkalaam, konjam grammar errors irundhirukkalaam, adhu edhuvume perusaa correct pannaama andha voice appadiye text-aa maathi koduthurum.
-[7:05] aanaal AudioPen naan oru vishayam solvadhai kettu, enakku endha maadhiri vendumo adhu maadhiri adhai organised-aa maathi, adhai oru prachanaiyaana pathiriyaana pathiriyaaga maathi, enakku yendru tonality-la customise panni oru vishayam kodukkum. [unclear]
+[7:05] Aanaal AudioPen naan oru vishayam solvadhai kettu enakku endha maadhiri vendumo adhu maadhiri adhai organised-aa maathi, adhai oru proper comprehensive text-aa convert panni, enakku endha tonality-la customised-aa oru output kodukkum [re-transcribed]
 [7:18] indha AudioPen naan ennudaiya LinkedIn post-ku, newsletters-ku, email-ku naan use seiven
 [7:24] idhanaala naan eppovume laptop munnaadiye ukkaandhu type seiyaamal I can just put on my earphones and just talk what is in my mind
 [7:30] adhu oru proper text-ku convert aagi ennudaiya content-aa publish aagikitte irukkum
@@ -221,15 +221,15 @@
 [11:16] And last-aa, indha tool innum eppadi free-aa irukku-nu enakku suthamaa theriyala,
 [11:20] because designers innaikku romba mukkiyam,
 [11:21] design appadingradhu, 80% [?] companies-ku oru periya bottleneck-aa irukku,
-[11:25] viraiyaaga ninaividuvidugiraargal, [unclear]
-[11:28] avargal miga badhilnaanaa blat manikkiraargal. [unclear]
+[11:25] because it is very hard to find good designers and they are very expensive and [re-transcribed]
+[11:28] [merged into previous line]
 [11:29] enave avargalidam edhirpaarkkum velaigalai vaanguvadhu migavum kashtam.
 [11:31] aanaal Napkin AI, indha tool
-[11:34] meithu seidhukku migavum suvaaram [unclear]
-[11:37] nirosiyaanil matrum [unclear]
-[11:38] niruvangal vishayalgalai anaithum petrum adiyovillai [unclear]
+[11:34] made the whole process of designing very very simpler. According to neuroscience, humans remember visuals 6 times better than audio or text. [re-transcribed]
+[11:37] [merged into previous line]
+[11:38] [merged into previous line]
 [11:41] idhai nandraaga purindhukondu
-[11:43] Napkin AI indha visuals-kku [?] paarthadhaala [unclear]
+[11:43] Napkin AI appadingira indha tool-a develop pannadhunaala [re-transcribed]
 [11:45] ungalukku endha maadhiri oru design venum idhula sonnaa mattum podhum
 [11:48] it will prepare it for you
 [11:49] for example, let's say
@@ -263,12 +263,12 @@
 [12:53] settle aagavum kooda illa, ovvoru naal thoongi ezhundhirukkumbodhu,
 [12:56] indha AI space-la edhaavadhu prachanai [?] irukkiradhu.
 [12:58] idha paathu naama yaarum bayappada vendaam.
-[13:01] yenendraal, idhu vaazhkaiyai mudiyum mudiyum. [unclear]
-[13:04] appadiye prachanaiyaaga irundhu thalaichi ellaarum edukkappattadhu [unclear]
-[13:07] AI naam eduthave illai [unclear]
-[13:09] aanaal naam ungalukku parisaadhara irundhu [unclear]
-[13:12] niraiya vi banker thuvai edukka pogirom [unclear]
-[13:14] idhaiyum ungaludaiya eduthuvaiyum sollikkum [unclear]
+[13:01] Because it is just making our life easier and easier. So as always, curious-aa irundhu, niraiya katthukka katthukka AI nammai replace pannaadhu. But we and AI can work hand in hand and create something massive together. And idhaiyum thaandi ungaludaiya day to day life-la [re-transcribed]
+[13:04] [merged into previous line]
+[13:07] [merged into previous line]
+[13:09] [merged into previous line]
+[13:12] [merged into previous line]
+[13:14] [merged into previous line]
 [13:16] vera edhaachu AI tools use pannikkureenganaa comments-la sollunga
 [13:18] so that others would find it very useful
 [13:20] and it might also help me
