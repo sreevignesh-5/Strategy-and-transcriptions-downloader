@@ -176,6 +176,11 @@ The readable copies leave out tool calls and tool output. The raw zips have ever
     - Done 24 Oct 2026: all 41 transcribed (11.1 h speech) and converted to Tanglish by 14 parallel agents; a repair pass re-did the 686 unclear stretches in the spoken language and 7 agents merged the better ones, cutting unclear lines from 11.3% to 6.8%. Files in `channels/epaphraa/transcripts/`.
     - Next: the user will send the next prompt for the strategy page (HTML) and the scripting mastermind.
 
+18. **Strategy brain and channel skills (24 Oct 2026, Chat 3, in progress).**
+    - User request: for NukeIt and Epaphra, build (a) a "mission" HTML page decoding the channel's whole strategy (topic choice, how they know it works, posting times, angle, research, scripting, storytelling, what makes a hit), (b) a research skill and (c) a scripting skill so perfect that the channel can be replicated; plus (d) one universal "channel-strategy-brain" skill (a 50-100 year strategist persona that decodes ANY channel from transcripts alone, explains it to a 10-year-old, then builds the three deliverables). Everything saved only in GitHub (skills in `.claude/skills/`), nothing in the cloud. Build, critique and redo 5 times before delivering.
+    - Stage 1 done (commit 8a90bdf): 21 agents wrote per-video cards for all 41 Epaphra and 12 NukeIt long-form videos and 68 reels, channel data and timing analyses, NukeIt research method, user requirements, the strategy brain framework, and a MASTER_DECODE per channel (`channels/<ch>/research/strategy_decode/`).
+    - Stage 2 running: 7 drafts then 5 critique-and-revise rounds each (completeness, replication test, fact check, veteran strategist, polish). Critiques are logged in `docs/skill_build_log/`.
+
 ## Decisions to keep
 
 | Decision | Reason |
