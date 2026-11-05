@@ -82,4 +82,6 @@ Deliver, in this order: 3 hook options (one line each, with the hook type); the 
 - `references/template.md`: fill-in reel and long-form templates, title templates (P2).
 - `references/checklist.md`: the two 24-point scorecards and the fact gate (P3, P6).
 - `references/user_taste.md`: the user's own rules (always).
+- `references/playbook_core.md`: the playbook's curiosity mechanics, narration, payoff rules, CTA library with comment rates, formats table and fails; founder mindset and the long-form script DNA (P1, P4).
+- `references/per_video_story_and_words.md`: for every video, the real incidents, analogies, worked examples, knots, emotion beats, exact phrases with timestamps, and what a copycat would miss. Search it by topic or device in P1 and P5; never copy whole lines.
 - Deeper evidence (repo): `channels/nukeit/playbook/nukeit_scripting_playbook.md`, `channels/nukeit/research/skill_decode/`.

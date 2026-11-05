@@ -135,4 +135,7 @@ Run these lanes one after another, using `references/source_atlas.md` and `refer
 - `references/error_catalogue.md`: NukeIt's 12 error patterns, the 16 DO NOT SAY patterns, the 13-question test (L5).
 - `references/fact_check_protocol.md`: status words, evidence bar, rumours, allegations, money and health rules (L5).
 - `references/dossier_template.md`: the dossier and claim log format (L7).
+- `references/topic_method_and_platform.md`: the full topic selection method behind the approved Oct 2026 briefs, and Instagram's ranking rules and peer data (Mode A).
+- `references/per_video_research.md`: for every video, the source ledger (each fact, the source said on air, its real home), the research moves, the reconstructed research path, the suspect claims and the loophole. Search it for the topic, institution or company before L1: if the channel touched it, start from its path and avoid its slips.
+- `references/source_frequency.md`: counted from every ledger row: source types, attribution on air, the source families and websites the facts trace to. Use it to pick the first sources for L1.
 - Deeper evidence (repo): `channels/nukeit/research/skill_decode/` (forensics and verification log) and `channels/nukeit/research/strategy_decode/` (MASTER_DECODE, research_method).

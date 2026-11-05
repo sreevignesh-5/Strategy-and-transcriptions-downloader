@@ -49,5 +49,6 @@ Our channel identity and sign-off only (never Think School's name, "ladies and g
 ## 6. Reference files
 - `references/v2_measured_script_method.md`: the measured v2 rules in full (sections 1 to 16).
 - `references/phrase_and_device_bank.md`: counted connectors, devices, analogy and story types, v3 accuracy upgrades.
+- `references/per_video_story_and_words.md`: for every one of the 199 videos, the real incidents, analogies, toy models, knots and phrases, and what a copycat would miss. Search it by topic or device in P1 and P5; never copy whole lines.
 - `references/annotated_examples_and_template.md`: #001 (Builder Legend) and #002 (World Shock) decoded beat by beat, with our fixes; the fill-in template (P1, P2).
 - Deeper evidence (repo): `channels/thinkschool/research/skill_decode/` (forensics F and G sections: story and language banks for every video), `channels/thinkschool/findings.md`.

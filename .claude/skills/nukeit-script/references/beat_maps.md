@@ -18,6 +18,8 @@ Measured pace (E): Karex 133 words in 52 s (2.56 words a second); Underwear 133 
 | 8 | Optional value line | 41 to 44 s | 8 to 12 | Turn it onto the viewer (gratitude, roast, "you pay") | |
 | 9 | CTA | 44 to 48 s | 10 to 15 | Grows out of the payoff | "andha friend-ukku share pannunga"; "comment-la sollunga" |
 
+**Measured with real timestamps (E, 5 Nov 2026; `channels/nukeit/research/analysis_scripts/reel_timing.py` on the sister repo's timestamped transcripts, 68 reels):** reels with 50K+ views (n=15) kill the guess at a median of **5.8 s** (8 of them have a kill) vs 12.8 s for the rest (21 of 53); their first number comes at a median of **0.0 s** (a number in line 1) vs 5.3 s, and 9 of 15 have a number in the first 3 seconds vs 21 of 53; median length 45 s vs 49 s; words 113 vs 109. The kill and number markers are found by text patterns, so treat them as close, not exact (I). Rule: put one number in line 1 and kill the guess by about 6 seconds.
+
 **Knot rhythm (E + I):** a new question every 3 to 10 s; never more than 2 knots open at once; the headline answer by about 8 s (except a countdown or a loop); past 60 s only with a re-hook about every 15 s. **Sag rule:** 15 s or more with no open question loses attention (#15 theory stretch, #16 tax ledger, #26 number dump).
 
 **Numbers (E):** the two breakouts use about 3 numbers each; "ledger" reels with 7 to 14 numbers got 5 comments each. Use 3 to 4 numbers and one contrast pair.

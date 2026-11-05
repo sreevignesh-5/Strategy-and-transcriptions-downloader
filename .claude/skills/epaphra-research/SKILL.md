@@ -101,4 +101,6 @@ Fill `references/dossier_and_protocol.md` section 2, save `dossier.md` and `clai
 - `references/source_atlas.md`: Epaphra's path, our path, where facts live by topic type.
 - `references/error_catalogue.md`: 12 error patterns, what to keep, the 13-question test.
 - `references/dossier_and_protocol.md`: dossier, claim log, status words, special cases.
+- `references/per_video_research.md`: for every video, the source ledger (each fact, the source said on air, its real home), the research moves, the reconstructed research path, the suspect claims and the loophole. Search it for the topic, institution or company before L1: if the channel touched it, start from its path and avoid its slips.
+- `references/source_frequency.md`: counted from every ledger row: source types, attribution on air, the source families and websites the facts trace to. Use it to pick the first sources for L1.
 - Deeper evidence (repo): `channels/epaphraa/research/skill_decode/` and `channels/epaphraa/research/strategy_decode/`.

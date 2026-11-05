@@ -64,4 +64,5 @@ Every number from the claim log; no song lyrics; no em or en dashes; no emojis; 
 - `references/phrase_bank.md`: the voice kit, and the branded lines we never use.
 - `references/story_and_analogy_bank.md`: analogy rules and bank, incident types, injection rules.
 - `references/examples_template_checklist.md`: Gold and Tiredness decoded, a new example opening, the template, the 12-item scorecard.
+- `references/per_video_story_and_words.md`: for every video, the real incidents, analogies, worked examples, knots, emotion beats, exact phrases with timestamps, and what a copycat would miss. Search it by topic or device in P1 and P5; never copy whole lines.
 - Deeper evidence (repo): `channels/epaphraa/research/strategy_decode/MASTER_DECODE.md`, `channels/epaphraa/research/skill_decode/`.
