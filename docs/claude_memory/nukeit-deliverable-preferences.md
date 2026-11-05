@@ -16,6 +16,7 @@ General:
 - When the user rewrites text: apply their text, fix only spellings/facts and say what was changed.
 - Big work (topics, research, decodes): read every source fully, analyse first, 3-4 rounds, independent judges and a skeptical fact-check, say what is evidence vs judgment. Depth over speed. Small fixes: fast, change nothing else, list what changed.
 - One agent only while building (user rule, 5 Nov 2026, clarified the same day): do big creation work in one session, no subagents or parallel agents (they burn tokens too fast); time is fine. Never skip or shorten a step to save tokens: do the full request with 100% accuracy, and save tokens by working smarter (scripts, summaries first, write to disk once, focused searches). The finished skills run at full strength when used later.
+- Research hard rules (5 Nov 2026; the user researches in Claude Code): Deep Research runs 60 to 120 minutes by type and category, never less, never idle; every claim checked 3 to 5 times against independent sources (5 for hook, title and payoff numbers, with the original document); conflicts searched until the original settles them; anything still unclear or wrong is eliminated; only verified claims reach the brief and script. Enforced by research_guard.py, make_brief.py and check_script.py.
 - Never delete the user's audio or vocals (decision 21 Oct 2026): Desktop\Transcription download\audio and \vocals, Downloads\Nuke assets\auidos, or any audio/video file. They are not on GitHub.
 
 Topics:

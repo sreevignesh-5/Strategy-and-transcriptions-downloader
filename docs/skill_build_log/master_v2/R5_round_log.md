@@ -49,3 +49,6 @@ Fixes found by this test: the T2 example script still said "India's biggest cine
 - Agree one fixed sign-off line for NukeIt and Codebasics long-form (slots are marked in the drafts).
 - The test scripts are drafts for testing the skills, not approved scripts.
 - Tier 1 pages listed in each test dossier still need opening before recording (this cloud session could not open web pages directly).
+
+## 7. Addendum: hard research rules (5 Nov 2026, after round 5)
+The user asked for the research time and the checking depth to be hard rules, because research will run in Claude Code. Added `scripts/research_guard.py` (60 to 120 minute clock by type and category; 3 to 5 logged checks per claim; resolve; eliminate) to all three research skills, wired into `make_brief.py` (GAP without a finished clock or with any cited claim that is not VERIFIED by enough independent checks) and `check_script.py` (ERROR). Tested on a mock run: a run before its minimum is refused, an eliminated claim blocks the brief, and a clean run passes. The three test briefs are marked legacy. Zip rebuilt under the same name.

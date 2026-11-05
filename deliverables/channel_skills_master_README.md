@@ -1,4 +1,4 @@
-# Channel skills, master version (5 Nov 2026)
+# Channel skills, master version (5 Nov 2026, with the hard research rules)
 
 One download with every skill for **NukeIt**, **Epaphra** and **Think School**, plus the **strategist brain**.
 
@@ -15,15 +15,23 @@ One download with every skill for **NukeIt**, **Epaphra** and **Think School**, 
 
 | Skill | Use it for |
 |---|---|
-| `nukeit-research` | NukeIt topics (Topic Finder) and 60 to 120 minute deep research. Ends with `brief.html` / `brief.pdf`. |
+| `nukeit-research` | NukeIt topics (Topic Finder) and 60 to 120 minute deep research (hard rules). Ends with `brief.html` / `brief.pdf`. |
 | `nukeit-script` | NukeIt reels and long-form scripts from the brief (Prabha and Swetha). |
-| `epaphra-research` | Epaphra-style topics and deep research. Ends with the brief. |
+| `epaphra-research` | Epaphra-style topics and 60 to 120 minute deep research (hard rules). Ends with the brief. |
 | `epaphra-script` | Epaphra-style long scripts (in our own NukeIt identity by default). |
-| `thinkschool-research` | Think School-style case-study research. Ends with the brief. |
+| `thinkschool-research` | Think School-style case-study research, 60 to 120 minutes (hard rules). Ends with the brief. |
 | `thinkschool-script` | Think School-style scripts (Codebasics identity by default). |
 | `channel-strategy-brain` | Decode any new channel and build its mission page and skills. |
 
 Every channel skill also carries the brain inside it (`references/brain/`), worked examples (`references/examples/`) and everything taken from the transcripts. **The transcripts are not needed to use them.**
+
+## Hard research rules (built into the code, 5 Nov 2026)
+
+Use the research skills in **Claude Code**. They follow two hard rules, and the code refuses to go on until both are met:
+1. **Time:** Deep Research takes 60 to 120 minutes, set by the type and topic: reel 60 (money, policy, law, health, science, war, history, crime or company filings: 75); long-form up to 8 min 75 (90); 8 to 12 min 90 (105); 12 to 16 min 105 (120); over 16 min 120. It never stops early, and never waits idle: extra time goes into more checking and more stories.
+2. **Checks:** every fact is checked 3 to 5 times against different sources (5 for the big numbers in the hook, title and ending, including the original document). If sources disagree, it keeps searching until the original settles it. If a fact is still not clear, or is wrong, it is **eliminated** and never goes into the brief or the script.
+
+The brief shows a "Ready" box only when both rules are met. The 3 sample briefs were made before these rules and are marked "legacy".
 
 ## Install
 
@@ -42,7 +50,7 @@ Every channel skill also carries the brain inside it (`references/brain/`), work
 
 ## How to use (3 steps)
 
-1. **Research:** "Use nukeit-research. Deep research on <topic>." You get a folder with `dossier.md`, `claims.jsonl`, `brief.json` and **`brief.html`** (and `brief.pdf` if you ask). The brief has the chosen script pattern, every touch point with a word budget, the stories with notes on how to tell them, the checked numbers with sources, and DO NOT SAY.
+1. **Research (in Claude Code):** "Use nukeit-research. Deep research on <topic>." It starts its clock, checks every fact 3 to 5 times and drops what is not clear. You get a folder with `dossier.md`, `claims.jsonl`, `brief.json` and **`brief.html`** (and `brief.pdf` if you ask). The brief has the chosen script pattern, every touch point with a word budget, the stories with notes on how to tell them, the checked numbers with sources, and DO NOT SAY.
 2. **Check the brief:** its top box must say "Ready". If it shows a GAP, ask the research skill to fill it.
 3. **Script:** "Use nukeit-script with this brief." The skill picks the pattern, writes every beat to its budget, then runs its own checker (`scripts/check_script.py`) for length, timestamps, sources and banned claims before showing you the script.
 

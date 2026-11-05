@@ -124,6 +124,7 @@ The bar: if the channel's own researcher left, a person using this skill with Cl
 12. **`references/pattern_research_needs.md`:** for every script pattern, what the research must deliver, how well the channel sourced it, and our bar (SKILL.md Step 5b).
 13. **The research brief:** `references/brief_schema.md` and `scripts/make_brief.py` (copied from a finished skill, accent colour set). L0 picks the pattern; L7 writes `brief.json` with a word budget per touch point and a `length` per alternative pattern, and hands off only at "Readiness: OK". Output `brief.html` (and `brief.pdf`), checked at 1280 and 390 px.
 14. **Self-sufficiency:** `references/examples/<dossier>/` (a worked dossier, claim log and brief), snapshots of any living repo file the skill reads, and the brain in `references/brain/`.
+15. **The hard research rules** (`evidence_rules.md` section 16): a HARD RULES section at the top of SKILL.md with the clock table by type and category, `scripts/research_guard.py`, 3 to 5 logged checks per claim, search-until-clear, eliminate the rest, only VERIFIED in the brief. The description says so in one phrase.
 
 **Claim log line (`claims.jsonl`, one JSON object per line):**
 `{"id": "C01", "claim": "...", "value": "...", "unit": "...", "definition": "...", "period": "...", "source": "...", "url": "...", "published": "YYYY-MM-DD", "checked": "YYYY-MM-DD", "tier": 1, "quoted_or_computed": "quoted", "status": "VERIFIED", "second_source": "...", "used_in": "hook", "notes": "..."}`

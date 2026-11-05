@@ -14,6 +14,7 @@ References to write next to it (each over 300 lines gets a contents list):
   references/dossier_template.md   the dossier sections mapped to the script beats they power
   references/fact_check_protocol.md status words, claim log format, DO NOT SAY, rumours, tiers, money rules
   references/pattern_research_needs.md  per script pattern: what the research must deliver, channel's Tier 1 share, our bar (Step 5b)
+  scripts/research_guard.py        the hard rules: 60 to 120 minute clock by type and category, 3 to 5 logged checks per claim, eliminate the unclear
   references/brief_schema.md + scripts/make_brief.py   copy from a finished skill; brief.json to brief.html/PDF with the readiness check
   references/examples/<dossier>/   a worked dossier, claim log and brief that print "Readiness: OK"
   references/brain/                a copy of channel-strategy-brain (BRAIN.md + references + scripts)

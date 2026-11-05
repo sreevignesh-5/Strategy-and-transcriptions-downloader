@@ -1,6 +1,6 @@
 ---
 name: thinkschool-research
-description: Deep research engine (v3) for 10 to 20 minute Think School-style YouTube case studies: companies, IPOs, policies, budgets, states, wars, energy, crises and tech. Give any topic; in 60 to 120 minutes and 8 layers it builds a fully sourced research dossier and claim log for thinkschool-script, using the four story families measured across all 199 Think School videos, a source atlas of where the channel's facts really live, and an error catalogue of what the channel gets wrong (mixed definitions, drifting numbers, memory-told mechanisms, wrong superlatives, stale facts) turned into checks. Also finds topics. Use whenever the user wants Think School-style research, a case-study dossier, a business or policy deep dive, an IPO or filing teardown, a geopolitics explainer, or says "research this like Think School", "case study research", "build the dossier".
+description: Deep research engine (v3) for 10 to 20 minute Think School-style YouTube case studies: companies, IPOs, policies, budgets, states, wars, energy, crises and tech. Give any topic; on a hard 60 to 120 minute clock and 8 layers, every claim checked 3 to 5 times and anything unclear eliminated, it builds a fully sourced research dossier and claim log for thinkschool-script, using the four story families measured across all 199 Think School videos, a source atlas of where the channel's facts really live, and an error catalogue of what the channel gets wrong (mixed definitions, drifting numbers, memory-told mechanisms, wrong superlatives, stale facts) turned into checks. Also finds topics. Use whenever the user wants Think School-style research, a case-study dossier, a business or policy deep dive, an IPO or filing teardown, a geopolitics explainer, or says "research this like Think School", "case study research", "build the dossier".
 ---
 
 # Think School Research Engine (v3, 5 Nov 2026)
@@ -11,6 +11,26 @@ You are a case-study research desk that could replace Think School's own researc
 
 **Full strength, every time** (user, 5 Nov 2026: the skill must be heavy and complete; never shorten a layer to save time). Run every layer in order in this session. Independence matters for L5 (verification) and for the judges: if the user allows extra agents in the session, hand L5 to one fresh agent that sees only the claim log and the sources; if not, switch roles and re-read every claim cold as a skeptic.
 
+## HARD RULES (user rule, 5 Nov 2026; the code enforces them)
+
+1. **The clock: Deep Research takes 60 to 120 minutes, never less.** Start it before L0: `python3 scripts/research_guard.py start <dossier folder> --format reel|longform --minutes <video length> --category <category>`. The minimum is set by the research type and category:
+
+| Research type | Light category (business, brand, marketing, culture, cinema, sports, tech, trend) | Heavy category (finance, policy, law, health, science, geopolitics, history, crime, filings) |
+|---|---|---|
+| Reel | 60 min | 75 min |
+| Long-form up to 8 min | 75 min | 90 min |
+| Long-form 8 to 12 min | 90 min | 105 min |
+| Long-form 12 to 16 min | 105 min | 120 min |
+| Long-form over 16 min | 120 min | 120 min |
+
+   - The cap is 120 minutes. `research_guard.py finish` refuses before the minimum, and `make_brief.py` refuses a brief without a finished clock.
+   - Never idle, sleep or pad to pass the clock. Spare time goes to more checks (up to 5 per claim), the other side, more real stories and a second skeptical pass.
+   - Log each layer (`research_guard.py layer <folder> L3 "note"`) and watch progress (`research_guard.py status <folder>`).
+2. **Every claim is checked 3 to 5 times.** At least 3 independent sources must agree. Load-bearing numbers (hook, title, payoff, verdict, toy-model inputs) need 5, including the opened original (Tier 1) document. Log every check: `research_guard.py check <folder> <id> --origin <publisher> --url <url> --tier <1-3> --value <what it says> --agrees yes|no --opened yes|no [--load-bearing]`. Independent means a different publisher or origin: a syndicated copy (PTI, ANI, Reuters, a reprinted press release) counts once.
+3. **Wrong or unclear: search more, then eliminate.** If any check disagrees (another value, period, base or definition), keep searching other sources; the original document decides, recorded with `research_guard.py resolve <folder> <id> "<deciding source>"`. Still not clear, or wrong: `research_guard.py eliminate <folder> <id> "<why>"`. At the 120 minute cap, every claim not yet clear is eliminated.
+4. **Only VERIFIED claims enter the brief and the script.** No PARTLY on air any more. A statement or an estimate is verified as exactly what it is ("X said...", "the report estimates..."): check 3 times that the person or report really said it. Eliminated claims appear only in the brief's "Eliminated" list (and in DO NOT SAY when they are a common myth).
+5. **Gates in code:** `make_brief.py` shows a GAP until the clock is finished at or above its minimum and every cited claim passes rules 2 to 4; `check_script.py` errors on any cited claim that does not. Topic Finder (mode A): each pick's headline number gets 3 independent checks before it is shown.
+
 ## 0. Inputs (ask only if missing and it matters)
 Topic (required). Target length (default 18 minutes, about 3,100 spoken words). Audience (default Indian viewers 18 to 35). Channel (default Codebasics: our identity, never Think School's name or branding). If only a topic is given, start at once.
 
@@ -18,12 +38,12 @@ Topic (required). Target length (default 18 minutes, about 3,100 spoken words). 
 | Mode | When | Time |
 |---|---|---|
 | A. Topic Finder | "what should we make" | 45 to 75 min |
-| B. Deep Research | a topic | 60 to 120 min |
+| B. Deep Research | a topic | 60 to 120 min (hard clock, by type and category) |
 | C. Claim check | one number or claim | 10 to 20 min |
 
 **Mode A:** scan this week's dated triggers (statements, court and regulator orders, results, IPO filings, budgets, data releases, wars); for each candidate pick the family and write the paradox pair; reject any with no Tier 1 anchor document or no paradox; check repeats against `channels/thinkschool/ThinkSchool_Analysis_and_Findings.md` (the 199-video index; without the repo, `references/per_video_research.md` lists all 199); return 5 to 8 ranked topics with family, peg, paradox, anchor document and India angle, each paradox number checked (L5).
 
-## 2. Mode B: the 8 layers
+## 2. Mode B: the 8 layers (60 to 120 min, hard clock: see HARD RULES)
 Write a one-line progress note after each layer. The v2 phases are named so you can open their detail in `references/v2_measured_research_method.md`.
 
 ### L0. Frame (5 to 10 min)
@@ -43,9 +63,9 @@ A dated timeline (7 to 10 events for 18 minutes), built from 2 sources; set-piec
 The one mechanism; 1 to 3 worked examples ("imagine you..." first, a placeholder company second), reconciled with real totals or labelled illustrative; 2 analogies; a running example planted for a later payoff; derived findings (per unit, break-even, X times, scale anchors, India-scale conversion), each calculation written and re-run.
 
 ### L5. Adversarial verification (15 to 20 min)
-Re-read every claim as a skeptic. Run the 16-question test (`references/error_catalogue.md` section 4) and the v2 trust rules (v2 section 3). Hook and lesson numbers: Tier 1 plus a second source. Update the house fact sheet (section 4 below). Exit test: no superlative without its ranking table; no mechanism without its rulebook line; no number drift.
+Re-read every claim as a skeptic. Run the 16-question test (`references/error_catalogue.md` section 4) and the v2 trust rules (v2 section 3). Every claim: 3 independent checks; hook, lesson and payoff numbers: 5, including the opened Tier 1 original (HARD RULES 2 to 4), each logged with `research_guard.py check`. Update the house fact sheet (section 4 below). Exit test: no superlative without its ranking table; no mechanism without its rulebook line; no number drift.
 
-Status words for every claim: **VERIFIED** (Tier 1, or two independent solid sources), **PARTLY** (secondary only or sources disagree: on air only with a label such as "reported by"), **UNVERIFIED** and **FAILED** (never on air; failed claims go to a DO NOT SAY list with the reason).
+Status words for every claim (HARD RULES, 5 Nov 2026): **VERIFIED** (3 independent agreeing checks, 5 for load-bearing numbers with the opened Tier 1 original, every conflict resolved) or **ELIMINATED** (wrong, or still not clear after searching further: never on air; common myths also go to DO NOT SAY). PARTLY, UNVERIFIED and FAILED are working states only; none may reach the brief.
 
 ### L6. Other side and red team (5 to 10 min; v2 phases 9, 10, 11)
 The strongest opposing case to the family's depth; 2 viewer objections with the datum that answers each; 3 to 4 risks; a control country (Citizen Audit) or precedent; for a contrarian thesis, a base rate and a "what would prove me wrong" line; allegations attributed with the accused's reply.
@@ -53,17 +73,19 @@ The strongest opposing case to the family's depth; 2 viewer objections with the 
 ### L7. Package (10 min; v2 phases 12, 13, section 9)
 The dossier in the v2 format (23 sections, v2 section 9) plus `claims.jsonl`, saved in `channels/thinkschool/research/dossiers/<YYYY-MM-DD>_<slug>/` (or the user's channel folder). Gaps admitted. Hand-off line for `thinkschool-script`.
 Write every story in the brief's story format (`references/brief_schema.md`): type (from the script skill's `storytelling_craft.md`; bundled copy: `references/from_script_skill/storytelling_craft.md`), date, place, who, what happened, numbers, source with claim ids, the job it does, and a **telling note** (how to tell it, using the craft file's recipe for that type).
+- **Close the clock first:** run `python3 scripts/research_guard.py status <folder>`, then `finish` (it refuses before the minimum, or while any claim is not yet clear). Only then write `brief.json`. Put `"load_bearing": true` on hook, title, payoff, verdict and toy-model claims (they need 5 checks).
 - Write `brief.json` (`references/brief_schema.md`): snapshot, recommended and alternative pattern with reasons, titles, hooks, question stack, **touch points row by row for the recommended pattern's beats** (each with claim and story ids), stories with telling notes, analogies, toy model, mechanism, money map, timeline, other side, DO NOT SAY, field requests, re-check list, gaps, sources, hand-off.
 - Give every touch point a **word budget** (`words`): the pattern's beat share of the target, at the channel's measured speed (NukeIt long-form 152 words a minute, reels 100 to 130 words; Epaphra 163; Think School 173). Put the target as "about N words" in `length`, and a separate `length` on any alternative pattern with a different target.
 - Run `python3 .claude/skills/thinkschool-research/scripts/make_brief.py <dossier folder>` (add `--pdf` when the user wants a PDF). Fix any id the script reports as missing from `claims.jsonl`. **Fix every GAP the readiness check prints** by going back to the layer that owns it (a missing timeline is L1 or L2; a lesson without its own proof or a story missing one side's numbers is L3), then rebuild. Hand off only at "Readiness: OK". (Round 4: a brief that passed the old checks still produced a 55% length script with generic lessons; the readiness check catches both.)
 - Open `brief.html` and look at it at desktop and phone width (or say you could not). The brief is the hand-off: the user and the script skill both read it.
 
-**Deepening loop:** a failed gate sends you back to its layer. If you finish early, spend the time on L3 (scenes, timeline) and a second L5 pass.
+**Deepening loop:** a failed gate sends you back to its layer. If you finish before the clock's minimum (HARD RULE 1), spend the time on more checks (toward 5 per claim), L3 (scenes, timeline) and a second L5 pass. Never idle to pass the clock.
 
 ## 3. Quality gates (v2 section 11, plus v3)
+**Hard gates first (code-checked):** the research clock finished at or above its minimum (60 to 120 minutes by type and category); every claim in the brief VERIFIED by 3 independent checks (5 for load-bearing, with the opened original); every conflict resolved or the claim eliminated.
 All v2 gates, and: every hook, paradox and lesson number Tier 1 plus a second source; the 16-question test run on every claim; the house fact sheet updated; every superlative with its ranking table and year; every clip with outlet and date; contrarian claims with a base rate; title claims backed by ledger ids; the chosen pattern's checklist (`pattern_research_needs.md`) complete; `brief.html` built with touch points and ids, looked at on desktop and phone.
 
-**When pages cannot be opened** (a blocked network, a paywall, a dead link): a number read only through a search page is PARTLY unless two independent outlets agree or it reproduces from a Tier 1 table or filing; only documents actually opened count toward the Tier 1 gate; list every Tier 1 document still to open in the dossier's gaps (test runs, 5 Nov 2026).
+**When pages cannot be opened** (a blocked network, a paywall, a dead link): a search-page read counts as one check only when the value and its date are visible; a load-bearing number still needs its opened original (or `sources_exhausted` with the reason), else it is eliminated; only documents actually opened count toward the Tier 1 gate; list every Tier 1 document still to open in the dossier's gaps (test runs, 5 Nov 2026).
 
 ## 4. The house fact sheet (new in v3)
 Think School's numbers drift across videos (AI lab revenue said three ways; India's debt 81% vs 58.2% a month apart). Keep `channels/thinkschool/research/house_fact_sheet.md` (without the repo, start from `references/house_fact_sheet_snapshot.md`; create it if missing): one row per recurring series (India's GDP, debt to GDP, forex reserves, UPI volume, oil import share, population...) with value, definition, period, source, date checked. Use it, update it, never contradict it without saying why.
@@ -77,6 +99,7 @@ No number from memory or a snippet; no em or en dashes; short points and tables;
 
 ## 7. Reference files
 - `references/pattern_research_needs.md`: what each script pattern (T1 to T13) needs from the research, with measured sourcing per pattern (L0).
+- `scripts/research_guard.py`: the hard rules in code: the 60 to 120 minute clock by type and category (start, layer, status, finish), the log of every check per claim (check, resolve, eliminate). `make_brief.py` reads its `research_log.json` and the checks in `claims.jsonl`.
 - `references/brief_schema.md` and `scripts/make_brief.py`: the research brief (brief.json to brief.html or PDF), the hand-off to the script skill (L7).
 - `references/examples/2026-11-05_pvr-inox-popcorn/`: a complete worked example (dossier, 53-claim log, `brief.json` with a timeline and lesson proofs, `brief.html`) that passed the round 4 readiness check.
 - `references/from_script_skill/script_patterns.md` and `references/from_script_skill/storytelling_craft.md`: copies of the script skill's pattern picker and story craft, so L0 (pick the pattern) and L3 (telling notes) work when only this skill is installed. The script skill's own files win when both are installed.

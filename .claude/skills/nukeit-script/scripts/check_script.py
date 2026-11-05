@@ -15,8 +15,10 @@ What it checks (all found as real errors in the round 4 test drafts):
   1. Length: words per beat and in total, minutes at the speaking speed, against the brief's word budget
      and target ("about N words"). Drafts written without a budget came out at 55 to 65% of target.
   2. Timestamps: each [mm:ss] heading against where the words before it really put it.
-  3. Claim ids: every (C#/E#/T#) cited exists; FAILED or UNVERIFIED ones are errors; each PARTLY one must sit
-     in a paragraph with a hedge (says, said, reported, our maths, about, widely, estimate, according to).
+  3. Claim ids: every (C#/E#/T#) cited exists. Under the hard research rules (5 Nov 2026; any brief not marked
+     legacy) every cited claim must be VERIFIED with 3 to 5 independent checks and no open conflict: ELIMINATED,
+     PARTLY or under-checked claims are errors. Legacy briefs: FAILED or UNVERIFIED are errors and each PARTLY one
+     must sit in a paragraph with a hedge (says, said, reported, our maths, about, widely, estimate, according to).
   4. DO NOT SAY: no sentence repeats a DO NOT SAY claim from the brief.
   5. Risk words: superlatives and absolutes (biggest, largest, record, only, never, everyone...) in a paragraph
      with no claim id are listed for a manual check (round 4 found "India's biggest" and "best quarter").
@@ -87,6 +89,23 @@ def beats(body):
         if w or b['name'] != '(before first heading)':
             res.append({'name': b['name'], 'text': txt, 'words': w, 'secs': slot_seconds(txt)})
     return res
+
+
+def hard_state(c):
+    """The hard research rules (5 Nov 2026), same logic as research_guard.claim_state: VERIFIED, 3 independent agreeing
+    checks (5 if load-bearing, with an opened Tier 1 original), conflicts resolved. Anything else may not be cited."""
+    st = str(c.get('status', '')).split()[0].upper() if c.get('status') else ''
+    if st == 'ELIMINATED':
+        return False, 'ELIMINATED (wrong or not clear): remove it'
+    if st != 'VERIFIED':
+        return False, f'status {st or "missing"}: only VERIFIED claims may be used'
+    n = len({str(k.get('origin', '')).strip().lower() for k in c.get('checks', []) if k.get('agrees') is True and k.get('origin')})
+    need = 5 if c.get('load_bearing') else 3
+    if n < need and not (c.get('sources_exhausted') and n >= 3):
+        return False, f'only {n} independent checks (needs {need})'
+    if any(k.get('agrees') is False for k in c.get('checks', [])) and not c.get('resolution'):
+        return False, 'a check disagrees and it is not resolved'
+    return True, ''
 
 
 def load_brief(folder):
@@ -184,6 +203,9 @@ def main():
     # 3: claim ids
     paras = [p for p in re.split(r'\n\s*\n', body) if p.strip()]
     cited = set()
+    hard = bool(b) and not str(b.get('rules', '')).lower().startswith('legacy')
+    if b and not hard:
+        notes.append('Legacy brief (made before the hard research rules): PARTLY claims are allowed with a hedge.')
     for p in paras:
         ids_here = set(re.findall(ID, p))
         cited |= ids_here
@@ -194,6 +216,11 @@ def main():
                     errs.append(f'{i} is cited but not in claims.jsonl.')
                     continue
                 st = str(c.get('status', '')).split()[0] if c.get('status') else ''
+                if hard:
+                    ok, why = hard_state(c)
+                    if not ok:
+                        errs.append(f'{i}: {why} (hard rule): "{p.strip()[:70]}..."')
+                    continue
                 if st in ('FAILED', 'UNVERIFIED'):
                     errs.append(f'{i} is {st} but cited: "{p.strip()[:80]}..."')
                 elif st == 'PARTLY' and not any(h in p.lower() for h in HEDGES):

@@ -11,15 +11,20 @@ usage:
   python3 make_brief.py <folder> --pdf      # also writes brief.pdf (needs Playwright with Chromium; otherwise open the HTML and print to PDF)
 
 The schema is in references/brief_schema.md. Missing sections are skipped, never invented.
-It also runs a readiness check (printed and shown at the top of the page): the recommended pattern is set,
+It also runs a readiness check (printed and shown at the top of the page). Hard research rules (5 Nov 2026):
+the research clock (research_log.json from research_guard.py) ran its full minimum of 60 to 120 minutes, and every
+claim the outline cites is VERIFIED by 3 to 5 independent checks (5 for load-bearing numbers) with conflicts resolved;
+ELIMINATED or unclear claims block the brief. Then: the recommended pattern is set,
 the pattern's own sections exist (for example a timeline for a chronicle), every beat has a claim or story,
 each lesson has its own proof, no FAILED or UNVERIFIED claim is cited, PARTLY claims are listed for labelling,
 and the beat word budgets add up to the target length. Fix every GAP before scripting.
 """
 import html, json, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from research_guard import claim_state, independent_agreeing, elapsed_min   # the hard research rules (5 Nov 2026)
 
 ACCENT = {'nukeit': '#c2410c', 'epaphra': '#0f766e', 'thinkschool': '#1d4ed8'}
-STATUS_CLASS = {'VERIFIED': 'ok', 'PARTLY': 'warn', 'UNVERIFIED': 'bad', 'FAILED': 'bad'}
+STATUS_CLASS = {'VERIFIED': 'ok', 'PARTLY': 'warn', 'UNVERIFIED': 'bad', 'FAILED': 'bad', 'ELIMINATED': 'bad'}
 
 
 def clean(x):
@@ -71,9 +76,32 @@ REQUIRED = {
 NO_EVIDENCE_OK = ('question', 'sponsor', 'sign-off', 'signoff', 'cta', 'subscribe', 'follow ask', 'share line')
 
 
-def readiness(b, claims):
+def is_legacy(b):
+    return str(b.get('rules', '')).lower().startswith('legacy')
+
+
+def load_log(folder):
+    p = os.path.join(folder, 'research_log.json')
+    return json.load(open(p, encoding='utf-8')) if os.path.exists(p) else None
+
+
+def readiness(b, claims, log=None):
     """Return (errors, warnings, partly_ids): gaps the script writer would otherwise fill from memory."""
     errs, warns = [], []
+    legacy = is_legacy(b)
+    if legacy:
+        warns.append('LEGACY example: made before the hard research rules of 5 Nov 2026 (no 60 to 120 minute clock, '
+                     'no 3 to 5 checks per claim, PARTLY claims allowed). Learn its shape; do not copy its checking.')
+    elif log is None:
+        errs.append('No research clock (research_log.json). Hard rule: Deep Research starts with '
+                    '"research_guard.py start <folder> --format ... --minutes ... --category ..." and runs 60 to 120 minutes.')
+    else:
+        if not log.get('finished_at'):
+            errs.append('The research clock is not finished: run "research_guard.py finish <folder>" (it refuses before the minimum).')
+        else:
+            el = elapsed_min(log)
+            if el < log.get('min_minutes', 60):
+                errs.append(f'Research took {el:.0f} minutes; the hard minimum for this type is {log.get("min_minutes")}.')
     status = {c.get('id'): str(c.get('status', '')).split()[0] if c.get('status') else '' for c in claims}
     pats = b.get('patterns') or []
     code = str(pats[0].get('id', '')).strip() if pats else ''
@@ -94,13 +122,20 @@ def readiness(b, claims):
         if 'lesson' in beat.lower() and n < 2:
             warns.append(f'Beat "{beat}": each lesson needs its own second story or proof (at least 2 ids).')
     cited = set(re.findall(r'"(C\d+|E\d+|T\d+)"', json.dumps({k: b.get(k) for k in ('touch_points', 'stories', 'hooks', 'toy_model', 'money_map', 'timeline')})))
+    byid = {c.get('id'): c for c in claims}
     for i in sorted(cited, key=lambda x: (x[0], int(x[1:]))):
         st = status.get(i)
-        if st == 'FAILED':
+        if not legacy:
+            if i not in byid:
+                continue   # reported separately as a missing id
+            ok, why = claim_state(byid[i])
+            if not ok:
+                errs.append(f'{i} is cited but ' + ('ELIMINATED: remove it from the outline.' if why == 'eliminated' else f'not clear ({why}). Check further, or eliminate it and rewrite the beat.'))
+        elif st == 'FAILED':
             errs.append(f'{i} is FAILED but cited in the outline: remove it.')
         elif st == 'UNVERIFIED':
             warns.append(f'{i} is UNVERIFIED: it cannot go on air as a fact.')
-    partly = sorted([i for i in cited if status.get(i) == 'PARTLY'], key=lambda x: (x[0], int(x[1:])))
+    partly = [] if not legacy else sorted([i for i in cited if status.get(i) == 'PARTLY'], key=lambda x: (x[0], int(x[1:])))
     budget = [t.get('words') for t in b.get('touch_points', []) or [] if isinstance(t.get('words'), int)]
     m = re.search(r'about ([\d,]+) words', str(b.get('length', '')))
     if budget and m:
@@ -112,7 +147,7 @@ def readiness(b, claims):
     return errs, warns, partly
 
 
-def render(b, claims):
+def render(b, claims, log=None):
     ch = b.get('channel', 'nukeit')
     acc = ACCENT.get(ch, '#334155')
     parts = []
@@ -120,9 +155,16 @@ def render(b, claims):
     snap = [('Format', b.get('format')), ('Length', b.get('length')), ('Label', b.get('label')), ('Posting window', b.get('window')),
             ('Peg', b.get('peg')), ('The flip', b.get('flip')), ('Silent question for line 1', b.get('silent_question')),
             ('Viewer decision', b.get('viewer_decision'))]
+    if log:
+        el = elapsed_min(log)
+        snap.append(('Research clock (hard rule)', f'{log.get("format")}, {log.get("category")}: {el:.0f} minutes spent '
+                     f'(minimum {log.get("min_minutes")}, cap {log.get("max_minutes")}); started {log.get("started_at")}, '
+                     f'finished {log.get("finished_at") or "not yet"}'))
+    elif is_legacy(b):
+        snap.append(('Research rules', 'Legacy example, made before the hard rules of 5 Nov 2026'))
     rows = ''.join(f'<div class="kv"><div class="k">{clean(k)}</div><div class="v">{clean(v)}</div></div>' for k, v in snap if v)
     parts.append(section('Snapshot', f'<div class="kvs">{rows}</div>', 'snapshot'))
-    errs, warns, partly = readiness(b, claims)
+    errs, warns, partly = readiness(b, claims, log)
     items = [f'<li class="bad">{clean(e)}</li>' for e in errs] + [f'<li class="warn">{clean(w)}</li>' for w in warns]
     if partly:
         items.append(f'<li class="warn">Say these only with their label (PARTLY): {", ".join(partly)}</li>')
@@ -181,19 +223,31 @@ def render(b, claims):
     if b.get('timeline'):
         parts.append(section('Timeline', table(['Date', 'Event', 'Claim'], [[clean(t.get('date')), clean(t.get('event')), ids([t.get('claim')] if t.get('claim') else [])] for t in b['timeline']]), 'timeline'))
     # Numbers
-    if claims:
+    legacy = is_legacy(b)
+    live = [c for c in claims if not str(c.get('status', '')).upper().startswith('ELIMINATED')]
+    gone = [c for c in claims if str(c.get('status', '')).upper().startswith('ELIMINATED')]
+    if live:
         rows = []
-        for c in claims:
+        for c in live:
             stt = str(c.get('status', '')).split()[0] if c.get('status') else ''
             cls = STATUS_CLASS.get(stt, 'warn')
             src = clean(c.get('source', ''))
             url = c.get('url', '')
             if url and url.startswith('http'):
                 src = f'<a href="{html.escape(url)}">{src}</a>'
+            need = 5 if c.get('load_bearing') else 3
+            chk = '' if legacy else f'{independent_agreeing(c)} of {need}' + (' (load-bearing)' if c.get('load_bearing') else '')
             rows.append([f'<span class="id">{clean(c.get("id"))}</span>', clean(c.get('claim')), clean(c.get('number', c.get('value', ''))),
-                         f'<span class="st {cls}">{clean(c.get("status"))}</span>', src, clean(c.get('published', '')), clean(c.get('note', c.get('notes', ''))) ])
-        parts.append(section(f'Numbers ({len(claims)} claims; only VERIFIED, or PARTLY with its label, go on air)',
-                             table(['Id', 'Claim', 'Number', 'Status', 'Source', 'Date', 'Note'], rows), 'numbers'))
+                         f'<span class="st {cls}">{clean(c.get("status"))}</span>'] + ([] if legacy else [clean(chk)])
+                        + [src, clean(c.get('published', '')), clean(c.get('note', c.get('notes', ''))) ])
+        head = ['Id', 'Claim', 'Number', 'Status'] + ([] if legacy else ['Checks']) + ['Source', 'Date', 'Note']
+        title = (f'Numbers ({len(live)} claims; only VERIFIED, or PARTLY with its label, went on air under the old rules)' if legacy
+                 else f'Numbers ({len(live)} claims; each VERIFIED by 3 to 5 independent checks, 5 for load-bearing numbers)')
+        parts.append(section(title, table(head, rows), 'numbers'))
+    if gone:
+        parts.append(section(f'Eliminated ({len(gone)}: wrong or not clear after checking; never used)',
+                             table(['Id', 'Claim', 'Why eliminated'], [[f'<span class="id">{clean(c.get("id"))}</span>', clean(c.get('claim')),
+                                                                         clean(c.get('eliminated_reason', ''))] for c in gone]), 'eliminated'))
     # Other side, DNS, field, recheck, gaps, sources
     if b.get('other_side'):
         parts.append(section('The other side', ul([clean(x) for x in b['other_side']]), 'otherside'))
@@ -250,13 +304,14 @@ def main():
     b = json.load(open(os.path.join(folder, 'brief.json'), encoding='utf-8'))
     claims = load_claims(folder)
     out = os.path.join(folder, 'brief.html')
-    page = render(b, claims)
+    log = load_log(folder)
+    page = render(b, claims, log)
     open(out, 'w', encoding='utf-8').write(page)
     used = set(re.findall(r'"(C\d+|E\d+|T\d+)"', json.dumps(b)))
     known = {c.get('id') for c in claims}
     missing = sorted(used - known)
     print(f'wrote {out}' + (f'; WARNING: brief cites ids not in claims.jsonl: {missing}' if missing else ''))
-    errs, warns, partly = readiness(b, claims)
+    errs, warns, partly = readiness(b, claims, log)
     for e in errs:
         print('GAP:', e)
     for w in warns:

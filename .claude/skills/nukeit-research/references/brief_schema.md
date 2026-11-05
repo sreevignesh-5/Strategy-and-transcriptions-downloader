@@ -36,10 +36,15 @@ Run: `python3 .claude/skills/<channel>-research/scripts/make_brief.py <dossier f
 | `sources` | list of {name, url} | every source used |
 | `handoff` | text | one line for the script skill |
 
+## Hard-rule files and fields (5 Nov 2026)
+- `research_log.json` (written by `scripts/research_guard.py start`, closed by `finish`): `rules: "hard-v1"`, `started_at`, `finished_at`, `format`, `video_minutes`, `category`, `min_minutes` (60 to 120 by type and category), `max_minutes` (120), `layers` (when each layer ended). No log, an unfinished log, or a run shorter than its minimum: the brief shows a GAP.
+- Extra fields in each `claims.jsonl` row: `checks` (list of {origin, url, tier, value, agrees, opened, at, note}), `load_bearing` (true for hook, title, payoff, verdict and toy-model inputs: 5 checks), `resolution` (the deciding source when a check disagreed), `sources_exhausted` (true, with a note, only when fewer independent sources exist; 3 is still the floor), `eliminated_reason` (with status ELIMINATED).
+- `brief.json` field `rules`: leave it out for new work (hard rules apply). Only the three test briefs of 5 Nov 2026, made before the rule, carry `"rules": "legacy-before-hard-rule"`.
+
 ## Quality rules for the brief
 1. The `touch_points` table follows the recommended pattern's beat map, row by row, and every row names its claim and story ids.
 2. At least the story count the pattern needs (see `pattern_research_needs.md`), each with a `telling` note written from `storytelling_craft.md`.
-3. Every number shown in hooks, titles and touch points has a claim id with status VERIFIED, or PARTLY with its label in the line.
+3. Every number shown in hooks, titles and touch points has a claim id with status VERIFIED under the hard rules: 3 independent agreeing checks (5 for load-bearing numbers, with the opened original), conflicts resolved. ELIMINATED claims appear only in the brief's Eliminated list.
 4. No em or en dashes, no emojis (the script also strips dashes).
 5. Render the HTML and look at it at desktop and phone width before handing it over.
 6. Every touch point carries a word budget; the budgets add up to the target (round 4: drafts written without one came out at 55 to 65% of the target).

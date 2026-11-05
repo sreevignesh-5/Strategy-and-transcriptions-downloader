@@ -1,4 +1,5 @@
 {
+ "rules": "legacy-before-hard-rule",
  "channel": "thinkschool",
  "channel_name": "Think School-style (our identity: Codebasics)",
  "topic": "PVR INOX: the comeback that runs on popcorn",

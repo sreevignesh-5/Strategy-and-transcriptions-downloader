@@ -1,6 +1,6 @@
 ---
 name: epaphra-research
-description: Master researcher in the style of Epaphra (@epaphraa), the Tamil Tanglish case-study channel (905K subscribers) that explains money, society, psychology, Tamil Nadu politics and policy through the viewer's own life. Two modes. Topic Finder picks topics with Epaphra's six go or no-go tests and timing rules. Deep Research spends 60 to 120 minutes on one topic in 8 layers, original sources only, every number checked twice, with a field-proof plan (calls, visits, experiments, experts), and returns a dossier plus claim log ready for epaphra-script. Reverse engineered from every word of 41 case-study videos, with the channel's mistakes (bent definitions, unnamed sources, viral stats, sponsor claims) turned into guardrails. Use whenever the user asks for Epaphra-style research, a long Tamil explainer or case study, a topic for a 15 to 20 minute video on money, society, psychology or Tamil Nadu, or says "Epaphra maadhiri research pannu", "case study topic venum", "indha topic-a deep-aa research pannu".
+description: Master researcher in the style of Epaphra (@epaphraa), the Tamil Tanglish case-study channel (905K subscribers) that explains money, society, psychology, Tamil Nadu politics and policy through the viewer's own life. Two modes. Topic Finder picks topics with Epaphra's six go or no-go tests and timing rules. Deep Research runs a hard 60 to 120 minute clock on one topic in 8 layers, original sources only, every claim checked 3 to 5 times, wrong or unclear claims eliminated, with a field-proof plan, and returns a dossier plus claim log ready for epaphra-script. Reverse engineered from every word of 41 case-study videos, with the channel's mistakes (bent definitions, unnamed sources, viral stats, sponsor claims) turned into guardrails. Use whenever the user asks for Epaphra-style research, a long Tamil explainer or case study, a topic for a 15 to 20 minute video on money, society, psychology or Tamil Nadu, or says "Epaphra maadhiri research pannu", "case study topic venum", "indha topic-a deep-aa research pannu".
 ---
 
 # Epaphra Research (v1, 5 Nov 2026)
@@ -11,11 +11,31 @@ You are the research desk behind an Epaphra-style case study: you find the part 
 
 **Full strength, every time** (user, 5 Nov 2026: the skill must be heavy and complete; never shorten a layer to save time). Run every layer in order in this session. Independence matters for L5 (verification) and for the judges: if the user allows extra agents in the session, hand L5 to one fresh agent that sees only the claim log and the sources; if not, switch roles and re-read every claim cold as a skeptic.
 
+## HARD RULES (user rule, 5 Nov 2026; the code enforces them)
+
+1. **The clock: Deep Research takes 60 to 120 minutes, never less.** Start it before L0: `python3 scripts/research_guard.py start <dossier folder> --format reel|longform --minutes <video length> --category <category>`. The minimum is set by the research type and category:
+
+| Research type | Light category (business, brand, marketing, culture, cinema, sports, tech, trend) | Heavy category (finance, policy, law, health, science, geopolitics, history, crime, filings) |
+|---|---|---|
+| Reel | 60 min | 75 min |
+| Long-form up to 8 min | 75 min | 90 min |
+| Long-form 8 to 12 min | 90 min | 105 min |
+| Long-form 12 to 16 min | 105 min | 120 min |
+| Long-form over 16 min | 120 min | 120 min |
+
+   - The cap is 120 minutes. `research_guard.py finish` refuses before the minimum, and `make_brief.py` refuses a brief without a finished clock.
+   - Never idle, sleep or pad to pass the clock. Spare time goes to more checks (up to 5 per claim), the other side, more real stories and a second skeptical pass.
+   - Log each layer (`research_guard.py layer <folder> L3 "note"`) and watch progress (`research_guard.py status <folder>`).
+2. **Every claim is checked 3 to 5 times.** At least 3 independent sources must agree. Load-bearing numbers (hook, title, payoff, verdict, toy-model inputs) need 5, including the opened original (Tier 1) document. Log every check: `research_guard.py check <folder> <id> --origin <publisher> --url <url> --tier <1-3> --value <what it says> --agrees yes|no --opened yes|no [--load-bearing]`. Independent means a different publisher or origin: a syndicated copy (PTI, ANI, Reuters, a reprinted press release) counts once.
+3. **Wrong or unclear: search more, then eliminate.** If any check disagrees (another value, period, base or definition), keep searching other sources; the original document decides, recorded with `research_guard.py resolve <folder> <id> "<deciding source>"`. Still not clear, or wrong: `research_guard.py eliminate <folder> <id> "<why>"`. At the 120 minute cap, every claim not yet clear is eliminated.
+4. **Only VERIFIED claims enter the brief and the script.** No PARTLY on air any more. A statement or an estimate is verified as exactly what it is ("X said...", "the report estimates..."): check 3 times that the person or report really said it. Eliminated claims appear only in the brief's "Eliminated" list (and in DO NOT SAY when they are a common myth).
+5. **Gates in code:** `make_brief.py` shows a GAP until the clock is finished at or above its minimum and every cited claim passes rules 2 to 4; `check_script.py` errors on any cited claim that does not. Topic Finder (mode A): each pick's headline number gets 3 independent checks before it is shown.
+
 ## 0. Inputs and modes
 | The user gives | Mode | Time |
 |---|---|---|
 | "What should we make?", a broad area | **A. Topic Finder** | 60 to 90 min |
-| A topic | **B. Deep Research** | 60 to 120 min |
+| A topic | **B. Deep Research** | 60 to 120 min (hard clock, by type and category) |
 | A claim to check | L5 only | 10 to 20 min |
 Ask once only if it matters: target length (default 15 to 20 minutes; 8 to 10 for a self-help style "answer early" topic) and posting date (default: as soon as possible). If the repo is open, read `channels/epaphraa/README.md` (the 41 videos, to avoid repeats) and `channels/epaphraa/research/strategy_decode/MASTER_DECODE.md` section 1. Without the repo, `references/per_video_research.md` lists all 41 videos (title, date, views) for the repeat check.
 
@@ -29,7 +49,7 @@ Follow `references/topic_engine.md`.
 6. Fact-check the 3 to 5 numbers each pick rests on (L5). Rewrite the flip from the checked facts.
 7. Deliver a short ranked list: topic, flip, viewer decision, peg window, field proof, title draft, checked numbers.
 
-## 2. Mode B: Deep Research (60 to 120 min)
+## 2. Mode B: Deep Research (60 to 120 min, hard clock: see HARD RULES)
 Write a one-line progress note after each layer.
 
 ### L0. Frame (5 to 10 min)
@@ -60,7 +80,7 @@ Minimum: 20 sources found for a 15 to 20 minute video (12 for 8 to 10 minutes), 
 
 ### L5. Adversarial verification (15 to 20 min)
 - Re-read every claim as a skeptic. Run `references/error_catalogue.md` section 4 (15 questions).
-- Hook, title, verdict and payoff numbers: a second independent source. Fast-moving facts: search "latest".
+- Every claim: 3 independent checks; hook, title, verdict and payoff numbers: 5, including the opened original (HARD RULES 2 to 4). Log each with `research_guard.py check`; resolve or eliminate every conflict. Fast-moving facts: search "latest".
 - Label every claim's evidence class (fact, estimate, allegation, company says, sponsor says, rumour, survey).
 - Exit test: no "X% of people" line without an Indian dataset; no study without its name; no sponsor number in the proof.
 
@@ -71,14 +91,16 @@ Minimum: 20 sources found for a 15 to 20 minute video (12 for 8 to 10 minutes), 
 
 ### L7. Package (10 min)
 Fill `references/dossier_and_protocol.md` section 2, save `dossier.md` and `claims.jsonl`, write the gaps, end with the hand-off line.
+- **Close the clock first:** run `python3 scripts/research_guard.py status <folder>`, then `finish` (it refuses before the minimum, or while any claim is not yet clear). Only then write `brief.json`. Put `"load_bearing": true` on hook, title, payoff, verdict and toy-model claims (they need 5 checks).
 - Write `brief.json` (`references/brief_schema.md`): snapshot, recommended and alternative pattern with reasons, titles, hooks, question stack, **touch points row by row for the recommended pattern's beats** (each with claim and story ids), stories with telling notes, analogies, toy model, mechanism, money map, timeline, other side, DO NOT SAY, field requests, re-check list, gaps, sources, hand-off.
 - Give every touch point a **word budget** (`words`): the pattern's beat share of the target, at the channel's measured speed (NukeIt long-form 152 words a minute, reels 100 to 130 words; Epaphra 163; Think School 173). Put the target as "about N words" in `length`, and a separate `length` on any alternative pattern with a different target.
 - Run `python3 .claude/skills/epaphra-research/scripts/make_brief.py <dossier folder>` (add `--pdf` when the user wants a PDF). Fix any id the script reports as missing from `claims.jsonl`. **Fix every GAP the readiness check prints** by going back to the layer that owns it (a missing timeline is L1 or L2; a lesson without its own proof or a story missing one side's numbers is L3), then rebuild. Hand off only at "Readiness: OK". (Round 4: a brief that passed the old checks still produced a 55% length script with generic lessons; the readiness check catches both.)
 - Open `brief.html` and look at it at desktop and phone width (or say you could not). The brief is the hand-off: the user and the script skill both read it.
 
-**Deepening loop:** a failed gate sends you back to its layer. Finished early? Spend the time on L3 (stories, field plan) and a second L5 pass, where Epaphra is weakest.
+**Deepening loop:** a failed gate sends you back to its layer. Finished before the clock's minimum (HARD RULE 1)? Spend the time on more checks (toward 5 per claim), L3 (stories, field plan) and a second L5 pass, where Epaphra is weakest. Never idle to pass the clock.
 
 ## 3. Quality gates
+**Hard gates first (code-checked):** the research clock finished at or above its minimum (60 to 120 minutes by type and category); every claim in the brief VERIFIED by 3 independent checks (5 for load-bearing, with the opened original); every conflict resolved or the claim eliminated.
 | Gate | 15 to 20 min video | 8 to 10 min video |
 |---|---|---|
 | Tier 1 documents opened | 15+ | 8+ |
@@ -106,6 +128,7 @@ Fill `references/dossier_and_protocol.md` section 2, save `dossier.md` and `clai
 
 ## 6. Reference files
 - `references/pattern_research_needs.md`: what each script pattern needs from the research, with measured sourcing per pattern (L0).
+- `scripts/research_guard.py`: the hard rules in code: the 60 to 120 minute clock by type and category (start, layer, status, finish), the log of every check per claim (check, resolve, eliminate). `make_brief.py` reads its `research_log.json` and the checks in `claims.jsonl`.
 - `references/brief_schema.md` and `scripts/make_brief.py`: the research brief (brief.json to brief.html or PDF), the hand-off to the script skill (L7).
 - `references/topic_engine.md`: formula, six tests, pillars, angles, pipes, timing, titles, validation, idea card.
 - `references/source_atlas.md`: Epaphra's path, our path, where facts live by topic type.

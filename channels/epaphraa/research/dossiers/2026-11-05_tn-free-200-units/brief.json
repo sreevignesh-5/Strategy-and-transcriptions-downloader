@@ -1,4 +1,5 @@
 {
+ "rules": "legacy-before-hard-rule",
  "channel": "epaphra",
  "channel_name": "Epaphra-style (our identity: NukeIt)",
  "topic": "Who made your EB bill ₹2,107? The 500-unit wall",

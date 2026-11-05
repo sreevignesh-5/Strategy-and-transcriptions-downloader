@@ -1,6 +1,12 @@
 # Fact-check protocol (L5)
 
-## Status words (from our Oct 2026 fact-checks)
+## Hard rules (user rule, 5 Nov 2026; enforced by `scripts/research_guard.py`, `make_brief.py` and the script checker)
+- **Two statuses reach the brief:** VERIFIED (at least 3 independent agreeing checks; 5 for load-bearing numbers, including the opened original; every disagreeing check resolved by the original document) and ELIMINATED (wrong, or still not clear after searching further; never used). The words below (PARTLY, UNVERIFIED, FAILED and the extra labels) are working notes while checking; none of them may reach the brief or the script.
+- **Statements and estimates** are verified as what they are: "X said ..." or "the report estimates ..." needs 3 checks that X or the report really said it, with the date.
+- **Each check is logged** in the claim's `checks` list with `research_guard.py check` (origin, url, tier, value found, agrees yes or no, opened yes or no, time). Syndicated copies count once, under their origin.
+- **Conflict:** search more sources; the original decides (`research_guard.py resolve`). Not clear by the end of the clock, or wrong: `research_guard.py eliminate`.
+
+## Working status words while checking (from our Oct 2026 fact-checks; under the hard rules only VERIFIED reaches the brief)
 | Word | Meaning | Can it go on air? |
 |---|---|---|
 | VERIFIED | a Tier 1 source, or two independent solid sources agree | yes |
@@ -34,7 +40,7 @@ Extra labels: ESTIMATE, SINGLE SOURCE, PROPOSAL ONLY, OUTDATED, MISATTRIBUTED, R
 - State vs central: check which government runs the scheme and who pays.
 
 ## The claim log
-Every claim goes into `claims.jsonl` (format in `dossier_template.md`). The script skill may use only claims with status VERIFIED, or PARTLY with the label written into the line.
+Every claim goes into `claims.jsonl` (format in `dossier_template.md`). The script skill may use only claims with status VERIFIED under the hard rules above (a legacy brief made before 5 Nov 2026 allowed PARTLY with a label).
 
 ## When you cannot verify
 Say so in the Gaps section. Never fill a gap with a guess. A strong line without a source is rewritten around what is known ("exact number public-aa illa, aana ...").

@@ -62,8 +62,14 @@ Strongest counter-case; for allegations, the institution, date and the accused's
 One JSON object per line: `id, claim, number, entity, metric, unit, period, base, source, url, published, checked, tier, type (quoted | computed), calc (for computed), status, evidence_class (fact | estimate | allegation | company says | sponsor says | rumour | survey), second_source, used_in, note`.
 
 ## 4. Status words and the evidence bar
-- VERIFIED (Tier 1, or two independent solid sources) can go on air. PARTLY (secondary only, or sources disagree) only with a spoken label. UNVERIFIED and FAILED never.
-- Hook, title, verdict and payoff numbers: Tier 1 plus a second independent source.
+**Hard rules (user rule, 5 Nov 2026; enforced by `scripts/research_guard.py`, `make_brief.py` and the script checker).**
+- **Two statuses reach the brief:** VERIFIED (at least 3 independent agreeing checks; 5 for load-bearing numbers, including the opened original; every disagreeing check resolved by the original document) and ELIMINATED (wrong, or still not clear after searching further; never used). The words below (PARTLY, UNVERIFIED, FAILED and the extra labels) are working notes while checking; none of them may reach the brief or the script.
+- **Statements and estimates** are verified as what they are: "X said ..." or "the report estimates ..." needs 3 checks that X or the report really said it, with the date.
+- **Each check is logged** in the claim's `checks` list with `research_guard.py check` (origin, url, tier, value found, agrees yes or no, opened yes or no, time). Syndicated copies count once, under their origin.
+- **Conflict:** search more sources; the original decides (`research_guard.py resolve`). Not clear by the end of the clock, or wrong: `research_guard.py eliminate`.
+
+- Under the hard rules only VERIFIED (3 to 5 independent agreeing checks) goes on air; PARTLY, UNVERIFIED and FAILED are working notes that end as VERIFIED or ELIMINATED. (Legacy briefs before 5 Nov 2026 allowed PARTLY with a spoken label.)
+- Hook, title, verdict and payoff numbers: 5 independent checks, including the opened Tier 1 original.
 - Open the page and read the number in context; never a search snippet.
 - Check the number on the planned publish date; search "latest" once per series.
 - Recompute every derived number; write the calculation.

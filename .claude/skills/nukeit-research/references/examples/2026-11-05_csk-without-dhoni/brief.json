@@ -1,4 +1,5 @@
 {
+ "rules": "legacy-before-hard-rule",
  "channel": "nukeit",
  "channel_name": "NukeIt",
  "topic": "CSK without Dhoni: was CSK selling Dhoni?",

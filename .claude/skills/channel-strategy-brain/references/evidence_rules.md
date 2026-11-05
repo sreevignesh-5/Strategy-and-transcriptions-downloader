@@ -18,6 +18,7 @@ Read this before Step 2 (baseline) and again before you write any "why it worked
 13. How to word a finding
 14. Red flags of shallow analysis
 15. Number guardrails from the skill test runs (put them in every research skill you build)
+16. Hard research rules: the 60 to 120 minute clock and 3 to 5 checks per claim (put them in every research skill you build)
 
 ---
 
@@ -254,3 +255,18 @@ Learned by running all three channels' research and script skills end to end on 
 | Pages that cannot be opened | blocked network in a cloud session | A search-page read is PARTLY unless two outlets agree or it reproduces from a Tier 1 table; list what to open before recording |
 | Draft-stage slips | ₹62 written for ₹67; unranked superlative; a number not in the ledger | Write per-unit walks as a table first; the fact trace pass is never skipped |
 | Script length | a 15 to 17 minute target drafted at 9.4 minutes | Count narrated words in the self-score; add evidence, never padding; state the real length |
+
+## 16. Hard research rules (user rule, 5 Nov 2026; put them in every research skill you build)
+
+The user does research in Claude Code and wants depth enforced, not hoped for.
+
+| Rule | What it means | How the code enforces it |
+|---|---|---|
+| The clock | Deep Research runs 60 to 120 minutes, set by type and category: reel 60 (heavy 75); long-form up to 8 min 75 (90), 8 to 12 min 90 (105), 12 to 16 min 105 (120), over 16 min 120. Heavy: finance, policy, law, health, science, geopolitics, history, crime, filings. Cap 120. Spare time goes to more checks; never idle or pad. | `scripts/research_guard.py start` writes `research_log.json`; `finish` refuses before the minimum; `make_brief.py` shows a GAP without a finished clock |
+| 3 to 5 checks | Every claim: 3 independent agreeing sources (syndicated copies count once). Load-bearing numbers (hook, title, payoff, verdict, toy-model inputs): 5, including the opened original | each check logged in the claim's `checks` list (`research_guard.py check`); `make_brief.py` and `check_script.py` count them |
+| Search until clear | A disagreeing check means more sources; the original document decides (`resolve`) | an unresolved disagreement blocks the claim |
+| Eliminate | Wrong, or still not clear at the end of the clock: ELIMINATED, never in the brief or the script; listed in the brief's Eliminated section | citing an eliminated or unverified claim is a GAP in the brief and an ERROR in the script check |
+| Only VERIFIED on air | PARTLY, UNVERIFIED and FAILED are working notes only. Statements and estimates are verified as what they are ("X said", "the report estimates") | the same checks |
+
+Copy `research_guard.py`, `make_brief.py` and `check_script.py` from any finished channel skill: they are channel-neutral.
+
