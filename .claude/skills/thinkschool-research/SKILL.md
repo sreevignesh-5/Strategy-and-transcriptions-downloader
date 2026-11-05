@@ -42,7 +42,7 @@ A dated timeline (7 to 10 events for 18 minutes), built from 2 sources; set-piec
 The one mechanism; 1 to 3 worked examples ("imagine you..." first, a placeholder company second), reconciled with real totals or labelled illustrative; 2 analogies; a running example planted for a later payoff; derived findings (per unit, break-even, X times, scale anchors, India-scale conversion), each calculation written and re-run.
 
 ### L5. Adversarial verification (15 to 20 min)
-Re-read every claim as a skeptic. Run the 14-question test (`references/error_catalogue.md` section 4) and the v2 trust rules (v2 section 3). Hook and lesson numbers: Tier 1 plus a second source. Update the house fact sheet (section 4 below). Exit test: no superlative without its ranking table; no mechanism without its rulebook line; no number drift.
+Re-read every claim as a skeptic. Run the 16-question test (`references/error_catalogue.md` section 4) and the v2 trust rules (v2 section 3). Hook and lesson numbers: Tier 1 plus a second source. Update the house fact sheet (section 4 below). Exit test: no superlative without its ranking table; no mechanism without its rulebook line; no number drift.
 
 Status words for every claim: **VERIFIED** (Tier 1, or two independent solid sources), **PARTLY** (secondary only or sources disagree: on air only with a label such as "reported by"), **UNVERIFIED** and **FAILED** (never on air; failed claims go to a DO NOT SAY list with the reason).
 
@@ -55,7 +55,7 @@ The dossier in the v2 format (23 sections, v2 section 9) plus `claims.jsonl`, sa
 **Deepening loop:** a failed gate sends you back to its layer. If you finish early, spend the time on L3 (scenes, timeline) and a second L5 pass.
 
 ## 3. Quality gates (v2 section 11, plus v3)
-All v2 gates, and: every hook, paradox and lesson number Tier 1 plus a second source; the 14-question test run on every claim; the house fact sheet updated; every superlative with its ranking table and year; every clip with outlet and date; contrarian claims with a base rate; title claims backed by ledger ids.
+All v2 gates, and: every hook, paradox and lesson number Tier 1 plus a second source; the 16-question test run on every claim; the house fact sheet updated; every superlative with its ranking table and year; every clip with outlet and date; contrarian claims with a base rate; title claims backed by ledger ids.
 
 **When pages cannot be opened** (a blocked network, a paywall, a dead link): a number read only through a search page is PARTLY unless two independent outlets agree or it reproduces from a Tier 1 table or filing; only documents actually opened count toward the Tier 1 gate; list every Tier 1 document still to open in the dossier's gaps (test runs, 5 Nov 2026).
 
@@ -72,7 +72,7 @@ No number from memory or a snippet; no em or en dashes; short points and tables;
 ## 7. Reference files
 - `references/v2_measured_research_method.md`: the measured v2 method in full (families, phases, trust rules, recipes per format, lenses, derived findings, quantity norms, beat mapping, the 23-section dossier, hook ingredients, gates).
 - `references/source_atlas.md`: the channel's path, our path, where facts live by family, research order by family.
-- `references/error_catalogue.md`: 14 error patterns with counts, what to keep, the 14-question test.
+- `references/error_catalogue.md`: 14 error patterns with counts, test-run catches, what to keep, the 16-question test.
 - `references/findings_from_199.md`: the first decode's findings: the 7 research layers, explanation devices, title formulas, style changes 2022 to 2026, the 13-step blueprint.
 - `references/per_video_research.md`: for every video, the source ledger (each fact, the source said on air, its real home), the research moves, the reconstructed research path, the suspect claims and the loophole. Search it for the topic, institution or company before L1: if the channel touched it, start from its path and avoid its slips.
 - `references/source_frequency.md`: counted from every ledger row: source types, attribution on air, the source families and websites the facts trace to. Use it to pick the first sources for L1.

@@ -37,6 +37,7 @@ For targets over 15 minutes, deliver version A first; write version B after A is
 - No superlative without the ranking body and year; no mechanism told from memory (quote the rule first, then simplify).
 - No module reused from an older script without re-checking its numbers.
 - One value per number across this script, its cards and the house fact sheet.
+- Every per-unit walk (per guest, per ₹100, per family) is written as a table first and must add up to the company's totals; no number enters the prose that is not in the ledger (test run 3, 5 Nov 2026: the fact trace caught a ₹62 written for ₹67, an unranked superlative and an unlogged population figure).
 - Sponsor read labelled and kept out of the evidence; sponsor numbers never prove the point.
 - Title options: every word backed by a ledger id (v2 title claim check).
 

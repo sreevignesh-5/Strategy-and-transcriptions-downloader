@@ -57,3 +57,34 @@ Each skill was used for real, end to end, on a fresh topic. What it caught, what
   - `epaphra-research/references/error_catalogue.md`: new section 2c and questions 14 and 15; SKILL.md and the source atlas now say 15 questions.
   - Blocked-page rule (a search-page read is PARTLY unless two outlets agree or it reproduces from a Tier 1 table or a real bill; only opened documents count toward the Tier 1 gate): added to `epaphra-research/references/dossier_and_protocol.md`, `nukeit-research/references/fact_check_protocol.md` (also the "two money figures compared" rule) and `thinkschool-research/SKILL.md`.
   - Length check in P3: added to `epaphra-script` and `thinkschool-script` (`nukeit-script` already checks the word budget in P4).
+
+## Test run 3: Think School (thinkschool-research v3, then thinkschool-script v3, Codebasics identity)
+
+- **Topic:** "₹19 per guest: how PVR INOX really makes money" (family B, Business X-Ray; format Genius-Move). No repeat in the 199 Think School videos (popcorn appears only as an analogy in one video).
+- **Outputs:**
+  - dossier (23 sections): `channels/thinkschool/research/dossiers/2026-11-05_pvr-inox-popcorn/dossier.md`;
+  - claim log (40 claims: 33 VERIFIED, 7 PARTLY; 26 quoted from Tier 1 filings): `claims.jsonl`;
+  - script, version A: `channels/thinkschool/scripts/longform/PVR_INOX_Popcorn_Script_DRAFT.md` (about 1,700 words, 9.8 minutes, target 10);
+  - house fact sheet: 5 new rows (`channels/thinkschool/research/house_fact_sheet.md`).
+- **The original finding (company filings, our maths):** per guest visit PVR INOX keeps about ₹128 from the ticket and about ₹120 from food (food is 34% of income but about 48% of the ticket-plus-food gross profit), yet ends with about ₹19 profit, because three seats in four are empty and rent is about ₹21,800 per screen per day. It became net-cash positive (₹80.7 crore) after selling its popcorn brand 4700BC to Marico.
+- **Gates:**
+
+| Gate | Result |
+|---|---|
+| Anchor document read in full | pass (Q1 FY27 deck; call transcript and Q1 FY26 deck for the key sections) |
+| Tier 1 opened | PARTLY: 3 company filings opened; the AMC 10-K, FICCI-EY report, GST notifications and the 4700BC filings read through search pages only |
+| Figures for the length | pass (40 for 10 minutes) |
+| 16-question test on every claim | pass after the round-3 additions |
+| Title claim check | pass (one title dropped: "more from popcorn than movies" is false) |
+| Script length vs target | pass after 2 added beats (9.4 to 9.8 minutes) |
+
+- **What the skills caught (7):** reported vs lease-adjusted margin (33.6% vs 14.0%); KPI vs revenue (ATP includes GST); visits vs people; deck ratios that do not reconcile (₹21.9 crore gap); conflicting FY26 headlines; a chart read as an image to fix its labels; four draft-stage slips caught in the fact trace (₹62 for ₹67, an unranked superlative, an unlogged population figure, an editorial verb).
+- **What the skills missed, now fixed:**
+  - `thinkschool-research/references/error_catalogue.md`: section 2c and questions 15 and 16; SKILL.md now says 16 questions.
+  - `thinkschool-script/SKILL.md` section 3: per-unit walks written as a table first and must add up; nothing enters the prose that is not in the ledger.
+  - `nukeit-script/references/checklist.md` section C: the same rule for one-rupee walks.
+
+## What the three test runs show (summary)
+- The research skills found a real, original, checkable insight each time (the timeline trap in our own CSK brief; the doubled 500-unit wall; the ₹19 per guest).
+- Every run hit the same limit: this cloud session cannot open web pages directly, so the Tier 1 gate was not met with opened documents. The skills now say exactly how to grade such numbers and what to open before recording.
+- The fact trace (P6) caught errors the drafting pass made in all three scripts. It must never be skipped.

@@ -25,3 +25,8 @@ Used by `thinkschool-research` (and useful for every channel). One row per serie
 | 1991 gold | about 20 t via SBI and UBS (May); 46.91 t pledged by RBI with the Bank of England and Bank of Japan for $405 million (July) | 1991 | RBI history via Business Standard | 5 Nov 2026 |
 | RCB sale | ₹16,660 crore to an Aditya Birla Group and Times Internet led consortium | agreed 24 Mar 2026, subject to approvals | United Spirits board filing | 5 Nov 2026 |
 | TSMC US investment | about $165 billion (company's own) | announced Mar 2025 | TSMC | 5 Nov 2026 |
+| Cinema ticket GST | 5% up to ₹100; 18% above ₹100 | from 22 Sep 2025 (GST 2.0) | Business Today, 4 Sep 2025; Film Information | 5 Nov 2026 |
+| Popcorn GST | 5% for all popcorn, loose or packed, salted or caramel | from 22 Sep 2025 (the Dec 2024 split of 5/12/18% ended) | Business Today (FM statement, 5 Sep 2025) | 5 Nov 2026 |
+| India cinema screens | 10,033 (6.8 per million people) | 2025 | FICCI-EY 2026 report, as quoted (open the report) | 5 Nov 2026 (Tier 2 until opened) |
+| PVR INOX scale | 1,779 screens in 113 cities; 36.6 million guests a quarter; ATP ₹273, SPH ₹161; occupancy 25.3% | 30 Jun 2026 / Q1 FY27 | PVR INOX Q1 FY27 investor presentation (BSE, 23 Jul 2026) | 5 Nov 2026 |
+| Tamil Nadu free power | 200 units free per bi-monthly bill if use is 500 units or less; above 500, 100 units free | from 10 May 2026 | G.O. via PTI; TNERC Order 5 of 2026 via SolarQuarter | 5 Nov 2026 |

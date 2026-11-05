@@ -37,6 +37,15 @@ Read in L5 and run section 4 on every claim. Evidence: all 199 transcripts read 
 - **Viral chart misread:** "35% of all dollars printed in 2020" came from the May 2020 M1 redefinition.
 - **Contrarian theses overtaken:** Go First (liquidation, Jan 2025), Paytm Payments Bank (RBI curbs, Jan to Mar 2024).
 
+## 2c. Test run 3 catches (5 Nov 2026, PVR INOX dossier: `channels/thinkschool/research/dossiers/2026-11-05_pvr-inox-popcorn/`)
+- **Lease accounting changes the margin:** the same quarter's EBITDA margin is 33.6% reported (Ind AS 116, rent moved below EBITDA) and 14.0% adjusted. For retail, cinemas, airlines and restaurants, always say which basis.
+- **A company KPI is not revenue:** average ticket price ₹273 and spend per head ₹161 include GST and use their own base; revenue per guest is about ₹229 and ₹152. Never mix a KPI with a revenue line in one sum.
+- **Admissions are visits, not people:** 36.6 million admits are guest visits; one person can be many. Say "visits".
+- **Company ratios that do not reconcile:** film hire 43.9% and food cost 21.2% plus fixed costs exceed the deck's own expenses by ₹21.9 crore. Use the company's totals for the bottom line; call the split "about"; say the gap once.
+- **Conflicting yearly totals in the press:** FY26 revenue was reported as ₹6,646 or ₹6,742 crore and profit as ₹332.8 or ₹386.8 crore (different bases, a one-time gain). Take totals from the filing, never from a headline.
+- **Charts lose their labels in text extraction:** the new-screen split (64 / 21 / 15%) could not be matched to its labels from the text; rendering the PDF page as an image settled it. Read charts as images.
+- **Draft-stage slips caught by the fact trace:** a per-guest walk that did not sum (₹62 written for ₹67), an unranked superlative ("America's biggest chain"), a number not in the ledger (population), an editorial verb ("the government gave up"). Write every per-unit walk as a table first, then the prose.
+
 ## 3. What Think School does right (keep)
 One anchor document with a red-flag line; peer tables after normalising definitions (the Zepto filing); saying what was read on air; labelling uncertainty ("ballpark", "my hypothesis"); correcting its own earlier video; a toy model with a named character before the real numbers; first-hand data from the host's own business and founder access.
 
@@ -55,3 +64,5 @@ One anchor document with a red-flag line; peer tables after normalising definiti
 12. Interested-party and sponsor claims labelled and kept out of the proof?
 13. Contrarian thesis tested against a base rate, with a "what would prove me wrong" line?
 14. Every title word backed by a ledger id?
+15. Basis said for every company number: reported or lease-adjusted (Ind AS 116 / IFRS 16), standalone or consolidated, KPI or revenue line, visits or people, with or without taxes?
+16. Does every per-unit or per-person walk add up, and reconcile to the company's own totals (any gap said once)?
