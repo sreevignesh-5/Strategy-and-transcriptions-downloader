@@ -26,6 +26,17 @@ Read in L5 and run section 4 on every claim. Evidence: all 199 transcripts read 
 | 13 | Contrarian thesis with no base rate | batch 181-200 | a Go First case overtaken by liquidation (NCLT, 20 Jan 2025); Paytm Payments Bank; J&K lithium auction | Base rates, a "what would prove me wrong" line, and a follow-up check |
 | 14 | Title promises more than the body | several | "Lakshadweep" never covered; "Billionaire" on a $740M figure; "end of Adani?" never answered | The title claim check: every title word backed by the ledger |
 
+## 2b. Round 2 checks (5 Nov 2026; full list in `channels/thinkschool/research/skill_decode/verification_log.md`, 16 checks)
+- **Two historical events merged:** the 1973 and 1979 oil shocks (1979 followed Iran's revolution, not an Arab-Israeli war).
+- **Treaty terms told wrong:** the JCPOA capped Iran's enrichment at 3.67%; it did not stop it.
+- **Superlative without its date:** WorldCom was the biggest US bankruptcy only until Lehman (2008).
+- **Stale tax rules:** UAE corporate tax 9% since June 2023; Saudi Arabia VAT 15% since July 2020 (no "zero taxes").
+- **History told in reverse:** the CIA failed to detect Pokhran-II (1998).
+- **Law vs enforcement:** FERA was passed in 1973 (Indira Gandhi); the 1977 Janata government enforced it.
+- **"First time" claims that already happened:** India's fertility fell to 2.0 in NFHS-5 (2019-21).
+- **Viral chart misread:** "35% of all dollars printed in 2020" came from the May 2020 M1 redefinition.
+- **Contrarian theses overtaken:** Go First (liquidation, Jan 2025), Paytm Payments Bank (RBI curbs, Jan to Mar 2024).
+
 ## 3. What Think School does right (keep)
 One anchor document with a red-flag line; peer tables after normalising definitions (the Zepto filing); saying what was read on air; labelling uncertainty ("ballpark", "my hypothesis"); correcting its own earlier video; a toy model with a named character before the real numbers; first-hand data from the host's own business and founder access.
 

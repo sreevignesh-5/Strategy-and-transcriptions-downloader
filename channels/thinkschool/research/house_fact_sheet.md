@@ -15,3 +15,13 @@ Used by `thinkschool-research` (and useful for every channel). One row per serie
 | Demonetisation notes returned | ₹15.31 lakh crore of ₹15.41 lakh crore (99.3%) | notes of 8 Nov 2016, as of 30 June 2018 | RBI Annual Report 2017-18 | 5 Nov 2026 |
 | McDonald's restaurants | 45,356; about 95% franchised | year-end 2025 | McDonald's Form 10-K FY2025 (sec.gov) | 5 Nov 2026 |
 | MP pay | salary ₹1,24,000 a month; constituency allowance ₹87,000; office expense ₹75,000; daily allowance ₹2,500; former MP pension ₹31,000 | effective 1 Apr 2023 (notified March 2025) | Lok Sabha Secretariat gazette, mpa.gov.in | 5 Nov 2026 |
+| UPI incentive for banks | ₹1,500 crore; 0.15% on P2M up to ₹2,000 for small merchants; zero MDR | FY 2024-25 | PIB Cabinet release, 19 Mar 2025 | 5 Nov 2026 |
+| India's share of real-time payments | 49% of 266.2 billion transactions | 2023 | ACI Worldwide, Prime Time for Real-Time 2024 | 5 Nov 2026 |
+| Top 1% share in India | income 22.6%; wealth 40.1% | 2022-23 | World Inequality Lab WP 2024/09 (Bharti, Chancel, Piketty, Somanchi) | 5 Nov 2026 |
+| RBI security printing cost | ₹6,372.8 crore (up about 25%) | FY 2024-25 | RBI Annual Report 2024-25 | 5 Nov 2026 |
+| India total fertility rate | 2.0 (urban 1.6, rural 2.1) | NFHS-5, 2019-21 | NFHS-5 | 5 Nov 2026 |
+| India's share of chip-design workforce | about 20% | 2024 to 2026 | MeitY (Sep 2026); SIA/BCG (2024: about 19%) | 5 Nov 2026 |
+| Space cooling in India's electricity demand | nearly 10% (yearly) | 2023 | IEA World Energy Outlook 2023 | 5 Nov 2026 |
+| 1991 gold | about 20 t via SBI and UBS (May); 46.91 t pledged by RBI with the Bank of England and Bank of Japan for $405 million (July) | 1991 | RBI history via Business Standard | 5 Nov 2026 |
+| RCB sale | ₹16,660 crore to an Aditya Birla Group and Times Internet led consortium | agreed 24 Mar 2026, subject to approvals | United Spirits board filing | 5 Nov 2026 |
+| TSMC US investment | about $165 billion (company's own) | announced Mar 2025 | TSMC | 5 Nov 2026 |

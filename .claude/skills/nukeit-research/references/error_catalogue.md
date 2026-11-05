@@ -30,6 +30,17 @@ Read this in Layer L5 (verification) and run it as a checklist on every claim be
 
 Also seen: missing safety caveat (DICGC ₹5 lakh, legal limits, conditions of use) in 8 reels; apples-to-oranges benchmarks (3); a buy call ("buy TTWO", 1, banned by our rules).
 
+## 2b. Round 2 checks (5 Nov 2026; full list in `channels/nukeit/research/skill_decode/verification_log.md`, 25 checks)
+- **Numbers the company never published:** GTA 6 pre-sales of ₹10,000 crore (Take-Two refuses to give pre-order numbers; only trackers exist).
+- **Wrong superlative:** Japan as "the biggest coffee market" (the US is first).
+- **Outdated after a law change:** Dream11 as an IPL 2026 partner (BCCI ended it after the 2025 gaming law).
+- **Plan told as done:** Karex "raised" prices (Reuters: it plans a 20 to 30% rise).
+- **Net worth told as company value:** the Pepsi family's "$16.7B" is a personal net worth estimate.
+- **Total told as one use:** ₹6,372 crore is RBI's whole note-printing bill for FY2024-25, not the cost of replacing torn notes.
+- **Folk indicator as a rule:** the Underwear Index (one NPR retelling of a Greenspan remark; a 2012 study found weak US support and none in 56 other countries).
+- **The missing payer:** "free" UPI was paid for by a ₹1,500 crore government incentive (0.15% for small merchants, FY2024-25).
+- **Checked and correct (do not "fix" these):** RCB's ₹16,660 crore sale (agreed 24 Mar 2026; say "agreed"); TOTO's chip-tool unit at about half of profit; Chennai petrol at ₹108.
+
 ## 3. The 16 DO NOT SAY patterns from our own fact-checks (Oct 2026)
 
 From `channels/nukeit/research/strategy_decode/research_method.md` section 3.3 (read it if the repo is available). In short:

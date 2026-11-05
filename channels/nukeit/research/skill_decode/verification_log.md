@@ -29,5 +29,23 @@ One agent, targeted checks (user rule: save tokens). Each line: claim, what Nuke
 ## Verdict counts (14 checks)
 WRONG or WRONG MECHANISM 5, OUTDATED 2 (one also WRONG), MIXED DEFINITIONS 2, UNSOURCEABLE 1, UNSUPPORTED 1, LEAKY MODEL 1, CORRECT 1, STATUS 1.
 
+## Round 2 checks (5 Nov 2026, same session)
+
+| # | Video | NukeIt said | Original source says | Verdict | Guardrail |
+|---|---|---|---|---|---|
+| 11 | GTA 6 (3WdBlJcdeSo), reel #29 | pre-sales of ₹10,000 crore / ₹9,500 crore; "3 days before launch" numbers | Take-Two confirmed the 19 Nov 2026 date but will not reveal pre-order numbers (CEO: "unprecedented"); only tracker estimates exist (Newzoo: about $180M digital in one June week). https://www.pcgamer.com/games/grand-theft-auto/take-two-wont-reveal-raw-gta-6-preorder-numbers-because-it-doesnt-know-what-they-mean-its-just-never-happened-before/ | UNSOURCEABLE (tracker at best) | Never state a number the company has not published; label trackers |
+| 12 | GTA 6 (3WdBlJcdeSo) | Japan is "the world's biggest coffee market" | ICO-based rankings put the US first by volume; Japan is about 4th or 5th | WRONG superlative | Superlatives need the ranking body's table |
+| 13 | IPL (twjVzCNhnME) | RCB sold for ₹16,660 crore | United Spirits board approved the sale on 24 Mar 2026 to an Aditya Birla Group and Times Internet led consortium (with Bolt Ventures and Blackstone's BXPE), subject to approvals | CORRECT (say "agreed" until closing) | Verify before calling an error; deal status words matter |
+| 14 | IPL (twjVzCNhnME) | Dream11 as an IPL 2026 partner | BCCI ended its Dream11 association after the 2025 online gaming law; Dream11's team deals (KKR, Gujarat Titans) ended; new sponsors for 2026 | OUTDATED | Re-check sponsors and partners after any law change |
+| 15 | UPI reels #38, #62, #63 | who pays for free UPI is missing | PIB, 19 Mar 2025: Cabinet approved ₹1,500 crore for FY 2024-25: small merchants get zero MDR plus a 0.15% incentive on P2M payments up to ₹2,000 | OMISSION (the main "who pays" fact) | The research must find who pays for anything called free |
+| 16 | Reel #1 Karex | prices "increased" | Reuters, 21 Apr 2026: Karex plans to raise prices 20 to 30% because of the Iran war (a plan, not yet done) | STRETCHED (plan told as done) | Keep the source's verb: "plans to", "warns" |
+| 17 | Pepsi family (Va2KQnDwaHc) | the family's "overall worth" is $16.7B | $16.7B is an estimate of Ravi Jaipuria's personal net worth (Forbes, Oct 2024: $17.3B), not the group's value | MIXED DEFINITIONS | Net worth, market cap, revenue and group value are different numbers |
+| 18 | Reel #7 TOTO | 51% of TOTO's profit comes from the chip-tool unit | Advanced ceramics made about 54% of operating profit in the year to March 2026 (about 40% the year before) | CORRECT in size; the "AI's biggest winner" framing is stretched (NVIDIA's profit is many times larger) | Keep absolute vs share apart |
+| 19 | Reel #2 Underwear Index | a recession rule | Origin: a 2008 NPR retelling of Alan Greenspan's remark; a 2012 study found weak support in the US and none across 56 other countries | STRETCHED (folk indicator as a rule) | Label folk indicators "a famous idea, weak evidence" |
+| 20 | Reel on torn notes | ₹6,372 crore as the cost of replacing torn notes | RBI Annual Report FY2024-25: ₹6,372.8 crore is the year's whole security-printing bill (up about 25%) | MIXED DEFINITIONS (total bill told as one use) | Read the line item the number comes from |
+
+## Verdict counts after round 2 (25 checks)
+WRONG, WRONG MECHANISM or WRONG superlative 6; OUTDATED 3; MIXED DEFINITIONS 4; STRETCHED 4; UNSOURCEABLE 2; UNSUPPORTED 1; LEAKY MODEL 1; OMISSION 1; CORRECT 3 (TN petrol, RCB sale, TOTO share).
+
 ## Note on URL checks
 Shell access to these sites is blocked in this cloud session, so URLs were confirmed only where they appeared in live web-search results on 5 Nov 2026. Others in the source atlas are official homepages, marked "(not opened)".

@@ -28,6 +28,17 @@ Read in L5 and run section 4 on every claim. Evidence: every line of the 41 case
 
 Also seen: partner hospital with booking link and no on-air disclosure; experts' and critics' numbers relayed unchecked (a surgeon naming causes of named deaths; a critic's tweets with "-aam"); a borrowed idea not credited (Housel's *Psychology of Money*); the same number with two values across videos (TN income 4.72 vs 3.44 lakh crore; own tax 65% vs 75%).
 
+## 2b. Round 2 checks (5 Nov 2026; full list in `channels/epaphraa/research/skill_decode/verification_log.md`, 22 checks)
+- **Close number, wrong base:** "50% of the world's online transactions" is 49% of real-time payments (ACI, 2023).
+- **Wrong unit cost:** a ₹500 note costs about ₹2.3 to ₹3.1 to print, not ₹1.
+- **Risk told as a share of people:** "1 in 4 Indians dies" is WHO's 26% risk of dying of 4 NCDs between 30 and 70 (and a 2014 profile).
+- **Income told as wealth:** the top 1% hold 22.6% of income but 40.1% of wealth (World Inequality Lab, 2022-23).
+- **Two events merged:** 1991 gold was a May sale of about 20 t and a July pledge of 46.91 t.
+- **Annual vs peak:** cooling is nearly 10% of India's yearly electricity (IEA), not 40%.
+- **Workers told as output:** India has about 20% of the world's chip-DESIGN workforce, not "1 in 5 chips".
+- **Wrong actor:** the $165 bn is TSMC's own US investment, not US government spending.
+- **Disputed dates:** Keezhadi's 580 BCE sample date is still under review; never pair a date with a put-down of other regions.
+
 ## 3. What Epaphra does right (keep these; E)
 - Keeps proven facts and allegations apart, and gives the accused's reply (the Gadkari segment, sbAoV9hqJ3U [13:09 to 15:26]).
 - Flags end-point bias and corrects the gold result on camera; warns that averages mislead.

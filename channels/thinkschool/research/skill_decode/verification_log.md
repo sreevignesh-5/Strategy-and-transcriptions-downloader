@@ -10,6 +10,25 @@ One agent, targeted checks (user rule: save tokens). The 10 forensics files (all
 | 4 | #187 (2023) | a contrarian case for Go First | NCLT ordered Go First's liquidation on 20 Jan 2025 after 20 months of insolvency and no viable plan (owed ₹6,521 crore to lenders) | THESIS OVERTAKEN | Contrarian theses need base rates (airline revivals under IBC) and a "what would prove me wrong" line |
 | 5 | Context | (NukeIt check reused) McDonald's franchise share | McDonald's 10-K FY2025: 45,356 restaurants, about 95% franchised | reference fact | Company counts from the latest 10-K |
 
+## Round 2 checks (5 Nov 2026, same session)
+
+| # | Video | Think School said | Original source says | Verdict | Guardrail |
+|---|---|---|---|---|---|
+| 6 | #101, #119 | the 1979 oil shock came from an Arab-Israeli war | The 1973 shock followed the Yom Kippur war and the OAPEC embargo; the 1979 shock followed the Iranian revolution (oil strikes cut Iran's output from about 6 to under 1.5 million barrels a day) | WRONG (two shocks merged) | History from a dated timeline with 2 sources |
+| 7 | #047 | Iran "stopped" enrichment under the JCPOA | The JCPOA capped enrichment at 3.67% and the stockpile at 300 kg; Iran kept enriching at Natanz; it breached the cap in July 2019 | WRONG MECHANISM | Quote the treaty's own terms |
+| 8 | #020 | WorldCom was the biggest US bankruptcy | WorldCom (2002, about $104 bn in assets) was the biggest until Lehman Brothers (2008, about $639 bn to $691 bn) | WRONG superlative (true only "at the time") | Superlatives need the date and the ranking table |
+| 9 | #149 | UAE corporate tax 0% | UAE federal corporate tax of 9% since June 2023 (0% only up to AED 375,000 of profit) | OUTDATED | Tax rates: the latest law, the year said |
+| 10 | #168 | Saudi Arabia has "zero taxes" | VAT 15% since July 2020; 20% corporate tax on foreign ownership; 2.5% zakat | WRONG | No "zero" or "never" without the rulebook |
+| 11 | #171 | the US detected India's 1998 tests (told in reverse) | The CIA failed to detect Pokhran-II; the Jeremiah review called it an intelligence failure | WRONG (reversed) | History told from the official review |
+| 12 | #172 | FERA credited to the Morarji Desai government | FERA was passed in 1973 under Indira Gandhi; the 1977 Janata government (industry minister George Fernandes) enforced it on IBM and Coca-Cola | WRONG ACTOR (enforcement vs law) | Who made the law vs who used it |
+| 13 | #024 | India's fertility fell below 2.1 "for the first time" in 2026 | NFHS-5 (2019-21): total fertility rate 2.0, already below replacement | STALE | Search "latest" and "first" claims |
+| 14 | #196 | a confident case for Paytm Payments Bank | RBI, 31 Jan 2024 (section 35A): no new deposits or top-ups after 29 Feb 2024 (extended to 15 Mar) | THESIS OVERTAKEN | Contrarian claims need base rates and a follow-up check |
+| 15 | #191 | "the US printed 35% of all dollars ever" in 2020 | A misread chart: the Fed redefined M1 in May 2020 to include savings deposits; nothing was printed for that jump | WRONG (viral chart misread) | Check every chart's definitions and breaks before using it |
+| 16 | #187 | (from round 1) Go First | NCLT ordered liquidation, 20 Jan 2025 | THESIS OVERTAKEN | as above |
+
+## Verdict counts after round 2 (16 checks)
+WRONG, WRONG MECHANISM, WRONG superlative or WRONG ACTOR 10; STALE or OUTDATED 2; OMISSION 1; THESIS OVERTAKEN 3 (Go First counted once).
+
 ## Reader findings (Layer 1, counted, E)
 | Batch | Unsourced on air | Top error type | Examples |
 |---|---|---|---|

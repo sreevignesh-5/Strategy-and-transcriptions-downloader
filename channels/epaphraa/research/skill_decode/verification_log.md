@@ -28,6 +28,23 @@ One agent, targeted checks (user rule: save tokens). Reader web checks from Laye
 ## Verdict counts (13 checks)
 WRONG 3, MIXED DEFINITIONS 1, MISATTRIBUTED 1, UNSOURCEABLE 2, STRETCHED or reused stat 1, CORRECT 4, CORRECT with wording care 1.
 
+## Round 2 checks (5 Nov 2026, same session)
+
+| # | Video | Epaphra said | Original source says | Verdict | Guardrail |
+|---|---|---|---|---|---|
+| 7 | ₹300 Per UPI (10KXePpMslU) | Indians make "50% of the world's online transactions" | ACI Worldwide (Apr 2024): India made 49% of the world's 266.2 billion real-time payment transactions in 2023 (not all online transactions) | MIXED DEFINITIONS (close number, wrong base) | Say the exact base: "real-time payments" |
+| 8 | 87% of Money Is Fake? (87S_9yiorIo) | a ₹500 note costs "verum ₹1" to print | News and RTI-based reports put a ₹500 note at about ₹2.3 to ₹3.1 a piece; RBI's FY2024-25 printing bill was ₹6,372.8 crore | WRONG | Unit costs from RBI annual reports or RTI replies, with the year |
+| 9 | Heart Attacks (Kv_0a7_6HWA) | "1 in 4 Indians dies" of these diseases | WHO NCD profile (2014 series): about 26% probability of dying between ages 30 and 70 from the four main NCDs; ICMR-NCDIR: NCDs were 66% of deaths in 2019 | STRETCHED and stale (a risk between 30 and 70 told as a share of all people) | Risk, share of deaths and prevalence are different numbers |
+| 10 | Government Keeps You Poor (kfw_aRvB0JE) | "20% of the nation's wealth" is with the top 1% | World Inequality Lab (2024): top 1% held 22.6% of national INCOME and 40.1% of WEALTH in 2022-23 | MIXED DEFINITIONS (income share told as wealth) | Income vs wealth always named |
+| 11 | Gold (PRMgf_IE6VU) | the 1991 gold story as one event | Two deals: about 20 t sold through SBI and UBS in May 1991 (repurchased later); 46.91 t pledged by RBI with the Bank of England and the Bank of Japan in July 1991 for $405 million, repaid by November 1991 | MERGED EVENTS | Build a dated timeline from 2 sources before telling history |
+| 12 | No Water in Chennai (gGWxkaQJP3Q) | "40% of our electricity goes to cooling" | IEA WEO 2023: nearly 10% of India's electricity demand is space cooling (cooling's share is far higher only in peak hours) | WRONG as a yearly share | Annual share vs peak-hour share: name which |
+| 13 | Chips race (Urhz5VfgaaA) | "1 in 5 chips in the world is designed by an Indian" | MeitY (Sep 2026) and SIA/BCG (2024): India has about 20% of the world's chip-DESIGN WORKFORCE | MIXED DEFINITIONS (workers told as chips) | A share of workers is not a share of output |
+| 14 | Chips race (Urhz5VfgaaA) | "America spent 165 bn dollars and still could not make chips" | $165 bn is TSMC's own planned US investment (March 2025: $65 bn plus $100 bn more), not US government spending | WRONG ACTOR | Who spent the money: from the announcement itself |
+| 15 | Business in TN (ahGWxR7SPY4) | Keezhadi "2,300 years ago" while "others were in caves" | 2017 lab dates gave about 2,300 to 2,600 years; the TN Archaeology report (2019) dates a sample to about 580 BCE, a date still under review; around 300 BCE other regions had states and cities (the Mauryan empire) | Date OUTDATED or disputed; the contrast is WRONG | Archaeology dates with the lab, the report and their status; no put-down contrasts without a source |
+
+## Verdict counts after round 2 (22 checks)
+WRONG or WRONG ACTOR 6; MIXED DEFINITIONS 5; MISATTRIBUTED 1; UNSOURCEABLE 2; STRETCHED or reused 3; MERGED EVENTS 1; OUTDATED or disputed 1; CORRECT 4 (CPI food weight, copper demand, Finance Commission share, Liquid Death with the right wording).
+
 ## What the four reader files found (counts, E)
 - Group 1: 213 ledger rows, 4% name a document; 41% had an unnamed Tier 1 home.
 - Group 2: 278 facts, 69% unsourced on air, 56% had a Tier 1 home.
