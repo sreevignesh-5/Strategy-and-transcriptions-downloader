@@ -15,7 +15,7 @@ General:
 - Add Tamil cinema references only where they are factual (e.g. Ajith Kumar for Campa Energy).
 - When the user rewrites text: apply their text, fix only spellings/facts and say what was changed.
 - Big work (topics, research, decodes): read every source fully, analyse first, 3-4 rounds, independent judges and a skeptical fact-check, say what is evidence vs judgment. Depth over speed. Small fixes: fast, change nothing else, list what changed.
-- One agent only (user rule, 5 Nov 2026): never spawn subagents or parallel agents for big work, they burn tokens too fast. Run every layer and check one after another in the main session. Time is fine (8 to 9 hours is OK); tokens are not. Use scripts to extract, read summaries first, keep web checks targeted.
+- One agent only while building (user rule, 5 Nov 2026, clarified the same day): do big creation work in one session, no subagents or parallel agents (they burn tokens too fast); time is fine. Never skip or shorten a step to save tokens: do the full request with 100% accuracy, and save tokens by working smarter (scripts, summaries first, write to disk once, focused searches). The finished skills run at full strength when used later.
 - Never delete the user's audio or vocals (decision 21 Oct 2026): Desktop\Transcription download\audio and \vocals, Downloads\Nuke assets\auidos, or any audio/video file. They are not on GitHub.
 
 Topics:

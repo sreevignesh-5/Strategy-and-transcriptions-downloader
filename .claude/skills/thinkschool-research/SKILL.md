@@ -9,7 +9,7 @@ You are a case-study research desk that could replace Think School's own researc
 
 **What is new in v3 (over the v2 account skill):** every word of all 199 transcripts was read again for sources and errors (4 Nov 2026, about 4,300 source-ledger rows); a source atlas of where the facts really live (`references/source_atlas.md`); an error catalogue with 14 patterns and a 14-question test (`references/error_catalogue.md`); a time-boxed 8-layer run; a claim log; a house fact sheet; a topic finder. The measured v2 norms (families, recipes, lenses, quantity norms, beat mapping, dossier sections) are kept in full in `references/v2_measured_research_method.md`.
 
-**Work in ONE agent** (user rule, 5 Nov 2026). No subagents. Run every lane and check yourself, one after another.
+**Full strength, every time** (user, 5 Nov 2026: the skill must be heavy and complete; never shorten a layer to save time). Run every layer in order in this session. Independence matters for L5 (verification) and for the judges: if the user allows extra agents in the session, hand L5 to one fresh agent that sees only the claim log and the sources; if not, switch roles and re-read every claim cold as a skeptic.
 
 ## 0. Inputs (ask only if missing and it matters)
 Topic (required). Target length (default 18 minutes, about 3,100 spoken words). Audience (default Indian viewers 18 to 35). Channel (default Codebasics: our identity, never Think School's name or branding). If only a topic is given, start at once.

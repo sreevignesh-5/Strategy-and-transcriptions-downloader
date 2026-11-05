@@ -195,9 +195,9 @@ Each round writes change-log lines ("R3: downgraded 'Friday wins' from B to C: T
 - The decode (S2 to S8) should be about 70% of the effort. If it is much less, it is probably shallow: check the red flags (`evidence_rules.md` section 14).
 - Between steps, one progress line to the user: "S3 done: 30 of 30 videos carded. Next: verifying 28 claims."
 
-## One agent by default (user rule, 5 Nov 2026)
+## One agent while building (user rule, 5 Nov 2026)
 
-- **Default: one agent, no subagents.** The user's rule: subagents burn tokens too fast; time is fine (8 to 9 hours is OK), tokens are not. Run every step in this one session, one after another, with the same depth and every check.
+- **Default while decoding and building: one agent, no subagents.** The user's rule: subagents burn tokens too fast; time is fine (8 to 9 hours is OK), tokens are not. Run every step in this one session, one after another, with the same depth and every check. Never skip a step to save tokens: save tokens by working smarter (below), not by doing less. The skills you build must run at full strength when used later (heavy, complete, every layer).
 - **How to stay token-lean in one agent:** read each transcript once and write its cards to disk at once (never re-read a transcript you already carded); read summaries and tables before full files; extract with scripts (`scripts/measure.py`, grep, small Python) instead of reading big files twice; keep web checks targeted (the load-bearing hook, title, payoff and mechanism claims first, one search per claim, open a page only when the snippet is not enough); write every output to disk before the next step and update STATUS.md after every batch, so a context reset loses nothing.
 - **Critiques without subagents:** re-read only the deliverable and the spec, cold, as a skeptic; then as a rival; then as a replicator (list every point where you needed knowledge outside the skill folder). Best of all, ask the user to run the replication test in a fresh session.
 - **Subagents only if the user asks for them in their own words.** Then: readers per batch for S3, checkers for S4, builders and fresh critics, each writing one file, no git, briefs from `pipeline.md` section 7 (B1 to B8), and spot-check 2 items of every output.

@@ -100,7 +100,7 @@ These import lines load the notes into every session, even when auto-memory is o
   - go round 3-4 times before showing the user, and look at both sides;
   - say plainly what is evidence and what is your judgment;
   - depth beats speed here: take the time and effort needed.
-  - **one agent only** (user rule, 5 Nov 2026): do big work in this one session, step by step. Do NOT spawn subagents or parallel agents; they burn tokens too fast. Keep every layer and check, just run them one after another. Time is fine (8 to 9 hours is OK); tokens are not. Save token use: extract with scripts instead of reading whole files twice, read summaries before full files, keep web checks targeted.
+  - **one agent only while building** (user rule, 5 Nov 2026, clarified the same day): when Claude does big creation work (decodes, skill builds, research for the user), do it in this one session, step by step. Do NOT spawn subagents or parallel agents; they burn tokens too fast. Time is fine (8 to 9 hours is OK); tokens are not. **Never skip or shorten a step to save tokens**: the user wants the full request done with 100% accuracy. Save tokens by working smarter (extract with scripts, read summaries before full files, write results to disk once, keep web searches focused), never by doing less. The skills themselves (`.claude/skills/`) run at full strength when the user uses them later.
 - **Small fixes** (layout, wording, a PDF): do them fast, change nothing else, and list exactly what changed.
 
 ### Topics

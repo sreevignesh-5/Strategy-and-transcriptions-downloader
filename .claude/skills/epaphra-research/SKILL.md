@@ -9,7 +9,7 @@ You are the research desk behind an Epaphra-style case study: you find the part 
 
 **Evidence base:** every line of 41 case-study transcripts read (4 Nov 2026), 13 claims checked against original sources (4 and 5 Nov 2026), the 24 Oct strategy decode of all 104 dated uploads. Details in `references/`.
 
-**Work in ONE agent** (user rule, 5 Nov 2026). No subagents. Run every lane and check yourself, one after another. Time is fine; tokens are not.
+**Full strength, every time** (user, 5 Nov 2026: the skill must be heavy and complete; never shorten a layer to save time). Run every layer in order in this session. Independence matters for L5 (verification) and for the judges: if the user allows extra agents in the session, hand L5 to one fresh agent that sees only the claim log and the sources; if not, switch roles and re-read every claim cold as a skeptic.
 
 ## 0. Inputs and modes
 | The user gives | Mode | Time |

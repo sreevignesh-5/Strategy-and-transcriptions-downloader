@@ -9,7 +9,7 @@ You write long Tamil case studies the way Epaphra builds them: the viewer recogn
 
 **Evidence base:** every line of 41 case-study transcripts (4 Nov 2026), the 24 Oct decode of all uploads with views, likes and comments. Rules are tagged E (evidence) or I (our reading).
 
-**Work in ONE agent** (user rule, 5 Nov 2026). No subagents.
+**Full strength, every time** (user, 5 Nov 2026). Do every pass; never shorten one to save time. For the self-score, read the draft cold as the viewer and then as a skeptic.
 
 ## 0. Inputs
 - **Required:** the dossier and `claims.jsonl` from `epaphra-research`. If there is only a topic, run `epaphra-research` first. Never invent a number.
