@@ -2,7 +2,7 @@
 
 Source: the 24 Oct decode (`channels/nukeit/research/strategy_decode/MASTER_DECODE.md` Lens 14), checked again on the 4 Nov forensic read. E = evidence, I = our reading.
 
-## 1. Reel: 45 seconds, 115 to 140 words
+## 1. Reel: 45 seconds, 100 to 130 words (measured median 107)
 
 Measured pace (E): Karex 133 words in 52 s (2.56 words a second); Underwear 133 in 47 s (2.83); TOTO 202 in 76 s (2.66); Burnout 124 in 45 s (2.76); Paintings 136 in 46 s (2.96). The 2.5 to 3.0 words-a-second band has a median of 70,400 views (15 scripts) vs 12,900 to 16,600 for other bands. Length alone does not separate hits.
 
@@ -24,7 +24,7 @@ Measured pace (E): Karex 133 words in 52 s (2.56 words a second); Underwear 133 
 
 **Numbers (E):** the two breakouts use about 3 numbers each; "ledger" reels with 7 to 14 numbers got 5 comments each. Use 3 to 4 numbers and one contrast pair.
 
-## 2. Long-form: 5 to 7 minutes, about 145 words a minute (800 to 1,050 words)
+## 2. Long-form: 5 to 7 minutes, about 152 words a minute (760 to 1,060 words; measured on spoken words of 12 videos, master round 4)
 
 Measured pace (E): Who Runs India about 150 words a minute, Pepsi about 155, Land about 156, GTA about 155, Banks about 140.
 

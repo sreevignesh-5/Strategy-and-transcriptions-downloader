@@ -24,6 +24,8 @@ Built in master round 1 (5 Nov 2026). Every one of the 199 transcripts was given
 | T12 Rivalry / business war | 8 | 2,885 | 38 | 0 | 1 | 16% | 2.1 | 38 |
 | T13 Investigation / exposé | 5 | 3,053 | 40 | 0 | 1 | 7% | 2.8 | 40 |
 
+Speaking speed (measured on all 199 videos): 173 words a minute; median video 3,273 words. Scale the beat word columns to the brief's target and let `scripts/check_script.py` gate the draft.
+
 Reading the table: chronicles and control-country stories end on lessons; teardowns and opportunity maps put the question stack late (after showing the document or market); sagas and debates jump between years the most (non-linear).
 
 ## 0b. The pattern picker
@@ -76,6 +78,12 @@ Reading the table: chronicles and control-country stories end on lessons; teardo
 6. The twist arrives after the first success.
 7. Lessons: each one has a maxim, the case moment, a second brand that proves it, and an action for the viewer.
 **Better than the channel (I):** the channel's chronology slips most in history-heavy videos (#001 says the deal was 1.5 billion pounds in one place and 1.15 in another: one value only, the deal was about $2.3B / £1.15B); build a 2-source timeline first.
+**Round 4 test notes (PVR INOX comeback, `channels/thinkschool/scripts/longform/PVR_INOX_Comeback_T1_DRAFT.md`):**
+- **Comeback without a rival:** when no rival's mistake drives the story, the diagnosis chapter becomes the money X-ray of the survivor (follow one customer's rupee: what it keeps from each part). The reusable idea still needs an outside proof.
+- **Sequence is not cause:** "it sold X, and then the debt fell" implies X cleared the debt. Give the size of each move against the size of the change ("the sale explains only part of a ₹790 crore fall"). The checker cannot see this; read for it.
+- **Lessons need researched proof:** each lesson's second brand (a dated number from its own filing) must already be in the brief. Without it the draft falls back to generic analogies (a restaurant, an airline), which is weaker than the channel. The research readiness check now flags a lessons beat with fewer than 2 ids.
+- **Re-entry from the origin, not the crisis:** after the cold open (the lowest point), re-enter at the founding scene ("This is a story that dates back to 1997"), then walk forward to the crisis again with one dated scene per era.
+- **A same-industry cautionary tale is the strongest third lesson:** the rival or peer that did the opposite and failed (here a cinema chain that grew on debt and became a bad loan).
 
 ### T2. Framework X-ray (teach a model, prove it on 3 cases, then the dark side)
 **Examples (E):** #073 Labubu hype flywheel, #140 Duolingo Hook model, #108 Trump SAP framework, #123 BJP marketing, #094 Pulse candy, #174 Decathlon, #114 Meesho, #006 Tim Cook, #125 Blinkit, #161 second-order business.

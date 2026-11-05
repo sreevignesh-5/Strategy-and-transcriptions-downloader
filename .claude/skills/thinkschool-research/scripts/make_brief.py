@@ -11,6 +11,10 @@ usage:
   python3 make_brief.py <folder> --pdf      # also writes brief.pdf (needs Playwright with Chromium; otherwise open the HTML and print to PDF)
 
 The schema is in references/brief_schema.md. Missing sections are skipped, never invented.
+It also runs a readiness check (printed and shown at the top of the page): the recommended pattern is set,
+the pattern's own sections exist (for example a timeline for a chronicle), every beat has a claim or story,
+each lesson has its own proof, no FAILED or UNVERIFIED claim is cited, PARTLY claims are listed for labelling,
+and the beat word budgets add up to the target length. Fix every GAP before scripting.
 """
 import html, json, os, re, sys
 
@@ -21,7 +25,7 @@ STATUS_CLASS = {'VERIFIED': 'ok', 'PARTLY': 'warn', 'UNVERIFIED': 'bad', 'FAILED
 def clean(x):
     """Escape and remove em or en dashes (house rule)."""
     s = '' if x is None else str(x)
-    s = s.replace('—', ', ').replace('–', ' to ')
+    s = s.replace('\u2014', ', ').replace('\u2013', ' to ')
     return html.escape(s)
 
 
@@ -48,12 +52,64 @@ def table(head, rows):
     if not rows:
         return ''
     th = ''.join(f'<th>{clean(h)}</th>' for h in head)
-    tr = ''.join('<tr>' + ''.join(f'<td>{c}</td>' for c in r) + '</tr>' for r in rows)
+    # data-label lets phones show each row as a stacked card (CSS below) instead of squeezed columns
+    tr = ''.join('<tr>' + ''.join(f'<td data-label="{clean(head[i]) if i < len(head) else ""}">{c}</td>' for i, c in enumerate(r)) + '</tr>' for r in rows)
     return f'<div class="tw"><table><thead><tr>{th}</tr></thead><tbody>{tr}</tbody></table></div>'
 
 
 def ul(items):
     return '<ul>' + ''.join(f'<li>{i}</li>' for i in items) + '</ul>' if items else ''
+
+
+# Pattern readiness: what each pattern needs in brief.json besides touch points and stories (master round 4).
+# Codes: NukeIt R1 to R13 (reels) and L1 to L10 (long-form); Epaphra P1 to P13; Think School T1 to T13.
+REQUIRED = {
+    'T1': ['timeline'], 'T2': ['mechanism'], 'T4': ['mechanism'], 'T6': ['timeline'], 'T9': ['timeline'], 'T12': ['timeline'],
+    'P5': ['toy_model'], 'P6': ['timeline'], 'P7': ['money_map', 'toy_model'], 'P9': ['toy_model'], 'P10': ['timeline'],
+    'L1': ['money_map'], 'L2': ['money_map'], 'L4': ['timeline'], 'L6': ['timeline'], 'L9': ['toy_model'],
+}
+NO_EVIDENCE_OK = ('question', 'sponsor', 'sign-off', 'signoff', 'cta', 'subscribe', 'follow ask', 'share line')
+
+
+def readiness(b, claims):
+    """Return (errors, warnings, partly_ids): gaps the script writer would otherwise fill from memory."""
+    errs, warns = [], []
+    status = {c.get('id'): str(c.get('status', '')).split()[0] if c.get('status') else '' for c in claims}
+    pats = b.get('patterns') or []
+    code = str(pats[0].get('id', '')).strip() if pats else ''
+    if not code:
+        errs.append('No recommended pattern: choose it in L0, before research (the pattern decides what to research).')
+    for key in REQUIRED.get(code, []):
+        if not b.get(key):
+            errs.append(f'Pattern {code} needs "{key}" in brief.json; it is missing.')
+    longform = 'reel' not in str(b.get('format', '')).lower()
+    for key in (['touch_points', 'stories', 'other_side', 'do_not_say'] if longform else ['touch_points', 'do_not_say']):
+        if not b.get(key):
+            errs.append(f'"{key}" is empty.')
+    for t in b.get('touch_points', []) or []:
+        beat = str(t.get('beat', ''))
+        n = len(t.get('claims') or []) + len(t.get('stories') or [])
+        if n == 0 and not any(w in beat.lower() for w in NO_EVIDENCE_OK):
+            warns.append(f'Beat "{beat}" has no claim or story: the writer will fill it from memory. Research it or cut it.')
+        if 'lesson' in beat.lower() and n < 2:
+            warns.append(f'Beat "{beat}": each lesson needs its own second story or proof (at least 2 ids).')
+    cited = set(re.findall(r'"(C\d+|E\d+|T\d+)"', json.dumps({k: b.get(k) for k in ('touch_points', 'stories', 'hooks', 'toy_model', 'money_map', 'timeline')})))
+    for i in sorted(cited, key=lambda x: (x[0], int(x[1:]))):
+        st = status.get(i)
+        if st == 'FAILED':
+            errs.append(f'{i} is FAILED but cited in the outline: remove it.')
+        elif st == 'UNVERIFIED':
+            warns.append(f'{i} is UNVERIFIED: it cannot go on air as a fact.')
+    partly = sorted([i for i in cited if status.get(i) == 'PARTLY'], key=lambda x: (x[0], int(x[1:])))
+    budget = [t.get('words') for t in b.get('touch_points', []) or [] if isinstance(t.get('words'), int)]
+    m = re.search(r'about ([\d,]+) words', str(b.get('length', '')))
+    if budget and m:
+        target, total = int(m.group(1).replace(',', '')), sum(budget)
+        if abs(total - target) > 0.15 * target:
+            warns.append(f'Beat word budgets add to {total}, but the length says about {target} words.')
+    elif longform and m and not budget:
+        warns.append('No word budget per beat ("words" in each touch point): drafts come out short without one.')
+    return errs, warns, partly
 
 
 def render(b, claims):
@@ -66,6 +122,12 @@ def render(b, claims):
             ('Viewer decision', b.get('viewer_decision'))]
     rows = ''.join(f'<div class="kv"><div class="k">{clean(k)}</div><div class="v">{clean(v)}</div></div>' for k, v in snap if v)
     parts.append(section('Snapshot', f'<div class="kvs">{rows}</div>', 'snapshot'))
+    errs, warns, partly = readiness(b, claims)
+    items = [f'<li class="bad">{clean(e)}</li>' for e in errs] + [f'<li class="warn">{clean(w)}</li>' for w in warns]
+    if partly:
+        items.append(f'<li class="warn">Say these only with their label (PARTLY): {", ".join(partly)}</li>')
+    body = f'<ul>{"".join(items)}</ul>' if items else '<p class="ok">Ready: every beat has evidence, the pattern\'s sections are present, and no failed claim is cited.</p>'
+    parts.append(section('Readiness check (before scripting)', body, 'ready'))
     # Patterns
     pats = b.get('patterns', [])
     if pats:
@@ -82,9 +144,14 @@ def render(b, claims):
     # Touch points: the outline the script skill follows
     tp = b.get('touch_points', [])
     if tp:
-        parts.append(section('Touch points, beat by beat (the script outline)',
-                             table(['Beat', 'Where', 'What to use', 'Claims', 'Stories'],
-                                   [[f'<b>{clean(t.get("beat"))}</b>', clean(t.get('at')), clean(t.get('use')), ids(t.get('claims')), ids(t.get('stories'))] for t in tp]), 'touchpoints'))
+        has_w = any(t.get('words') for t in tp)
+        head = ['Beat', 'Where'] + (['Words'] if has_w else []) + ['What to use', 'Claims', 'Stories']
+        rows_tp = [[f'<b>{clean(t.get("beat"))}</b>', clean(t.get('at'))] + ([clean(t.get('words', ''))] if has_w else [])
+                   + [clean(t.get('use')), ids(t.get('claims')), ids(t.get('stories'))] for t in tp]
+        if has_w:
+            tot = sum(t.get('words') for t in tp if isinstance(t.get('words'), int))
+            rows_tp.append(['<b>Total</b>', '', f'<b>{tot}</b>', '', '', ''])
+        parts.append(section('Touch points, beat by beat (the script outline)', table(head, rows_tp), 'touchpoints'))
     # Stories
     st = b.get('stories', [])
     if st:
@@ -147,7 +214,7 @@ def render(b, claims):
     if b.get('handoff'):
         parts.append(section('Hand-off to the script skill', f'<p class="handoff">{clean(b["handoff"])}</p>', 'handoff'))
 
-    nav = ''.join(f'<a href="#{sid}">{lbl}</a>' for sid, lbl in (('snapshot', 'Snapshot'), ('pattern', 'Pattern'), ('touchpoints', 'Touch points'), ('stories', 'Stories'),
+    nav = ''.join(f'<a href="#{sid}">{lbl}</a>' for sid, lbl in (('snapshot', 'Snapshot'), ('ready', 'Readiness'), ('pattern', 'Pattern'), ('touchpoints', 'Touch points'), ('stories', 'Stories'),
                                                                    ('numbers', 'Numbers'), ('dns', 'Do not say'), ('sources', 'Sources')))
     title = clean(b.get('topic', 'Research brief'))
     sub = clean(f"{b.get('channel_name', ch)} research brief, checked on {b.get('checked_on', '')}")
@@ -167,7 +234,10 @@ section{{margin:28px 0}}h2{{font-size:1.2rem;border-left:4px solid var(--acc);pa
 .tw{{overflow-x:auto}}table{{border-collapse:collapse;width:100%;font-size:.92rem}}th,td{{border:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}}
 th{{background:var(--card)}}td{{overflow-wrap:anywhere}}.id{{display:inline-block;font:600 .78rem ui-monospace,monospace;background:var(--line);border-radius:4px;padding:1px 5px;margin:1px}}
 .st{{font-weight:700;font-size:.8rem}}.ok{{color:var(--ok)}}.warn{{color:var(--warn)}}.bad{{color:var(--bad)}}a{{color:var(--acc)}}
-.handoff{{font-weight:600}}@media (max-width:640px){{.kv{{grid-template-columns:1fr}}h1{{font-size:1.35rem}}}}
+.handoff{{font-weight:600}}@media (max-width:640px){{.kv{{grid-template-columns:1fr}}h1{{font-size:1.35rem}}
+thead{{display:none}}table,tbody,tr,td{{display:block;width:100%}}tr{{border:1px solid var(--line);border-radius:8px;margin:0 0 10px;padding:4px 0;background:var(--card)}}
+td{{border:0;border-bottom:1px solid var(--line);padding:6px 10px}}td:last-child{{border-bottom:0}}td:empty{{display:none}}
+td::before{{content:attr(data-label);display:block;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.03em;color:var(--mut);margin-bottom:2px}}}}
 @media print{{nav{{display:none}}body{{font-size:11pt}}.card{{break-inside:avoid}}}}
 </style></head><body><header><h1>{title}</h1><div class="sub">{sub}</div></header><nav>{nav}</nav><main>{"".join(parts)}</main></body></html>'''
 
@@ -186,6 +256,15 @@ def main():
     known = {c.get('id') for c in claims}
     missing = sorted(used - known)
     print(f'wrote {out}' + (f'; WARNING: brief cites ids not in claims.jsonl: {missing}' if missing else ''))
+    errs, warns, partly = readiness(b, claims)
+    for e in errs:
+        print('GAP:', e)
+    for w in warns:
+        print('WARN:', w)
+    if partly:
+        print('PARTLY (say with label):', ', '.join(partly))
+    if not errs and not warns:
+        print('Readiness: OK')
     if '--pdf' in sys.argv:
         try:
             from playwright.sync_api import sync_playwright

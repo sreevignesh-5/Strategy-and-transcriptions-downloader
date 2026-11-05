@@ -4,7 +4,7 @@
  "topic": "CSK without Dhoni: was CSK selling Dhoni?",
  "checked_on": "2026-11-05",
  "format": "long-form",
- "length": "5:30 to 6:30, about 850 words",
+ "length": "5:30 to 6:30 at NukeIt's measured 152 words a minute: about 900 words",
  "label": "NOW",
  "window": "now to 14 Dec 2026 (Dhoni decides before December; auction likely 15 to 16 Dec)",
  "peg": "Dhoni says he will decide on IPL 2027 before December (C21); auction likely 15 to 16 Dec 2026 in Goa (C24)",
@@ -73,7 +73,8 @@
     "C14",
     "C8"
    ],
-   "stories": []
+   "stories": [],
+   "words": 70
   },
   {
    "beat": "Layer 1: what CSK really sells",
@@ -87,7 +88,8 @@
    "stories": [
     "S1",
     "S2"
-   ]
+   ],
+   "words": 170
   },
   {
    "beat": "Layer 2: the year without him",
@@ -101,7 +103,8 @@
    ],
    "stories": [
     "S3"
-   ]
+   ],
+   "words": 110
   },
   {
    "beat": "Layer 3: money follows the table, a year late",
@@ -115,7 +118,8 @@
     "C8",
     "C32"
    ],
-   "stories": []
+   "stories": [],
+   "words": 170
   },
   {
    "beat": "Layer 4: losing rank, not value",
@@ -126,7 +130,8 @@
     "C15",
     "C20"
    ],
-   "stories": []
+   "stories": [],
+   "words": 145
   },
   {
    "beat": "Held-back reveal: the new No.1",
@@ -139,7 +144,8 @@
    ],
    "stories": [
     "S4"
-   ]
+   ],
+   "words": 115
   },
   {
    "beat": "Payoff and CTA",
@@ -150,7 +156,8 @@
     "C22",
     "C24"
    ],
-   "stories": []
+   "stories": [],
+   "words": 120
   }
  ],
  "stories": [

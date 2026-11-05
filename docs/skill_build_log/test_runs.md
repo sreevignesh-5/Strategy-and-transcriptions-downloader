@@ -88,3 +88,6 @@ Each skill was used for real, end to end, on a fresh topic. What it caught, what
 - The research skills found a real, original, checkable insight each time (the timeline trap in our own CSK brief; the doubled 500-unit wall; the ₹19 per guest).
 - Every run hit the same limit: this cloud session cannot open web pages directly, so the Tier 1 gate was not met with opened documents. The skills now say exactly how to grade such numbers and what to open before recording.
 - The fact trace (P6) caught errors the drafting pass made in all three scripts. It must never be skipped.
+
+## Master round 4 (5 Nov 2026): the same chain in 2 patterns per channel
+Six scripts from three research briefs: NukeIt L1 long-form and R1 reel (CSK), Epaphra-style P1 whodunit and P7 money trail (the 500-unit wall, NukeIt identity), Think School T1 chronicle and T2 framework X-ray (PVR INOX). Every first draft came out at 54 to 83% of its target length; the new `check_script.py` gate and per-beat word budgets in the brief brought all six to a clean pass. The briefs gained a readiness check (missing timeline, lessons without proof, one-sided stories). Full findings and fixes: `docs/skill_build_log/master_v2/R4_round_log.md`.

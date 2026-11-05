@@ -8,7 +8,7 @@ Save as `channels/nukeit/research/dossiers/<YYYY-MM-DD>_<topic-slug>/dossier.md`
 # Dossier: <topic> (<long-form | reel>, checked on <date>)
 
 ## 1. Snapshot
-- Format: long-form (5 to 7 min, about 145 words a minute) | reel (45 s, 115 to 140 words)
+- Format: long-form (5 to 7 min, about 152 words a minute: 760 to 1,060 words, median 949) | reel (45 s, 100 to 130 words, median 107)
 - Pillar: P1 to P7 | Label: NOW (window: <dates>) or TIMELESS
 - Strategy: the NukeIt hit this copies (<title>, <views>)
 - The flip: "<X> is not <Y>, it's <Z>"

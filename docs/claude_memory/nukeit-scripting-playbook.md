@@ -11,7 +11,7 @@ Core formula (reels): something the viewer owns, uses, does or worships (or an e
 Key evidence (unique scripts):
 - Scripts with a killed guess have a median of 143K vs 16.5K.
 - Skits (Swetha/Prasanna) 33.5K vs 14.7K. The second voice must guess or object about a ₹ or everyday question, not a fantasy. "Dei" openers never broke out.
-- Top reels use about 116 words in 46s (2.5 words/sec), with 3-4 numbers and one contrast pair.
+- Top reels use about 116 words in 46s (2.5 words/sec), with 3-4 numbers and one contrast pair. Re-measured 5 Nov 2026 on spoken words only: reels median 107 words in 45 s; long-form 152 words a minute, median 949 words.
 - Hook tests on the same script show 18-90x gaps (TOTO quiz 119K vs answer-first 1.3K), but repost noise alone can be up to 5x.
 
 CTA:

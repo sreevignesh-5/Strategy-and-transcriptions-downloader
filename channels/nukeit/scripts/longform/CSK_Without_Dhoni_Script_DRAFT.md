@@ -1,6 +1,8 @@
 # Long-form: CSK without Dhoni (DRAFT, not approved)
 
-Written with `nukeit-script` (test run 1, 5 Nov 2026) from `channels/nukeit/research/dossiers/2026-11-05_csk-without-dhoni/`. About 820 spoken words, about 5:40 at 145 words a minute. The opening is the user's approved text from the brief, unchanged.
+Written with `nukeit-script` (test run 1, 5 Nov 2026; rewritten in master round 4) from `channels/nukeit/research/dossiers/2026-11-05_csk-without-dhoni/brief.html`, pattern L1 (system X-ray with a held-back reveal). The opening is the user's approved text from the brief, unchanged. Claim ids are inline (cut them before recording).
+
+Round 4: the first draft claimed "about 820 words, 5:40 at 145 words a minute"; the checker measured 460 spoken words, and NukeIt's real speed is 152 spoken words a minute (median of 12 videos, timestamp marks removed), so it ran about 3 minutes. v2 adds what the brief already held: JioStar reach, both dates for the uncapped trick, an analogy per layer, the season-ending loss, a vox pop slot, the standalone label, what brand value is, the MI contrast, the 3-clue reveal, Fleming and the auction date, and a share line. It also removes an unverified superlative ("IPL history-laye periya deal").
 
 **Hook options (P1)**
 1. The user's approved opening: the top performer who skips a year (chosen).
@@ -35,19 +37,27 @@ Adha, Let's Nuke It!
 
 Simple-aa sollanumnaa, oru IPL team vikkuradhu cricket illa. Kavanam.
 
-Evlo per paakuraangalo, adhu dhaan kaasu.
+Evlo per paakuraangalo, adhu dhaan kaasu. Ad-ku kaasu, sponsor-ku kaasu, TV rights-ku kaasu. Ellaam kannu ennikkai dhaan.
 
-12 April 2023. CSK vs RR. Last over-la Dhoni sixes adikkiraaru.
+Superstar padam release aana maadhiri. Ticket mattum illa. Poster, popcorn, TV rights, ellaam vikkum. Kootam dhaan business.
 
-Andha nimisham JioCinema-la 2.2 crore per ore nerathula paathaanga. Andha time-oda record adhu.
+Indha varusham JioStar, IPL 2026 106 crore screens-a reach pannudhu-nu solludhu. (C25)
+
+Ippo andha kannu ellaam eppo oru aal mela vizhundhudhu-nu paappom.
+
+12 April 2023. CSK vs RR. Last over. Dhoni sixes adikkiraaru.
+
+Andha nimisham JioCinema-la 2.2 crore per ore nerathula paathaanga. Andha time-la adhu dhaan record. (C5)
 
 So CSK-ku Dhoni oru player mattum illa. Oru product.
 
 Aana inga dhaan twist-eh.
 
-2024-la oru pudhu rule vandhuchu: 5 varusham India-ku aadaadha player-a "uncapped"-nu count pannalaam.
+28 September 2024-la IPL oru pudhu rule kondu vandhuchu: 5 varusham India-ku aadaadha player-a "uncapped"-nu count pannalaam. (C7)
 
-Andha rule-la CSK Dhoni-ya verum ₹4 crore-ku retain pannaanga. Munnaadi ₹12 crore.
+30 varusham experience irukka manager, fresher salary-la join panna maadhiri.
+
+Andha rule-la, 31 October 2024-la CSK Dhoni-ya verum ₹4 crore-ku retain pannaanga. Munnaadi ₹12 crore. (C6)
 
 2023-la 2.2 crore per paatha player. 2024-la ₹4 crore-ku retain. Business-la idhukku per dhaan steal deal.
 
@@ -55,13 +65,23 @@ Andha rule-la CSK Dhoni-ya verum ₹4 crore-ku retain pannaanga. Munnaadi ₹12 
 
 Sari, ippo 2026.
 
-28 March, Dhoni-ku calf injury. Appuram thumb injury.
+Season-ku munnaadiye CSK 11 players-a release panni, Sanju Samson-a trade-la kondu vandhaanga-nu reports solludhu. (C28) Pudhu team. Aana fans-oda kannu oru aal mela dhaan.
 
-Full season-la oru match kooda illa.
+28 March, Dhoni-ku calf injury. Appuram thumb injury. (C1)
 
-CSK? 14 match-la verum 6 win. 8th place.
+Full season-la oru match kooda illa. (C1)
 
-Moonu varushamaa playoffs-e illa. 2024-la 5th, 2025-la 10th, ippo 8th.
+CSK? 14 match-la verum 6 win. 8th place. (C2)
+
+21 May-la GT kitta 89 runs-la thoathu, season mudinjudhu. (C4)
+
+Moonu varushamaa playoffs-e illa. 2024-la 5th, 2025-la 10th, ippo 8th. (C3)
+
+Product shelf-la illa. Aana kadai thirandhe irundhuchu.
+
+Oru brand-oda face varaama, brand eppadi irukkum? Adhu dhaan indha video-voda kelvi.
+
+[FIELD SLOT, 20 s: Chepauk vox pop. "Dhoni illaama CSK match paappeengala?" Three fans, one line each.]
 
 **Layer 3: Money follows the table, one year late**
 
@@ -69,49 +89,65 @@ Ippo idhu kaasa eppadi adikkudhu?
 
 BCCI media rights kaasa ellaa team-kum pirichu kudukkum. Idhukku per dhaan central rights.
 
-Aana ellaarukkum same amount illa. Table-la mela irundhaa, konjam adhigam.
+Office bonus pool maadhiri. Ellaarukkum share irukku. Aana performance-ku konjam extra. (C10)
 
-CSK-ku FY25-la ₹468 crore vandhuchu. FY26-la ₹430 crore. Kittathatta ₹38 crore kammi.
+Table-la mela irundhaa, konjam adhigam. Keezha irundhaa, kammi.
 
-Aana oru mukkiyamaana vishayam.
+CSK-ku FY25-la ₹468 crore vandhuchu. FY26-la ₹430 crore. Kittathatta ₹38 crore kammi. Adhaavadhu 8% kammi. Idhu namma kanakku. (C11, C31)
 
-Indha FY26 kanakku 2025 season-ku dhaan. Andha season-la Dhoni vilaiyaadinaaru, CSK 10th.
+Idhu chinna vishayam illa. Indha kaasu, ground-la team enna pannudhu-nu-oda neradiyaa link aagirukku. (C10)
 
-So 2026-oda adi, next year accounts-la dhaan theriyum.
+Aana oru mukkiyamaana vishayam. Idhai miss panna, kadhaiye thappaa pogum.
 
-Profit-um adhe kadhai. ₹229 crore, appuram ₹181 crore, ippo ₹162 crore.
+Indha FY26 kanakku, April 2025-la irundhu March 2026 varaikkum. Adhu 2025 season-ku dhaan. Andha season-la Dhoni vilaiyaadinaaru, CSK 10th. (C30, C11)
 
-Rendu varushathula kittathatta 30% kammi.
+So 2026-la Dhoni illaama vandha adi, next year accounts-la dhaan theriyum. (C30)
+
+Profit-um adhe kadhai. ₹229 crore, appuram ₹181 crore, ippo ₹162 crore. (C8)
+
+Rendu varushathula kittathatta 30% kammi. (C32)
+
+Indha numbers ellaam CSK company-oda standalone accounts. (C8)
 
 **Layer 4: Losing rank, not value**
 
 Appo CSK-oda value sariyudha? Adhaan illa.
 
-2026 valuation study padi CSK brand value $244 million. Last year-a vida 3.8% adhigam.
+Mudhalla oru vishayam. Brand value-na balance sheet number illa. Houlihan Lokey-nu oru valuation firm-oda estimate. (C14)
 
-Aana rank? 2024-la No.1. 2025-la No.3. Ippo No.4.
+2026 study padi CSK brand value $244 million. Last year-a vida 3.8% adhigam. (C14)
 
-No.3 KKR-ku verum $1 million kammi.
+Numbers-a line-aa paarunga. 2024-la $231 million. 2025-la $235 million. 2026-la $244 million. Ovvoru varushamum ezhudhu. (C12, C13, C14)
+
+Aana rank? 2024-la No.1. 2025-la No.3. Ippo No.4. (C12, C13, C14)
+
+No.3 KKR-ku verum $1 million kammi. (C15)
 
 Value ezhudhu. Aana rank vizhudhu. Yen?
 
-Yenna mathavanga innum vegamaa valarraanga. Full IPL-oda value $20.6 billion, oru varushathula 11.4% valarchi.
+Yenna mathavanga innum vegamaa valarraanga. Full IPL-oda business value $20.6 billion, oru varushathula 11.4% valarchi. (C20)
 
-Andha report-e solludhu: Dhoni-oda "reduced on-field role" oru kaaranam.
+Innum oru clue. MI 2026-la 9th place. Aanaalum brand No.2, $264 million. (C27)
+
+So rank-ku table mattum kaaranam illa. Andha report-e CSK-ku solludhu: Dhoni-oda "reduced on-field role" oru kaaranam. (C14)
 
 **Layer 5: The new No.1**
 
 Appo ippo No.1 yaaru?
 
-Trophy-kaaga 18 season kaathirundha team.
+Clue onnu: trophy-kaaga 18 season kaathirundha team.
+
+Clue rendu: 2025-la first title. 31 May 2026 final-la GT-a 5 wickets-la jeyichu, back-to-back. (C16)
+
+Adhe GT dhaan, CSK-oda season-a 89 runs-la mudichu vechadhu. (C4)
+
+Clue moonu: indha March-la andha team-a ₹16,660 crore-ku vaanga deal agree pannaanga. Approvals innum baakki. (C18)
 
 Vera yaarum illa, RCB.
 
-2025-la first title. 2026 final-la GT-a jeyichu, back-to-back.
+Brand value $312 million. 16% valarchi. No.1. (C26)
 
-Brand value $312 million. No.1.
-
-Indha March-la andha team-a ₹16,660 crore-ku vaanga deal pottaanga. IPL history-laye periya deal.
+Rajasthan Royals deal kooda $1.65 billion-nu report aagirukku. (C19) Team-oda vilai ippo crore-la illa, billion-la.
 
 So IPL-la ippo legacy-a vida trophy dhaan vikkudhu.
 
@@ -119,9 +155,13 @@ So IPL-la ippo legacy-a vida trophy dhaan vikkudhu.
 
 CSK munnaadi rendu vazhi.
 
-Onnu: Dhoni-kaaga wait pannradhu. December-ku munnaadi medical test paathuttu decide pannuvaen-nu avare sollirukkaaru.
+Onnu: Dhoni-kaaga wait pannradhu. December-ku munnaadi medical test paathuttu decide pannuvaen-nu avare sollirukkaaru. (C21)
 
-Rendu: Dhoni-ku appuram yaaru-nu ippove build pannradhu. Pudhu coach Zaheer Khan. December 15-16, Goa-la auction.
+IPL 2027 retention deadline innum announce aagala. (C23) So CSK-ku konjam time irukku. Aana romba illa.
+
+Rendu: Dhoni-ku appuram yaaru-nu ippove build pannradhu. 18 varusham coach-aa irundha Fleming poittaaru. Pudhu coach Zaheer Khan. (C22) December 15-16, Goa-la auction nadakkum-nu IPL chairman sollirukkaaru. (C24)
+
+So indha video-la moonu vishayam paathom. Onnu, Dhoni oru player illa, oru product. Rendu, cricket-la vizhundha adi, kaasula oru varusham late-aa dhaan theriyum. Moonu, value ezhudhu, aana rank vizhudhu.
 
 Aana CSK-oda real asset Dhoni mattum illa.
 
@@ -132,6 +172,8 @@ Neenga paakura varaikkum, CSK-oda value irukkum.
 CSK is not just a team. It's Chennai's habit.
 
 Dhoni next season vilaiyaadanuma, vendaamaa? Comment-la sollunga.
+
+"Dhoni retire aagave maattaar"-nu sollura andha friend-ku indha video-va share pannunga.
 
 Indha maadhiri business contents unga table-ku varanumna, NukeIt-a subscribe pannikonga.
 
@@ -146,6 +188,9 @@ Indha maadhiri business contents unga table-ku varanumna, NukeIt-a subscribe pan
 - Brand #1 $231M (2024), #3 $235M (2025), #4 $244M (2026) · Houlihan Lokey valuation studies
 - IPL $20.6 bn, +11.4% · Houlihan Lokey 2026
 - RCB ₹16,660 cr, agreed 24 Mar 2026 · United Spirits filing
+- RR at a reported $1.65 bn · press reports
+- MI #2 $264M after 9th (2026) · Houlihan Lokey 2026
+- JioStar IPL 2026 reach 1.06 bn screens · JioStar (company data)
 - Auction likely 15 to 16 Dec 2026, Goa · IPL chairman Arun Dhumal
 
 **Fact notes**

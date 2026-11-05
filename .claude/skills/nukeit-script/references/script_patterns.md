@@ -37,7 +37,7 @@ Built in master round 1 (5 Nov 2026) from a fresh full re-read of all 12 long-fo
 
 ---
 
-## Part A. Reel patterns (45 to 60 s, about 115 to 140 words, 2.5 to 3 words a second)
+## Part A. Reel patterns (45 to 60 s, about 100 to 130 words, 2.2 to 2.6 words a second; measured median 107 words in 45 s)
 
 ### R1. Guess-ladder skit (the channel's best reel shape)
 **Evidence (E):** 4 unique scripts, median 120,500 views: Karex condom (DY4a2CzPWzz) 1.7M, TOTO toilet company (DeEbQVWDbiI) 119K, car price by city (DZPJ_mOOOXf) 122K, education spend (DZNEUwDPfsF) 15.7K. Measured on reels with 50K+ views: the guess dies at a median 5.8 s vs 12.8 s for the rest.
@@ -63,7 +63,7 @@ Built in master round 1 (5 Nov 2026) from a fresh full re-read of all 12 long-fo
 5. Knot 2 always contains the viewer's objection as a question, answered in one line with "Yen? Yenna...".
 6. The named idea is said once, with "Idhukku per dhaan", and never explained twice.
 7. Swetha's lines are short (2 to 6 words): a guess, a gasp, an objection. She never lectures.
-8. Count words: 115 to 140. Cut adjectives first, then the follow ask.
+8. Count words: 100 to 130 (run `scripts/check_script.py`). Cut adjectives first, then the follow ask.
 
 **Skeleton:**
 ```
@@ -169,7 +169,9 @@ Prabha: [Comment question tied to the idea].
 
 ---
 
-## Part B. Long-form patterns (5 to 7 minutes, about 145 words a minute, 750 to 1,000 words)
+## Part B. Long-form patterns (5 to 7 minutes, about 152 words a minute, 760 to 1,060 words)
+
+Speaking speed re-measured in master round 4 on spoken words only (timestamp marks removed) from all 12 spoken long-form videos: median 152 words a minute, median 949 words a video. Reels: median 107 words, 140 words a minute. Drafts are counted the same way by `scripts/check_script.py`.
 
 All long-forms open with the house opening: a silent question, the obvious guess flipped inside 20 s, a Tamil-unit scale, a snap line, 2 to 3 questions, "Let's Nuke It!" (see `beat_maps.md`). The pattern decides what happens after it.
 

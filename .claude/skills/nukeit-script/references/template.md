@@ -2,7 +2,7 @@
 
 Rules for both: Tanglish in Roman script; one punchy line per row; zigzag line lengths (join two short sentences into one long line, then a short punch line, alternate); a blank line between beats; speakers **Prabha** and **Swetha** (never "Host"). Every number must be in the dossier's claim log.
 
-## A. Reel (45 s, 115 to 140 words)
+## A. Reel (45 s, 100 to 130 words)
 
 ```
 # Reel: <topic> (<format: solo / Swetha skit / quiz / loop>, <NOW: window | TIMELESS>)
@@ -37,7 +37,7 @@ Prabha: <answer with a fact, or a fair concession>
 - <claim> : <source, date, status>
 ```
 
-## B. Long-form (5 to 7 min, about 145 words a minute)
+## B. Long-form (5 to 7 min, about 152 words a minute: 760 to 1,060 words)
 
 ```
 # Long-form: <title from NukeIt's templates> (<NOW: window | TIMELESS>)

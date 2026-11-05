@@ -42,7 +42,7 @@ Write a one-line progress note after each layer ("L2 done: 31 claims logged, 4 s
 - Restate the topic in one line. Check repeats (topic engine section 7, filter 6).
 - Choose the format and pillar. Write 2 or 3 flip hypotheses ("X is not Y, it's Z") and the silent question for line 1.
 - Write the knot list: the 3 to 5 questions the video must answer (they become layers or chapters).
-- **Pick the script pattern now:** a recommended pattern and one alternative from the script skill's `references/script_patterns.md`, chosen with its pattern picker; then open `references/pattern_research_needs.md` and copy that pattern's checklist into your notes. Everything later in L1 to L4 fills that checklist.
+- **Pick the script pattern now:** a recommended pattern and one alternative from the script skill's `references/script_patterns.md`, chosen with its pattern picker; then open `references/pattern_research_needs.md` and copy that pattern's checklist into your notes. Everything later in L1 to L4 fills that checklist. If you are reusing a dossier researched before its pattern was chosen, run a targeted pass for that pattern's checklist first (round 4: an older dossier had no timeline or lesson proofs for the chronicle pattern).
 - **Exit test:** you can say why a Tamil viewer would stop scrolling, in one line, with one fact you still need to prove.
 
 ### L1. Discovery sweep (15 to 20 min)
@@ -90,7 +90,8 @@ Run these lanes one after another, using `references/source_atlas.md` and `refer
 - Fill `references/dossier_template.md`. Save `dossier.md` and `claims.jsonl` in `channels/nukeit/research/dossiers/<YYYY-MM-DD>_<slug>/`.
 - Write the gaps honestly. End with the hand-off line for `nukeit-script`.
 - Write `brief.json` (`references/brief_schema.md`): snapshot, recommended and alternative pattern with reasons, titles, hooks, question stack, **touch points row by row for the recommended pattern's beats** (each with claim and story ids), stories with telling notes, analogies, toy model, mechanism, money map, timeline, other side, DO NOT SAY, field requests, re-check list, gaps, sources, hand-off.
-- Run `python3 .claude/skills/nukeit-research/scripts/make_brief.py <dossier folder>` (add `--pdf` when the user wants a PDF). Fix any id the script reports as missing from `claims.jsonl`.
+- Give every touch point a **word budget** (`words`): the pattern's beat share of the target, at the channel's measured speed (NukeIt long-form 152 words a minute, reels 100 to 130 words; Epaphra 163; Think School 173). Put the target as "about N words" in `length`, and a separate `length` on any alternative pattern with a different target.
+- Run `python3 .claude/skills/nukeit-research/scripts/make_brief.py <dossier folder>` (add `--pdf` when the user wants a PDF). Fix any id the script reports as missing from `claims.jsonl`. **Fix every GAP the readiness check prints** by going back to the layer that owns it (a missing timeline is L1 or L2; a lesson without its own proof or a story missing one side's numbers is L3), then rebuild. Hand off only at "Readiness: OK". (Round 4: a brief that passed the old checks still produced a 55% length script with generic lessons; the readiness check catches both.)
 - Open `brief.html` and look at it at desktop and phone width (or say you could not). The brief is the hand-off: the user and the script skill both read it.
 
 **Deepening loop:** if any exit test or gate fails, go back to the layer that owns it. Do not hand off early. If the work is truly complete before 60 minutes on a long-form, spend the rest on L3 (more real stories) and L5 (a second skeptical pass), which is where NukeIt itself is weakest.

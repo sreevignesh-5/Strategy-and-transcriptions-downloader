@@ -24,6 +24,8 @@ Built in master round 1 (5 Nov 2026) from a fresh re-read of all 41 case-study t
 | A viral clip or a book | P12 Reaction with lessons | 65,505 (2) |
 | A definition ("what is IT") | P13 Primer (avoid unless fused with P3) | 51,785 (2) |
 
+**Length (measured, master round 4, spoken words only):** Epaphra speaks 163 words a minute; the median video is 2,649 words (about 16 minutes). The beat tables below give words for the stated runtime; scale them to the brief's target and let `scripts/check_script.py` gate the draft.
+
 **Shapes:** P1 and P5 hold the answer late (mystery); P3 and P9 answer early (self-help); P2 and P10 are whole stories; P4 and P8 are chapter-wise (layers, stages); P6 is non-linear documentary (scenes cut between people); P7 is a money trail.
 
 **Two rules every pattern shares (E):** a personal stake in the first 10 s (all 10 top videos), and the first number by about 9 s in hits (29 s in misses).
@@ -33,7 +35,7 @@ Built in master round 1 (5 Nov 2026) from a fresh re-read of all 41 case-study t
 ### P1. Whodunit / lineup of culprits (mystery, answer at the end)
 **Evidence (E):** The Curse of Dark Skin (YGVdJ1ILQ30) 486,051, the channel's best; Why Do Men Rape? (d0VGwJeFVwA) 373,532.
 **Measured beats:** Rape (14:44): composite character born in a named village on a named date 0:05, the crisis 0:39, "investigation" framing 1:15, primary suspect revealed 4:35 (31%: the teacher who skips the sex-education chapter), secondary suspect 6:13 (42%: the trusted uncle), the courts 8:27 (57%), alcohol 10:02 (68%), the last suspect everyone named first 11:17 (77%: the attacker and patriarchy), a real offender's interview 11:38, "Megha is a representation of many stories" 12:44 (86%), the alternate hopeful ending 13:53 (94%). Dark skin (19:08): the household sentence 0:00, a personal school memory 0:20, launch 1:17 (7%), a child is born (the life path) 1:18, cinema heroines 7:51 (41%), biology (melanin) 11:20 (59%), history: where the colour hierarchy began 11:58 to 15:13 (63 to 79%), "end of the day naanum oru human" 16:30 (86%).
-**What it is:** a crisis, then suspects revealed one per chapter, the least obvious first and the obvious one last, and a verdict that "everyone" is involved, ending on what changes if each suspect changes.
+**What it is:** a crisis, then suspects revealed one per chapter in one of two orders (below), and a verdict that "everyone" is involved, ending on what changes if each suspect changes.
 **Use when:** a harm with many causes that people usually blame on one. **Not when:** the topic is light or the "suspects" would be real private people.
 
 | Beat | % | Words (17 min) | What to write |
@@ -48,9 +50,18 @@ Built in master round 1 (5 Nov 2026) from a fresh re-read of all 41 case-study t
 | The alternate ending | 88 to 97 | 230 | Replay the opening life with every suspect fixed. |
 | Close | 97 to 100 | 60 | Care line, helpline on screen, our sign-off. |
 
+**Two suspect orders (master round 4; both are in the channel):**
+- **Order A, re-understand the obvious (Rape, d0VGwJeFVwA):** least expected first, the obvious suspect last, now seen through the others. Use when the obvious suspect really is guilty but the viewer blames it for the wrong reason, and the lesson is that the whole system made it.
+- **Order B, clear the obvious, reveal the hidden (Dark skin, YGVdJ1ILQ30: cinema and the household first, history and its hierarchy last):** start with the suspects the viewer already blames, shrink or clear each with evidence, and end on the hidden cause nobody suspected. Use when the popular blame is mostly wrong and the real cause is structural or invisible (a rule, a calendar, a history). Our test (`channels/nukeit/scripts/longform/Who_Made_Your_EB_Bill_P1_DRAFT.md`) used B: AC, assessor, the free units, the budget, then the calendar.
+- Choose the order in P1 and say it in the script header. Never mix them: in A the last suspect is the famous one; in B it is the unknown one.
+
+**Two devices that made the round 4 test work (I, tested):**
+- **Detective arithmetic:** each suspect's evidence explains a part of the total, and the remainder points to the next suspect ("AC explains ₹1,570 at most. The bill is ₹2,107. ₹537 is still unexplained."). The viewer keeps watching to close the gap; the verdict reconciles to the rupee.
+- **A jury voice:** in NukeIt identity, Swetha guesses the culprit at each suspect and Prabha answers with evidence. This puts NukeIt's own guess-and-kill engine (killed guesses: 143K vs 16.5K median, reels) inside Epaphra's long mystery. The jury never wins a guess until the verdict.
+
 **Writing instructions:**
-1. Order suspects from least to most expected. The surprise is that the expected one is last.
-2. Each suspect gets: the suspicion line, a scene, one Indian dataset (NCRB, NFHS) with its year, and a close line that hands off to the next suspect.
+1. Order the suspects by the order chosen above (A or B). The surprise is the last suspect.
+2. Each suspect gets: the suspicion line, a scene, one Indian dataset (NCRB, NFHS, the utility's own numbers) with its year, its share of the total (detective arithmetic), and a close line that hands off to the next suspect.
 3. Separate facts from allegations; never name a living private person.
 4. The final chapter replays the opening character's life with each fix (a good teacher, a safe office, a fast court).
 5. Care rules: no graphic detail, no blame on the victim, a helpline on screen.

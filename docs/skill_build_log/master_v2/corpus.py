@@ -75,7 +75,10 @@ def load():
         vids.append(dict(ch='thinkschool', fmt='longform', id=num, yt=url.group(1) if url else '', title=title.strip(),
                          views=None, dur=secs, date='', path='channels/thinkschool/ThinkSchool_Transcripts_199.md', text=body))
     for v in vids:
-        v['words'] = len(v['text'].split())
+        # Spoken words only: timestamp tokens ([0:04], [1:02:10]) and [?] / [unclear] marks are not speech.
+        # (Master round 4 fix: counting them inflated SRT-based corpora by about 10%.)
+        spoken = re.sub(r'\[\d{1,2}:\d{2}(?::\d{2})?\]|\[\?\]|\[unclear\]', ' ', v['text'])
+        v['words'] = len([w for w in spoken.split() if re.search(r'\w', w)])
         v['unclear'] = len(re.findall(r'\[unclear\]|\[\?\]', v['text']))
     return vids
 

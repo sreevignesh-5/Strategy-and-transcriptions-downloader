@@ -13,7 +13,7 @@ Score each 0 (missing), 1 (weak), 2 (strong).
 9. **Payoff** answers the hook's exact question, in its own terms.
 10. **Ending feeling:** a laugh callback, gratitude, pride, "you pay" or "you decide".
 11. **CTA matches the goal:** share to a named friend type (reach), keyword or open question (comments); any follow ask is 3 s or less.
-12. **Claim check:** the body proves the hook; no overclaim; no buy call; 115 to 140 words, or a re-hook if past 60 s.
+12. **Claim check:** the body proves the hook; no overclaim; no buy call; 100 to 130 words (measured median 107), or a re-hook if past 60 s.
 **20+ shoot. 15 to 19 fix the two lowest (start with 1 and 2). Below 15 rewrite the hook or change the topic.**
 
 **Automatic fails:** the answer in line 1; a "nambuveengala" dare in line 1; a pointing hook on an ordinary object; a fantasy with no ₹ anchor; the "why" sent to the description; a claim the body does not prove; a number not recalculated; a buy call; an off-topic puzzle CTA.

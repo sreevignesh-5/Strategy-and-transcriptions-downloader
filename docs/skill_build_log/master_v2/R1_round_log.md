@@ -11,6 +11,8 @@ User request (5 Nov 2026): redo the whole process 5 times (transcripts, decode, 
 | Epaphra | 41 | 41 | 121,721 | 1,560 [unclear] or [?] marks (1.3%). |
 | Think School | 199 | 199 | 677,368 | #164 still missing (age-restricted). Auto-captions; older ones have no punctuation. No view counts (YouTube is blocked in this cloud session). |
 
+**Correction (master round 4):** the word counts above counted timestamp tokens and [?] marks for the subtitle-based corpora. On spoken words only: NukeIt long-form 11,310 words (median 949 a video, 152 a minute); NukeIt reels 7,436 (median 107 a reel, 140 a minute); Epaphra 108,150 (median 2,649, 163 a minute); Think School 675,864 (173 a minute). See `R4_round_log.md` F2.
+
 ## 2. Decode method
 - NukeIt: all 12 long-form transcripts and all 68 reels re-read in full.
 - Epaphra: a structure skeleton of every video read (opening 140 words, every signpost line with its timestamp, closing lines).

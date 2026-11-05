@@ -35,7 +35,7 @@ Write a one-line progress note after each layer.
 ### L0. Frame (5 to 10 min)
 - The household sentence or scene, the viewer decision, the flip hypothesis ("Most think X. Actually Y. It matters because Z."), the story frame (from `epaphra-script`), 3 to 5 viewer questions, the long loop to hold.
 - Repeat check against the 41 videos.
-- **Pick the script pattern now:** a recommended pattern and one alternative from the script skill's `references/script_patterns.md`, chosen with its pattern picker; then open `references/pattern_research_needs.md` and copy that pattern's checklist into your notes. Everything later in L1 to L4 fills that checklist.
+- **Pick the script pattern now:** a recommended pattern and one alternative from the script skill's `references/script_patterns.md`, chosen with its pattern picker; then open `references/pattern_research_needs.md` and copy that pattern's checklist into your notes. Everything later in L1 to L4 fills that checklist. If you are reusing a dossier researched before its pattern was chosen, run a targeted pass for that pattern's checklist first (round 4: an older dossier had no timeline or lesson proofs for the chronicle pattern).
 - Exit test: a Tamil viewer would recognise the scene in 10 seconds.
 
 ### L1. Discovery sweep (15 to 25 min)
@@ -72,7 +72,8 @@ Minimum: 20 sources found for a 15 to 20 minute video (12 for 8 to 10 minutes), 
 ### L7. Package (10 min)
 Fill `references/dossier_and_protocol.md` section 2, save `dossier.md` and `claims.jsonl`, write the gaps, end with the hand-off line.
 - Write `brief.json` (`references/brief_schema.md`): snapshot, recommended and alternative pattern with reasons, titles, hooks, question stack, **touch points row by row for the recommended pattern's beats** (each with claim and story ids), stories with telling notes, analogies, toy model, mechanism, money map, timeline, other side, DO NOT SAY, field requests, re-check list, gaps, sources, hand-off.
-- Run `python3 .claude/skills/epaphra-research/scripts/make_brief.py <dossier folder>` (add `--pdf` when the user wants a PDF). Fix any id the script reports as missing from `claims.jsonl`.
+- Give every touch point a **word budget** (`words`): the pattern's beat share of the target, at the channel's measured speed (NukeIt long-form 152 words a minute, reels 100 to 130 words; Epaphra 163; Think School 173). Put the target as "about N words" in `length`, and a separate `length` on any alternative pattern with a different target.
+- Run `python3 .claude/skills/epaphra-research/scripts/make_brief.py <dossier folder>` (add `--pdf` when the user wants a PDF). Fix any id the script reports as missing from `claims.jsonl`. **Fix every GAP the readiness check prints** by going back to the layer that owns it (a missing timeline is L1 or L2; a lesson without its own proof or a story missing one side's numbers is L3), then rebuild. Hand off only at "Readiness: OK". (Round 4: a brief that passed the old checks still produced a 55% length script with generic lessons; the readiness check catches both.)
 - Open `brief.html` and look at it at desktop and phone width (or say you could not). The brief is the hand-off: the user and the script skill both read it.
 
 **Deepening loop:** a failed gate sends you back to its layer. Finished early? Spend the time on L3 (stories, field plan) and a second L5 pass, where Epaphra is weakest.
