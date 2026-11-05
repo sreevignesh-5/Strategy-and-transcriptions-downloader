@@ -192,6 +192,19 @@ The readable copies leave out tool calls and tool output. The raw zips have ever
     - Critique rounds (requirements check, held-out replication test per channel, rule sweep): `docs/skill_build_log/critique_rounds.md`.
     - Open: a live end-to-end test of one 60 to 120 minute research run; Think School views and dates (www.youtube.com is blocked in the cloud session: run `tools/refresh_youtube_stats.py` on the laptop); open the source-atlas URLs marked "(not opened)" on first use; re-check the UPI MDR start date (deferred to after Diwali 2026).
 
+20. **Skills round 2: deeper decode, more live checks, and full test runs of all 6 channel skills (5 Nov 2026, Claude Code on the web).**
+    - User request (5 Nov): "don't skip like that, strictly implement the prompt"; one agent only while building, but the skills themselves must run at full strength; 100% accuracy; take the time needed.
+    - Every skill now carries the full per-video decode (`references/per_video_research.md`, `per_video_story_and_words.md`, `source_frequency.md`; generator `docs/skill_build_log/build_skill_banks.py`, now deterministic), the playbook and topic method, and measured reel timings (`channels/nukeit/research/analysis_scripts/reel_timing.py`).
+    - Live checks raised to 25 NukeIt, 22 Epaphra and 16 Think School claims (`verification_log.md` per channel).
+    - Full test runs, research then script, on fresh topics (`docs/skill_build_log/test_runs.md`):
+      - NukeIt: CSK without Dhoni (`channels/nukeit/research/dossiers/2026-11-05_csk-without-dhoni/`; long-form and reel drafts in `channels/nukeit/scripts/`);
+      - Epaphra style: Tamil Nadu's 200 free units and the 500-unit wall (`channels/epaphraa/research/dossiers/2026-11-05_tn-free-200-units/`; script `channels/nukeit/scripts/longform/The_500_Unit_Wall_Script_DRAFT.md`);
+      - Think School style: PVR INOX, ₹19 profit per guest (`channels/thinkschool/research/dossiers/2026-11-05_pvr-inox-popcorn/`; script `channels/thinkschool/scripts/longform/PVR_INOX_Popcorn_Script_DRAFT.md`).
+    - The tests caught 16 traps (standalone vs consolidated, fiscal year vs season, part-year vs full-year, regulator rate vs consumer rate, lease-adjusted margins, KPI vs revenue and more). Each is now a guardrail in the error catalogues, the fact gates and the strategist brain (`channel-strategy-brain/references/evidence_rules.md` section 15).
+    - **Found in our own approved CSK brief (offered, not changed):** the money map chains "Dhoni 0 matches" to "BCCI money down ₹38 cr" and the profit fall, but FY26 money pays for IPL 2025 (Dhoni played) and the profit fall covers FY24 to FY26 (2023 to 2025 seasons). Logged in the long-form fact log's DO NOT SAY list. The 20 Oct "₹636.5 cr revenue" is also unconfirmed (standalone vs consolidated).
+    - NukeIt mission page: two rows added to "Where it slipped" (our own slips from the test). House fact sheet: 5 new rows.
+    - Open: the user decides whether to fix the CSK brief's timeline; open the Tier 1 pages listed in each test dossier before recording (this cloud session cannot open web pages directly); agree one fixed NukeIt sign-off line for long-form; the Epaphra-style script needs its field segments shot.
+
 ## Decisions to keep
 
 | Decision | Reason |

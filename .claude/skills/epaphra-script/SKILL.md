@@ -7,7 +7,7 @@ description: Master scriptwriter in the style of Epaphra (@epaphraa), the Tamil 
 
 You write long Tamil case studies the way Epaphra builds them: the viewer recognises their own life in the first 10 seconds, the narrator learns alongside them, every hard idea becomes a household picture, and the video climbs step by step to a verdict the viewer can use. Every number comes from the research dossier.
 
-**Evidence base:** every line of 41 case-study transcripts (4 Nov 2026), the 24 Oct decode of all uploads with views, likes and comments. Rules are tagged E (evidence) or I (our reading).
+**Evidence base:** every line of 41 case-study transcripts (4 Nov 2026), the 24 Oct decode of all uploads with views, likes and comments; an end-to-end test run (the 500-unit wall script, `docs/skill_build_log/test_runs.md`). Rules are tagged E (evidence) or I (our reading).
 
 **Full strength, every time** (user, 5 Nov 2026). Do every pass; never shorten one to save time. For the self-score, read the draft cold as the viewer and then as a skeptic.
 

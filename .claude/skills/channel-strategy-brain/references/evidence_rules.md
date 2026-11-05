@@ -17,6 +17,7 @@ Read this before Step 2 (baseline) and again before you write any "why it worked
 12. Verdicts for the channel's own claims
 13. How to word a finding
 14. Red flags of shallow analysis
+15. Number guardrails from the skill test runs (put them in every research skill you build)
 
 ---
 
@@ -229,3 +230,27 @@ Be fair: a simplification for a general audience is not an error unless it chang
 28. No gaps list.
 29. No risk section.
 30. Only one round of review.
+31. No end-to-end test run of the finished skills on a fresh topic.
+
+## 15. Number guardrails from the skill test runs (5 Nov 2026)
+
+Learned by running all three channels' research and script skills end to end on fresh topics (`docs/skill_build_log/test_runs.md`). Copy them into every research skill's error catalogue and every script skill's fact gate.
+
+| Trap | Real case (E) | Guardrail |
+|---|---|---|
+| Standalone vs consolidated | CSK FY26 revenue reported as ₹636.5 crore and ₹697.14 crore | Say which accounts; never compare across them |
+| Fiscal year vs the event it pays for | CSK's FY26 central-rights fall paid for IPL 2025, not the 2026 season | Map every fiscal-year number to its event before any "because" |
+| Contrast pair from two periods | "₹4 crore for 2.2 crore viewers" paired a 2024 fee with a 2023 peak | Both sides from one period, or say both dates |
+| Part-year vs full-year | ₹1,545.14 crore (326 days) vs ₹1,730 crore (a year): the same cost | Pro-rate before comparing |
+| Regulator's rate vs what people pay | TN tariff ₹4.95 vs ₹4.70 paid after subsidy | Name the table every rate comes from |
+| Disputed table | three sources, three slab rates | Rebuild it and check it against real bills printed by independent outlets |
+| One count, two labels | 3.7 lakh "flagged connections" called "complaints" | Use the counting body's label |
+| Institution total split per family | ₹2.47 lakh crore power debt as "₹1 lakh per family" | Do not turn an institution's total into a household bill |
+| Reported vs lease-adjusted | PVR INOX EBITDA margin 33.6% vs 14.0% | Say the basis (Ind AS 116 / IFRS 16) |
+| KPI vs revenue; visits vs people | ATP ₹273 includes GST; 36.6 million admits are visits | Never sum a KPI with a revenue line; say "visits" |
+| Ratios that do not reconcile | deck percentages exceed expenses by ₹21.9 crore | Use company totals for the bottom line; say the gap |
+| Headlines vs filings | FY26 profit reported as ₹332.8 and ₹386.8 crore | Totals from the filing only |
+| Charts in text extraction | a donut's labels lost in text | Render the page as an image and read it |
+| Pages that cannot be opened | blocked network in a cloud session | A search-page read is PARTLY unless two outlets agree or it reproduces from a Tier 1 table; list what to open before recording |
+| Draft-stage slips | ₹62 written for ₹67; unranked superlative; a number not in the ledger | Write per-unit walks as a table first; the fact trace pass is never skipped |
+| Script length | a 15 to 17 minute target drafted at 9.4 minutes | Count narrated words in the self-score; add evidence, never padding; state the real length |

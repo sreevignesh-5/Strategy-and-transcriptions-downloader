@@ -50,6 +50,8 @@ Built from the "failed" and "unverified" lists in all 9 reports. "Report" = the 
 | CSK finished 7th | OUTDATED | The final position was 8th. | 6 |
 | RCB and RR sales are "completed" | UNVERIFIED | Closing is not confirmed by filings. Say "agreed". | 1, 6 |
 | Hardik Pandya to RR | RUMOUR | Only a rumour. | 1 |
+| CSK FY26 revenue ₹636.5 cr (Report 6 below) | UNVERIFIED (added 5 Nov 2026) | Reports mix standalone and consolidated accounts (consolidated revenue is reported as ₹697.14 cr). Use profit (₹161.63 cr standalone) and central rights only, until the filing is opened. Details: `dossiers/2026-11-05_csk-without-dhoni/`. | 6 |
+| "BCCI money fell because Dhoni did not play in 2026" | WRONG TIMELINE (added 5 Nov 2026) | FY26 (Apr 2025 to Mar 2026) pays for IPL 2025, when Dhoni played and CSK finished 10th. The 2026 season shows up in FY27 accounts. The same holds for profit: ₹229 cr (FY24) to ₹162 cr (FY26) covers the 2023 to 2025 seasons. Our approved brief's money map chains "Dhoni 0 matches" to "BCCI money down ₹38 cr" and the profit fall, and the approved opening places the profit fall in 2026: offer the user this fix, do not change the brief or the opening silently. | 6 |
 
 ### UPI merchant fee (MDR)
 

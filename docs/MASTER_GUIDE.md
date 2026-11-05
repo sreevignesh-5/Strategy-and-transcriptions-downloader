@@ -327,6 +327,7 @@ Always open **the same repo folder** (the one with `CLAUDE.md`) in the Code tab.
    - CSK without Dhoni: post before the IPL auction (likely 15-16 Dec 2026).
    - Campa, MRF and Hatsun are timeless (no deadline).
    - Before scripting, re-check the Jailer 2 tracker numbers, the auction date, the MRF share price (checked 19 Oct) and the Aavin farmer price.
+   - **CSK brief, your call (found 5 Nov):** the money map links Dhoni's 0 matches in 2026 to the ₹38 crore BCCI drop and the profit fall, but both numbers cover the 2023 to 2025 seasons (FY26 pays for IPL 2025, when Dhoni played). Claude can fix the money map and the opening line if you say yes. A draft script that states the timeline correctly is in `channels/nukeit/scripts/longform/CSK_Without_Dhoni_Script_DRAFT.md`.
 2. **Reel 2 (Zoho):** this is a draft. Read it, edit it, then ask Claude to make the PDF with the script PDF maker (same style as Reel 1, with Prabha as speaker and no colour highlight):
    `python tools/make_script_pdf.py <in.md> <out.pdf> --title "..." --subtitle "..."`
    (Claude runs it with the `.venv` Python, because it needs the reportlab package from setup.)

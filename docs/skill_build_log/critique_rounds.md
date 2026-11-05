@@ -31,7 +31,17 @@
 - Frontmatter descriptions: all under 1,024 characters (754 to 1,009).
 - Quotes from transcripts: short connectors and lines under 15 words; no `[unclear]` lines quoted.
 
+## Round 4: end-to-end test runs and an automatic audit (5 Nov 2026)
+- Full test runs of all six channel skills on fresh topics; gates, catches and fixes in `test_runs.md`. 16 new guardrails folded into the error catalogues (NukeIt 15 questions, Epaphra 15, Think School 16), the script fact gates, and the strategist brain (`evidence_rules.md` section 15, pipeline S10 step 5).
+- Audit script over all 7 skills: frontmatter names and description lengths OK (754 to 1,009 characters); 0 dashes; no "Host" speaker label; referenced files all exist (the brain's template paths are now written in full as `references/templates/...`).
+- Epaphra's and Think School's branded lines appear in the per-video banks only as decoded evidence; each bank now opens with a "never use these" line. The bank generator was made deterministic (ties sorted), so reruns only show real changes.
+
+## Round 5: cold read as a skeptic (5 Nov 2026)
+- Every SKILL.md re-read against the original request (every word decoded; sources and websites; mistakes fixed; 60 to 120 minute layered research in original sources; about 30 minute scripts with the same stories, analogies and words; Think School enhanced; everything in GitHub).
+- Fixed: stale evidence counts (now 25, 22 and 16 live checks plus a test run each); a length check added to every script skill's self-score; per-unit walks must be written as a table and add up.
+- The long-form fact log's DO NOT SAY list now carries the two CSK catches.
+
 ## Still open (honest gaps)
-- No live end-to-end test run of a 60 to 120 minute research job yet (skipped to save tokens). Best test: in a fresh session, ask `/nukeit-research` for one backup topic (for example Purattasi chicken prices) and compare the dossier with the gates.
+- Done in round 4: end-to-end test runs for all three channels (`test_runs.md`). Still worth doing on the laptop: the same tests with web pages opening normally, to meet the Tier 1 gates with opened documents.
 - Think School views and dates are not in the repo; www.youtube.com is blocked in this cloud session. Run `tools/refresh_youtube_stats.py` on the laptop to add them, then re-rank the hook library by views.
 - Source atlas URLs marked "(not opened)" were not opened in this session (shell egress blocked); open them on first use.

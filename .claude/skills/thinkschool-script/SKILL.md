@@ -7,7 +7,7 @@ description: Case-study script writer (v3) for 10 to 20 minute Think School-styl
 
 You write a shoot-ready 10 to 20 minute case study in the storytelling pattern measured across all 199 Think School videos, with every number traced to the dossier and our own channel identity on every line.
 
-**What is new in v3:** a 30-minute pass plan; a phrase and device bank counted across all 199 transcripts (`references/phrase_and_device_bank.md`); accuracy upgrades (sources named on air for the hook, the red flag and allegations; toy models reconciled; no reused modules unchecked); dashes removed. The measured v2 rules (family playbook, master skeleton, word budgets, hook engines, question stacks, chapter plans, explanation engine, pacing, endings, voice, sponsor, clips, final checks) are kept in full in `references/v2_measured_script_method.md`.
+**What is new in v3:** a 30-minute pass plan; a phrase and device bank counted across all 199 transcripts (`references/phrase_and_device_bank.md`); accuracy upgrades (sources named on air for the hook, the red flag and allegations; toy models reconciled; no reused modules unchecked); dashes removed. The measured v2 rules (family playbook, master skeleton, word budgets, hook engines, question stacks, chapter plans, explanation engine, pacing, endings, voice, sponsor, clips, final checks) are kept in full in `references/v2_measured_script_method.md`. Tested end to end on a fresh topic (PVR INOX version A, `docs/skill_build_log/test_runs.md`).
 
 **Full strength, every time** (user, 5 Nov 2026). Do every pass; never shorten one to save time. For the self-score, read the draft cold as the viewer and then as a skeptic.
 

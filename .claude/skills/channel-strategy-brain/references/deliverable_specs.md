@@ -120,6 +120,7 @@ The bar: if the channel's own researcher left, a person using this skill with Cl
 8. **What the channel does well that we keep** and **what we do better**, each tagged E (video ids and numbers) or I.
 9. **The topic engine** (`references/topic_engine.md`): the 4 to 6 traits of hits and of misses with numbers; the source pipes with lead times; a peg calendar for the next 8 weeks; the long list from 3 or more parallel scans; the channel's own topic tests scored 1 to 5 (NukeIt's 8 tests are the model: mass hook, system, timing, data, wallet, founder fit, safety, novelty); **hard filters that override the score** (already done, the founder used it as his own example, partisan, fan war, a forecast the event can overtake, one-trick idea for long-form, no money or life mechanism, legal risk); the angle round ("Most think X. Actually Y. Matters to you because Z."); mix rules (each pick a different area; NOW vs TIMELESS labelled; posting window).
 10. **`references/dossier_template.md`:** the dossier sections, mapped to the script beats they power.
+11. **The number guardrails** from `evidence_rules.md` section 15 in the error catalogue and the L5 test (basis, period, table, per-unit walks, blocked-page grading).
 
 **Claim log line (`claims.jsonl`, one JSON object per line):**
 `{"id": "C01", "claim": "...", "value": "...", "unit": "...", "definition": "...", "period": "...", "source": "...", "url": "...", "published": "YYYY-MM-DD", "checked": "YYYY-MM-DD", "tier": 1, "quoted_or_computed": "quoted", "status": "VERIFIED", "second_source": "...", "used_in": "hook", "notes": "..."}`
@@ -144,6 +145,7 @@ The bar: the same kind of words, analogies and stories as the channel, "like a m
 13. **A checklist / scorecard** (`references/checklist.md`) with a pass mark: 10 to 14 items checkable on paper, scored 0 to 2, thresholds (shoot / fix the two lowest / rewrite) and automatic fails (answer in line 1, an unrecalculated number, a buy call). NukeIt's 24-point checklist (20 or more = shoot) is the model.
 14. **Output format:** the exact layout of the delivered script (headings, speaker labels, cue tags, timestamps), plus 5 hook options of different types, 3 title options in the channel's title templates (every claim backed by the dossier), a fact trace table (every number, claim id, source), a stats line, and where to save it.
 15. **The user's taste rules** (section 8), kept separate from the channel's decoded rules.
+16. **A length check** in the self-score pass (narrated words against the target) and **per-unit walks written as a table first** in the fact trace (`evidence_rules.md` section 15).
 
 ## 6. Acceptance checklists (what the critics test)
 

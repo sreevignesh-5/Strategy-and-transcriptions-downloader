@@ -161,7 +161,8 @@ Follow `deliverable_specs.md` exactly. Use the finished channel skills and missi
 2. A **fresh replicator** gets ONLY the two skill folders, plus the topic of a held-out video (not its transcript). It runs the research skill in a **capped test run** (L0 to L3 and L7, about 45 to 60 minutes: the test is whether the instructions lead to the right sources and structure, not a publishable dossier), then the script skill in full (about 30 minutes). Then it compares its dossier and script with the real transcript and cards: same story family and format? same kinds of sources? same hook type? beat positions within about 10% of runtime? numbers a minute and word budget within the channel's range? Every place the skill left it guessing is a gap.
 3. The replicator also does a **dry run on a new topic**: the research skill's topic-finder mode (3 picks) and a script outline for the best pick, scored on the skill's own checklist.
 4. Builders fix everything marked important.
-**Done when:** the critique log exists, the replication result is recorded (match table plus gaps), and fixes are applied and listed.
+5. **Full test run on a fresh topic** (added 5 Nov 2026): run the finished research skill end to end (all layers, not capped) and then the script skill, on a new topic the channel has not made. Record gates, catches and misses in `docs/skill_build_log/test_runs.md`, and fold every miss back into the skills (error catalogue, fact gate, checklist). Use the repo's saved source documents when the network blocks page opens.
+**Done when:** the critique log exists, the replication result and the full test run are recorded, and fixes are applied and listed.
 
 ### S11. Critique 2
 A second fresh critic reviews the revised deliverables (and repeats the replication test if the first one failed the checklist pass mark). Builders fix again.

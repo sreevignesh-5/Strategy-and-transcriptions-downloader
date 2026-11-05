@@ -14,6 +14,7 @@ Work so far (Oct 2026):
 - Research: channels/nukeit/research/ (reels fact-check JSON and full workflow output, long-form fact log with a DO NOT SAY list, topic backlog, source_documents/). Topic method: channels/nukeit/playbook/topic_selection_method.md. Past chats: archive/chats/.
 - Scripting decode: see [[nukeit-scripting-playbook]].
 - Skills (5 Nov 2026, in `.claude/skills/`): `nukeit-research` (topic finder + 60 to 120 min deep research with an error catalogue of NukeIt's own mistakes) and `nukeit-script` (reels and long-form in about 30 min). Also `epaphra-research`/`epaphra-script`, `thinkschool-research`/`thinkschool-script` (v3) and `channel-strategy-brain`. Mission pages: `channels/nukeit/playbook/nukeit_mission_page.html`, `channels/epaphraa/playbook/epaphra_mission_page.html`.
+- Test runs (5 Nov 2026, `docs/skill_build_log/test_runs.md`): dossiers in `channels/<ch>/research/dossiers/`; drafts: CSK long-form + reel, "The 500-Unit Wall" (Epaphra style, NukeIt identity), PVR INOX (Think School style). Found: the approved CSK brief's money map ties Dhoni's 2026 absence to FY26 money that pays for IPL 2025 (offered to the user, not changed).
 
 To change a brief from a new Claude account: edit the repo HTML, publish it as a NEW artifact, put the new link in README "Live pages" and in this note, push, and remind the user to re-share it with the founder from the Share menu (the old link will not update, and it dies if the old account closes).
 

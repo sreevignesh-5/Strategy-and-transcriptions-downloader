@@ -149,7 +149,7 @@ Indha maadhiri business contents unga table-ku varanumna, NukeIt-a subscribe pan
 - Auction likely 15 to 16 Dec 2026, Goa · IPL chairman Arun Dhumal
 
 **Fact notes**
-Every number is in `claims.jsonl` (C1 to C32). Do not say the ₹636.5 crore revenue (C9, unconfirmed). Say "agreed" for the RCB deal and "likely" for the auction date. Re-check Dhoni's decision and the auction date on the day of recording.
+Every number is in `claims.jsonl` (C1 to C32). Do not say the ₹636.5 crore revenue (C9, unconfirmed). The approved opening's profit line (₹229 crore to ₹162 crore) is FY24 to FY26, which covers the 2023 to 2025 seasons, not 2026. It is kept unchanged because it is the user's approved text; the fix is offered to the user, and Layer 3 states the timeline correctly. Say "agreed" for the RCB deal and "likely" for the auction date. Re-check Dhoni's decision and the auction date on the day of recording.
 
 **Self-score (long-form checklist, P3): 21 of 24**
 Strong: line 1 puts the viewer in a system (2), guess flipped (2), snap line (2), question stack (2), 5+ players (2), countable spine (2), held-back reveal RCB at about 75% (2), "you" bookend (2), thesis line (2), sources on cards (2). Weak: Tamil-unit scale (1: no cinema comparison), re-hook cadence in Layer 3 (1), no ground-truth beat yet (1: the vox pop is a field request). Fix if the user wants: add the Chepauk vox pop after Layer 2; add one cinema-scale line for $20.6 billion.
