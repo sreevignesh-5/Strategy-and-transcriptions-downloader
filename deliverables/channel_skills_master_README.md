@@ -27,11 +27,13 @@ Every channel skill also carries the brain inside it (`references/brain/`), work
 
 ## Hard research rules (built into the code, 5 Nov 2026)
 
-Use the research skills in **Claude Code**. They follow two hard rules, and the code refuses to go on until both are met:
+Use the research skills in **Claude Code**. They follow three hard rules, and the code refuses to go on until all are met:
 1. **Time:** Deep Research takes 60 to 120 minutes, set by the type and topic: reel 60 (money, policy, law, health, science, war, history, crime or company filings: 75); long-form up to 8 min 75 (90); 8 to 12 min 90 (105); 12 to 16 min 105 (120); over 16 min 120. It never stops early, and never waits idle: extra time goes into more checking and more stories.
 2. **Checks:** every fact is checked 3 to 5 times against different sources (5 for the big numbers in the hook, title and ending, including the original document). If sources disagree, it keeps searching until the original settles it. If a fact is still not clear, or is wrong, it is **eliminated** and never goes into the brief or the script.
 
-The brief shows a "Ready" box only when both rules are met. The 3 sample briefs were made before these rules and are marked "legacy".
+3. **Real work, no pretending:** the clock counts only worked minutes. Every check and note is time-stamped, and a gap of more than 6 minutes counts as idle, so waiting or sleeping never passes the clock. If the skill tries to finish early, it is refused and gets a "Do now" list (more checks, original documents, conflicts, stories, the other side), and it must start that work at once.
+
+The brief shows a "Ready" box only when all three rules are met. The 3 sample briefs were made before these rules and are marked "legacy".
 
 ## Install
 

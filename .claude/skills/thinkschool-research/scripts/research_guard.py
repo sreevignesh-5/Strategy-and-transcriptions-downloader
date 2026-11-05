@@ -11,7 +11,12 @@ HARD RULE 2, the checks: every claim is checked 3 to 5 times against independent
   numbers: hook, title, payoff, verdict, toy-model inputs). A wrong or conflicting check sends you to more
   sources until the claim is clear; the original (Tier 1) document decides. Still not clear, or wrong:
   the claim is ELIMINATED and never enters the brief or the script.
-make_brief.py and check_script.py refuse a brief or script that breaks either rule.
+HARD RULE 3, real work only (user rule, 5 Nov 2026): the clock counts only WORKED minutes. Time between two logged
+  actions counts up to 6 minutes; anything longer is idle and does not count. So waiting, sleeping or ending the
+  turn never passes the clock. After a HOLD, do the "Do now" list it prints, at once, and log every action
+  (check, resolve, eliminate, layer, note). At least half of all logged actions must be real checking work
+  (check, resolve, eliminate), not notes.
+make_brief.py and check_script.py refuse a brief or script that breaks any rule.
 
 usage:
   python3 research_guard.py start  <folder> --format longform --minutes 10 --category finance
@@ -19,6 +24,7 @@ usage:
   python3 research_guard.py check  <folder> C7 --origin "RBI" --url https://... --tier 1 --value "6.5%" --agrees yes --opened yes
   python3 research_guard.py resolve <folder> C7 "RBI circular (Tier 1) settles it: 6.5% from 8 Feb 2025"
   python3 research_guard.py eliminate <folder> C9 "sources disagree on the base year; not clear after 6 checks"
+  python3 research_guard.py note   <folder> "L3: found the 2019 court order for story S2 (url)"   # other real work
   python3 research_guard.py status <folder>                            # time left and every claim's check count
   python3 research_guard.py finish <folder>                            # refuses before the minimum time
 
@@ -33,6 +39,7 @@ import argparse, datetime as dt, json, os, sys
 HEAVY = {'finance', 'policy', 'law', 'health', 'science', 'geopolitics', 'history', 'crime', 'filings'}
 LIGHT = {'business', 'brand', 'marketing', 'culture', 'cinema', 'sports', 'tech', 'trend'}
 MAX_MIN = 120
+ACTIVE_CAP = 6          # minutes: the most one gap between two logged actions can count (longer = idle)
 
 
 def minimum_minutes(fmt, minutes, category):
@@ -114,6 +121,65 @@ def claim_state(claim):
     return True, f'{n} checks'
 
 
+def events(log, claims):
+    """Every logged action with its kind: the evidence that real work happened, and when."""
+    ev = [('start', parse(log['started_at']))]
+    ev += [('layer', parse(x['at'])) for x in log.get('layers', []) if x.get('at')]
+    ev += [('note', parse(x['at'])) for x in log.get('notes', []) if x.get('at')]
+    for c in claims:
+        ev += [('check', parse(k['at'])) for k in c.get('checks', []) if k.get('at')]
+        if c.get('resolved_at'):
+            ev.append(('resolve', parse(c['resolved_at'])))
+        if c.get('eliminated_at'):
+            ev.append(('eliminate', parse(c['eliminated_at'])))
+    end = parse(log['finished_at']) if log.get('finished_at') else None
+    return sorted([e for e in ev if end is None or e[1] <= end], key=lambda e: e[1])
+
+
+def active_minutes(log, claims):
+    """Worked minutes: each gap between consecutive logged actions counts up to ACTIVE_CAP minutes."""
+    ev = events(log, claims)
+    total = 0.0
+    for (_, a), (_, b) in zip(ev, ev[1:]):
+        total += min((b - a).total_seconds() / 60, ACTIVE_CAP)
+    return total
+
+
+def work_share(log, claims):
+    """(real checking actions, notes and layers): at least half must be real checking work."""
+    ev = events(log, claims)
+    work = sum(1 for k, _ in ev if k in ('check', 'resolve', 'eliminate'))
+    other = sum(1 for k, _ in ev if k in ('note', 'layer'))
+    return work, other
+
+
+def do_now(claims):
+    """The work list printed after a HOLD, most important first."""
+    todo = []
+    for c in claims:
+        if str(c.get('status', '')).upper().startswith('ELIMINATED'):
+            continue
+        cid = c.get('id')
+        if any(k.get('agrees') is False for k in c.get('checks', [])) and not c.get('resolution'):
+            todo.append((0, f'{cid}: a check disagrees. Search more sources now; open the original document; resolve or eliminate.'))
+        n = independent_agreeing(c)
+        need = 5 if c.get('load_bearing') else 3
+        if n < need:
+            todo.append((1, f'{cid}: {n} of {need} independent checks. Find and log {need - n} more independent source(s) now.'))
+        if c.get('load_bearing') and not any(k.get('opened') and int(k.get('tier', 9) or 9) == 1 for k in c.get('checks', []) if k.get('agrees') is True):
+            todo.append((1, f'{cid}: load-bearing. Open the original (Tier 1) document and log it.'))
+        if str(c.get('status', '')).split()[0:1] != ['VERIFIED'] and n >= need:
+            todo.append((2, f'{cid}: enough checks. Set status VERIFIED if they agree, or eliminate it.'))
+        if not c.get('load_bearing') and need <= n < 5:
+            todo.append((3, f'{cid}: {n} checks. Add checks toward 5 to make it stronger.'))
+    todo.sort(key=lambda t: t[0])
+    lines = [t[1] for t in todo]
+    lines += ['Find one more real, dated story for the weakest beat; log its source with "note" and add it as a claim.',
+              'Research the other side (the strongest counter-case and the reply); log each source.',
+              'Run the error catalogue questions again on the 5 most important claims (a second skeptical pass).']
+    return lines
+
+
 def elapsed_min(log, end=None):
     end = end or (parse(log['finished_at']) if log.get('finished_at') else now())
     return (end - parse(log['started_at'])).total_seconds() / 60
@@ -134,7 +200,8 @@ def cmd_start(a):
     print(f'Clock started {log["started_at"]}. Type: {a.format}' + (f', {a.minutes} min video' if a.minutes else '') +
           f', category {cat}. Minimum {mn} minutes, cap {MAX_MIN}.')
     print('Layer budget (minutes): ' + ', '.join(f'{k} {round(mn * v / 100)}' for k, v in share.items()))
-    print('Never idle to pass the clock: spare time goes to more checks (up to 5 per claim), the other side and stories.')
+    print('Only worked minutes count: a gap over 6 minutes between logged actions is idle and does not count.')
+    print('Never wait, sleep or end the turn to pass the clock. Log every action (check, resolve, eliminate, layer, note).')
 
 
 def cmd_layer(a):
@@ -172,8 +239,18 @@ def cmd_resolve(a):
     rows = load_claims(a.folder)
     c = find(rows, a.id)
     c['resolution'] = a.text
+    c['resolved_at'] = iso(now())
     save_claims(a.folder, rows)
     print(f'{a.id}: resolution recorded. It still needs its check count.')
+
+
+def cmd_note(a):
+    log = load_log(a.folder)
+    if len(a.text.strip()) < 15:
+        sys.exit('A note must say what real work was done (the source, the layer, what was found).')
+    log.setdefault('notes', []).append({'at': iso(now()), 'text': a.text.strip()})
+    save_log(a.folder, log)
+    print('Logged.')
 
 
 def cmd_eliminate(a):
@@ -188,8 +265,11 @@ def cmd_eliminate(a):
 
 def report(folder, log):
     rows = load_claims(folder)
-    el = elapsed_min(log)
-    print(f'Minutes: {el:.0f} spent, minimum {log["min_minutes"]}, cap {log["max_minutes"]}.')
+    el = active_minutes(log, rows)
+    wall = elapsed_min(log)
+    work, other = work_share(log, rows)
+    print(f'Worked minutes: {el:.0f} (wall clock {wall:.0f}; idle time never counts), minimum {log["min_minutes"]}, cap {log["max_minutes"]}. '
+          f'Actions logged: {work} checking, {other} notes and layers.')
     bad = []
     for r in rows:
         ok, why = claim_state(r)
@@ -202,11 +282,18 @@ def report(folder, log):
     return el, bad
 
 
+def print_do_now(folder):
+    print('DO NOW (real work, in this order; log every action; never wait, sleep or end the turn):')
+    for i, line in enumerate(do_now(load_claims(folder))[:12], 1):
+        print(f'  {i}. {line}')
+
+
 def cmd_status(a):
     log = load_log(a.folder)
     el, bad = report(a.folder, log)
     if el < log['min_minutes']:
-        print(f'{log["min_minutes"] - el:.0f} minutes left before the run may finish. Use them on the claims above, then more checks on load-bearing ones.')
+        print(f'{log["min_minutes"] - el:.0f} worked minutes still needed.')
+        print_do_now(a.folder)
     elif el >= log['max_minutes'] and bad:
         print('Cap reached: eliminate every claim that is not yet clear (research_guard.py eliminate ...).')
 
@@ -214,10 +301,21 @@ def cmd_status(a):
 def cmd_finish(a):
     log = load_log(a.folder)
     el, bad = report(a.folder, log)
+    rows = load_claims(a.folder)
+    work, other = work_share(log, rows)
     if el < log['min_minutes']:
-        sys.exit(f'HOLD: {log["min_minutes"] - el:.0f} minutes left of the {log["min_minutes"]} minute minimum. Keep checking; do not idle.')
+        print(f'HOLD: {log["min_minutes"] - el:.0f} worked minutes still needed of the {log["min_minutes"]} minute minimum. '
+              'Waiting does not count: only logged work moves the clock.')
+        print_do_now(a.folder)
+        sys.exit(1)
+    if work < other:
+        print(f'HOLD: only {work} checking actions against {other} notes and layers. At least half of the logged work must be real checks.')
+        print_do_now(a.folder)
+        sys.exit(1)
     if bad:
-        sys.exit('HOLD: some claims are not yet clear. Check them further, or eliminate them, then finish again.')
+        print('HOLD: some claims are not yet clear. Check them further now, or eliminate them, then finish again.')
+        print_do_now(a.folder)
+        sys.exit(1)
     log['finished_at'] = iso(now())
     save_log(a.folder, log)
     print(f'Finished at minute {el:.0f}. Now write brief.json and run make_brief.py.')
@@ -236,6 +334,7 @@ def main():
     s.set_defaults(f=cmd_check)
     s = sub.add_parser('resolve'); s.add_argument('folder'); s.add_argument('id'); s.add_argument('text'); s.set_defaults(f=cmd_resolve)
     s = sub.add_parser('eliminate'); s.add_argument('folder'); s.add_argument('id'); s.add_argument('reason'); s.set_defaults(f=cmd_eliminate)
+    s = sub.add_parser('note'); s.add_argument('folder'); s.add_argument('text'); s.set_defaults(f=cmd_note)
     s = sub.add_parser('status'); s.add_argument('folder'); s.set_defaults(f=cmd_status)
     s = sub.add_parser('finish'); s.add_argument('folder'); s.set_defaults(f=cmd_finish)
     a = p.parse_args()

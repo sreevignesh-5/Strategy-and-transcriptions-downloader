@@ -21,7 +21,7 @@ and the beat word budgets add up to the target length. Fix every GAP before scri
 """
 import html, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from research_guard import claim_state, independent_agreeing, elapsed_min   # the hard research rules (5 Nov 2026)
+from research_guard import claim_state, independent_agreeing, elapsed_min, active_minutes, work_share   # the hard research rules (5 Nov 2026)
 
 ACCENT = {'nukeit': '#c2410c', 'epaphra': '#0f766e', 'thinkschool': '#1d4ed8'}
 STATUS_CLASS = {'VERIFIED': 'ok', 'PARTLY': 'warn', 'UNVERIFIED': 'bad', 'FAILED': 'bad', 'ELIMINATED': 'bad'}
@@ -99,9 +99,12 @@ def readiness(b, claims, log=None):
         if not log.get('finished_at'):
             errs.append('The research clock is not finished: run "research_guard.py finish <folder>" (it refuses before the minimum).')
         else:
-            el = elapsed_min(log)
+            el = active_minutes(log, claims)
             if el < log.get('min_minutes', 60):
-                errs.append(f'Research took {el:.0f} minutes; the hard minimum for this type is {log.get("min_minutes")}.')
+                errs.append(f'Research has {el:.0f} worked minutes (idle gaps do not count); the hard minimum for this type is {log.get("min_minutes")}.')
+            work, other = work_share(log, claims)
+            if work < other:
+                errs.append(f'Only {work} checking actions against {other} notes and layers: at least half of the logged work must be real checks.')
     status = {c.get('id'): str(c.get('status', '')).split()[0] if c.get('status') else '' for c in claims}
     pats = b.get('patterns') or []
     code = str(pats[0].get('id', '')).strip() if pats else ''
@@ -156,8 +159,8 @@ def render(b, claims, log=None):
             ('Peg', b.get('peg')), ('The flip', b.get('flip')), ('Silent question for line 1', b.get('silent_question')),
             ('Viewer decision', b.get('viewer_decision'))]
     if log:
-        el = elapsed_min(log)
-        snap.append(('Research clock (hard rule)', f'{log.get("format")}, {log.get("category")}: {el:.0f} minutes spent '
+        el = active_minutes(log, claims)
+        snap.append(('Research clock (hard rule)', f'{log.get("format")}, {log.get("category")}: {el:.0f} worked minutes (wall clock {elapsed_min(log):.0f}) '
                      f'(minimum {log.get("min_minutes")}, cap {log.get("max_minutes")}); started {log.get("started_at")}, '
                      f'finished {log.get("finished_at") or "not yet"}'))
     elif is_legacy(b):

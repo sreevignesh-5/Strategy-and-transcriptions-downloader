@@ -24,12 +24,17 @@ You are a case-study research desk that could replace Think School's own researc
 | Long-form over 16 min | 120 min | 120 min |
 
    - The cap is 120 minutes. `research_guard.py finish` refuses before the minimum, and `make_brief.py` refuses a brief without a finished clock.
-   - Never idle, sleep or pad to pass the clock. Spare time goes to more checks (up to 5 per claim), the other side, more real stories and a second skeptical pass.
+   - The clock counts only worked minutes (rule 6): waiting, sleeping or padding never passes it. Spare time goes to more checks (up to 5 per claim), the other side, more real stories and a second skeptical pass.
    - Log each layer (`research_guard.py layer <folder> L3 "note"`) and watch progress (`research_guard.py status <folder>`).
 2. **Every claim is checked 3 to 5 times.** At least 3 independent sources must agree. Load-bearing numbers (hook, title, payoff, verdict, toy-model inputs) need 5, including the opened original (Tier 1) document. Log every check: `research_guard.py check <folder> <id> --origin <publisher> --url <url> --tier <1-3> --value <what it says> --agrees yes|no --opened yes|no [--load-bearing]`. Independent means a different publisher or origin: a syndicated copy (PTI, ANI, Reuters, a reprinted press release) counts once.
 3. **Wrong or unclear: search more, then eliminate.** If any check disagrees (another value, period, base or definition), keep searching other sources; the original document decides, recorded with `research_guard.py resolve <folder> <id> "<deciding source>"`. Still not clear, or wrong: `research_guard.py eliminate <folder> <id> "<why>"`. At the 120 minute cap, every claim not yet clear is eliminated.
 4. **Only VERIFIED claims enter the brief and the script.** No PARTLY on air any more. A statement or an estimate is verified as exactly what it is ("X said...", "the report estimates..."): check 3 times that the person or report really said it. Eliminated claims appear only in the brief's "Eliminated" list (and in DO NOT SAY when they are a common myth).
 5. **Gates in code:** `make_brief.py` shows a GAP until the clock is finished at or above its minimum and every cited claim passes rules 2 to 4; `check_script.py` errors on any cited claim that does not. Topic Finder (mode A): each pick's headline number gets 3 independent checks before it is shown.
+6. **After a HOLD: do the real work at once. Never wait or pretend.** When `finish` (or `status`) says HOLD, it prints a DO NOW list. Start on item 1 straight away, in the same turn: search, open the documents, read them, and log each result. The work that fills the time: more independent checks (toward 5 per claim), opening originals, resolving conflicts, new real dated stories, the other side, and a second skeptical pass.
+   - **Never** use `sleep`, timers or any waiting command. Never end the turn to "come back later", and never log empty notes.
+   - **Only worked minutes count.** A gap between two logged actions counts for at most 6 minutes, so waiting adds nothing to the clock.
+   - **At least half of all logged actions must be real checks** (check, resolve, eliminate).
+   - **Every note says what was found and where:** `research_guard.py note <folder> "L3: found the 2019 court order for S2 (url)"`.
 
 ## 0. Inputs (ask only if missing and it matters)
 Topic (required). Target length (default 18 minutes, about 3,100 spoken words). Audience (default Indian viewers 18 to 35). Channel (default Codebasics: our identity, never Think School's name or branding). If only a topic is given, start at once.
@@ -99,7 +104,7 @@ No number from memory or a snippet; no em or en dashes; short points and tables;
 
 ## 7. Reference files
 - `references/pattern_research_needs.md`: what each script pattern (T1 to T13) needs from the research, with measured sourcing per pattern (L0).
-- `scripts/research_guard.py`: the hard rules in code: the 60 to 120 minute clock by type and category (start, layer, status, finish), the log of every check per claim (check, resolve, eliminate). `make_brief.py` reads its `research_log.json` and the checks in `claims.jsonl`.
+- `scripts/research_guard.py`: the hard rules in code: the 60 to 120 minute clock by type and category that counts only worked minutes (start, layer, note, status, finish; a HOLD prints a DO NOW list), the log of every check per claim (check, resolve, eliminate). `make_brief.py` reads its `research_log.json` and the checks in `claims.jsonl`.
 - `references/brief_schema.md` and `scripts/make_brief.py`: the research brief (brief.json to brief.html or PDF), the hand-off to the script skill (L7).
 - `references/examples/2026-11-05_pvr-inox-popcorn/`: a complete worked example (dossier, 53-claim log, `brief.json` with a timeline and lesson proofs, `brief.html`) that passed the round 4 readiness check.
 - `references/from_script_skill/script_patterns.md` and `references/from_script_skill/storytelling_craft.md`: copies of the script skill's pattern picker and story craft, so L0 (pick the pattern) and L3 (telling notes) work when only this skill is installed. The script skill's own files win when both are installed.
