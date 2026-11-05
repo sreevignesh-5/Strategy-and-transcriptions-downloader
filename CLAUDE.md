@@ -98,6 +98,7 @@ These import lines load the notes into every session, even when auto-memory is o
   - go round 3-4 times before showing the user, and look at both sides;
   - say plainly what is evidence and what is your judgment;
   - depth beats speed here: take the time and effort needed.
+  - **one agent only** (user rule, 5 Nov 2026): do big work in this one session, step by step. Do NOT spawn subagents or parallel agents; they burn tokens too fast. Keep every layer and check, just run them one after another. Time is fine (8 to 9 hours is OK); tokens are not. Save token use: extract with scripts instead of reading whole files twice, read summaries before full files, keep web checks targeted.
 - **Small fixes** (layout, wording, a PDF): do them fast, change nothing else, and list exactly what changed.
 
 ### Topics
