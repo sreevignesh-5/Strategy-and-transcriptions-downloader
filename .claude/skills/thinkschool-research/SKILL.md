@@ -44,6 +44,8 @@ The one mechanism; 1 to 3 worked examples ("imagine you..." first, a placeholder
 ### L5. Adversarial verification (15 to 20 min)
 Re-read every claim as a skeptic. Run the 14-question test (`references/error_catalogue.md` section 4) and the v2 trust rules (v2 section 3). Hook and lesson numbers: Tier 1 plus a second source. Update the house fact sheet (section 4 below). Exit test: no superlative without its ranking table; no mechanism without its rulebook line; no number drift.
 
+Status words for every claim: **VERIFIED** (Tier 1, or two independent solid sources), **PARTLY** (secondary only or sources disagree: on air only with a label such as "reported by"), **UNVERIFIED** and **FAILED** (never on air; failed claims go to a DO NOT SAY list with the reason).
+
 ### L6. Other side and red team (5 to 10 min; v2 phases 9, 10, 11)
 The strongest opposing case to the family's depth; 2 viewer objections with the datum that answers each; 3 to 4 risks; a control country (Citizen Audit) or precedent; for a contrarian thesis, a base rate and a "what would prove me wrong" line; allegations attributed with the accused's reply.
 

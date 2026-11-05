@@ -24,7 +24,7 @@ You write a shoot-ready 10 to 20 minute case study in the storytelling pattern m
 | Pass | Time | What you do |
 |---|---|---|
 | P1 Outline | 6 min | Pick the family playbook and the chapter plan (v2 sections 2, 3, 7). Write 5 hooks from the family's top engines (v2 section 5) and pick one. Place the questions, chapters, twists (30, 50, 65 to 75, 85 to 92%), scenes, worked examples, analogies, the running example and its payoff. |
-| P2 Draft | 12 min | Write version A with beat labels and timestamps, cue tags (`[SOT: ...]`, `[VISUAL: ...]`, `[ON-SCREEN TEXT: ...]`) and the word budget (v2 section 4). Use the chapter anatomy (open, model, real mapping, turn, close; v2 section 8). |
+| P2 Draft | 12 min | Start from the template in `references/annotated_examples_and_template.md` section 3. Write version A with beat labels and timestamps, cue tags (`[SOT: ...]`, `[VISUAL: ...]`, `[ON-SCREEN TEXT: ...]`) and the word budget (v2 section 4). Use the chapter anatomy (open, model, real mapping, turn, close; v2 section 8). |
 | P3 Self-check | 4 min | Run the v2 final checks (v2 section 15) and the v3 accuracy checks (section 3 below). Note the two weakest items. |
 | P4 Retention | 3 min | A small re-hook every 40 to 60 s and a twist every 1.5 to 2.5 minutes; 2 voiced objections, about 3 comprehension checks, about 3 visual cues, about 3 numbered lists (v2 section 10). |
 | P5 Voice | 3 min | Indian English, about 15 words a sentence, a 2 to 6 word punch after long build-ups, one rhetorical question a minute answered with "Well," (v2 section 12). House connectors from `references/phrase_and_device_bank.md`, none overused. |
@@ -49,4 +49,5 @@ Our channel identity and sign-off only (never Think School's name, "ladies and g
 ## 6. Reference files
 - `references/v2_measured_script_method.md`: the measured v2 rules in full (sections 1 to 16).
 - `references/phrase_and_device_bank.md`: counted connectors, devices, analogy and story types, v3 accuracy upgrades.
+- `references/annotated_examples_and_template.md`: #001 (Builder Legend) and #002 (World Shock) decoded beat by beat, with our fixes; the fill-in template (P1, P2).
 - Deeper evidence (repo): `channels/thinkschool/research/skill_decode/` (forensics F and G sections: story and language banks for every video), `channels/thinkschool/findings.md`.

@@ -65,6 +65,9 @@ Peg from its original notice, not the clip; the anchor read in full with its red
 | Wires (Reuters, AP, AFP) | dated events for the timeline | 2 | reuters.com etc. |
 | Commerce Ministry trade data | India's exposure (imports, exports) | 1 | tradestat.commerce.gov.in (not opened) |
 
+### Energy, power and crypto (any family)
+National power data (India: Central Electricity Authority, cea.nic.in; other countries: the national utility or regulator, for example Bhutan's DGPC); tariff orders and power-purchase agreements; IEA electricity reports; on-chain trackers for state crypto holdings (Arkham Intelligence and similar: label "tracker"); the Cambridge Bitcoin Electricity Consumption Index.
+
 ### Tech and science explainers (any family)
 Original papers (arXiv, Nature, Science), company technical reports and system cards, government agency reports (NIST, MeitY), and expert interviews. Say "one study" when it is one; name the authors and year.
 

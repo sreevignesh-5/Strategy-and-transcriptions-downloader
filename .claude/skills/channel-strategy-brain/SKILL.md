@@ -27,7 +27,7 @@ The user's words (24 Oct and 4 Nov 2026): "If I give the transcript, that strate
 | Shorts, reels, podcasts (optional) | Same as above | Decode each format separately; never mix formats in one median |
 | Thumbnails, comments, Studio data (optional) | Images, exports | Without them, those lenses stay greyed out (data level, `evidence_rules.md` section 2) |
 
-**Scope ladder** (pick from the request; say which in one line). Steps are called S0 to S12 here and in the references (Step 0 = S0). Times are estimates for 30 long videos with subagents (I):
+**Scope ladder** (pick from the request; say which in one line). Steps are called S0 to S12 here and in the references (Step 0 = S0). Times are estimates for 30 long videos in one agent (I):
 | Request | Run | Typical time |
 |---|---|---|
 | "Why did this one video work?" (1 to 5 videos) | S0 lite, S1 metadata, S2, S3 cards, the answer only | 30 to 60 min |
@@ -191,14 +191,16 @@ Each round writes change-log lines ("R3: downgraded 'Friday wins' from B to C: T
 
 ## Time boxes and progress
 
-- Reference: 30 long videos of about 15 minutes. With subagents: about 6 to 10 hours wall clock for S0 to S12, plus transcription time; solo: about twice that. Per-step boxes and scaling: `pipeline.md` section 2. These are estimates (I), not measured: log real start and end times in STATUS.md and update `pipeline.md` section 2 after the run.
+- Reference: 30 long videos of about 15 minutes: about 12 to 20 hours in one agent for S0 to S12, plus transcription time (with subagents, if the user asks for them, about half the wall clock but far more tokens). Per-step boxes and scaling: `pipeline.md` section 2. These are estimates (I), not measured: log real start and end times in STATUS.md and update `pipeline.md` section 2 after the run.
 - The decode (S2 to S8) should be about 70% of the effort. If it is much less, it is probably shallow: check the red flags (`evidence_rules.md` section 14).
 - Between steps, one progress line to the user: "S3 done: 30 of 30 videos carded. Next: verifying 28 claims."
 
-## With or without subagents
+## One agent by default (user rule, 5 Nov 2026)
 
-- **With subagents** (Claude Code Agent tool): readers in parallel for S3 (one per batch), checkers for S4 (8 to 12 claims each) plus an atlas builder, 2 or 3 lens synthesizers, one panel agent, 3 builders, then fresh critics and a fresh replicator. 4 to 8 agents at once; each writes one file and changes nothing else; no git. Hand each its brief from `pipeline.md` section 7 (B1 to B8) with the blanks filled. Spot-check 2 items of every agent's output before using it.
-- **Without subagents:** same steps in the same order. Write every output to disk before the next step and update STATUS.md after every batch. For critiques, re-read only the deliverable and the spec. For the replication test, re-read only the skill folders and list every point where you used knowledge outside them; best of all, ask the user to run it in a fresh session.
+- **Default: one agent, no subagents.** The user's rule: subagents burn tokens too fast; time is fine (8 to 9 hours is OK), tokens are not. Run every step in this one session, one after another, with the same depth and every check.
+- **How to stay token-lean in one agent:** read each transcript once and write its cards to disk at once (never re-read a transcript you already carded); read summaries and tables before full files; extract with scripts (`scripts/measure.py`, grep, small Python) instead of reading big files twice; keep web checks targeted (the load-bearing hook, title, payoff and mechanism claims first, one search per claim, open a page only when the snippet is not enough); write every output to disk before the next step and update STATUS.md after every batch, so a context reset loses nothing.
+- **Critiques without subagents:** re-read only the deliverable and the spec, cold, as a skeptic; then as a rival; then as a replicator (list every point where you needed knowledge outside the skill folder). Best of all, ask the user to run the replication test in a fresh session.
+- **Subagents only if the user asks for them in their own words.** Then: readers per batch for S3, checkers for S4, builders and fresh critics, each writing one file, no git, briefs from `pipeline.md` section 7 (B1 to B8), and spot-check 2 items of every output.
 
 ## Explaining for a 10-year-old
 

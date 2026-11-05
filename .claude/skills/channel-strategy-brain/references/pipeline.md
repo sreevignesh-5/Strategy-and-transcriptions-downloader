@@ -1,5 +1,7 @@
 # The pipeline: from a channel link to three finished deliverables
 
+> **Default: one agent, no subagents** (user rule, 5 Nov 2026: tokens matter more than time). Run every step below in one session, one after another. The fan-out patterns and subagent briefs in sections 5 and 7 are used only when the user asks for subagents in their own words. Section 5 "without subagents" is the default path.
+
 This is the full run book behind SKILL.md. It merges the 8 passes of the strategy framework (`docs/strategy_brain_framework.md` section 4) with the multi-layer method used to build the NukeIt, Epaphra and Think School skills on 4 Nov 2026 (`docs/skill_build_log/01_forensics_brief.md`, `02_verification_brief.md`, `03_builder_brief.md`). Those files may not exist on another computer; everything needed is here.
 
 ## Contents
