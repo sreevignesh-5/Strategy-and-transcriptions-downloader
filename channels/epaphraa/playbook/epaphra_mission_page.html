@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Epaphra Mission Page</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:wght@600;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbfaf7; --card:#ffffff; --ink:#1d1d1f; --muted:#5f6168; --line:#e4e1da;
+  --res:#1f5fbf; --res-soft:#e8f0fc; --scr:#b86e00; --scr-soft:#fdf1df;
+  --good:#1f7a4d; --bad:#b3261e; --chip:#f1efe9; --read:#6b4fbf; --read-soft:#efeafb;
+  --body:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --head:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#121316; --card:#1b1d21; --ink:#ececee; --muted:#a3a6ad; --line:#2d3036;
+    --res:#7fb0ff; --res-soft:#1a2740; --scr:#ffb547; --scr-soft:#3a2a12;
+    --good:#5fd39a; --bad:#ff8a80; --chip:#24272c; --read:#b9a4ff; --read-soft:#2a2340;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#121316; --card:#1b1d21; --ink:#ececee; --muted:#a3a6ad; --line:#2d3036;
+  --res:#7fb0ff; --res-soft:#1a2740; --scr:#ffb547; --scr-soft:#3a2a12;
+  --good:#5fd39a; --bad:#ff8a80; --chip:#24272c; --read:#b9a4ff; --read-soft:#2a2340;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+header.hero{padding:48px 0 28px;text-align:center}
+.eyebrow{font-family:var(--mono);font-size:13px;color:var(--muted);letter-spacing:.02em}
+h1{font-family:var(--head);font-weight:800;font-size:44px;line-height:1.1;margin:10px 0 12px}
+h2{font-family:var(--head);font-size:30px;margin:0 0 6px}
+h3{font-family:var(--head);font-size:21px;margin:22px 0 8px}
+p{margin:6px 0}
+.lead{font-size:20px;color:var(--muted);max-width:760px;margin:0 auto}
+nav.pills{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0}
+nav.pills .wrap{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+nav.pills a{font-size:14px;text-decoration:none;color:var(--ink);background:var(--chip);padding:6px 12px;border-radius:999px}
+section{padding:34px 0;border-bottom:1px solid var(--line)}
+.part{border-radius:14px;padding:18px 20px;margin:0 0 18px}
+.part.res{background:var(--res-soft);border-left:6px solid var(--res)}
+.part.scr{background:var(--scr-soft);border-left:6px solid var(--scr)}
+.part .tag{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.part.res .tag{color:var(--res)} .part.scr .tag{color:var(--scr)}
+.oneline{background:var(--card);border:2px solid var(--ink);border-radius:14px;padding:16px 18px;font-size:20px;text-align:center;margin:14px 0}
+.grid{display:grid;gap:14px}
+.g2{grid-template-columns:repeat(2,1fr)} .g3{grid-template-columns:repeat(3,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.stat .num{font-family:var(--mono);font-weight:700;font-size:30px}
+.stat .lab{font-weight:700;margin-top:2px}
+.stat .mean{color:var(--muted);font-size:15px}
+ul{margin:6px 0 6px 0;padding-left:20px} li{margin:3px 0}
+.ev{font-family:var(--mono);font-size:12.5px;background:var(--chip);border-radius:6px;padding:1px 6px;white-space:nowrap}
+.read{display:inline-block;font-size:12px;font-family:var(--mono);color:var(--read);background:var(--read-soft);border-radius:6px;padding:1px 6px}
+table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card);border-radius:10px;overflow:hidden}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--head);font-size:15px;background:var(--chip)}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px}
+.bars .row{display:grid;grid-template-columns:190px 1fr 92px;gap:10px;align-items:center;margin:6px 0;font-size:15px}
+.bar{height:14px;border-radius:7px;background:var(--res)}
+.bar.flop{background:var(--bad)} .bar.mid{background:var(--muted)}
+.bars .v{font-family:var(--mono);font-size:13px;text-align:right}
+.map{display:flex;width:100%;border-radius:10px;overflow:hidden;border:1px solid var(--line);margin:10px 0 4px}
+.map div{padding:8px 6px;font-size:13px;line-height:1.25;text-align:center;border-right:1px solid var(--bg)}
+.map div:last-child{border-right:0}
+.m1{background:var(--scr);color:#1d1d1f}.m2{background:var(--scr-soft)}.m3{background:var(--chip)}
+.ticks{display:flex;justify-content:space-between;font-family:var(--mono);font-size:12px;color:var(--muted)}
+.pyr{display:flex;flex-direction:column;align-items:center;gap:6px;margin:10px 0}
+.pyr div{text-align:center;border-radius:8px;padding:8px 10px;font-size:15px}
+.p1{width:46%;background:var(--res);color:#fff}.p2{width:70%;background:var(--res-soft);border:1px solid var(--res)}.p3{width:94%;background:var(--chip)}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.vs .card h4{margin:0 0 6px;font-family:var(--head)}
+.bad{color:var(--bad)} .good{color:var(--good)}
+.quote{font-family:var(--mono);font-size:14px}
+footer{padding:28px 0 50px;color:var(--muted);font-size:15px}
+code{overflow-wrap:anywhere;word-break:break-word}
+.quote{overflow-wrap:anywhere}
+@media (max-width:640px){
+  body{font-size:16px}
+  h1{font-size:32px} h2{font-size:25px}
+  .g2,.g3,.vs{grid-template-columns:1fr}
+  .bars .row{grid-template-columns:1fr 70px}
+  .bars .row .name{grid-column:1/3}
+  .map{flex-direction:column}
+  .map div{border-right:0;border-bottom:1px solid var(--bg);text-align:left}
+  .p1,.p2,.p3{width:100%}
+  .ticks{display:none}
+}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <div class="eyebrow">Read word by word: 41 case-study videos. Numbers: all 104 dated uploads, 23 Oct 2026. Facts checked: 4 and 5 Nov 2026.</div>
+  <h1>How Epaphra works</h1>
+  <p class="lead">A Tamil channel with 905,000 subscribers. What it picks, when it posts, how it researches, how it tells the story, what hits and what flops, and what we copy.</p>
+</div></header>
+
+<nav class="pills"><div class="wrap">
+  <a href="#big">Big picture</a><a href="#score">Scoreboard</a><a href="#topics">Topics and timing</a><a href="#research">Research</a><a href="#script">Script</a><a href="#example">Example</a><a href="#cheat">Cheat sheet</a><a href="#copy">How we use it</a>
+</div></nav>
+
+<main class="wrap">
+
+<section id="big">
+  <h2>The big picture</h2>
+  <div class="oneline">Epaphra takes something every Tamil viewer lives with (skin, tiredness, a wedding, gold, a vote, a salary), says the sentence they hear at home, flips its meaning with one surprising truth, and proves it with research he visibly did himself.</div>
+  <div class="grid g3">
+    <div class="card stat"><div class="num">10 of 10</div><div class="lab">Hits are personal</div><div class="mean">Every top-10 video is about the viewer's own body, money, family, identity or vote. 8 of 10 flops are not.</div></div>
+    <div class="card stat"><div class="num">486,051</div><div class="lab">The #1 video</div><div class="mean">The curse of dark skin. Its title is the taunt relatives say, in Tamil script.</div></div>
+    <div class="card stat"><div class="num">247K vs 126K</div><div class="lab">Semi-pegged beats news</div><div class="mean">2026 medians: an evergreen topic with a timely hook vs pure news.</div></div>
+    <div class="card stat"><div class="num">15:30</div><div class="lab">Tuesday or Friday</div><div class="mean">24 of 41 case studies went live in the 15:00 hour. The habit matters, not the day.</div></div>
+    <div class="card stat"><div class="num">150</div><div class="lab">Words a minute</div><div class="mean">15 to 20 minutes is the working length. Inside 2026, length does not predict views.</div></div>
+    <div class="card stat"><div class="num">4%</div><div class="lab">Documents named on air</div><div class="mean">In one batch of 10 videos, 9 of 213 facts named a document. The numbers come from real bodies, but quietly.</div></div>
+  </div>
+</section>
+
+<section id="score">
+  <h2>The scoreboard</h2>
+  <p>41 case studies. Median 178,318 views. Views as of 23 Oct 2026; recent videos are still growing.</p>
+  <div class="bars">
+    <div class="row"><span class="name">The Curse Of Dark Skin</span><div class="bar" style="width:100%"></div><span class="v">486,051</span></div>
+    <div class="row"><span class="name">Don't Invest in Your 20s</span><div class="bar" style="width:81%"></div><span class="v">394,856</span></div>
+    <div class="row"><span class="name">Tiredness Is a Lie</span><div class="bar" style="width:80%"></div><span class="v">391,297</span></div>
+    <div class="row"><span class="name">Why Do Men Rape?</span><div class="bar" style="width:77%"></div><span class="v">373,532</span></div>
+    <div class="row"><span class="name">Don't get married</span><div class="bar" style="width:76%"></div><span class="v">367,188</span></div>
+    <div class="row"><span class="name">Should You Buy Gold in 2026?</span><div class="bar" style="width:70%"></div><span class="v">340,022</span></div>
+    <div class="row"><span class="name">Median of 41</span><div class="bar mid" style="width:37%"></div><span class="v">178,318</span></div>
+    <div class="row"><span class="name">Thoothukudi Sterlite Reopen?</span><div class="bar flop" style="width:18%"></div><span class="v">86,427</span></div>
+    <div class="row"><span class="name">Dunning Kruger Effect</span><div class="bar flop" style="width:10%"></div><span class="v">49,674</span></div>
+    <div class="row"><span class="name">$1.4 Billion by Selling Water</span><div class="bar flop" style="width:3.6%"></div><span class="v">17,648</span></div>
+    <div class="row"><span class="name">Money and Wealth (2023)</span><div class="bar flop" style="width:1.9%"></div><span class="v">9,317</span></div>
+  </div>
+  <p><span class="read">our reading</span> The hits answer a question the viewer already asks about their own life. The flops lead with a concept, jargon or a foreign company.</p>
+</section>
+
+<section id="topics">
+  <div class="part res"><div class="tag">Part 1</div><h2>Topics and timing</h2><p>Six tests every topic must pass, the pillars, the angle, and when it goes out.</p></div>
+  <h3>The six go or no-go tests</h3>
+  <div class="tablewrap"><table>
+    <tr><th>Test</th><th>Pass looks like</th><th>Evidence</th></tr>
+    <tr><td>1. Personal stake</td><td>your skin, your 20s, your gold, your vote</td><td>all 10 hits</td></tr>
+    <tr><td>2. A sentence every Tamil home knows</td><td>the relatives' taunt, the wedding, the thaali chain</td><td>Dark skin, Married, Gold</td></tr>
+    <tr><td>3. A flip that is true and provable</td><td>"tiredness is an emotion"; "gold is insurance"</td><td>Tiredness, Gold</td></tr>
+    <tr><td>4. A timely hook on an evergreen core</td><td>poll week, a PM remark, an all-time-high price</td><td>Leader, 7 days before polling</td></tr>
+    <tr><td>5. Something a desk researcher cannot do</td><td>a visit, a call, a test, an expert</td><td>Leader, Heart, Chess</td></tr>
+    <tr><td>6. No-go filters</td><td>jargon first; a foreign company with no Tamil link; news with no viewer decision</td><td>Liquid Death 17,648</td></tr>
+  </table></div>
+  <h3>Pillars and angles</h3>
+  <div class="grid g2">
+    <div class="card"><ul>
+      <li><b>Society and culture:</b> median 315,785 (the reach engine).</li>
+      <li><b>Money:</b> 191,151 (2026: 227K), the sponsor magnet.</li>
+      <li><b>Tamil Nadu politics:</b> 199,260 and about 4x the comments.</li>
+      <li><b>Psychology:</b> 151,829 (2026: 290K).</li>
+      <li><b>Companies, tech, AI:</b> the weakest, unless personal.</li></ul></div>
+    <div class="card"><ul>
+      <li><b>"Don't X" commands:</b> 381K median (2 of 2 in the top 5).</li>
+      <li><b>Lineup of culprits or whodunit:</b> 374K.</li>
+      <li><b>Field quest or insider access:</b> 278K.</li>
+      <li><b>Myth bust of a personal belief:</b> 185K (2026: 227K).</li>
+      <li><b>System maps:</b> 136K. Flips that land on "you" beat flips that land on "the state".</li></ul></div>
+  </div>
+  <h3>When it goes out</h3>
+  <ul>
+    <li>Tuesday or Friday at 15:30 IST, twice a week since August 2026. Tuesday median 199,260 vs Friday 191,151: the day does not matter, the habit does.</li>
+    <li>A peg helps only inside the viewer's decision window, and only if the video answers that decision (vote, buy gold, pay UPI).</li>
+    <li>Titles: the strongest asset in the title, under about 40 characters, never jargon first. "Truth", "Reality" and "Dark" words did worse in 2026 (0.65x).</li>
+  </ul>
+</section>
+
+<section id="research">
+  <div class="part res"><div class="tag">Part 2</div><h2>How the research works</h2><p>Strong on access, quiet on sources.</p></div>
+  <div class="grid g2">
+    <div class="card"><h4 style="margin:0 0 6px;font-family:var(--head)">The path</h4><ol style="padding-left:20px;margin:0">
+      <li>A lived scene from a Tamil home or his own life.</li><li>"I read for a week": books, reports, news.</li><li>Field proof: jeweller calls, a school election, a hospital visit, an expert.</li><li>A household model in rupees (per ₹100, a tea shop).</li><li>History: where the belief came from.</li><li>The flip, a usable tool, and "you decide".</li></ol></div>
+    <div class="card"><h4 style="margin:0 0 6px;font-family:var(--head)">The sources</h4>
+      <div class="pyr"><div class="p1">Named on air: 4% to 13% of facts</div><div class="p2">Had a Tier 1 home nobody named: 41% to 56%</div><div class="p3">No source at all: 68% to 69% in two batches</div></div>
+      <p>The real strength is people and places, not documents.</p></div>
+  </div>
+  <h3>Where it slipped (checked on 4 and 5 Nov 2026)</h3>
+  <div class="tablewrap"><table>
+    <tr><th>What was said</th><th>What the original source says</th><th>The rule that fixes it</th></tr>
+    <tr><td>Jio's "100 million paid users"</td><td>RIL, 21 Feb 2017: 100 million in 170 days, during free offers</td><td>Name the metric: users vs payers</td></tr>
+    <tr><td>"15% of victims report to police"</td><td>NFHS-5: 14% sought help from anyone; police help about 4.7%</td><td>Which survey, which question, which group</td></tr>
+    <tr><td>"WEF: 4.5x productivity"</td><td>PwC 2024: about 4.8x in AI-exposed sectors</td><td>Trace every stat to its first publication</td></tr>
+    <tr><td>"35,000 decisions a day"</td><td>No study found; a real Cornell study counted about 227 food decisions</td><td>No viral number without its study</td></tr>
+    <tr><td>"80 to 90% pay only the minimum due"</td><td>No Indian dataset; CIBIL 2017: 78% pay in full</td><td>Indian claims need Indian data</td></tr>
+    <tr><td>5% GST on jewellery making charges</td><td>3% on the whole value for a shop purchase</td><td>Rules from the regulator's own text</td></tr>
+  </table></div>
+  <p><b>What he does right, and we keep:</b> facts and allegations kept apart, with the accused's reply; flagging his own bias before the honest number; correct rupee maths (the ₹300 UPI cap); admitting gaps on camera.</p>
+</section>
+
+<section id="script">
+  <div class="part scr"><div class="tag">Part 3</div><h2>How the script and story work</h2><p>Measured from the hits, about 150 words a minute.</p></div>
+  <h3>The long-form map (17 minutes)</h3>
+  <div class="map">
+    <div class="m1" style="flex:2">Scene<br>0:00</div>
+    <div class="m2" style="flex:3">Twist + shock number<br>0:20</div>
+    <div class="m3" style="flex:3">Field proof<br>0:50</div>
+    <div class="m2" style="flex:4">Questions + loop<br>1:20</div>
+    <div class="m3" style="flex:27">Numbered chapters that climb<br>2:20 to 11:00</div>
+    <div class="m1" style="flex:6">Reversal<br>55 to 65%</div>
+    <div class="m2" style="flex:8">Verdict + tool<br>67 to 82%</div>
+    <div class="m1" style="flex:5">Loop paid<br>85 to 90%</div>
+    <div class="m3" style="flex:4">Action + close</div>
+  </div>
+  <div class="ticks"><span>0:00</span><span>4:00</span><span>8:00</span><span>12:00</span><span>17:00</span></div>
+  <p>Self-help topics answer early (Tiredness at 14%), then explain and fix. Mystery and civic topics hold the answer late (Gold 67%, Married 85%). Never neither.</p>
+  <h3>Hooks that work and hooks that fail</h3>
+  <div class="vs">
+    <div class="card"><h4 class="good">Work</h4><ul>
+      <li>The household sentence (Dark skin 486,051)</li>
+      <li>A confession with a misdirection (Don't Invest 394,856)</li>
+      <li>The flip of a daily feeling (Tiredness 391,297)</li>
+      <li>A composite local character, then "who did it?" (Rape psychology 373,532)</li>
+      <li>A riddle about someone he knows (Married 367,188)</li>
+      <li>A field experiment (Leader 289,174)</li></ul></div>
+    <div class="card"><h4 class="bad">Fail</h4><ul>
+      <li>An abstract question (Money vs Wealth 9,317)</li>
+      <li>A definition (IT in 5 mins 94,254)</li>
+      <li>A Western concept (Dunning Kruger 49,674)</li>
+      <li>"The thing nobody talks about" (Neuromarketing 32,718)</li>
+      <li>A clip that is the whole point (Sterlite 86,427)</li></ul></div>
+  </div>
+  <h3>What keeps people watching</h3>
+  <ul>
+    <li><b>Open loops with a promise:</b> the 1991 gold story planted at 2:03 and paid at 88%.</li>
+    <li><b>Progress bars:</b> 5 stages, 5 legs of a chair, 6 rules, 9 suspects.</li>
+    <li><b>A turn every 40 to 60 seconds:</b> "aanaa" or "but" 23 times in the 8-minute Tiredness video.</li>
+    <li><b>"I was wrong" turns,</b> the viewer's objection said aloud, a fake ending, a callback to the first scene.</li>
+  </ul>
+  <h3>How hard ideas become easy</h3>
+  <ul>
+    <li>Out of every ₹100; a tea-shop owner with his own cash box; empty theatre seats; a chair with five cracking legs; a glass of water drunk in 1 second vs 10 minutes.</li>
+    <li>Percentages into rupees: a ₹3,000 shoe pays ₹12 at 0.4%; a ₹2 lakh phone hits the ₹300 cap.</li>
+    <li>One Tamil anchor per abstract idea: Dhoni's number 7, a Chennai to Bangalore route, amma's lunch.</li>
+  </ul>
+  <h3>The voice</h3>
+  <p class="quote">appadinna · so · but · aanaa · in fact · ennannaa · Sari · correct-aa · "naanum appadi thaan nenachen" · "X inga villain illa"</p>
+  <p>Tamil carries the story and the feeling; English carries the term and one line to remember. "Namma" (we) for shared problems: the Tiredness video has 79 "we" words to 11 "you". <span class="read">our reading</span> small sample, direction only.</p>
+  <h3>Endings</h3>
+  <ul>
+    <li>Value first (a step or a test), then permission ("do it if it fulfils you, just know why").</li>
+    <li>One comment ask: a keyword that also polls the next topic, or a verdict question.</li>
+    <li>Sponsors bridged from the topic's own problem. The worst case: a 226-second read placed as the answer to the video's own question (0.52x).</li>
+  </ul>
+</section>
+
+<section id="example">
+  <h2>One video, decoded: Should You Buy Gold in 2026? (340,022 views, 17:13)</h2>
+  <div class="tablewrap"><table>
+    <tr><th>Time</th><th>What happens</th><th>The job</th></tr>
+    <tr><td>0:00</td><td>The PM's gold remark</td><td>a dated peg every viewer heard</td></tr>
+    <tr><td>0:44</td><td>Households hold more gold than the top 10 countries' reserves</td><td>shock number</td></tr>
+    <tr><td>0:52 to 1:17</td><td>Calls to jewellers: buy price vs sell-back price</td><td>field proof</td></tr>
+    <tr><td>1:41 to 2:19</td><td>Three promises and a 1991 loop</td><td>the long loop</td></tr>
+    <tr><td>9:09 to 11:28</td><td>"Best", then "trap", then "insurance"</td><td>the reversal</td></tr>
+    <tr><td>13:29</td><td>A rating of gold forms with the team</td><td>the tool</td></tr>
+    <tr><td>15:11</td><td>1991, a governor from Nagercoil</td><td>loop paid with local pride</td></tr>
+    <tr><td>16:16</td><td>If gold is over half your savings, stop adding</td><td>one concrete step</td></tr>
+  </table></div>
+  <p><span class="read">our fix</span> GST on a jewellery purchase is 3% on the whole value, not 5% on making charges; and the 1991 story mixes two separate gold deals. Same shape, cleaner facts.</p>
+</section>
+
+<section id="cheat">
+  <h2>Cheat sheet</h2>
+  <div class="tablewrap"><table>
+    <tr><th></th><th>Long case study</th><th>Short (self-help style)</th></tr>
+    <tr><td>Length</td><td>15 to 20 min, about 2,250 to 3,000 words</td><td>8 to 10 min, about 1,200 to 1,500 words</td></tr>
+    <tr><td>First 10 seconds</td><td>a scene or the household sentence</td><td>a universal scale fact, then a contradiction</td></tr>
+    <tr><td>The answer</td><td>held to 67 to 85%</td><td>given at about 14%</td></tr>
+    <tr><td>Middle</td><td>5 to 9 numbered steps that climb</td><td>2 mechanisms, 3 to 4 fixes</td></tr>
+    <tr><td>Proof</td><td>a field visit, calls, a test or an expert</td><td>his own story plus science (named, in our version)</td></tr>
+    <tr><td>Close</td><td>verdict, tool, action, "you decide"</td><td>payoff line, action</td></tr>
+  </table></div>
+</section>
+
+<section id="copy">
+  <h2>How we use this</h2>
+  <div class="grid g2">
+    <div class="card"><h4 style="margin:0 0 6px;font-family:var(--head)">We copy</h4><ul>
+      <li>The personal stake and the household sentence.</li><li>The flip, proved by learning on camera.</li><li>Field proof only a doer can show.</li><li>Household rupee pictures for every number.</li><li>The calm "you decide" close.</li></ul></div>
+    <div class="card"><h4 style="margin:0 0 6px;font-family:var(--head)">We improve</h4><ul>
+      <li>Every number with its document, on screen for the key ones.</li><li>Definitions fixed before figures (his most common slip).</li><li>Viral stats traced to the study, or dropped.</li><li>Indian data for Indian claims.</li><li>Sponsor numbers never used as proof.</li></ul></div>
+  </div>
+  <p style="margin-top:12px">The tools: <span class="ev">/epaphra-research</span> builds a checked dossier with a field-proof plan in 60 to 120 minutes. <span class="ev">/epaphra-script</span> writes the case study in about 30 minutes, in our own channel's voice. We never use his name, launch line or sign-off.</p>
+</section>
+
+</main>
+<footer><div class="wrap">
+  <p><b>How we found this:</b> every line of 41 case-study transcripts read on 4 Nov 2026; numbers from <code>channels/epaphraa/data/</code> (all 104 dated uploads, 23 Oct 2026); 13 claims checked against original sources on 4 and 5 Nov 2026. Full evidence: <code>channels/epaphraa/research/skill_decode/</code> and <code>channels/epaphraa/research/strategy_decode/</code>.</p>
+  <p><b>Evidence vs judgment:</b> plain points are counts or checked facts. Points marked <span class="read">our reading</span> are our judgment. Groups under about 6 videos show direction only. We have no thumbnails, click-through or retention data.</p>
+  <p>Made 5 Nov 2026.</p>
+</div></footer>
+</body>
+</html>
