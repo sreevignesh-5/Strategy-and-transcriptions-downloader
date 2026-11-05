@@ -57,7 +57,7 @@ Minimum: 20 sources found for a 15 to 20 minute video (12 for 8 to 10 minutes), 
 - 3 to 5 household analogies, each tested against the real mechanism.
 
 ### L5. Adversarial verification (15 to 20 min)
-- Re-read every claim as a skeptic. Run `references/error_catalogue.md` section 4 (13 questions).
+- Re-read every claim as a skeptic. Run `references/error_catalogue.md` section 4 (15 questions).
 - Hook, title, verdict and payoff numbers: a second independent source. Fast-moving facts: search "latest".
 - Label every claim's evidence class (fact, estimate, allegation, company says, sponsor says, rumour, survey).
 - Exit test: no "X% of people" line without an Indian dataset; no study without its name; no sponsor number in the proof.
@@ -84,7 +84,7 @@ Fill `references/dossier_and_protocol.md` section 2, save `dossier.md` and `clai
 | Field-proof plan | 2+ items | 1+ |
 | Other side and the accused's reply | yes | yes |
 | Sponsor or partner noted and quarantined | yes | yes |
-| 13-question error test on every claim | yes | yes |
+| 15-question error test on every claim | yes | yes |
 
 ## 4. Keep (what Epaphra does well) and beat (what we fix)
 **Keep (E):** personal stakes (all 10 hits); the household sentence (Dark skin 486,051); visible field proof (Leader 289,174, Chess 315,785, Heart 263,819); household rupee models (the ₹300 UPI cap maths); facts and allegations kept apart with the reply (Gadkari segment); admitting gaps on camera.
@@ -99,7 +99,7 @@ Fill `references/dossier_and_protocol.md` section 2, save `dossier.md` and `clai
 ## 6. Reference files
 - `references/topic_engine.md`: formula, six tests, pillars, angles, pipes, timing, titles, validation, idea card.
 - `references/source_atlas.md`: Epaphra's path, our path, where facts live by topic type.
-- `references/error_catalogue.md`: 12 error patterns, what to keep, the 13-question test.
+- `references/error_catalogue.md`: 12 error patterns, test-run catches, what to keep, the 15-question test.
 - `references/dossier_and_protocol.md`: dossier, claim log, status words, special cases.
 - `references/per_video_research.md`: for every video, the source ledger (each fact, the source said on air, its real home), the research moves, the reconstructed research path, the suspect claims and the loophole. Search it for the topic, institution or company before L1: if the channel touched it, start from its path and avoid its slips.
 - `references/source_frequency.md`: counted from every ledger row: source types, attribution on air, the source families and websites the facts trace to. Use it to pick the first sources for L1.

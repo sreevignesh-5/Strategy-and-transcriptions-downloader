@@ -67,6 +67,7 @@ One JSON object per line: `id, claim, number, entity, metric, unit, period, base
 - Open the page and read the number in context; never a search snippet.
 - Check the number on the planned publish date; search "latest" once per series.
 - Recompute every derived number; write the calculation.
+- **When pages cannot be opened** (a blocked network, a paywall, a dead link): a number read only through a search page is PARTLY unless two independent outlets agree, or it reproduces from a Tier 1 table or a real bill. Count only documents actually opened toward the Tier 1 gate, and list in Gaps every Tier 1 document to open before recording (test runs 1 and 2, 5 Nov 2026: direct page opens were blocked in the cloud session).
 
 ## 5. Special cases
 - **Allegations:** institution, date, the accused's reply; never a motive. Epaphra's Gadkari segment is the model (facts on one side, allegations on the other).

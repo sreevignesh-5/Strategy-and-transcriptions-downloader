@@ -21,7 +21,7 @@ Weak spots: sources unnamed (4% to 13% named), definitions bent, foreign data fo
 7. Science: name the study (authors, year, journal, design) and the main dissent.
 8. Other side: the strongest counter-case, and the accused party's reply for any allegation.
 9. Sponsor quarantine: note any sponsor or partner; their numbers never prove the point.
-10. Verify with the 13-question test in `error_catalogue.md`.
+10. Verify with the 15-question test in `error_catalogue.md`.
 
 ## C. Where the facts live, by topic type
 

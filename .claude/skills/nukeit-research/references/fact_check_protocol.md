@@ -16,6 +16,8 @@ Extra labels: ESTIMATE, SINGLE SOURCE, PROPOSAL ONLY, OUTDATED, MISATTRIBUTED, R
 4. Check the number on the video's planned posting date, not just "it was true once". Search "latest <series>" once per series.
 5. Recompute every derived number (per day, per person, X times, shares). Write inputs, operation, result.
 6. Company claims stay "company says". Trackers stay "tracker estimate". Founder statements are a source for what the founder said, not for the fact.
+7. **When pages cannot be opened** (a blocked network, a paywall, a dead link): a number read only through a search page is SINGLE SOURCE (PARTLY) unless two independent outlets agree, or it reproduces from a Tier 1 table or a real bill or filing. Count only documents actually opened toward the Tier 1 gate, and list in the dossier's Gaps every Tier 1 document to open before recording (test runs, 5 Nov 2026: direct page opens were blocked in the cloud session).
+8. **Two money figures compared:** same period (pro-rate a part-year figure before comparing it with a full-year one), same table (regulator's rate vs what people pay after a subsidy), same accounts (standalone vs consolidated).
 
 ## Rumours and allegations
 - A rumour is said only as a rumour, with who spread it and the official denial if any (the June 2025 "₹3,000 UPI" rumour was denied by the government; it is a different story from the Sep 2026 MDR FAQ).

@@ -39,6 +39,14 @@ Also seen: partner hospital with booking link and no on-air disclosure; experts'
 - **Wrong actor:** the $165 bn is TSMC's own US investment, not US government spending.
 - **Disputed dates:** Keezhadi's 580 BCE sample date is still under review; never pair a date with a put-down of other regions.
 
+## 2c. Test run 2 catches (5 Nov 2026, TN free power dossier: `channels/epaphraa/research/dossiers/2026-11-05_tn-free-200-units/`)
+- **Part-year vs full-year:** the state said the 200 free units cost ₹1,730 crore a year; TNERC approved ₹1,545.14 crore. They looked like a contradiction (even the search tool called them "not comparable"). They are the same cost: 1,730 x 326 / 365 = 1,545.15 (the scheme started on 10 May). Pro-rate before comparing any two money figures.
+- **Two rate tables with one name:** the regulator's full tariff (₹4.95 a unit for 0 to 400) and what homes pay after the state subsidy (₹4.70) are both called "the tariff". Calculator sites mixed them. Say which table every rate comes from.
+- **Rebuild a disputed table from real bills:** three sources gave three rates for one slab. We rebuilt the slab table and checked it against three bills printed by independent outlets (500 units ₹1,570; 508 units ₹2,107; 510 units ₹2,124). It matched all three to the rupee. When sources disagree on a rate, a reproduced real bill settles it.
+- **One count, two labels:** the utility "flagged" 3.7 lakh connections for a recheck; the opposition called them "3.7 lakh complaints". Use the label of the body that made the count.
+- **A company's debt split over homes:** ₹2,47,130 crore of power-company debt over 2.46 crore homes looks like "₹1 lakh per family", but the debt is not billed to homes. Do not turn an institution's total into a per-family bill.
+- **A lone copy of a number:** "9.5 lakh complaints" appeared only in one copy of one newspaper page on a third-party site. With no second source it stays out.
+
 ## 3. What Epaphra does right (keep these; E)
 - Keeps proven facts and allegations apart, and gives the accused's reply (the Gadkari segment, sbAoV9hqJ3U [13:09 to 15:26]).
 - Flags end-point bias and corrects the gold result on camera; warns that averages mislead.
@@ -61,3 +69,5 @@ Also seen: partner hospital with booking link and no on-air disclosure; experts'
 11. Indian claim proved with Indian data?
 12. Does the evidence support the planned title and hook?
 13. Partner or sponsor disclosed; sponsor numbers kept out of the proof?
+14. Two money figures compared: same period (full year vs part-year pro-rated), same table (regulator's rate vs what people pay), same basis?
+15. Where sources disagree on a rate or a price: is the table rebuilt and checked against at least one real bill, receipt or filing printed by an independent source?

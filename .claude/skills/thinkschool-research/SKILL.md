@@ -57,6 +57,8 @@ The dossier in the v2 format (23 sections, v2 section 9) plus `claims.jsonl`, sa
 ## 3. Quality gates (v2 section 11, plus v3)
 All v2 gates, and: every hook, paradox and lesson number Tier 1 plus a second source; the 14-question test run on every claim; the house fact sheet updated; every superlative with its ranking table and year; every clip with outlet and date; contrarian claims with a base rate; title claims backed by ledger ids.
 
+**When pages cannot be opened** (a blocked network, a paywall, a dead link): a number read only through a search page is PARTLY unless two independent outlets agree or it reproduces from a Tier 1 table or filing; only documents actually opened count toward the Tier 1 gate; list every Tier 1 document still to open in the dossier's gaps (test runs, 5 Nov 2026).
+
 ## 4. The house fact sheet (new in v3)
 Think School's numbers drift across videos (AI lab revenue said three ways; India's debt 81% vs 58.2% a month apart). Keep `channels/thinkschool/research/house_fact_sheet.md` (create it if missing): one row per recurring series (India's GDP, debt to GDP, forex reserves, UPI volume, oil import share, population...) with value, definition, period, source, date checked. Use it, update it, never contradict it without saying why.
 

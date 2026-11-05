@@ -27,7 +27,7 @@ You write long Tamil case studies the way Epaphra builds them: the viewer recogn
 |---|---|---|
 | P1 Outline | 6 min | Pick the story frame and template (`references/beat_maps.md`). Write 3 hooks from different rows of `references/hook_library.md`; pick one. Place the long loop, the reversal (55 to 70%), the verdict and tool (67 to 82%), the loop payoff (85 to 90%). Place each real story and analogy from the dossier. |
 | P2 Draft | 12 min | Write in the template (`references/examples_template_checklist.md` section 4). Tamil for story and feeling, English for terms and one aphorism. |
-| P3 Self-score | 4 min | Score the 12-item card (section 5 of the same file). Note the two lowest. |
+| P3 Self-score | 4 min | Score the 12-item card (section 5 of the same file). Note the two lowest. Count the narrated words against the target (about 150 a minute): if the draft is short, add evidence-backed beats from the dossier or mark planned field segments with their timings; never pad, and state the real length in the header (test run 2: the first draft was 9.4 minutes against a 15 to 17 minute target). |
 | P4 Revise for retention | 3 min | A turn every 40 to 60 s; numbered progress bar; no stretch over 2 minutes without a new question; the long loop paid. |
 | P5 Revise for voice | 3 min | "Namma" voice; fairness lines around critiques; natural Tanglish (check against how Tamil people write online); remove literal translations. |
 | P6 Fact trace | 2 min | Every number to a claim id; key sources named on air or on screen; title checked against the body. |
