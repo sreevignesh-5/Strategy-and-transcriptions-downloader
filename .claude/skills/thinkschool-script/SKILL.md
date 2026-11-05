@@ -23,7 +23,7 @@ You write a shoot-ready 10 to 20 minute case study in the storytelling pattern m
 ## 2. The writing passes (about 30 minutes)
 | Pass | Time | What you do |
 |---|---|---|
-| P1 Outline | 6 min | Pick the family playbook and the chapter plan (v2 sections 2, 3, 7). Write 5 hooks from the family's top engines (v2 section 5) and pick one. Place the questions, chapters, twists (30, 50, 65 to 75, 85 to 92%), scenes, worked examples, analogies, the running example and its payoff. |
+| P1 Outline | 6 min | **Pick the pattern first** from `references/script_patterns.md` (13 patterns measured across all 199 videos, with fingerprints, beat tables and writing instructions; rotate them), then the family playbook and the chapter plan (v2 sections 2, 3, 7). Write 5 hooks from the family's top engines (v2 section 5) and pick one. Place the questions, chapters, twists (30, 50, 65 to 75, 85 to 92%), scenes, worked examples, analogies, the running example and its payoff. |
 | P2 Draft | 12 min | Start from the template in `references/annotated_examples_and_template.md` section 3. Write version A with beat labels and timestamps, cue tags (`[SOT: ...]`, `[VISUAL: ...]`, `[ON-SCREEN TEXT: ...]`) and the word budget (v2 section 4). Use the chapter anatomy (open, model, real mapping, turn, close; v2 section 8). |
 | P3 Self-check | 4 min | Run the v2 final checks (v2 section 15) and the v3 accuracy checks (section 3 below). Note the two weakest items. Count the narrated words against the target (v2 section 4 word budget): if the draft is short, add evidence-backed beats from the dossier or mark planned field segments with their timings; never pad, and state the real length in the header (test run 2: the first draft was 9.4 minutes against a 15 to 17 minute target). |
 | P4 Retention | 3 min | A small re-hook every 40 to 60 s and a twist every 1.5 to 2.5 minutes; 2 voiced objections, about 3 comprehension checks, about 3 visual cues, about 3 numbered lists (v2 section 10). |
@@ -48,6 +48,7 @@ For targets over 15 minutes, deliver version A first; write version B after A is
 Our channel identity and sign-off only (never Think School's name, "ladies and gentlemen" opener as a signature, sign-off or branded frames); no copied sentences; no em or en dashes; no invented facts (write `[RESEARCH NEEDED: ...]` and keep going); no contested political verdict stated as settled; "not investment advice" on financial topics; real clips only, dramatisations labelled.
 
 ## 6. Reference files
+- `references/script_patterns.md`: the 13 structures across 199 videos (chronicle, framework X-ray, debate, crisis, numbered diagnosis, saga, opportunity map, teardown, map-led geopolitics, scorecard, control country, rivalry, exposé) with measured fingerprints and writing instructions.
 - `references/v2_measured_script_method.md`: the measured v2 rules in full (sections 1 to 16).
 - `references/phrase_and_device_bank.md`: counted connectors, devices, analogy and story types, v3 accuracy upgrades.
 - `references/per_video_story_and_words.md`: for every one of the 199 videos, the real incidents, analogies, toy models, knots and phrases, and what a copycat would miss. Search it by topic or device in P1 and P5; never copy whole lines.

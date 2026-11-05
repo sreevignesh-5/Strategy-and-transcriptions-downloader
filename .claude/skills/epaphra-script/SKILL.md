@@ -25,7 +25,7 @@ You write long Tamil case studies the way Epaphra builds them: the viewer recogn
 ## 2. The writing passes (about 30 minutes)
 | Pass | Time | What you do |
 |---|---|---|
-| P1 Outline | 6 min | Pick the story frame and template (`references/beat_maps.md`). Write 3 hooks from different rows of `references/hook_library.md`; pick one. Place the long loop, the reversal (55 to 70%), the verdict and tool (67 to 82%), the loop payoff (85 to 90%). Place each real story and analogy from the dossier. |
+| P1 Outline | 6 min | **Pick the pattern first** from `references/script_patterns.md` (13 patterns with measured beat timestamps and writing instructions; rotate, never the same twice in a row), then the template (`references/beat_maps.md`). Write 3 hooks from different rows of `references/hook_library.md`; pick one. Place the long loop, the reversal (55 to 70%), the verdict and tool (67 to 82%), the loop payoff (85 to 90%). Place each real story and analogy from the dossier. |
 | P2 Draft | 12 min | Write in the template (`references/examples_template_checklist.md` section 4). Tamil for story and feeling, English for terms and one aphorism. |
 | P3 Self-score | 4 min | Score the 12-item card (section 5 of the same file). Note the two lowest. Count the narrated words against the target (about 150 a minute): if the draft is short, add evidence-backed beats from the dossier or mark planned field segments with their timings; never pad, and state the real length in the header (test run 2: the first draft was 9.4 minutes against a 15 to 17 minute target). |
 | P4 Revise for retention | 3 min | A turn every 40 to 60 s; numbered progress bar; no stretch over 2 minutes without a new question; the long loop paid. |
@@ -59,6 +59,7 @@ Deliver: 3 hook options; 2 title options (under 40 characters, the strongest ass
 Every number from the claim log; no song lyrics; no em or en dashes; no emojis; no copied lines from Epaphra; none of his branded lines; "not investment advice" where money choices appear; never take a political side; care lines on sensitive topics.
 
 ## 10. Reference files
+- `references/script_patterns.md`: all 13 structures in the 41 videos (whodunit, memoir, problem-fixes, layer stack, experiment with double reversal, documentary, civic money trail, stage ladder, toy model, founder story, listicle, reaction, primer), each with timestamps, a beat table, writing instructions and our upgrades.
 - `references/beat_maps.md`: long and short templates, 11 story frames, retention devices.
 - `references/hook_library.md`: 12 hooks ranked by views, weak hooks, first-minute evidence.
 - `references/phrase_bank.md`: the voice kit, and the branded lines we never use.
