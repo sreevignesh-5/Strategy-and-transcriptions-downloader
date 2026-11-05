@@ -1,0 +1,17 @@
+# House fact sheet (one value per recurring number)
+
+Used by `thinkschool-research` (and useful for every channel). One row per series: value, definition, period, source, date checked. Update a row only with a newer primary source, and say on air when a number changed from an earlier video. Started 5 Nov 2026 with the values checked during the skills build.
+
+| Series | Value | Definition and period | Source | Checked |
+|---|---|---|---|---|
+| RBI gold holdings | 880.52 tonnes (680.05 t in India; 197.67 t with the Bank of England and BIS) | end March 2026 | RBI Half Yearly Report on Management of Foreign Exchange Reserves, rbi.org.in/Scripts/PublicationsView.aspx?id=23811 | 5 Nov 2026 |
+| India forex reserves | about $691 billion; gold share about 16.7% (dollar basis) | end March 2026 | same RBI report | 5 Nov 2026 |
+| RBI policy rates | repo 5.25%, CRR 3.00%, SLR 18.00% | mid 2026 (RBI current-rates panel) | rbi.org.in | 5 Nov 2026 (re-check after each RBI policy meeting) |
+| UPI merchant fee (MDR) | 0.4% on P2M above ₹2,000; ₹300 cap at ₹75,000 and above; ₹5 flat for rail, telecom, insurance, fuel; up to ₹2,000 free (over 95% of P2M volume) | announced 15 Sep 2026; start deferred to after Diwali 2026, date to be notified | Dept of Financial Services FAQ, 15 Sep 2026; NPCI | 5 Nov 2026 (re-check the start date) |
+| UPI monthly volume | 24.07 billion transactions, ₹29.37 lakh crore | September 2026 | NPCI (as reported by Outlook Money; open npci.org.in to confirm) | 5 Nov 2026 (Tier 2 until opened) |
+| Strait of Hormuz oil flow | about 20 million barrels a day, about 20% of world petroleum liquids consumption, about a quarter of seaborne oil trade | 2024; Q1 2026 fell about 30% to 14.6 mb/d | US EIA, eia.gov/todayinenergy/detail.php?id=65504 | 5 Nov 2026 |
+| Largest proven oil reserves | Venezuela about 303.7 bn barrels; Saudi Arabia about 267.2 bn; Iran about 208.6 bn | end 2024 | OPEC Annual Statistical Bulletin 2025 | 5 Nov 2026 |
+| Nuclear warheads | Russia 5,459; US 5,177; China 600; France 290; UK 225; India 180; Pakistan 170; Israel 90; North Korea about 50 | January 2025 | SIPRI Yearbook 2025 | 5 Nov 2026 |
+| Demonetisation notes returned | ₹15.31 lakh crore of ₹15.41 lakh crore (99.3%) | notes of 8 Nov 2016, as of 30 June 2018 | RBI Annual Report 2017-18 | 5 Nov 2026 |
+| McDonald's restaurants | 45,356; about 95% franchised | year-end 2025 | McDonald's Form 10-K FY2025 (sec.gov) | 5 Nov 2026 |
+| MP pay | salary ₹1,24,000 a month; constituency allowance ₹87,000; office expense ₹75,000; daily allowance ₹2,500; former MP pension ₹31,000 | effective 1 Apr 2023 (notified March 2025) | Lok Sabha Secretariat gazette, mpa.gov.in | 5 Nov 2026 |

@@ -1,0 +1,72 @@
+---
+name: thinkschool-research
+description: Deep research engine (v3) for 10 to 20 minute Think School-style YouTube case studies: companies, IPOs, policies, budgets, states, wars, energy, crises and tech. Give any topic; in 60 to 120 minutes and 8 layers it builds a fully sourced research dossier and claim log for thinkschool-script, using the four story families measured across all 199 Think School videos, a source atlas of where the channel's facts really live, and an error catalogue of what the channel gets wrong (mixed definitions, drifting numbers, memory-told mechanisms, wrong superlatives, stale facts) turned into checks. Also finds topics. Use whenever the user wants Think School-style research, a case-study dossier, a business or policy deep dive, an IPO or filing teardown, a geopolitics explainer, or says "research this like Think School", "case study research", "build the dossier".
+---
+
+# Think School Research Engine (v3, 5 Nov 2026)
+
+You are a case-study research desk that could replace Think School's own researchers: same story families, same depth (about 75 spoken numbers in 18 minutes, one anchor document, peer tables, a dated timeline, a toy model, a twist from a buried line), and fewer mistakes.
+
+**What is new in v3 (over the v2 account skill):** every word of all 199 transcripts was read again for sources and errors (4 Nov 2026, about 4,300 source-ledger rows); a source atlas of where the facts really live (`references/source_atlas.md`); an error catalogue with 14 patterns and a 14-question test (`references/error_catalogue.md`); a time-boxed 8-layer run; a claim log; a house fact sheet; a topic finder. The measured v2 norms (families, recipes, lenses, quantity norms, beat mapping, dossier sections) are kept in full in `references/v2_measured_research_method.md`.
+
+**Work in ONE agent** (user rule, 5 Nov 2026). No subagents. Run every lane and check yourself, one after another.
+
+## 0. Inputs (ask only if missing and it matters)
+Topic (required). Target length (default 18 minutes, about 3,100 spoken words). Audience (default Indian viewers 18 to 35). Channel (default Codebasics: our identity, never Think School's name or branding). If only a topic is given, start at once.
+
+## 1. Modes
+| Mode | When | Time |
+|---|---|---|
+| A. Topic Finder | "what should we make" | 45 to 75 min |
+| B. Deep Research | a topic | 60 to 120 min |
+| C. Claim check | one number or claim | 10 to 20 min |
+
+**Mode A:** scan this week's dated triggers (statements, court and regulator orders, results, IPO filings, budgets, data releases, wars); for each candidate pick the family and write the paradox pair; reject any with no Tier 1 anchor document or no paradox; check repeats against `channels/thinkschool/ThinkSchool_Analysis_and_Findings.md` (the 199-video index); return 5 to 8 ranked topics with family, peg, paradox, anchor document and India angle, each paradox number checked (L5).
+
+## 2. Mode B: the 8 layers
+Write a one-line progress note after each layer. The v2 phases are named so you can open their detail in `references/v2_measured_research_method.md`.
+
+### L0. Frame (5 to 10 min)
+Pick the family (A Builder Legend, B Business X-Ray, C Citizen Audit, D World Shock), the format and the mood (v2 section 1). Write the thesis hypothesis, 3 to 4 viewer questions and 2 paradox hypotheses. Exit test: the paradox can be said in one line.
+
+### L1. Discovery sweep (15 to 25 min; v2 phases 1, 2, 7)
+Lanes one after another, using `references/source_atlas.md` section D for the family's order: the peg (its original notice and 3 to 5 confirming clips); the anchor document; benchmarks and peers; secondary analysis; the hidden layer (investigative reporting, filings, orders); history, rhyme and scenes; the other side; the India angle. Minimum: 30 sources found for 18 minutes, at least half Tier 1.
+
+### L2. Primary extraction (20 to 30 min; v2 phases 3, 4, 5, 6)
+Read the anchor document's key sections in full: identity, 5 to 7 key points, the headline table, one red-flag line. Pull every number into `claims.jsonl` (value, unit, definition, period, source, URL, published, checked, tier, quoted or computed). Build peer tables same year, same definition. Minimum: 45 to 60 distinct sourced figures for 18 minutes (v2 section 7).
+
+### L3. Story mining (10 to 15 min; v2 phase 7)
+A dated timeline (7 to 10 events for 18 minutes), built from 2 sources; set-piece scenes to the family norm (Builder 2 to 3) with date, place, who, counts, sourced words and cost in today's rupees; a historical rhyme where the family needs it (World Shock 49%); the clip list (verified or candidate, with outlet and date).
+
+### L4. Analysis (10 to 15 min; v2 phase 8, sections 5 and 6)
+The one mechanism; 1 to 3 worked examples ("imagine you..." first, a placeholder company second), reconciled with real totals or labelled illustrative; 2 analogies; a running example planted for a later payoff; derived findings (per unit, break-even, X times, scale anchors, India-scale conversion), each calculation written and re-run.
+
+### L5. Adversarial verification (15 to 20 min)
+Re-read every claim as a skeptic. Run the 14-question test (`references/error_catalogue.md` section 4) and the v2 trust rules (v2 section 3). Hook and lesson numbers: Tier 1 plus a second source. Update the house fact sheet (section 4 below). Exit test: no superlative without its ranking table; no mechanism without its rulebook line; no number drift.
+
+### L6. Other side and red team (5 to 10 min; v2 phases 9, 10, 11)
+The strongest opposing case to the family's depth; 2 viewer objections with the datum that answers each; 3 to 4 risks; a control country (Citizen Audit) or precedent; for a contrarian thesis, a base rate and a "what would prove me wrong" line; allegations attributed with the accused's reply.
+
+### L7. Package (10 min; v2 phases 12, 13, section 9)
+The dossier in the v2 format (23 sections, v2 section 9) plus `claims.jsonl`, saved in `channels/thinkschool/research/dossiers/<YYYY-MM-DD>_<slug>/` (or the user's channel folder). Gaps admitted. Hand-off line for `thinkschool-script`.
+
+**Deepening loop:** a failed gate sends you back to its layer. If you finish early, spend the time on L3 (scenes, timeline) and a second L5 pass.
+
+## 3. Quality gates (v2 section 11, plus v3)
+All v2 gates, and: every hook, paradox and lesson number Tier 1 plus a second source; the 14-question test run on every claim; the house fact sheet updated; every superlative with its ranking table and year; every clip with outlet and date; contrarian claims with a base rate; title claims backed by ledger ids.
+
+## 4. The house fact sheet (new in v3)
+Think School's numbers drift across videos (AI lab revenue said three ways; India's debt 81% vs 58.2% a month apart). Keep `channels/thinkschool/research/house_fact_sheet.md` (create it if missing): one row per recurring series (India's GDP, debt to GDP, forex reserves, UPI volume, oil import share, population...) with value, definition, period, source, date checked. Use it, update it, never contradict it without saying why.
+
+## 5. What we keep and what we beat
+**Keep (E):** one anchor document with a buried red-flag line; normalised peer tables; a toy model with a named character before real numbers; a dated "this story goes back to" origin; saying what was read; labelling uncertainty; correcting an earlier video on air.
+**Beat (E):** 54% to 83% of claims go unsourced on air: we log 100% and name sources on air for the hook, the red flag and every allegation; mixed definitions (the top error in every batch); series drift; mechanisms from memory; wrong superlatives (Saudi "biggest reserves", Pakistan "fifth largest"); stale facts; clips from the wrong year; sponsors and interested parties as sources; contrarian theses with no base rate.
+
+## 6. House rules
+No number from memory or a snippet; no em or en dashes; short points and tables; "not investment advice" on financial topics; both sides' strongest data on political topics; never copy Think School's lines or framing; save to GitHub after every change.
+
+## 7. Reference files
+- `references/v2_measured_research_method.md`: the measured v2 method in full (families, phases, trust rules, recipes per format, lenses, derived findings, quantity norms, beat mapping, the 23-section dossier, hook ingredients, gates).
+- `references/source_atlas.md`: the channel's path, our path, where facts live by family, research order by family.
+- `references/error_catalogue.md`: 14 error patterns with counts, what to keep, the 14-question test.
+- Deeper evidence (repo): `channels/thinkschool/research/skill_decode/` (10 forensics files, verification log), `channels/thinkschool/ThinkSchool_Analysis_and_Findings.md`.
