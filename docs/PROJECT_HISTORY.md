@@ -179,7 +179,18 @@ The readable copies leave out tool calls and tool output. The raw zips have ever
 18. **Strategy brain and channel skills (24 Oct 2026, Chat 3, in progress).**
     - User request: for NukeIt and Epaphra, build (a) a "mission" HTML page decoding the channel's whole strategy (topic choice, how they know it works, posting times, angle, research, scripting, storytelling, what makes a hit), (b) a research skill and (c) a scripting skill so perfect that the channel can be replicated; plus (d) one universal "channel-strategy-brain" skill (a 50-100 year strategist persona that decodes ANY channel from transcripts alone, explains it to a 10-year-old, then builds the three deliverables). Everything saved only in GitHub (skills in `.claude/skills/`), nothing in the cloud. Build, critique and redo 5 times before delivering.
     - Stage 1 done (commit 8a90bdf): 21 agents wrote per-video cards for all 41 Epaphra and 12 NukeIt long-form videos and 68 reels, channel data and timing analyses, NukeIt research method, user requirements, the strategy brain framework, and a MASTER_DECODE per channel (`channels/<ch>/research/strategy_decode/`).
-    - Stage 2 running: 7 drafts then 5 critique-and-revise rounds each (completeness, replication test, fact check, veteran strategist, polish). Critiques are logged in `docs/skill_build_log/`.
+    - Stage 2 was running when the old account was lost; its drafts were never saved. Rebuilt in item 19.
+
+19. **Channel skills built: research + script for Think School, NukeIt and Epaphra, the strategist brain, and 2 mission pages (4 to 5 Nov 2026, Claude Code on the web).**
+    - User request (4 Nov): reverse engineer every transcript of each channel into a master research skill (60 to 120 minutes of multi-layer research in original sources, fixing the channel's own mistakes) and a master script skill (about 30 minutes, same storytelling, analogies, stories and words); improve the existing Think School skills; everything in GitHub. Answers: build all 9 deliverables; NukeIt covers long-form and reels; save to the session branch and to main. Request and plan: `docs/skill_build_log/00_request_and_plan_2026-11-04.md`.
+    - Layer 1, every word read: 16 reader files (Think School 199 videos, Epaphra 41, NukeIt 12 long-form + 68 reels): source ledgers, research paths, suspect claims, story and language banks. `channels/<ch>/research/skill_decode/forensics_*.md`.
+    - **User rule (5 Nov): one agent only, no subagents** (they used tokens too fast; time is fine). The 6 web-check agents had stopped at the usage limit before writing anything; their work was redone by the main session.
+    - Layer 2, targeted live checks: 14 NukeIt, 13 Epaphra, 5 Think School load-bearing claims against original sources (`verification_log.md` per channel). Examples: IPL's "₹50,000 crore" has no study behind it; McDonald's is about 95% franchised (not 85%); Hormuz is about 20% of world oil use (not 34%); Jio's "100 million paid users" were free sign-ups; "15% report to police" is help sought from anyone; Pakistan is 7th in warheads, not 5th; Venezuela, not Saudi Arabia, has the largest reserves.
+    - Skills (in `.claude/skills/`, they load automatically when the repo is opened in Claude Code): `nukeit-research`, `nukeit-script`, `epaphra-research`, `epaphra-script`, `thinkschool-research` (v3), `thinkschool-script` (v3), `channel-strategy-brain`. Each research skill has a source atlas, an error catalogue built from the channel's own mistakes, a time-boxed 8-layer run, gates and a dossier + claim log format. Each script skill has the neck, beat maps, hook library, phrase bank, story and analogy bank, annotated examples, a template and a scorecard.
+    - Think School v3 keeps the v2 measured norms in full (`references/v2_measured_*`) and adds the atlas, error catalogue, phrase and device bank, annotated examples and a house fact sheet (`channels/thinkschool/research/house_fact_sheet.md`).
+    - Mission pages: `channels/nukeit/playbook/nukeit_mission_page.html` and `channels/epaphraa/playbook/epaphra_mission_page.html` (rendered at 1280 and 390 px, no overflow, no dashes, no icons).
+    - Critique rounds (requirements check, held-out replication test per channel, rule sweep): `docs/skill_build_log/critique_rounds.md`.
+    - Open: a live end-to-end test of one 60 to 120 minute research run; Think School views and dates (www.youtube.com is blocked in the cloud session: run `tools/refresh_youtube_stats.py` on the laptop); open the source-atlas URLs marked "(not opened)" on first use; re-check the UPI MDR start date (deferred to after Diwali 2026).
 
 ## Decisions to keep
 
@@ -194,6 +205,7 @@ The readable copies leave out tool calls and tool output. The raw zips have ever
 | Song lyrics removed from the Jana Nayagan raw transcript (from 6:37) | Copyright |
 | Never delete audio, vocals or any audio/video file | The user's decision, 21 Oct 2026 |
 | Never push the saved Instagram HTML pages, not even cleaned | They hold the logged-in viewer's session data |
+| One agent only for big work, no subagents (5 Nov 2026) | Subagents used tokens too fast; time is fine, tokens are not |
 
 ## What's next
 

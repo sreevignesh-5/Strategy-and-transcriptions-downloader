@@ -30,12 +30,14 @@ This is the cloud home of one person's content-strategy work, so the work surviv
    - **YouTube captions** (`tools/youtube_captions/`): fast and cloud-friendly, for channels that have captions.
    - **Tanglish Whisper pipeline** (`tools/tanglish_whisper/`): accurate speech-to-text for Tamil/Tanglish videos.
    - **Single video or reel transcriber** (`tools/transcribe_skill/`): one URL at a time, any language (YouTube, Instagram and more). To use it as a Claude skill on a new computer, copy the folder to `~/.claude/skills/transcribe/`.
+4. **Channel skills** (`.claude/skills/`, built 5 Nov 2026; they load automatically when this folder is opened in Claude Code): `nukeit-research` + `nukeit-script`, `epaphra-research` + `epaphra-script`, `thinkschool-research` + `thinkschool-script` (v3), and `channel-strategy-brain` (decodes any new channel and builds its skills and mission page). Use them for every topic, research and script job for these channels.
 
 The user is not technical and does not use Git. **You (Claude) handle all Git and setup work for them**, explain things in very simple words, and guide them step by step.
 
 **Where things are** (the full map is in `docs/MASTER_GUIDE.md` Part 2):
 - `channels/nukeit/briefs/`: the long-form and reels briefs (HTML). Older versions are in `channels/nukeit/briefs/archive/`.
-- `channels/nukeit/playbook/`: the scripting playbook and the long-form decode notes.
+- `channels/nukeit/playbook/`: the scripting playbook, the long-form decode notes and the mission page (`nukeit_mission_page.html`). Epaphra's mission page: `channels/epaphraa/playbook/epaphra_mission_page.html`.
+- `channels/<ch>/research/skill_decode/`: the word-by-word forensics of every transcript and the verification logs behind the skills. `docs/skill_build_log/`: how the skills were built.
 - `channels/nukeit/scripts/reels/`: reel scripts (Reel 1 final, Reel 2 draft).
 - `channels/nukeit/transcripts/` and `channels/nukeit/data/`: the channel's transcripts and numbers.
 - `channels/nukeit/research/`: fact-check logs, the full reels workflow output, `source_documents/` (downloaded PDFs and data behind the research) and `analysis_scripts/`.

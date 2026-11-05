@@ -17,7 +17,7 @@ Main files (the source of truth):
 Other files:
 - channels/thinkschool/extra_versions/: ThinkSchool_199_CLAUDE_40K.md and ThinkSchool_Transcripts_199_context_optimized.md were not made in these chats (found in Downloads, dated 4 Oct 2026, origin unknown). ThinkSchool_Analysis_and_Findings_2026-10-01_first_version.md is an older first version. Prefer the main files.
 - channels/thinkschool/research_engine/Case_Study_Machine.html: the user's own page (found in Downloads, 8 Oct 2026), a research and script blueprint built from the 199 videos.
-- The original Claude account also showed two account-level skills, "case-study-research-engine" and "case-study-script-writer". They are not files in this repo, so a new account may not have them.
+- The account-level skills "case-study-research-engine" and "case-study-script-writer" (v2) are now in the repo as v3: `.claude/skills/thinkschool-research/` and `.claude/skills/thinkschool-script/` (5 Nov 2026), with the v2 text kept in their `references/`. Copies of the v2 originals: `docs/skill_build_log/thinkschool_account_skills_v2/`.
 - Chat 1 working files: archive/chat1_thinkschool_working_files/. Readable chat: archive/chats/01_thinkschool_chat_2026-10-01_to_10-08.md.
 - Re-download tool: tools/youtube_captions/ (runbook: YouTube_Transcript_Runbook.md). No proxies, no cookies, confirm any Apify cost first, stop on IpBlocked/429.
 

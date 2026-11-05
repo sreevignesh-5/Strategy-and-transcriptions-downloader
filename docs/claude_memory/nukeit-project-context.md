@@ -13,6 +13,7 @@ Work so far (Oct 2026):
 - Data: everything lives in the private GitHub repo sreevignesh5/Nuke-strategy-and-transcriptions-downloader. Long-form Tanglish transcripts in channels/nukeit/transcripts/longform_tanglish/ (+ "Nuke by me transcripts" subfolder); all 68 reel transcripts in channels/nukeit/transcripts/reels_68_tanglish.txt (original PDFs in channels/nukeit/source_files/); metadata in channels/nukeit/data/.
 - Research: channels/nukeit/research/ (reels fact-check JSON and full workflow output, long-form fact log with a DO NOT SAY list, topic backlog, source_documents/). Topic method: channels/nukeit/playbook/topic_selection_method.md. Past chats: archive/chats/.
 - Scripting decode: see [[nukeit-scripting-playbook]].
+- Skills (5 Nov 2026, in `.claude/skills/`): `nukeit-research` (topic finder + 60 to 120 min deep research with an error catalogue of NukeIt's own mistakes) and `nukeit-script` (reels and long-form in about 30 min). Also `epaphra-research`/`epaphra-script`, `thinkschool-research`/`thinkschool-script` (v3) and `channel-strategy-brain`. Mission pages: `channels/nukeit/playbook/nukeit_mission_page.html`, `channels/epaphraa/playbook/epaphra_mission_page.html`.
 
 To change a brief from a new Claude account: edit the repo HTML, publish it as a NEW artifact, put the new link in README "Live pages" and in this note, push, and remind the user to re-share it with the founder from the Share menu (the old link will not update, and it dies if the old account closes).
 
