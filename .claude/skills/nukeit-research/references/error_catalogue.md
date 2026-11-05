@@ -41,6 +41,11 @@ Also seen: missing safety caveat (DICGC ₹5 lakh, legal limits, conditions of u
 - **The missing payer:** "free" UPI was paid for by a ₹1,500 crore government incentive (0.15% for small merchants, FY2024-25).
 - **Checked and correct (do not "fix" these):** RCB's ₹16,660 crore sale (agreed 24 Mar 2026; say "agreed"); TOTO's chip-tool unit at about half of profit; Chennai petrol at ₹108.
 
+## 2c. Test run 1 catches (5 Nov 2026, CSK dossier: `channels/nukeit/research/dossiers/2026-11-05_csk-without-dhoni/`)
+- **Standalone vs consolidated:** our 20 Oct log said CSK's FY26 revenue was ₹636.5 crore; other reports give ₹697.14 crore (consolidated). Two outlets, two bases, one label. Say which accounts (standalone or consolidated) every company number comes from, and never compare across them.
+- **Fiscal year vs season (the money arrives a year late):** CSK's central rights fell from ₹468.49 crore (FY25) to ₹430.43 crore (FY26). FY26 (Apr 2025 to Mar 2026) pays for IPL 2025, when Dhoni played and CSK finished 10th. It does NOT show the 2026 season without Dhoni. Map every fiscal-year number to the event it really covers before linking cause and effect. Our own approved brief made this link; flag it, do not silently change it.
+- **Paradox line built from two different years:** a draft line "₹4 crore-ku 2.2 crore viewers" paired a 2024 retention fee with a 2023 viewing peak, as if the fee bought those viewers. A contrast pair must use the same period, or say both dates ("2023-la 2.2 crore per paatha player-a, 2024-la ₹4 crore-ku retain pannaanga").
+
 ## 3. The 16 DO NOT SAY patterns from our own fact-checks (Oct 2026)
 
 From `channels/nukeit/research/strategy_decode/research_method.md` section 3.3 (read it if the repo is available). In short:
@@ -67,3 +72,5 @@ For each claim, answer yes or no. Any "no" sends the claim back to L2.
 11. Does the worked model include every rule, or say it is simplified?
 12. Does the hook claim no more than the body proves?
 13. Is the safety fact present where money or health is involved (DICGC, legal limit, "not investment advice")?
+14. For company accounts: is it said whether the number is standalone or consolidated, and are compared numbers on the same basis?
+15. For every fiscal-year or season number: is the event it covers named, and does every "because" link a number to the event that actually produced it (FY26 pays for IPL 2025)? Do both sides of every contrast pair come from the same period?

@@ -74,7 +74,7 @@ Run these lanes one after another, using `references/source_atlas.md` and `refer
 
 ### L5. Adversarial verification (15 to 20 min)
 - Switch roles: you are now a skeptical checker who wants to find mistakes. Re-read every claim cold.
-- Run `references/error_catalogue.md` section 5 (13 questions) on every claim. Run the 16 DO NOT SAY patterns.
+- Run `references/error_catalogue.md` section 5 (15 questions) on every claim. Run the 16 DO NOT SAY patterns.
 - Hook, title and payoff numbers: a second independent source. Fast-moving numbers: search "latest" once.
 - Status words and labels from `references/fact_check_protocol.md`. Failed claims go to DO NOT SAY with the reason.
 - **Exit test:** zero unlabelled trackers, zero unsourced hook numbers, every derived number recomputed.
@@ -102,7 +102,7 @@ Run these lanes one after another, using `references/source_atlas.md` and `refer
 | Analogies prepared and tested | 2+ | 1+ |
 | Other side researched | yes | one line |
 | Safety fact where money or health is involved | yes | yes |
-| Error test (13 questions) run on every claim | yes | yes |
+| Error test (15 questions) run on every claim | yes | yes |
 | Repeat check against all NukeIt videos, Shorts and the backlog | yes | yes |
 
 ## 4. What NukeIt does well (keep) and what we do better
@@ -132,7 +132,7 @@ Run these lanes one after another, using `references/source_atlas.md` and `refer
 - `references/topic_engine.md`: pillars, timing, filters, scoring, mix rules, idea card (Mode A, L0).
 - `references/source_atlas.md`: where each kind of fact lives, by topic type (L1, L2).
 - `references/research_paths.md`: NukeIt's own path, our better path, order per topic type (L1).
-- `references/error_catalogue.md`: NukeIt's 12 error patterns, the 16 DO NOT SAY patterns, the 13-question test (L5).
+- `references/error_catalogue.md`: NukeIt's 12 error patterns, the 16 DO NOT SAY patterns, the 15-question test (L5).
 - `references/fact_check_protocol.md`: status words, evidence bar, rumours, allegations, money and health rules (L5).
 - `references/dossier_template.md`: the dossier and claim log format (L7).
 - `references/topic_method_and_platform.md`: the full topic selection method behind the approved Oct 2026 briefs, and Instagram's ranking rules and peer data (Mode A).

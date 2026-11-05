@@ -38,4 +38,7 @@ Score each 0, 1, 2 (out of 24).
 - Every number is in the claim log with status VERIFIED, or PARTLY with the label spoken or on screen.
 - No number has two values anywhere (script, cards, description).
 - Fast-moving facts have a re-check date before shooting.
+- Both sides of every contrast pair come from the same period, or both dates are said (test run 1 caught "₹4 crore-ku 2.2 crore viewers": a 2024 fee next to a 2023 peak).
+- Every fiscal-year number is tied to the event it covers (FY26 pays for IPL 2025, not 2026); every "because" links a number to the event that produced it.
+- Company numbers say standalone or consolidated, and are never compared across the two.
 - No song lyrics. No buy call.
