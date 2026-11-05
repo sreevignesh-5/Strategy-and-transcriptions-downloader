@@ -1,0 +1,502 @@
+{
+ "channel": "thinkschool",
+ "channel_name": "Think School-style (our identity: Codebasics)",
+ "topic": "PVR INOX: the comeback that runs on popcorn",
+ "checked_on": "2026-11-05",
+ "format": "long-form",
+ "length": "11 to 12 min, about 2,000 words (T1 channel median is 3,610 words; this is the short cut)",
+ "label": "TIMELESS",
+ "peg": "Q1 FY27 results (23 Jul 2026): first quarter as a net-cash company (T19)",
+ "flip": "Most think PVR INOX survived because people came back to cinemas. Actually three seats in four are still empty; it survived because popcorn pays nearly as much as the film, and it fixed its debt before chasing screens.",
+ "silent_question": "How does a cinema survive when 3 seats in 4 are empty?",
+ "patterns": [
+  {
+   "id": "T1",
+   "name": "In-medias-res chronicle",
+   "why": "A dated lowest point (FY21: revenue down 91.8%, a ₹748 cr loss), a merger, a twist, a contrarian fix (sell the popcorn brand, go asset-light), and lessons.",
+   "length": "11 to 12 min at 173 words a minute: about 2,000 words"
+  },
+  {
+   "id": "T2",
+   "name": "Framework X-ray",
+   "why": "Already drafted as the per-guest money walk (PVR_INOX_Popcorn_Script_DRAFT.md).",
+   "length": "10 to 11 min at 173 words a minute: about 1,800 words"
+  }
+ ],
+ "titles": [
+  "PVR INOX's Popcorn Comeback | From ₹748 Cr Loss to Debt-FREE",
+  "How PVR INOX Became DEBT-FREE"
+ ],
+ "hooks": [
+  {
+   "type": "date-stamped cold open",
+   "text": "The year is 2021. India's biggest cinema company has just lost ₹748 crore. Its revenue fell 91.8%.",
+   "claims": [
+    "T41"
+   ]
+  },
+  {
+   "type": "paradox number",
+   "text": "Three seats in four are empty, and yet it is now debt-free.",
+   "claims": [
+    "T10",
+    "T19"
+   ]
+  },
+  {
+   "type": "genius or blunder",
+   "text": "It sold its own popcorn company, and that finished its debt story.",
+   "claims": [
+    "T20",
+    "T19"
+   ]
+  }
+ ],
+ "questions": [
+  "How did a company that lost ₹748 crore become debt-free?",
+  "Why does popcorn matter so much to a cinema?",
+  "If most seats are empty, how does it survive?",
+  "Most importantly, what can any business learn from it?"
+ ],
+ "touch_points": [
+  {
+   "beat": "Cold open: the lowest point",
+   "at": "0 to 8%",
+   "words": 170,
+   "use": "'The year is 2021.' FY21 revenue from operations down 91.8%; ₹747.79 cr loss vs ₹27.30 cr profit a year earlier",
+   "claims": [
+    "T41"
+   ],
+   "stories": [
+    "S1"
+   ]
+  },
+  {
+   "beat": "Reversal teaser and payoff numbers",
+   "at": "8 to 13%",
+   "words": 90,
+   "use": "'Little did anyone know': 1,779 screens in 113 cities, 3.66 crore guest visits in one quarter, net cash ₹80.7 cr; yet about 3 of 4 seats empty",
+   "claims": [
+    "T22",
+    "T1",
+    "T19",
+    "T10"
+   ],
+   "stories": []
+  },
+  {
+   "beat": "Question stack",
+   "at": "13 to 16%",
+   "words": 60,
+   "use": "3 to 4 questions, the last 'most importantly, the lessons'",
+   "claims": [],
+   "stories": []
+  },
+  {
+   "beat": "Re-entry: four screens in Saket",
+   "at": "16 to 25%",
+   "words": 180,
+   "use": "'This is a story that dates back to 1997': PVR Anupam, 4 screens, widely called India's first multiplex; a mid-1990s joint venture with Australia's Village Roadshow; PVR Limited from 2002",
+   "claims": [
+    "T45",
+    "T46",
+    "T47"
+   ],
+   "stories": [
+    "S8"
+   ]
+  },
+  {
+   "beat": "First fall, then the merger",
+   "at": "25 to 38%",
+   "words": 260,
+   "use": "Back to FY21: PVR lost ₹747.79 cr, INOX lost ₹337.66 cr (it made ₹15.01 cr the year before); two rivals announce an all-stock merger on 27 Mar 2022 (3:10, 1,546 screens); record date 17 Feb 2023; Bijli: hard years 'not the trigger' (he said); net debt ₹1,430 cr in Mar 2023",
+   "claims": [
+    "T41",
+    "T53",
+    "T43",
+    "T44",
+    "T32",
+    "T19"
+   ],
+   "stories": [
+    "S2"
+   ]
+  },
+  {
+   "beat": "Diagnosis: where the money comes from",
+   "at": "38 to 53%",
+   "words": 300,
+   "use": "Meet Priya: ATP ₹273, SPH ₹161; booked ₹229 and ₹152 (gap mostly GST, our maths); film hire 43.9%, lower in weeks 3 to 4; food raw material 21.2%; keeps about ₹128 and ₹120; food 34% of income, about 48% of gross",
+   "claims": [
+    "T2",
+    "T3",
+    "T4",
+    "T5",
+    "T6",
+    "T8",
+    "T9",
+    "T13"
+   ],
+   "stories": [
+    "S3"
+   ]
+  },
+  {
+   "beat": "Twist: the empty seat",
+   "at": "53 to 65%",
+   "words": 230,
+   "use": "Occupancy 25.3%; rent ₹340.6 cr a quarter, about ₹21,800 per screen per day; about ₹19 profit after tax per guest; the 33.6% vs 14% margin trap",
+   "claims": [
+    "T10",
+    "T12",
+    "T15",
+    "T17",
+    "T18"
+   ],
+   "stories": []
+  },
+  {
+   "beat": "The contrarian moves",
+   "at": "65 to 78%",
+   "words": 260,
+   "use": "Sell 4700BC to Marico (up to ₹226.8 cr; divested 29 Jan 2026; invested about ₹94.6 cr, company says); net debt ₹952 cr (Mar 2025) to ₹162 cr (Mar 2026): the sale explains only part of the ₹790 cr fall; net cash ₹80.7 cr (Jun 2026); 64% of new screens asset-light",
+   "claims": [
+    "T20",
+    "T37",
+    "T19",
+    "T23"
+   ],
+   "stories": [
+    "S4"
+   ]
+  },
+  {
+   "beat": "Payoff and the other side",
+   "at": "78 to 85%",
+   "words": 140,
+   "use": "'That is how...'; occupancy still below the 27 to 28% management says it needs; Karnataka's ₹200 cap (stayed); 70% of food-spend growth is price",
+   "claims": [
+    "T19",
+    "T11",
+    "T31",
+    "T7"
+   ],
+   "stories": []
+  },
+  {
+   "beat": "Three lessons",
+   "at": "85 to 98%",
+   "words": 280,
+   "use": "1 Earn on the attach (Costco: membership fees about half of operating income); 2 The empty seat is the competitor (IndiGo filled 86.0% of seats in FY25 vs PVR INOX 25.3%); 3 Fix the balance sheet before the footprint (Carnival Cinemas: grew by buying chains, NPA in 2022)",
+   "claims": [
+    "T51",
+    "T52",
+    "T10",
+    "T48",
+    "T49",
+    "T50"
+   ],
+   "stories": [
+    "S5",
+    "S6",
+    "S7"
+   ]
+  },
+  {
+   "beat": "Sign-off",
+   "at": "98 to 100%",
+   "words": 30,
+   "use": "Our fixed sign-off and one question to the viewer",
+   "claims": [],
+   "stories": []
+  }
+ ],
+ "stories": [
+  {
+   "id": "S1",
+   "type": "date-stamped cold open",
+   "title": "A cinema company with no cinema",
+   "date": "FY21 (Apr 2020 to Mar 2021)",
+   "place": "India",
+   "what": "Revenue from operations fell 91.8% to ₹280 cr; the year's loss was ₹747.79 cr after a ₹27.30 cr profit the year before.",
+   "numbers": "-91.8%; ₹747.79 cr",
+   "telling": "'The year is 2021.' Two numbers, one per sentence. No adjectives. Then 'little did anyone know that five years later...'",
+   "source": "Business Standard, 2 Jun 2021",
+   "claims": [
+    "T41"
+   ],
+   "job": "hook",
+   "position": "0 to 8%"
+  },
+  {
+   "id": "S2",
+   "type": "parallel fates",
+   "title": "Two rivals become one",
+   "date": "27 Mar 2022; record date 17 Feb 2023",
+   "place": "Mumbai",
+   "what": "Both rivals lost money in FY21 (PVR ₹747.79 cr; INOX ₹337.66 cr). On 27 Mar 2022 they announced an all-stock merger (3 PVR shares for 10 INOX); 1,546 screens at announcement.",
+   "numbers": "3:10; 1,546 screens; FY21 losses ₹747.79 cr (PVR) and ₹337.66 cr (INOX)",
+   "telling": "Cut between the two companies for 2 lines each, then 'and in 2022 they did something nobody expected'. Attribute Bijli's 'not the trigger' line.",
+   "source": "Outlook Business; Business Today",
+   "claims": [
+    "T43",
+    "T32",
+    "T44",
+    "T41",
+    "T53"
+   ],
+   "job": "setup",
+   "position": "14 to 25%"
+  },
+  {
+   "id": "S3",
+   "type": "named toy person",
+   "title": "Meet Priya at the Saturday show",
+   "date": "Q1 FY27 averages",
+   "place": "any PVR",
+   "what": "A guest pays ₹273 for the ticket and ₹161 at the counter (company averages, GST included); PVR books about ₹229 and ₹152.",
+   "numbers": "₹434 paid; about ₹381 booked",
+   "telling": "'Let's understand this using a story. Meet Priya.' Keep Priya through the chapter; end on 'But look at what happened to the seat next to her.'",
+   "source": "PVR INOX Q1 FY27 deck",
+   "claims": [
+    "T2",
+    "T3",
+    "T13"
+   ],
+   "job": "mechanism",
+   "position": "25 to 45%"
+  },
+  {
+   "id": "S4",
+   "type": "contrarian move",
+   "title": "Selling the popcorn company",
+   "date": "26 Jan 2026",
+   "place": "Marico deal",
+   "what": "PVR INOX sold 4700BC to Marico for up to ₹226.8 cr, all cash; it says it had invested about ₹94.6 cr.",
+   "numbers": "₹226.8 cr; 2.4x",
+   "telling": "Set it up as a surprise ('a cinema company sold its own popcorn brand'), then the cash, then the balance sheet. Say 'the company says' for the invested amount. Do not imply the sale alone cleared the debt: say it explains only part of the fall. Do not say 4700BC made the popcorn in PVR cinemas.",
+   "source": "PTI via The Week",
+   "claims": [
+    "T20",
+    "T37"
+   ],
+   "job": "twist",
+   "position": "60 to 80%"
+  },
+  {
+   "id": "S5",
+   "type": "lesson proof (outside brand)",
+   "title": "The shop that charges you to enter",
+   "date": "FY2025 (year to 31 Aug 2025)",
+   "place": "Costco, United States",
+   "what": "Costco's membership fees were $5,323 million in FY2025, about half of its $10,383 million operating income.",
+   "numbers": "$5,323M; $10,383M; 51%",
+   "telling": "One line for the fee, one for the comparison. Say 'equal to about half of its operating income', never 'half its profit comes from fees' (fees are revenue).",
+   "source": "Costco Form 10-K FY2025",
+   "claims": [
+    "T51"
+   ],
+   "job": "lesson 1 proof",
+   "position": "85 to 90%"
+  },
+  {
+   "id": "S6",
+   "type": "contrast pair",
+   "title": "86 vs 25",
+   "date": "FY25 vs Q1 FY27",
+   "place": "IndiGo vs PVR INOX",
+   "what": "IndiGo filled 86.0% of its seats in FY25; PVR INOX filled 25.3% in April to June 2026.",
+   "numbers": "86.0% vs 25.3%",
+   "telling": "Put the two numbers side by side, then the turn: a plane flies once, a cinema seat is sold again at the next show, and the counter pays. Do not use IndiGo's Q4 87.4% as the year.",
+   "source": "IndiGo FY2025 results release; PVR INOX Q1 FY27 deck",
+   "claims": [
+    "T52",
+    "T10"
+   ],
+   "job": "lesson 2 proof",
+   "position": "90 to 94%"
+  },
+  {
+   "id": "S7",
+   "type": "cautionary tale",
+   "title": "The chain that grew on debt",
+   "date": "2022; Nov 2024",
+   "place": "Carnival Cinemas, India",
+   "what": "Carnival Cinemas grew by buying other chains; after Covid it defaulted and its only lender, Yes Bank, classified it a non-performing asset in 2022. In Nov 2024 The Economic Times reported a debt buyer, CFM ARC, won the bid for the defunct chain.",
+   "numbers": "NPA 2022",
+   "telling": "Tell it in 3 beats: grow by buying, the shock, the bank. Give no debt figure (sources differ). Say 'The Economic Times reported' for the 2024 bid.",
+   "source": "Film Information (1 Jul 2022); The Economic Times (14 Nov 2024)",
+   "claims": [
+    "T48",
+    "T49",
+    "T50"
+   ],
+   "job": "lesson 3 proof",
+   "position": "94 to 98%"
+  },
+  {
+   "id": "S8",
+   "type": "origin scene",
+   "title": "Four screens in Saket",
+   "date": "June 1997",
+   "place": "Saket, New Delhi",
+   "what": "PVR Anupam, a 4-screen multiplex, opened in 1997 and is widely called India's first multiplex. It came out of a mid-1990s joint venture between Ajay Bijli's family business and Australia's Village Roadshow; the company became PVR Limited in 2002. Anupam closed in October 2019.",
+   "numbers": "4 screens; 1997; 2002",
+   "telling": "'This is a story that dates back to 1997.' One scene, one number (4 screens), then jump: 'from 4 screens to 1,779'. Say 'widely called India's first multiplex'; say 'mid-1990s' for the joint venture (dates differ).",
+   "source": "The Week (27 Oct 2019); Orissa Post (PTI); Business Standard (2003)",
+   "claims": [
+    "T45",
+    "T46",
+    "T47"
+   ],
+   "job": "re-entry",
+   "position": "16 to 25%"
+  }
+ ],
+ "analogies": [
+  {
+   "concept": "The empty seat",
+   "analogy": "An airline seat that takes off empty earns zero forever",
+   "leak": "Cinemas can sell more shows, not more seats in one show"
+  },
+  {
+   "concept": "Earning on the attach",
+   "analogy": "The restaurant that earns on drinks, not the starter",
+   "leak": "Food here is only 34% of income"
+  },
+  {
+   "concept": "Net debt vs net cash",
+   "analogy": "A home loan of ₹10 lakh with ₹11 lakh in the bank: you still owe the bank, but you could clear it today",
+   "leak": "Net cash says nothing about rent: lease bills are not in net debt"
+  }
+ ],
+ "other_side": [
+  "Occupancy is still below management's own 27 to 28% target",
+  "Prices are a political risk: Karnataka's ₹200 cap (stayed)",
+  "70% of food-spend growth was price, not more buyers"
+ ],
+ "do_not_say": [
+  {
+   "claim": "PVR makes more from popcorn than movies",
+   "why": "₹120 vs ₹128 per guest"
+  },
+  {
+   "claim": "The theatre-to-OTT window is legally 8 weeks",
+   "why": "company says only"
+  },
+  {
+   "claim": "FY26 revenue or profit totals",
+   "why": "conflicting bases"
+  },
+  {
+   "claim": "4700BC made the popcorn in PVR cinemas",
+   "why": "not checked"
+  },
+  {
+   "claim": "Selling 4700BC cleared the debt",
+   "why": "Up to ₹226.8 cr against a ₹790 cr fall in FY26 net debt"
+  },
+  {
+   "claim": "Half of Costco's profit comes from membership fees",
+   "why": "Fees are revenue; they equal about half of operating income"
+  },
+  {
+   "claim": "PVR is India's biggest cinema company (said of 2021)",
+   "why": "Not ranked in the ledger for 2021"
+  }
+ ],
+ "recheck": [
+  "Q2 FY27 results",
+  "Karnataka case status",
+  "Any new GST change on tickets"
+ ],
+ "gaps": [
+  "COVID closure dates for PVR cinemas not in the claim log (do not give dates)",
+  "AMC 10-K and FICCI-EY report not opened",
+  "Carnival Cinemas' debt size (sources differ: ₹500 cr ask vs ₹800 cr): give no figure",
+  "PVR's joint-venture year (1994 vs 1995 in sources): say mid-1990s"
+ ],
+ "sources": [
+  {
+   "name": "PVR INOX Q1 FY27 investor presentation (BSE)",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0c38ab27-2bbe-426d-8cc4-a821561c5856.pdf"
+  },
+  {
+   "name": "Business Standard: PVR FY21 results",
+   "url": "https://www.business-standard.com/article/companies/pvr-widens-q4-net-loss-revenue-declines-60-amid-covid-19-pandemic-121060201510_1.html"
+  },
+  {
+   "name": "Outlook Business: merger",
+   "url": "https://www.outlookbusiness.com/news/pvr-inox-leisure-to-merge-create-an-entity-with-1-500-screens-news-188852"
+  }
+ ],
+ "handoff": "Ready for thinkschool-script: pattern T1 chronicle (alt T2), 11 to 12 min, about 2,000 words with a word budget per beat; open on FY21's ₹748 cr loss, re-enter in 1997, close on 3 lessons each with its own proof (Costco, IndiGo, Carnival). 8 stories with telling notes.",
+ "timeline": [
+  {
+   "date": "Mid-1990s",
+   "event": "Joint venture with Australia's Village Roadshow (Priya Village Roadshow)",
+   "claim": "T46"
+  },
+  {
+   "date": "June 1997",
+   "event": "PVR Anupam opens in Saket, New Delhi: 4 screens",
+   "claim": "T45"
+  },
+  {
+   "date": "28 Jun 2002",
+   "event": "The company becomes PVR Limited",
+   "claim": "T46"
+  },
+  {
+   "date": "Oct 2019",
+   "event": "PVR Anupam closes",
+   "claim": "T47"
+  },
+  {
+   "date": "FY21",
+   "event": "INOX loses ₹337.66 cr (profit ₹15.01 cr in FY20)",
+   "claim": "T53"
+  },
+  {
+   "date": "FY21 (Apr 2020 to Mar 2021)",
+   "event": "Revenue from operations down 91.8%; ₹747.79 cr loss",
+   "claim": "T41"
+  },
+  {
+   "date": "27 Mar 2022",
+   "event": "PVR and INOX announce an all-stock merger (3:10; 1,546 screens)",
+   "claim": "T43"
+  },
+  {
+   "date": "17 Feb 2023",
+   "event": "Merger record date",
+   "claim": "T32"
+  },
+  {
+   "date": "31 Mar 2023",
+   "event": "Net debt ₹1,430.4 cr",
+   "claim": "T19"
+  },
+  {
+   "date": "31 Mar 2025",
+   "event": "Net debt ₹952.2 cr",
+   "claim": "T19"
+  },
+  {
+   "date": "26 to 29 Jan 2026",
+   "event": "4700BC sale to Marico announced (26 Jan) and Zea Maize divested (29 Jan)",
+   "claim": "T20"
+  },
+  {
+   "date": "31 Mar 2026",
+   "event": "Net debt ₹161.9 cr",
+   "claim": "T19"
+  },
+  {
+   "date": "30 Jun 2026",
+   "event": "Net cash ₹80.7 cr; 1,779 screens; occupancy 25.3%",
+   "claim": "T19"
+  }
+ ]
+}

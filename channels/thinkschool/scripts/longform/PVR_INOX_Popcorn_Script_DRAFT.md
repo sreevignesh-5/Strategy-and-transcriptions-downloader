@@ -26,9 +26,9 @@ The GST Council said salted popcorn sold loose is taxed at 5%. Packaged popcorn 
 
 The internet exploded. The memes wrote themselves. And by September 2025, the government simplified it: all popcorn at 5%. (T30)
 
-But here is what nobody asked during that fight. Why does a cinema care so much about popcorn in the first place?
+But here is the question that fight left out. Why does a cinema care so much about popcorn in the first place?
 
-**[00:35] HOOK AND PARADOX**
+**[00:27] HOOK AND PARADOX**
 
 Because popcorn is not a side business for a cinema. It is half the business.
 
@@ -48,15 +48,15 @@ And yet, after rent, salaries and electricity, what does PVR INOX finally keep f
 
 About ₹19. (T17)
 
-₹434 goes out of your pocket. ₹19 stays with India's biggest cinema company.
+₹434 goes out of your pocket. ₹19 stays with the company that runs 1,779 screens. (T17, T22)
 
-**[01:35] REFRAME AND STAKES**
+**[01:17] REFRAME AND STAKES**
 
 Most people think a cinema sells movies. Well, the real story is different. A cinema sells seats by the hour, and the food pays for the seats that stay empty.
 
 And if you understand this one business, you will understand every business that lives on fixed costs. Airlines, hotels, gyms, even your local restaurant.
 
-**[01:55] QUESTION STACK**
+**[01:36] QUESTION STACK**
 
 So the question is, where exactly does your ₹434 go?
 
@@ -68,11 +68,11 @@ And most importantly, what can any business learn from it?
 
 [SPONSOR SLOT: none for this draft]
 
-**[02:15] RE-ENTRY AND SETUP**
+**[01:51] RE-ENTRY AND SETUP**
 
 To understand PVR, first understand your seat.
 
-Imagine you go for a film on a Saturday. You pay ₹273 for the ticket and ₹161 for a popcorn and a drink. These are the company's own averages, and they include GST. (T2, T13)
+Imagine you go for a film on a Saturday. You pay ₹273 for the ticket and ₹161 for a popcorn and a drink. These are the company's own averages; by our maths, they include GST. (T2, T13)
 
 Above ₹100, a cinema ticket carries 18% GST. Popcorn carries 5%. (T29, T30)
 
@@ -82,7 +82,7 @@ Remember this seat. We will come back to it at the end.
 
 [ON-SCREEN TEXT: You pay ₹434. PVR books about ₹381. Company averages, Q1 FY27.]
 
-**[03:10] CHAPTER 1: THE TICKET**
+**[02:22] CHAPTER 1: THE TICKET**
 
 Let's start with the ticket.
 
@@ -102,7 +102,7 @@ So a film that runs long is good for the cinema twice. More tickets, and a bigge
 
 But ₹128 a guest is not enough to run a cinema. So where does the rest come from?
 
-**[04:40] CHAPTER 2: THE POPCORN**
+**[03:30] CHAPTER 2: THE POPCORN**
 
 Well, from the counter.
 
@@ -126,9 +126,9 @@ So yes, your popcorn is getting costlier. And that is part of the plan.
 
 There is a smaller counter too, the one on your phone. 68.8% of tickets are now booked online, up from 63.4% a year ago, and the booking fees PVR collects grew 28.7% in one year. (T24)
 
-So if PVR keeps about ₹248 a guest from tickets and food, why does it end with only ₹19?
+So if PVR keeps about ₹248 a guest from tickets and food, why does it end with only ₹19? (T8, T17)
 
-**[06:20] CHAPTER 3: THE EMPTY SEAT**
+**[04:58] CHAPTER 3: THE EMPTY SEAT**
 
 Because of the seat next to you.
 
@@ -158,7 +158,7 @@ Well, both. An accounting rule called Ind AS 116 moves rent out of operating cos
 
 So whenever someone tells you a cinema has a 33% margin, ask one question. With rent, or without rent?
 
-**[08:10] CHAPTER 4: THE COMEBACK**
+**[06:43] CHAPTER 4: THE COMEBACK**
 
 So how does a company with ₹19 of profit per guest survive? By fixing the balance sheet.
 
@@ -176,7 +176,7 @@ It is also trying to fill seats with things that are not films. Concerts and liv
 
 The company even says the gap between a film's theatre release and its arrival on OTT is back to 8 weeks, from 4. That is the company's view, not a law. (T26)
 
-**[09:20] THE OTHER SIDE**
+**[08:00] THE OTHER SIDE**
 
 But this is not a perfect story.
 
@@ -186,7 +186,7 @@ Prices are a political risk. In September 2025, Karnataka tried to cap ticket pr
 
 And India still has only about 10,000 screens, about 7 for every million people, a number that grew only about 1% in 2025, according to the FICCI-EY report. (T33)
 
-**[10:00] SUMMARY LINE AND LESSONS**
+**[08:27] SUMMARY LINE AND LESSONS**
 
 So that is how PVR INOX survives. By sharing every ticket with the film's makers, by earning almost as much on popcorn as on the film, and most importantly, by fixing its debt before chasing more screens.
 
@@ -202,7 +202,7 @@ And remember your seat. The next time you pay ₹434 at a cinema, ₹19 of it is
 
 This is not investment advice. We are explaining a business, not recommending a stock.
 
-**[10:55] SIGN-OFF**
+**[09:27] SIGN-OFF**
 
 If this changed how you look at a cinema ticket, tell us in the comments which business we should decode next.
 

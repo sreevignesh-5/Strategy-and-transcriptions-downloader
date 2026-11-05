@@ -45,6 +45,7 @@ The user is not technical and does not use Git. **You (Claude) handle all Git an
 - `channels/thinkschool/`: the Think School files (see `docs/claude_memory/thinkschool-research.md`).
 - `other/`: the recovered Instagram reel transcript (`DeLw2M6mx8n`).
 - `channels/README.md` and `channels/_template/`: the channel list and the starter folder for new channels.
+- `deliverables/channel_skills_master_2026-11-05.zip`: the one-download zip of all 7 skills (plus Claude-app upload zips, mission pages, sample briefs and scripts, install README). Rebuild after skill changes: `python3 docs/skill_build_log/master_v2/build_snapshots.py`, then `build_zip.py`. Master v2 logs: `docs/skill_build_log/master_v2/`.
 - `archive/chats/`: readable copies of every chat (refreshed on every save by `tools/export_chat.py`). `archive/*.zip`: the raw session exports.
 - `tools/`: the tools above, setup and cleanup scripts, and the exact package versions that worked.
 

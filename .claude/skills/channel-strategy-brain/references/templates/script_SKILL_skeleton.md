@@ -14,6 +14,13 @@ References to write next to it (each over 300 lines gets a contents list):
   references/annotated_examples.md     2 or more real videos beat by beat (short quotes, NOT the held-out videos) + 1 full example script on a new topic
   references/template.md               a fill-in skeleton the user can write from alone (word budgets, spacing)
   references/checklist.md              10 to 14 items scored 0 to 2, pass mark, automatic fails
+  references/script_patterns.md        every structure the channel uses: picker, measured beats (% and words), writing instructions, variants
+  references/storytelling_craft.md     story types with real examples, recipes, retention engine, line craft, placement by pattern
+  scripts/check_script.py              the draft gate; add the channel's measured speaking speed to its default table
+  references/examples/                 the test brief and 2 passing scripts in different patterns
+  references/brain/                    a copy of channel-strategy-brain
+Passes: P1 reads the brief's readiness box and picks the pattern first; P2 writes each beat to its word budget with
+claim ids inline; P3 runs `python3 scripts/check_script.py <draft> --brief <dossier> --stamp` and fixes every ERROR.
 Worked examples in this repo (if they exist): .claude/skills/thinkschool-script/, nukeit-script/, epaphra-script/
 -->
 

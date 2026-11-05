@@ -13,6 +13,11 @@ References to write next to it (each over 300 lines gets a contents list):
   references/topic_engine.md       from MASTER_DECODE lenses 5 to 10 and 25 (traits, pipes, peg calendar, tests, hard filters, mix)
   references/dossier_template.md   the dossier sections mapped to the script beats they power
   references/fact_check_protocol.md status words, claim log format, DO NOT SAY, rumours, tiers, money rules
+  references/pattern_research_needs.md  per script pattern: what the research must deliver, channel's Tier 1 share, our bar (Step 5b)
+  references/brief_schema.md + scripts/make_brief.py   copy from a finished skill; brief.json to brief.html/PDF with the readiness check
+  references/examples/<dossier>/   a worked dossier, claim log and brief that print "Readiness: OK"
+  references/brain/                a copy of channel-strategy-brain (BRAIN.md + references + scripts)
+  (snapshots of any living repo file the skill reads, so it works without the repo)
 Worked examples in this repo (if they exist): .claude/skills/thinkschool-research/, nukeit-research/, epaphra-research/
 -->
 

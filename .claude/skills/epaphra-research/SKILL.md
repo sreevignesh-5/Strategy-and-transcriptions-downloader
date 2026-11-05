@@ -17,7 +17,7 @@ You are the research desk behind an Epaphra-style case study: you find the part 
 | "What should we make?", a broad area | **A. Topic Finder** | 60 to 90 min |
 | A topic | **B. Deep Research** | 60 to 120 min |
 | A claim to check | L5 only | 10 to 20 min |
-Ask once only if it matters: target length (default 15 to 20 minutes; 8 to 10 for a self-help style "answer early" topic) and posting date (default: as soon as possible). If the repo is open, read `channels/epaphraa/README.md` (the 41 videos, to avoid repeats) and `channels/epaphraa/research/strategy_decode/MASTER_DECODE.md` section 1.
+Ask once only if it matters: target length (default 15 to 20 minutes; 8 to 10 for a self-help style "answer early" topic) and posting date (default: as soon as possible). If the repo is open, read `channels/epaphraa/README.md` (the 41 videos, to avoid repeats) and `channels/epaphraa/research/strategy_decode/MASTER_DECODE.md` section 1. Without the repo, `references/per_video_research.md` lists all 41 videos (title, date, views) for the repeat check.
 
 ## 1. Mode A: Topic Finder (60 to 90 min)
 Follow `references/topic_engine.md`.
@@ -35,7 +35,7 @@ Write a one-line progress note after each layer.
 ### L0. Frame (5 to 10 min)
 - The household sentence or scene, the viewer decision, the flip hypothesis ("Most think X. Actually Y. It matters because Z."), the story frame (from `epaphra-script`), 3 to 5 viewer questions, the long loop to hold.
 - Repeat check against the 41 videos.
-- **Pick the script pattern now:** a recommended pattern and one alternative from the script skill's `references/script_patterns.md`, chosen with its pattern picker; then open `references/pattern_research_needs.md` and copy that pattern's checklist into your notes. Everything later in L1 to L4 fills that checklist. If you are reusing a dossier researched before its pattern was chosen, run a targeted pass for that pattern's checklist first (round 4: an older dossier had no timeline or lesson proofs for the chronicle pattern).
+- **Pick the script pattern now:** a recommended pattern and one alternative from the script skill's `script_patterns.md` (a copy is bundled: `references/from_script_skill/script_patterns.md`), chosen with its pattern picker; then open `references/pattern_research_needs.md` and copy that pattern's checklist into your notes. Everything later in L1 to L4 fills that checklist. If you are reusing a dossier researched before its pattern was chosen, run a targeted pass for that pattern's checklist first (round 4: an older dossier had no timeline or lesson proofs for the chronicle pattern).
 - Exit test: a Tamil viewer would recognise the scene in 10 seconds.
 
 ### L1. Discovery sweep (15 to 25 min)
@@ -50,7 +50,7 @@ Minimum: 20 sources found for a 15 to 20 minute video (12 for 8 to 10 minutes), 
 - 4 to 6 real, dated incidents (who, what, when, where), each with a job (hook, proof, emotion, twist, payoff).
 - A composite character, if the frame needs one, marked as a composite with the real data it rests on (Epaphra says so on air; we must too).
 - The field plan: 2 to 3 proofs only we can show (calls, a visit, a small experiment, an expert) with exact questions.
-- Write every story in the brief's story format (`references/brief_schema.md`): type (from the script skill's `references/storytelling_craft.md`), date, place, who, what happened, numbers, source with claim ids, the job it does, and a **telling note** (how to tell it, using the craft file's recipe for that type).
+- Write every story in the brief's story format (`references/brief_schema.md`): type (from the script skill's `storytelling_craft.md`; bundled copy: `references/from_script_skill/storytelling_craft.md`), date, place, who, what happened, numbers, source with claim ids, the job it does, and a **telling note** (how to tell it, using the craft file's recipe for that type).
 
 ### L4. Analysis (10 to 15 min)
 - The household model: per ₹100, one tea shop, one glass of water, cost per km; real rates; recomputed; reconciled with the national figure.
@@ -114,3 +114,6 @@ Fill `references/dossier_and_protocol.md` section 2, save `dossier.md` and `clai
 - `references/per_video_research.md`: for every video, the source ledger (each fact, the source said on air, its real home), the research moves, the reconstructed research path, the suspect claims and the loophole. Search it for the topic, institution or company before L1: if the channel touched it, start from its path and avoid its slips.
 - `references/source_frequency.md`: counted from every ledger row: source types, attribution on air, the source families and websites the facts trace to. Use it to pick the first sources for L1.
 - Deeper evidence (repo): `channels/epaphraa/research/skill_decode/` and `channels/epaphraa/research/strategy_decode/`.
+- `references/examples/2026-11-05_tn-free-200-units/`: a complete worked example (dossier, claim log, `brief.json`, `brief.html`) with per-pattern lengths for P1 and P7; it passed the round 4 readiness check.
+- `references/from_script_skill/script_patterns.md` and `references/from_script_skill/storytelling_craft.md`: copies of the script skill's pattern picker and story craft, so L0 (pick the pattern) and L3 (telling notes) work when only this skill is installed. The script skill's own files win when both are installed.
+- `references/brain/`: the strategist brain, bundled (`BRAIN.md`, its references and `references/brain/scripts/measure.py`). Use `references/brain/references/evidence_rules.md` section 15 (number guardrails) in every fact check, `ten_year_old_rules.md` for plain explanations, and `BRAIN.md` Step 5b with `pipeline.md` to re-decode the channel when new videos come out (then rebuild these references). The live `channel-strategy-brain` skill wins when it is installed.

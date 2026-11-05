@@ -222,7 +222,7 @@ def main():
     for p in paras:
         if HEAD.match(p.strip()):
             continue
-        for s in re.split(r'(?<=[.!?])\s+', p):
+        for s in re.split(r'(?<=[.!?])\s+', re.sub(r'\[[^\]]*\]', ' ', p)):   # production notes are not spoken
             if RISK.search(s) and not RISK_OK.search(s) and not re.search(ID, p):
                 warns.append(f'Check this absolute or superlative (no claim id in its paragraph): "{s.strip()[:90]}"')
 

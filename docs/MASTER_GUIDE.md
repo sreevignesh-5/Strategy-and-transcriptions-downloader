@@ -90,6 +90,7 @@ Nuke-strategy-and-transcriptions-downloader/
 │   ├── STATS.md           key numbers (channel, videos, reels, Shorts)
 │   ├── DATA_INVENTORY.md  every file and what it is
 │   └── claude_memory/     Claude's memory notes (copied into a new account by Prompt 1)
+├── deliverables/          channel_skills_master_2026-11-05.zip: all 7 skills in one download (with install README)
 ├── channels/              one folder per channel (all strategy lives here)
 │   ├── nukeit/
 │   │   ├── briefs/            long-form brief + reels brief (HTML pages)

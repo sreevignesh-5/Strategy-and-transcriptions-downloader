@@ -131,6 +131,10 @@ This is how our skills beat the channel: we learn what they get wrong.
 4. Drop patterns that fail the confounds checklist; keep them in a "looked at, not proven" list.
 **Done when:** the pattern table is written in MASTER_DECODE section 10, every lesson has a hit that has it and a miss that lacks it, every row has n and a grade.
 
+### S5b. Structure, story and research-by-pattern decode (master v2)
+Count spoken words only (no timestamp tokens or `[?]` marks) and measure words a minute per format. Label every video with one structure pattern (repost groups merged), re-read 2 exemplars per main pattern in full for measured beats and variants, decode the story types and the retention engine, and map what research each pattern needs. Outputs: `script_patterns.md`, `storytelling_craft.md`, `pattern_research_needs.md` drafts and a per-video pattern label file (SKILL.md Step 5b).
+**Done when:** every video has a label and every pattern has examples, beats, word budgets and writing instructions.
+
 ### S6. Lens synthesis
 Fill all 30 lenses (`lenses.md`) at channel level from the cards, the counts, S4 and the pattern table, in `templates/MASTER_DECODE_skeleton.md`. Grey out lenses the data level cannot support. Every lens ends with "So what do we do?".
 **Done when:** every lens is filled or marked "n/a (L0)" with a reason; every claim is tagged E, I or X with a grade; the scorecard is filled.
@@ -162,6 +166,8 @@ Follow `deliverable_specs.md` exactly. Use the finished channel skills and missi
 3. The replicator also does a **dry run on a new topic**: the research skill's topic-finder mode (3 picks) and a script outline for the best pick, scored on the skill's own checklist.
 4. Builders fix everything marked important.
 5. **Full test run on a fresh topic** (added 5 Nov 2026): run the finished research skill end to end (all layers, not capped) and then the script skill, on a new topic the channel has not made. Record gates, catches and misses in `docs/skill_build_log/test_runs.md`, and fold every miss back into the skills (error catalogue, fact gate, checklist). Use the repo's saved source documents when the network blocks page opens.
+6. **End-to-end test in 2 patterns** (master v2): the test brief must print "Readiness: OK" from `make_brief.py`, and the scripts in the recommended and one other pattern must pass `check_script.py` against it. Fix the skill (not just the draft) for every miss.
+7. **Self-sufficiency check:** copy the two skill folders somewhere with no repo and no transcripts, run `make_brief.py` on the bundled example and `check_script.py` on the bundled scripts; read SKILL.md for any instruction that needs a file the folder does not hold, and bundle a snapshot or example for each.
 **Done when:** the critique log exists, the replication result and the full test run are recorded, and fixes are applied and listed.
 
 ### S11. Critique 2

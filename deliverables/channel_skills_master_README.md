@@ -1,0 +1,59 @@
+# Channel skills, master version (5 Nov 2026)
+
+One download with every skill for **NukeIt**, **Epaphra** and **Think School**, plus the **strategist brain**.
+
+## What is inside
+
+| Folder | What it is |
+|---|---|
+| `skills/` | The 7 skill folders, ready to copy. |
+| `claude_ai_upload/` | The same 7 skills, one zip each, for uploading in the Claude app. |
+| `mission_pages/` | The NukeIt and Epaphra mission pages (open in a browser). |
+| `sample_outputs/` | 3 research briefs (HTML and PDF) and 6 scripts made with these skills. |
+
+## The 7 skills
+
+| Skill | Use it for |
+|---|---|
+| `nukeit-research` | NukeIt topics (Topic Finder) and 60 to 120 minute deep research. Ends with `brief.html` / `brief.pdf`. |
+| `nukeit-script` | NukeIt reels and long-form scripts from the brief (Prabha and Swetha). |
+| `epaphra-research` | Epaphra-style topics and deep research. Ends with the brief. |
+| `epaphra-script` | Epaphra-style long scripts (in our own NukeIt identity by default). |
+| `thinkschool-research` | Think School-style case-study research. Ends with the brief. |
+| `thinkschool-script` | Think School-style scripts (Codebasics identity by default). |
+| `channel-strategy-brain` | Decode any new channel and build its mission page and skills. |
+
+Every channel skill also carries the brain inside it (`references/brain/`), worked examples (`references/examples/`) and everything taken from the transcripts. **The transcripts are not needed to use them.**
+
+## Install
+
+**Claude Code (on any computer)**
+1. Unzip this file.
+2. Copy every folder inside `skills/` into your skills folder:
+   - for all projects: `~/.claude/skills/` (Windows: `C:\Users\<you>\.claude\skills\`);
+   - or for one project only: `<project folder>/.claude/skills/`.
+3. Restart Claude Code. Type `/` and you will see the skill names.
+
+**Claude app (web or desktop)**
+1. Open Settings and find the Skills section (under Capabilities; the exact menu name can change).
+2. Upload each zip from `claude_ai_upload/`, one at a time. Code execution must be turned on, because the skills run small Python scripts.
+
+**Needs on the computer:** Python 3. For the PDF of a brief: Playwright (Python or Node); without it, open `brief.html` in a browser and print to PDF. For a script PDF (NukeIt): `pip install reportlab`.
+
+## How to use (3 steps)
+
+1. **Research:** "Use nukeit-research. Deep research on <topic>." You get a folder with `dossier.md`, `claims.jsonl`, `brief.json` and **`brief.html`** (and `brief.pdf` if you ask). The brief has the chosen script pattern, every touch point with a word budget, the stories with notes on how to tell them, the checked numbers with sources, and DO NOT SAY.
+2. **Check the brief:** its top box must say "Ready". If it shows a GAP, ask the research skill to fill it.
+3. **Script:** "Use nukeit-script with this brief." The skill picks the pattern, writes every beat to its budget, then runs its own checker (`scripts/check_script.py`) for length, timestamps, sources and banned claims before showing you the script.
+
+The same 3 steps work with `epaphra-...` and `thinkschool-...`.
+
+## What changed in this master version (5 rounds)
+
+1. **Patterns:** every video of each channel was labelled with its structure. The script skills now hold every pattern the channel uses (NukeIt 13 reel and 10 long-form, Epaphra 13, Think School 13), each with measured beats and writing instructions.
+2. **Storytelling:** each script skill has a story craft file: story types with real examples, recipes and where each story goes.
+3. **Research to brief:** research now ends in an HTML or PDF brief that the script skill follows beat by beat.
+4. **Tests:** 6 scripts in 2 patterns per channel. Every first draft came out too short, so the skills now have a length and source checker, word budgets and a readiness check on the brief.
+5. **Self-sufficient:** examples, snapshots, the brain and the pattern files are inside each skill.
+
+Full logs (in the GitHub repo): `docs/skill_build_log/master_v2/`.

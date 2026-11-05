@@ -10,7 +10,7 @@
 - `references/brief_schema.md` in each research skill: the fields, with the touch-point table (one row per beat of the recommended pattern) as the script outline, and stories with telling notes.
 - Research SKILL.md: L0 picks the script pattern and copies its checklist; L3 writes stories in the brief format with telling notes; L7 writes brief.json, runs the script, and renders the page at two widths; gates added.
 - Script SKILL.md: the brief is now the best input; its touch-point table is the outline, its DO NOT SAY list is binding.
-- Example: `nukeit-research/references/example_brief_csk.json` (from the CSK test dossier).
+- Example: `nukeit-research/references/example_brief_csk.json` (from the CSK test dossier; replaced in round 5 by the full worked example in `references/examples/`).
 
 ## Check
 - Built the CSK brief: `channels/nukeit/research/dossiers/2026-11-05_csk-without-dhoni/brief.html` and `brief.pdf` (206 KB).

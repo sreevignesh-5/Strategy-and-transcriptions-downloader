@@ -1,0 +1,380 @@
+{
+ "channel": "epaphra",
+ "channel_name": "Epaphra-style (our identity: NukeIt)",
+ "topic": "Who made your EB bill ₹2,107? The 500-unit wall",
+ "checked_on": "2026-11-05",
+ "format": "long-form",
+ "length": "9 to 10 min for P1 in NukeIt identity (152 words a minute: about 1,450 words); 15 to 17 min for P7 at Epaphra's 163 words a minute (about 2,600 words)",
+ "label": "TIMELESS until summer 2027",
+ "window": "any time before the 2027 summer; best within 2 weeks of a bill cycle",
+ "peg": "Bill complaints May to Sep 2026; TNPDCL recheck of 3.7 lakh connections (30 Jul 2026); assessor-vacancy circular (24 Sep 2026)",
+ "flip": "Most think 200 free units made every bill smaller. Actually they doubled a wall at 500 units, and a late reading can push you over it. It matters because one unit can cost ₹478.",
+ "silent_question": "Indha thadava current bill evlo vandhuchu, yen?",
+ "viewer_decision": "How to stay under the wall, and what to do when the bill jumps",
+ "patterns": [
+  {
+   "id": "P1",
+   "name": "Whodunit / lineup of culprits",
+   "why": "A bill shock with many suspects people blame wrongly (AC, the assessor, the government); the least expected culprit (the calendar) can be revealed last.",
+   "length": "9 to 10 min in NukeIt identity at 152 words a minute: about 1,450 words"
+  },
+  {
+   "id": "P7",
+   "name": "Civic money trail / household audit",
+   "why": "Already drafted (The 500-Unit Wall); follows the money from the bill to the state budget.",
+   "length": "15 to 17 min at Epaphra's 163 words a minute: about 2,600 words"
+  }
+ ],
+ "titles": [
+  "Who Made Your EB Bill ₹2,107?",
+  "One Unit, ₹478 | The 500 Wall"
+ ],
+ "hooks": [
+  {
+   "type": "scene plus shock",
+   "text": "August 2026. Chennai. Reading 20-la edukkanum. Assessor vandhadhu 28-la. 508 units. ₹2,107.",
+   "claims": [
+    "E38"
+   ]
+  },
+  {
+   "type": "household sentence",
+   "text": "'Indha thadava current bill evlo?' Amma kekkura first kelvi.",
+   "claims": []
+  },
+  {
+   "type": "paradox number",
+   "text": "200 units free. Aanaa 500-la irundhu 501-ku pona, ₹478.",
+   "claims": [
+    "E21"
+   ]
+  }
+ ],
+ "questions": [
+  "Who made this bill so big?",
+  "Is the AC guilty?",
+  "Is the assessor cheating?",
+  "Did free power make bills smaller?",
+  "Who pays for the free units?"
+ ],
+ "touch_points": [
+  {
+   "beat": "Cold open: the bill",
+   "at": "0 to 6%",
+   "use": "The Chennai home: reading on 28 Aug not 20 Aug; 508 units; ₹2,107",
+   "claims": [
+    "E38"
+   ],
+   "stories": [
+    "S1"
+   ],
+   "words": 95
+  },
+  {
+   "beat": "The question and the 5 suspects",
+   "at": "6 to 10%",
+   "use": "'Indha bill-ku yaar kaaranam?' Name 5 suspects in order B (clear the obvious, reveal the hidden): the AC, the assessor, the free units, the state's budget, and a fifth held back (the calendar). Introduce the jury voice. Launch line.",
+   "claims": [],
+   "stories": [],
+   "words": 75
+  },
+  {
+   "beat": "Suspect 1: the AC (cleared, partly)",
+   "at": "10 to 25%",
+   "use": "A 1.5-ton 5-star inverter AC uses about 1 unit an hour; 2.5 h a night for 60 nights = 150 units; cooling about 10% of India's power; record demand 21,326 MW",
+   "claims": [
+    "E29",
+    "E30",
+    "E28",
+    "E27"
+   ],
+   "stories": [],
+   "words": 225
+  },
+  {
+   "beat": "Suspect 2: the assessor (cleared by the utility's own check)",
+   "at": "25 to 40%",
+   "use": "3.7 lakh flagged; 100 errors in 15,323 (0.65%); the older 480 to 500 unit inspections (undated)",
+   "claims": [
+    "E40",
+    "E41",
+    "E43"
+   ],
+   "stories": [
+    "S2"
+   ],
+   "words": 195
+  },
+  {
+   "beat": "Suspect 3: the free units (the gift with a wall)",
+   "at": "40 to 60%",
+   "use": "200 free under 500; ₹235 a bill max; 500 = ₹1,570, 501 = ₹2,048.40; wall ₹478 now vs ₹243 before",
+   "claims": [
+    "E1",
+    "E2",
+    "E19",
+    "E20",
+    "E21",
+    "E17",
+    "E18"
+   ],
+   "stories": [],
+   "words": 275
+  },
+  {
+   "beat": "Suspect 4: the state's budget (who really pays)",
+   "at": "60 to 72%",
+   "use": "TNERC full tariff ₹2,645 for 500 units; the state pays ₹1,075; ₹1,730 cr a year = ₹1,545.14 cr for 326 days; Section 65",
+   "claims": [
+    "E14",
+    "E23",
+    "E6",
+    "E7",
+    "E8",
+    "E13"
+   ],
+   "stories": [],
+   "words": 165
+  },
+  {
+   "beat": "Suspect 5, the hidden one: the calendar",
+   "at": "72 to 85%",
+   "use": "73.81% assessor posts vacant; readings past the cycle; same home over 60 days about 448 units, about ₹1,242: 8 days cost about ₹865",
+   "claims": [
+    "E37",
+    "E39",
+    "E38"
+   ],
+   "stories": [
+    "S1",
+    "S3"
+   ],
+   "words": 180
+  },
+  {
+   "beat": "The verdict",
+   "at": "85 to 88%",
+   "words": 50,
+   "use": "No single villain: the wall plus a late date made ₹2,107; AC and summer are small parts",
+   "claims": [
+    "E21",
+    "E39"
+   ],
+   "stories": []
+  },
+  {
+   "beat": "Replay ending and the tool",
+   "at": "88 to 97%",
+   "use": "Replay the August bill with each fix: read on day 60, the 20% hold rule, the day-50 meter check, the BEE label, the grievance forum; permission line; comment ask",
+   "claims": [
+    "E42",
+    "E47",
+    "E29"
+   ],
+   "stories": [],
+   "words": 155
+  },
+  {
+   "beat": "CTA",
+   "at": "97 to 100%",
+   "words": 35,
+   "use": "Comment keyword ('WALL' + your last bill's units); share line to the person who pays the bill; subscribe",
+   "claims": [],
+   "stories": []
+  }
+ ],
+ "stories": [
+  {
+   "id": "S1",
+   "type": "cold-open scene (real, reported)",
+   "title": "Eight days late",
+   "date": "August 2026",
+   "place": "Chennai",
+   "who": "one household (name not reported)",
+   "what": "The meter was read on 28 Aug instead of 20 Aug; the bill showed 508 units and ₹2,107.",
+   "numbers": "508 units; ₹2,107",
+   "telling": "Three short lines: the date, the late reading, the bill. No adjectives. Hold the explanation until the last suspect; tell the viewer you will come back to these 8 days.",
+   "source": "DT Next (Sep 2026)",
+   "claims": [
+    "E38"
+   ],
+   "job": "hook and payoff",
+   "position": "0% and 72 to 85%"
+  },
+  {
+   "id": "S2",
+   "type": "self-correction",
+   "title": "I thought the assessor cheated",
+   "date": "30 Jul to 1 Aug 2026",
+   "place": "Tamil Nadu",
+   "what": "TNPDCL flagged 3.7 lakh homes; of 15,323 checked by 1 Aug, 100 had reading or bill errors.",
+   "numbers": "100 of 15,323 (0.65%)",
+   "telling": "Say the belief first ('naanum appadi thaan nenachen'), then the utility's own number with 'TNPDCL-e sonna number', then the fairness line ('assessor villain illa').",
+   "source": "DT Next",
+   "claims": [
+    "E40",
+    "E41"
+   ],
+   "job": "reversal",
+   "position": "25 to 40%"
+  },
+  {
+   "id": "S3",
+   "type": "system scene",
+   "title": "Four in five posts empty",
+   "date": "24 Sep 2026",
+   "place": "TNPDCL circular",
+   "what": "5,602 of 7,590 assessor posts vacant; readings slip past the billing cycle; meter reading to be outsourced for 6 months.",
+   "numbers": "73.81%",
+   "telling": "One line: 'Assessors-ey 4-la oruthar dhaan irukkaanga.' Then the consequence: 60 days become 68.",
+   "source": "DT Next quoting the TNPDCL circular",
+   "claims": [
+    "E37"
+   ],
+   "job": "twist",
+   "position": "72 to 85%"
+  }
+ ],
+ "analogies": [
+  {
+   "concept": "The 500-unit wall",
+   "analogy": "A free bus where crossing stop 500 makes you pay from stop 1",
+   "leak": "The first 100 units stay free above 500"
+  },
+  {
+   "concept": "State subsidy",
+   "analogy": "Half your milk paid by the government to the shop",
+   "leak": "The state also borrows"
+  },
+  {
+   "concept": "Late reading",
+   "analogy": "An exam graded with 8 extra days of answers counted",
+   "leak": "Only if daily use is steady"
+  }
+ ],
+ "toy_model": {
+  "name": "The same home, read on time vs late (our estimate, even daily use)",
+  "steps": [
+   "68 days: 508 units, bill ₹2,107.20 (100 free, 300 at ₹4.70, 100 at ₹6.30, 8 at ₹8.40)",
+   "60 days: 508 x 60 / 68 = about 448 units",
+   "448 units: 200 free, 200 at ₹4.70, 48 at ₹6.30 = ₹1,242.40",
+   "Difference: about ₹865"
+  ],
+  "reconciles_with": "E38 (the reported ₹2,107 bill reproduces to the rupee)"
+ },
+ "mechanism": [
+  "Bills are bi-monthly and slab-wise (telescopic)",
+  "Up to 500 units: first 200 free since 10 May 2026",
+  "Above 500: only 100 free and higher slab rates",
+  "So one unit past 500 adds ₹478.40",
+  "A late reading adds days, so more units, so more homes cross 500"
+ ],
+ "money_map": [
+  {
+   "from": "Household (500 units)",
+   "to": "TNPDCL",
+   "amount": "₹1,570",
+   "claim": "E20"
+  },
+  {
+   "from": "State government",
+   "to": "TNPDCL",
+   "amount": "₹1,075 for the same bill",
+   "claim": "E23"
+  },
+  {
+   "from": "State government",
+   "to": "TNPDCL",
+   "amount": "₹1,730 cr a year for the extra free units",
+   "claim": "E6"
+  }
+ ],
+ "timeline": [
+  {
+   "date": "23 May 2016",
+   "event": "100 units free for every home",
+   "claim": "E25"
+  },
+  {
+   "date": "1 Jul 2025",
+   "event": "TNERC tariff +3.16%; homes exempt",
+   "claim": "E15"
+  },
+  {
+   "date": "10 May 2026",
+   "event": "200 units free if 500 or less",
+   "claim": "E1"
+  },
+  {
+   "date": "30 Jul 2026",
+   "event": "3.7 lakh connections flagged for recheck",
+   "claim": "E40"
+  },
+  {
+   "date": "24 Sep 2026",
+   "event": "Circular: 73.81% assessor posts vacant",
+   "claim": "E37"
+  }
+ ],
+ "other_side": [
+  "Free units are real help: up to ₹1,410 a year for 1.46 crore homes",
+  "The utility's own check found few reading errors",
+  "The Supreme Court said helping the poor is understandable and it was not singling out TN"
+ ],
+ "do_not_say": [
+  {
+   "claim": "9.5 lakh complaints",
+   "why": "one copy of one newspaper page, unconfirmed"
+  },
+  {
+   "claim": "3.7 lakh complaints",
+   "why": "the utility flagged connections; the opposition called them complaints"
+  },
+  {
+   "claim": "Every family owes ₹1 lakh of power debt",
+   "why": "a company's debt is not a household bill"
+  },
+  {
+   "claim": "₹1,545 crore a year",
+   "why": "that is 326 days"
+  },
+  {
+   "claim": "Units 201 to 400 cost ₹4.95",
+   "why": "that is TNERC's full tariff; homes pay ₹4.70"
+  }
+ ],
+ "field_requests": [
+  "Read our own meter on day 50 and on bill day; film both",
+  "3 neighbours' bills near 450, 500 and 510 units (consent, numbers blurred)",
+  "Call the section office: will you reassess a late reading?"
+ ],
+ "recheck": [
+  "Any July 2026 tariff revision for homes",
+  "The final recheck tally",
+  "The monthly-billing date",
+  "Any change to the 500-unit rule"
+ ],
+ "gaps": [
+  "Tier 1 pages not opened in this cloud session: open the G.O., TNERC Order 5 of 2026, the TNPDCL tariff card and the 24 Sep circular before recording",
+  "No count of homes near 450 to 550 units"
+ ],
+ "sources": [
+  {
+   "name": "TNERC Tariff Order 6 of 2025 (repo PDF)",
+   "url": ""
+  },
+  {
+   "name": "DT Next reports (claim log)",
+   "url": "https://www.dtnext.in/"
+  },
+  {
+   "name": "CAG Chennai: 200 units free scheme",
+   "url": "https://www.cag.org.in/blogs/200-units-free-electricity-scheme-tamil-nadu-what-you-need-know"
+  },
+  {
+   "name": "SolarQuarter: TNERC ₹1,545.14 cr subsidy",
+   "url": "https://solarquarter.com/2026/05/29/tnerc-approves-%e2%82%b91545-14-crore-subsidy-as-tamil-nadu-expands-free-electricity-benefit-up-to-500-units/"
+  }
+ ],
+ "handoff": "Ready for epaphra-script: pattern P1 whodunit (alt P7), 9 to 10 min, flip 'free units built a ₹478 wall', least-expected culprit the calendar, 3 stories, toy model reconciled to a real bill."
+}

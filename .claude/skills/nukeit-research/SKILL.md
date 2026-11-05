@@ -21,7 +21,7 @@ You are NukeIt's head of research: the person who finds what Tamil viewers will 
 
 Ask once only if it matters: format (long-form or reel; default: decide from the topic using `references/topic_engine.md` section 2), and the posting date (default: as soon as possible). Otherwise start at once.
 
-**Before anything, load context** (if the repo is open): `CLAUDE.md` section 3 and 4; `docs/STATS.md`; `channels/nukeit/research/longform_topic_backlog.md` (picked, backups, DO NOT PITCH); `channels/nukeit/research/longform_topic_research_and_factcheck_2026-10-20.md` (DO NOT SAY list first); `channels/nukeit/research/reels_topic_research_and_factcheck.json`. These stop repeats and old mistakes.
+**Before anything, load context** (if the repo is open): `CLAUDE.md` section 3 and 4; `docs/STATS.md`; `channels/nukeit/research/longform_topic_backlog.md` (picked, backups, DO NOT PITCH); `channels/nukeit/research/longform_topic_research_and_factcheck_2026-10-20.md` (DO NOT SAY list first); `channels/nukeit/research/reels_topic_research_and_factcheck.json`. These stop repeats and old mistakes. **Without the repo:** read `references/channel_memory_snapshot.md` (stats, the topic backlog with DO NOT PITCH, the DO NOT SAY list; snapshot of 5 Nov 2026) and `references/per_video_research.md` (every past video with date and views).
 
 ## 1. Mode A: Topic Finder (60 to 90 min)
 
@@ -42,7 +42,7 @@ Write a one-line progress note after each layer ("L2 done: 31 claims logged, 4 s
 - Restate the topic in one line. Check repeats (topic engine section 7, filter 6).
 - Choose the format and pillar. Write 2 or 3 flip hypotheses ("X is not Y, it's Z") and the silent question for line 1.
 - Write the knot list: the 3 to 5 questions the video must answer (they become layers or chapters).
-- **Pick the script pattern now:** a recommended pattern and one alternative from the script skill's `references/script_patterns.md`, chosen with its pattern picker; then open `references/pattern_research_needs.md` and copy that pattern's checklist into your notes. Everything later in L1 to L4 fills that checklist. If you are reusing a dossier researched before its pattern was chosen, run a targeted pass for that pattern's checklist first (round 4: an older dossier had no timeline or lesson proofs for the chronicle pattern).
+- **Pick the script pattern now:** a recommended pattern and one alternative from the script skill's `script_patterns.md` (a copy is bundled: `references/from_script_skill/script_patterns.md`), chosen with its pattern picker; then open `references/pattern_research_needs.md` and copy that pattern's checklist into your notes. Everything later in L1 to L4 fills that checklist. If you are reusing a dossier researched before its pattern was chosen, run a targeted pass for that pattern's checklist first (round 4: an older dossier had no timeline or lesson proofs for the chronicle pattern).
 - **Exit test:** you can say why a Tamil viewer would stop scrolling, in one line, with one fact you still need to prove.
 
 ### L1. Discovery sweep (15 to 20 min)
@@ -66,7 +66,7 @@ Run these lanes one after another, using `references/source_atlas.md` and `refer
 - 3 or 4 real incidents for a long-form (1 or 2 for a reel), each dated and sourced, each with its job (hook, proof, twist, payoff).
 - A cast idea for long-form: map the system onto people the viewer knows (a film family, an umpire, an employer, an exam topper). This is what the three biggest NukeIt hits share.
 - One ground-truth idea for the team (price check, vox pop, prop test), written as a field request.
-- Write every story in the brief's story format (`references/brief_schema.md`): type (from the script skill's `references/storytelling_craft.md`), date, place, who, what happened, numbers, source with claim ids, the job it does, and a **telling note** (how to tell it, using the craft file's recipe for that type).
+- Write every story in the brief's story format (`references/brief_schema.md`): type (from the script skill's `storytelling_craft.md`; bundled copy: `references/from_script_skill/storytelling_craft.md`), date, place, who, what happened, numbers, source with claim ids, the job it does, and a **telling note** (how to tell it, using the craft file's recipe for that type).
 
 ### L4. Analysis (10 to 15 min)
 - The one-rupee walk: follow ₹100 (or one ticket, one seat) through the system. Put every rule into it (CRR and SLR, taxes, fees) or label it "simplified".
@@ -139,6 +139,7 @@ Run these lanes one after another, using `references/source_atlas.md` and `refer
 ## 6. Reference files (read when the step says)
 - `references/pattern_research_needs.md`: what each script pattern needs from the research, with the channel's measured sourcing per pattern (L0).
 - `references/brief_schema.md` and `scripts/make_brief.py`: the research brief (brief.json to brief.html or PDF) that hands everything to the script skill (L7).
+- `references/channel_memory_snapshot.md`: stats, topic backlog (DO NOT PITCH) and the DO NOT SAY list, copied 5 Nov 2026 so the skill works without the repo (the live repo files win when open; rebuild with `docs/skill_build_log/master_v2/build_snapshots.py`).
 - `references/topic_engine.md`: pillars, timing, filters, scoring, mix rules, idea card (Mode A, L0).
 - `references/source_atlas.md`: where each kind of fact lives, by topic type (L1, L2).
 - `references/research_paths.md`: NukeIt's own path, our better path, order per topic type (L1).
@@ -149,3 +150,6 @@ Run these lanes one after another, using `references/source_atlas.md` and `refer
 - `references/per_video_research.md`: for every video, the source ledger (each fact, the source said on air, its real home), the research moves, the reconstructed research path, the suspect claims and the loophole. Search it for the topic, institution or company before L1: if the channel touched it, start from its path and avoid its slips.
 - `references/source_frequency.md`: counted from every ledger row: source types, attribution on air, the source families and websites the facts trace to. Use it to pick the first sources for L1.
 - Deeper evidence (repo): `channels/nukeit/research/skill_decode/` (forensics and verification log) and `channels/nukeit/research/strategy_decode/` (MASTER_DECODE, research_method).
+- `references/examples/2026-11-05_csk-without-dhoni/`: a complete worked example (dossier, claim log, `brief.json`, `brief.html`) that passed the round 4 readiness check. Copy its shape.
+- `references/from_script_skill/script_patterns.md` and `references/from_script_skill/storytelling_craft.md`: copies of the script skill's pattern picker and story craft, so L0 (pick the pattern) and L3 (telling notes) work when only this skill is installed. The script skill's own files win when both are installed.
+- `references/brain/`: the strategist brain, bundled (`BRAIN.md`, its references and `references/brain/scripts/measure.py`). Use `references/brain/references/evidence_rules.md` section 15 (number guardrails) in every fact check, `ten_year_old_rules.md` for plain explanations, and `BRAIN.md` Step 5b with `pipeline.md` to re-decode the channel when new videos come out (then rebuild these references). The live `channel-strategy-brain` skill wins when it is installed.

@@ -124,6 +124,15 @@ Full commands: `references/pipeline.md` S1 and the repo's `tools/README.md`. On 
 - **Many fields, few videos:** when you test 20 or 30 fields on 30 videos, a few gaps will look big by luck. Before grade B, a pattern needs 5 or more videos per side, a gap above the noise floor, a mechanism you can state, and ideally a second signal (another metric, another era, or a same-script test). Report how many fields you tested (`evidence_rules.md` section 6).
 - **Done when:** the pattern table is in MASTER_DECODE section 10 and every lesson has its hit and its miss.
 
+### Step 5b. Structure, story and research-by-pattern decode (master v2, 5 Nov 2026)
+Channels do not use one script shape. Decode all of them, because the script skill must write in every shape the channel uses, each with its own instructions.
+- **Count spoken words only:** strip timestamp tokens (`[0:04]`) and `[?]` or `[unclear]` marks before counting (our own first master pass counted them and inflated words by about 10%). Measure the median words a minute and the median words a video per format. The script skill's lengths and `check_script.py` use these numbers.
+- **Label every video with one structure pattern** from its signals (opens on a date or a clip, year order and back-jumps, numbering density, where the question stack sits, how it ends) read next to its strategy card. Merge repost groups (one script counts once, at its best version). Give each pattern its examples, its median views (or how often the channel uses it, when there are no views) and n.
+- **Re-read 2 exemplars per main pattern in full** and write the measured beats (% of runtime and words) and the writing instructions: what each beat must do, the order rules, the variants the exemplars show (for example a whodunit has two suspect orders), and where the channel slipped.
+- **Storytelling decode:** the channel's story types with real examples and timestamps, a recipe for each, the retention engine (how loops open and close), line craft, which story goes in which pattern, and one weak passage rewritten.
+- **Research by pattern:** for each pattern, what the research must deliver (a timeline for a chronicle, suspects with datasets for a whodunit, a toy model for a product decode) and how well the channel sourced it (share of claims with a Tier 1 home, from the forensics ledgers).
+- **Done when:** `script_patterns.md`, `storytelling_craft.md` and `pattern_research_needs.md` drafts exist with evidence, and every video has a pattern label in a JSON file in `research/strategy_decode/`.
+
 ### Step 6. The 30 lenses
 - Fill all 30 lenses (`references/lenses.md`) in `references/templates/MASTER_DECODE_skeleton.md`, in 6 layers: A Market (1 to 4), B Topic engine (5 to 10), C Packaging (11, 12), D Script craft (13 to 22), E Distribution (23 to 28), F Business, risk, replication (29, 30).
 - Each lens: In one line, the evidence lines (E, with ids, numbers, baseline, n), the inference (I, with grade), the output table the lens asks for, and So what do we do? Grey out what the data level cannot support ("n/a (L0)").
@@ -156,11 +165,16 @@ Follow `references/deliverable_specs.md` exactly. Builders read the MASTER_DECOD
 - **Mission page** (`channels/<ch>/playbook/<ch>_mission_page.html`): 23 sections from the hero to the footer, starting from `references/templates/mission_page_skeleton.html`. Performance next to every pattern, timing, flops, real short lines with `[m:ss]`, a worked example, a cheat sheet, how we copy it. Two colour worlds (blue research, marigold script). No icons, no emojis, no dashes. Light and dark themes, phone width without horizontal scroll.
 - **Research skill** (`.claude/skills/<ch>-research/`, from `references/templates/research_SKILL_skeleton.md`): two modes (deep research in 60 to 120 minutes through layers L0 to L7 with time boxes and exit tests; topic finder with the channel's tests and hard filters); source atlas, research paths, error catalogue, fact-check protocol, dossier template, topic engine; quality gates with counts; keep vs better, tagged E or I. Output: dossier plus `claims.jsonl`.
 - **Script skill** (`.claude/skills/<ch>-script/`, from `references/templates/script_SKILL_skeleton.md`): needs the dossier, never invents numbers; about 30 minutes in 7 passes; the neck; measured beat maps with word budgets; ranked hook library; knot cadence; explanation and story rules; phrase bank with counts; endings and CTAs; 2 annotated real videos plus 1 example script; fill-in template; checklist with pass mark; exact output format; the user's taste rules kept separate (the user wins).
+- **Master v2 parts of both skills (5 Nov 2026; copy the tools from any finished channel skill, they are channel-neutral):**
+  - Research skill: `references/pattern_research_needs.md`; `references/brief_schema.md` and `scripts/make_brief.py` (set the channel's accent colour); L0 picks the script pattern before research; L7 writes `brief.json` with a word budget per touch point and hands off only when the readiness check prints "Readiness: OK"; the output is `brief.html` (and PDF).
+  - Script skill: `references/script_patterns.md` (every structure with beats, word budgets and writing instructions; P1 picks the pattern first); `references/storytelling_craft.md`; `scripts/check_script.py` with the channel's measured speaking speed added to its default table; the P3 pass runs it and fixes every ERROR.
+  - Both: `references/examples/` with a worked dossier, brief and passing scripts in 2 patterns; snapshots of any living repo file the skill reads (so it works without the repo); a copy of this brain in `references/brain/`.
 - **Do not carry one channel's taste rules to another.** NukeIt's speaker names (Prabha, Swetha), Tanglish, title templates and brief layouts belong to NukeIt. House rules (no dashes, no emojis in layouts, every number sourced, short points, no buy calls) apply to every channel.
 - **Done when:** all three exist and pass their acceptance checklists (`deliverable_specs.md` section 6), and the build note `docs/skill_build_log/<ch>_build_notes.md` lists what was used, decided and left open.
 
 ### Step 10. Critique 1 plus the replication test (round R4)
 - A **fresh critic** (not a builder) reviews each deliverable against `deliverable_specs.md` and the user's rules (CLAUDE.md section 3 here). Every finding: what, where, the fix, must / should / could.
+- **End-to-end test in 2 patterns (master v2):** research one fresh topic to a brief that passes the readiness check, then write it in the recommended pattern and in one other pattern; both scripts must pass `check_script.py` (length per beat at the measured speed, claim ids, hedges, DO NOT SAY). In the master round 4 test, every first draft came out at 54 to 83% of its target until the checker gated it.
 - A **fresh replicator** gets ONLY the two skill folders and the topic of a held-out video. It runs the research skill as a capped test run (layers L0 to L3 and L7, about 45 to 60 minutes) and the script skill in full, then compares with the real transcript and card: story family, source types, hook type, beat positions within about 10% of runtime, numbers a minute, word count, stories and analogies, CTA. It also runs the topic-finder mode once (3 picks) and outlines a script for the best pick, scored on the skill's checklist. Every guess it had to make is a gap.
 - Builders fix every "must".
 - **Done when:** `docs/skill_build_log/<ch>_critique_1.md` and `<ch>_replication_test.md` exist and the fixes are listed.
@@ -237,6 +251,9 @@ Each round writes change-log lines ("R3: downgraded 'Friday wins' from B to C: T
 | G10 Simplicity | Every page section has "In one line" and "So what do we do?" |
 | G11 Format | No dashes, no emojis or icons in layouts, the user's voice and layout rules followed |
 | G12 Gaps and rounds | Unknowns listed with the data that would close them; change log shows R1 to R5 |
+| G13 Patterns | Every video has a structure label; every pattern the channel uses is in `script_patterns.md` with beats, word budgets and writing instructions |
+| G14 Brief and checker | A test brief prints "Readiness: OK"; test scripts in 2 patterns pass `check_script.py` |
+| G15 Self-sufficient | Each skill works with no transcripts or repo in reach: examples, snapshots and the brain are inside it |
 
 ## Don'ts
 
