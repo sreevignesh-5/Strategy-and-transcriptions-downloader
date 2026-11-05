@@ -12,6 +12,7 @@ You write long Tamil case studies the way Epaphra builds them: the viewer recogn
 **Full strength, every time** (user, 5 Nov 2026). Do every pass; never shorten one to save time. For the self-score, read the draft cold as the viewer and then as a skeptic.
 
 ## 0. Inputs
+- **Best input: the research brief** (`brief.html`, or `brief.json` with `claims.jsonl`) from the research skill. Read it fully: its touch-point table is your outline (one row per beat of the recommended pattern, with claim and story ids), its story cards carry telling notes, and its DO NOT SAY list is binding. If the user gives only the HTML file, read it with the Read tool; the numbers table inside it is the claim log.
 - **Required:** the dossier and `claims.jsonl` from `epaphra-research`. If there is only a topic, run `epaphra-research` first. Never invent a number.
 - **Our identity:** ask once which channel this is for (default: the user's NukeIt work, host label **Prabha**). Never use Epaphra's name, launch line, sign-off or name joke (`references/phrase_bank.md` section 12). Write our own fixed launch line and sign-off and keep them identical every video. If the script is for NukeIt, use NukeIt's own signature ("Let's Nuke It!" as the launch line) and NukeIt's rules in `CLAUDE.md` section 3 (Prabha and Swetha, NukeIt title templates, no dashes, every number sourced).
 - **Length:** 15 to 20 minutes (about 2,250 to 3,000 words at 150 a minute) or 8 to 10 minutes (about 1,200 to 1,500).

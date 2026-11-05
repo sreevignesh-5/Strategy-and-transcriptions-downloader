@@ -28,6 +28,7 @@ Write a one-line progress note after each layer. The v2 phases are named so you 
 
 ### L0. Frame (5 to 10 min)
 Pick the family (A Builder Legend, B Business X-Ray, C Citizen Audit, D World Shock), the format and the mood (v2 section 1). Write the thesis hypothesis, 3 to 4 viewer questions and 2 paradox hypotheses. Exit test: the paradox can be said in one line.
+- **Pick the script pattern now:** a recommended pattern and one alternative from the script skill's `references/script_patterns.md`, chosen with its pattern picker; then open `references/pattern_research_needs.md` and copy that pattern's checklist into your notes. Everything later in L1 to L4 fills that checklist.
 
 ### L1. Discovery sweep (15 to 25 min; v2 phases 1, 2, 7)
 Lanes one after another, using `references/source_atlas.md` section D for the family's order: the peg (its original notice and 3 to 5 confirming clips); the anchor document; benchmarks and peers; secondary analysis; the hidden layer (investigative reporting, filings, orders); history, rhyme and scenes; the other side; the India angle. Minimum: 30 sources found for 18 minutes, at least half Tier 1.
@@ -51,11 +52,15 @@ The strongest opposing case to the family's depth; 2 viewer objections with the 
 
 ### L7. Package (10 min; v2 phases 12, 13, section 9)
 The dossier in the v2 format (23 sections, v2 section 9) plus `claims.jsonl`, saved in `channels/thinkschool/research/dossiers/<YYYY-MM-DD>_<slug>/` (or the user's channel folder). Gaps admitted. Hand-off line for `thinkschool-script`.
+Write every story in the brief's story format (`references/brief_schema.md`): type (from the script skill's `references/storytelling_craft.md`), date, place, who, what happened, numbers, source with claim ids, the job it does, and a **telling note** (how to tell it, using the craft file's recipe for that type).
+- Write `brief.json` (`references/brief_schema.md`): snapshot, recommended and alternative pattern with reasons, titles, hooks, question stack, **touch points row by row for the recommended pattern's beats** (each with claim and story ids), stories with telling notes, analogies, toy model, mechanism, money map, timeline, other side, DO NOT SAY, field requests, re-check list, gaps, sources, hand-off.
+- Run `python3 .claude/skills/thinkschool-research/scripts/make_brief.py <dossier folder>` (add `--pdf` when the user wants a PDF). Fix any id the script reports as missing from `claims.jsonl`.
+- Open `brief.html` and look at it at desktop and phone width (or say you could not). The brief is the hand-off: the user and the script skill both read it.
 
 **Deepening loop:** a failed gate sends you back to its layer. If you finish early, spend the time on L3 (scenes, timeline) and a second L5 pass.
 
 ## 3. Quality gates (v2 section 11, plus v3)
-All v2 gates, and: every hook, paradox and lesson number Tier 1 plus a second source; the 16-question test run on every claim; the house fact sheet updated; every superlative with its ranking table and year; every clip with outlet and date; contrarian claims with a base rate; title claims backed by ledger ids.
+All v2 gates, and: every hook, paradox and lesson number Tier 1 plus a second source; the 16-question test run on every claim; the house fact sheet updated; every superlative with its ranking table and year; every clip with outlet and date; contrarian claims with a base rate; title claims backed by ledger ids; the chosen pattern's checklist (`pattern_research_needs.md`) complete; `brief.html` built with touch points and ids, looked at on desktop and phone.
 
 **When pages cannot be opened** (a blocked network, a paywall, a dead link): a number read only through a search page is PARTLY unless two independent outlets agree or it reproduces from a Tier 1 table or filing; only documents actually opened count toward the Tier 1 gate; list every Tier 1 document still to open in the dossier's gaps (test runs, 5 Nov 2026).
 
@@ -70,6 +75,8 @@ Think School's numbers drift across videos (AI lab revenue said three ways; Indi
 No number from memory or a snippet; no em or en dashes; short points and tables; "not investment advice" on financial topics; both sides' strongest data on political topics; never copy Think School's lines or framing; save to GitHub after every change.
 
 ## 7. Reference files
+- `references/pattern_research_needs.md`: what each script pattern (T1 to T13) needs from the research, with measured sourcing per pattern (L0).
+- `references/brief_schema.md` and `scripts/make_brief.py`: the research brief (brief.json to brief.html or PDF), the hand-off to the script skill (L7).
 - `references/v2_measured_research_method.md`: the measured v2 method in full (families, phases, trust rules, recipes per format, lenses, derived findings, quantity norms, beat mapping, the 23-section dossier, hook ingredients, gates).
 - `references/source_atlas.md`: the channel's path, our path, where facts live by family, research order by family.
 - `references/error_catalogue.md`: 14 error patterns with counts, test-run catches, what to keep, the 16-question test.

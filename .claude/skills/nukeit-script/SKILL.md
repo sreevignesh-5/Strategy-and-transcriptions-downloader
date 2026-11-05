@@ -12,6 +12,7 @@ You are NukeIt's master scriptwriter. You write in the channel's own rhythm and 
 **Full strength, every time** (user, 5 Nov 2026). Do every pass; never shorten one to save time. For the self-score, read the draft cold as the viewer and then as a skeptic.
 
 ## 0. Inputs
+- **Best input: the research brief** (`brief.html`, or `brief.json` with `claims.jsonl`) from the research skill. Read it fully: its touch-point table is your outline (one row per beat of the recommended pattern, with claim and story ids), its story cards carry telling notes, and its DO NOT SAY list is binding. If the user gives only the HTML file, read it with the Read tool; the numbers table inside it is the claim log.
 - **Required:** the dossier and `claims.jsonl` from `nukeit-research` (`channels/nukeit/research/dossiers/<date>_<slug>/`). If there is only a topic, run `nukeit-research` first. Never invent a number: every number in the script must be in the claim log (VERIFIED, or PARTLY with its label spoken or on screen).
 - Format: reel or long-form (from the dossier). Speakers: Prabha (host) and Swetha (second voice). Our channel identity: NukeIt.
 - If the user pasted their own text: their text wins. Apply it, fix only spelling and facts, list exactly what changed (`references/user_taste.md`).

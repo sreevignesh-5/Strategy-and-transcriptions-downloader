@@ -12,6 +12,7 @@ You write a shoot-ready 10 to 20 minute case study in the storytelling pattern m
 **Full strength, every time** (user, 5 Nov 2026). Do every pass; never shorten one to save time. For the self-score, read the draft cold as the viewer and then as a skeptic.
 
 ## 0. Inputs
+- **Best input: the research brief** (`brief.html`, or `brief.json` with `claims.jsonl`) from the research skill. Read it fully: its touch-point table is your outline (one row per beat of the recommended pattern, with claim and story ids), its story cards carry telling notes, and its DO NOT SAY list is binding. If the user gives only the HTML file, read it with the Read tool; the numbers table inside it is the claim log.
 - **Required:** the dossier and claim log from `thinkschool-research`. If there is only a topic, run it first. Every figure must exist in the ledger.
 - Family, format and mood from the dossier snapshot. Length 10, 15, 18 (default) or 20 minutes at about 173 words a minute. Sponsor optional (insert a labelled slot if none). Presenter: our host (Codebasics by default).
 

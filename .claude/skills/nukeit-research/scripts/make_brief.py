@@ -1,0 +1,219 @@
+#!/usr/bin/env python3
+"""Turn a research brief (brief.json + claims.jsonl) into one self-contained HTML page (and optionally a PDF).
+
+The same script ships in nukeit-research, epaphra-research and thinkschool-research.
+The HTML is what the script skills read: it holds the recommended pattern, the beat-by-beat
+touch points, every story with telling notes, the analogies, the numbers with status and source,
+the other side, DO NOT SAY, field requests and sources.
+
+usage:
+  python3 make_brief.py <folder>            # reads <folder>/brief.json and <folder>/claims.jsonl, writes <folder>/brief.html
+  python3 make_brief.py <folder> --pdf      # also writes brief.pdf (needs Playwright with Chromium; otherwise open the HTML and print to PDF)
+
+The schema is in references/brief_schema.md. Missing sections are skipped, never invented.
+"""
+import html, json, os, re, sys
+
+ACCENT = {'nukeit': '#c2410c', 'epaphra': '#0f766e', 'thinkschool': '#1d4ed8'}
+STATUS_CLASS = {'VERIFIED': 'ok', 'PARTLY': 'warn', 'UNVERIFIED': 'bad', 'FAILED': 'bad'}
+
+
+def clean(x):
+    """Escape and remove em or en dashes (house rule)."""
+    s = '' if x is None else str(x)
+    s = s.replace('—', ', ').replace('–', ' to ')
+    return html.escape(s)
+
+
+def ids(xs):
+    return ' '.join(f'<span class="id">{clean(i)}</span>' for i in (xs or []))
+
+
+def load_claims(folder):
+    p = os.path.join(folder, 'claims.jsonl')
+    out = []
+    if os.path.exists(p):
+        for ln in open(p, encoding='utf-8'):
+            ln = ln.strip()
+            if ln:
+                out.append(json.loads(ln))
+    return out
+
+
+def section(title, body, sid):
+    return f'<section id="{sid}"><h2>{clean(title)}</h2>{body}</section>' if body else ''
+
+
+def table(head, rows):
+    if not rows:
+        return ''
+    th = ''.join(f'<th>{clean(h)}</th>' for h in head)
+    tr = ''.join('<tr>' + ''.join(f'<td>{c}</td>' for c in r) + '</tr>' for r in rows)
+    return f'<div class="tw"><table><thead><tr>{th}</tr></thead><tbody>{tr}</tbody></table></div>'
+
+
+def ul(items):
+    return '<ul>' + ''.join(f'<li>{i}</li>' for i in items) + '</ul>' if items else ''
+
+
+def render(b, claims):
+    ch = b.get('channel', 'nukeit')
+    acc = ACCENT.get(ch, '#334155')
+    parts = []
+    # Snapshot
+    snap = [('Format', b.get('format')), ('Length', b.get('length')), ('Label', b.get('label')), ('Posting window', b.get('window')),
+            ('Peg', b.get('peg')), ('The flip', b.get('flip')), ('Silent question for line 1', b.get('silent_question')),
+            ('Viewer decision', b.get('viewer_decision'))]
+    rows = ''.join(f'<div class="kv"><div class="k">{clean(k)}</div><div class="v">{clean(v)}</div></div>' for k, v in snap if v)
+    parts.append(section('Snapshot', f'<div class="kvs">{rows}</div>', 'snapshot'))
+    # Patterns
+    pats = b.get('patterns', [])
+    if pats:
+        cards = ''.join(f'<div class="card"><div class="tag">{"Recommended" if i == 0 else "Alternative"}</div>'
+                        f'<h3>{clean(p.get("id", ""))} {clean(p.get("name", ""))}</h3><p>{clean(p.get("why", ""))}</p></div>' for i, p in enumerate(pats))
+        parts.append(section('Script pattern', f'<div class="grid">{cards}</div><p class="note">Pattern definitions: the script skill\'s references/script_patterns.md.</p>', 'pattern'))
+    # Titles and hooks
+    if b.get('titles'):
+        parts.append(section('Title options', ul([clean(t) for t in b['titles']]), 'titles'))
+    if b.get('hooks'):
+        parts.append(section('Hook options', table(['Type', 'Line', 'Claims'], [[clean(h.get('type')), clean(h.get('text')), ids(h.get('claims'))] for h in b['hooks']]), 'hooks'))
+    if b.get('questions'):
+        parts.append(section('Question stack (the knots)', '<ol>' + ''.join(f'<li>{clean(q)}</li>' for q in b['questions']) + '</ol>', 'questions'))
+    # Touch points: the outline the script skill follows
+    tp = b.get('touch_points', [])
+    if tp:
+        parts.append(section('Touch points, beat by beat (the script outline)',
+                             table(['Beat', 'Where', 'What to use', 'Claims', 'Stories'],
+                                   [[f'<b>{clean(t.get("beat"))}</b>', clean(t.get('at')), clean(t.get('use')), ids(t.get('claims')), ids(t.get('stories'))] for t in tp]), 'touchpoints'))
+    # Stories
+    st = b.get('stories', [])
+    if st:
+        cards = []
+        for s in st:
+            meta = ' | '.join(clean(x) for x in (s.get('type'), s.get('date'), s.get('place'), s.get('job'), s.get('position')) if x)
+            cards.append(f'<div class="card story"><div class="tag">{clean(s.get("id"))}</div><h3>{clean(s.get("title"))}</h3>'
+                         f'<p class="meta">{meta}</p><p><b>What happened:</b> {clean(s.get("what"))}</p>'
+                         + (f'<p><b>Who:</b> {clean(s.get("who"))}</p>' if s.get('who') else '')
+                         + (f'<p><b>Numbers:</b> {clean(s.get("numbers"))}</p>' if s.get('numbers') else '')
+                         + f'<p class="tell"><b>How to tell it:</b> {clean(s.get("telling"))}</p>'
+                         f'<p class="src">Source: {clean(s.get("source"))} {ids(s.get("claims"))}</p></div>')
+        parts.append(section('Story bank (real, dated; composites labelled)', f'<div class="grid">{"".join(cards)}</div>', 'stories'))
+    # Analogies, toy model, mechanism, money map, timeline
+    if b.get('analogies'):
+        parts.append(section('Analogy kit', table(['Concept', 'Analogy', 'Where it leaks'], [[clean(a.get('concept')), clean(a.get('analogy')), clean(a.get('leak'))] for a in b['analogies']]), 'analogies'))
+    tm = b.get('toy_model')
+    if tm:
+        body = f'<p><b>{clean(tm.get("name"))}</b></p>' + '<ol>' + ''.join(f'<li>{clean(x)}</li>' for x in tm.get('steps', [])) + '</ol>'
+        if tm.get('reconciles_with'):
+            body += f'<p class="note">Reconciles with: {clean(tm["reconciles_with"])}</p>'
+        parts.append(section('Toy model / worked example', body, 'toy'))
+    if b.get('mechanism'):
+        parts.append(section('Mechanism, step by step', '<ol>' + ''.join(f'<li>{clean(x)}</li>' for x in b['mechanism']) + '</ol>', 'mechanism'))
+    if b.get('money_map'):
+        parts.append(section('Money map (who pays whom)', table(['From', 'To', 'Amount', 'Claim'], [[clean(m.get('from')), clean(m.get('to')), clean(m.get('amount')), ids([m.get('claim')] if m.get('claim') else [])] for m in b['money_map']]), 'moneymap'))
+    if b.get('timeline'):
+        parts.append(section('Timeline', table(['Date', 'Event', 'Claim'], [[clean(t.get('date')), clean(t.get('event')), ids([t.get('claim')] if t.get('claim') else [])] for t in b['timeline']]), 'timeline'))
+    # Numbers
+    if claims:
+        rows = []
+        for c in claims:
+            stt = str(c.get('status', '')).split()[0] if c.get('status') else ''
+            cls = STATUS_CLASS.get(stt, 'warn')
+            src = clean(c.get('source', ''))
+            url = c.get('url', '')
+            if url and url.startswith('http'):
+                src = f'<a href="{html.escape(url)}">{src}</a>'
+            rows.append([f'<span class="id">{clean(c.get("id"))}</span>', clean(c.get('claim')), clean(c.get('number', c.get('value', ''))),
+                         f'<span class="st {cls}">{clean(c.get("status"))}</span>', src, clean(c.get('published', '')), clean(c.get('note', c.get('notes', ''))) ])
+        parts.append(section(f'Numbers ({len(claims)} claims; only VERIFIED, or PARTLY with its label, go on air)',
+                             table(['Id', 'Claim', 'Number', 'Status', 'Source', 'Date', 'Note'], rows), 'numbers'))
+    # Other side, DNS, field, recheck, gaps, sources
+    if b.get('other_side'):
+        parts.append(section('The other side', ul([clean(x) for x in b['other_side']]), 'otherside'))
+    if b.get('do_not_say'):
+        parts.append(section('DO NOT SAY', table(['Claim', 'Why'], [[clean(d.get('claim')), clean(d.get('why'))] for d in b['do_not_say']]), 'dns'))
+    if b.get('field_requests'):
+        parts.append(section('Field requests (planned)', ul([clean(x) for x in b['field_requests']]), 'field'))
+    if b.get('recheck'):
+        parts.append(section('Re-check before recording', ul([clean(x) for x in b['recheck']]), 'recheck'))
+    if b.get('gaps'):
+        parts.append(section('Gaps (admitted)', ul([clean(x) for x in b['gaps']]), 'gaps'))
+    if b.get('sources'):
+        items = []
+        for s in b['sources']:
+            n, u = clean(s.get('name')), s.get('url', '')
+            items.append(f'<a href="{html.escape(u)}">{n}</a>' if u.startswith('http') else n)
+        parts.append(section('Sources', ul(items), 'sources'))
+    if b.get('handoff'):
+        parts.append(section('Hand-off to the script skill', f'<p class="handoff">{clean(b["handoff"])}</p>', 'handoff'))
+
+    nav = ''.join(f'<a href="#{sid}">{lbl}</a>' for sid, lbl in (('snapshot', 'Snapshot'), ('pattern', 'Pattern'), ('touchpoints', 'Touch points'), ('stories', 'Stories'),
+                                                                   ('numbers', 'Numbers'), ('dns', 'Do not say'), ('sources', 'Sources')))
+    title = clean(b.get('topic', 'Research brief'))
+    sub = clean(f"{b.get('channel_name', ch)} research brief, checked on {b.get('checked_on', '')}")
+    return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{title}</title><style>
+:root{{--bg:#fafaf9;--fg:#1c1917;--mut:#57534e;--line:#e7e5e4;--card:#fff;--acc:{acc};--ok:#15803d;--warn:#b45309;--bad:#b91c1c}}
+@media (prefers-color-scheme:dark){{:root{{--bg:#0c0a09;--fg:#f5f5f4;--mut:#a8a29e;--line:#292524;--card:#1c1917}}}}
+*{{box-sizing:border-box}}body{{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}}
+header{{padding:28px 16px 18px;border-bottom:4px solid var(--acc);max-width:1100px;margin:0 auto}}h1{{margin:0 0 6px;font-size:1.7rem}}
+.sub{{color:var(--mut)}}nav{{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 16px;display:flex;gap:14px;flex-wrap:wrap;z-index:5}}
+nav a{{color:var(--acc);text-decoration:none;font-weight:600;font-size:.9rem}}main{{max-width:1100px;margin:0 auto;padding:0 16px 60px}}
+section{{margin:28px 0}}h2{{font-size:1.2rem;border-left:4px solid var(--acc);padding-left:10px}}h3{{margin:4px 0 6px;font-size:1.05rem}}
+.grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}}.card{{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}}
+.tag{{display:inline-block;font-size:.75rem;font-weight:700;color:var(--acc);text-transform:uppercase;letter-spacing:.04em}}
+.meta,.src,.note{{color:var(--mut);font-size:.9rem}}.tell{{background:color-mix(in srgb,var(--acc) 8%,transparent);border-radius:8px;padding:8px}}
+.kvs{{display:grid;gap:8px}}.kv{{display:grid;grid-template-columns:220px 1fr;gap:10px;border-bottom:1px solid var(--line);padding:6px 0}}.k{{color:var(--mut);font-weight:600}}
+.tw{{overflow-x:auto}}table{{border-collapse:collapse;width:100%;font-size:.92rem}}th,td{{border:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}}
+th{{background:var(--card)}}td{{overflow-wrap:anywhere}}.id{{display:inline-block;font:600 .78rem ui-monospace,monospace;background:var(--line);border-radius:4px;padding:1px 5px;margin:1px}}
+.st{{font-weight:700;font-size:.8rem}}.ok{{color:var(--ok)}}.warn{{color:var(--warn)}}.bad{{color:var(--bad)}}a{{color:var(--acc)}}
+.handoff{{font-weight:600}}@media (max-width:640px){{.kv{{grid-template-columns:1fr}}h1{{font-size:1.35rem}}}}
+@media print{{nav{{display:none}}body{{font-size:11pt}}.card{{break-inside:avoid}}}}
+</style></head><body><header><h1>{title}</h1><div class="sub">{sub}</div></header><nav>{nav}</nav><main>{"".join(parts)}</main></body></html>'''
+
+
+def main():
+    if len(sys.argv) < 2:
+        print(__doc__)
+        sys.exit(1)
+    folder = sys.argv[1]
+    b = json.load(open(os.path.join(folder, 'brief.json'), encoding='utf-8'))
+    claims = load_claims(folder)
+    out = os.path.join(folder, 'brief.html')
+    page = render(b, claims)
+    open(out, 'w', encoding='utf-8').write(page)
+    used = set(re.findall(r'"(C\d+|E\d+|T\d+)"', json.dumps(b)))
+    known = {c.get('id') for c in claims}
+    missing = sorted(used - known)
+    print(f'wrote {out}' + (f'; WARNING: brief cites ids not in claims.jsonl: {missing}' if missing else ''))
+    if '--pdf' in sys.argv:
+        try:
+            from playwright.sync_api import sync_playwright
+            with sync_playwright() as p:
+                br = p.chromium.launch()
+                pg = br.new_page()
+                pg.goto('file://' + os.path.abspath(out))
+                pg.pdf(path=os.path.join(folder, 'brief.pdf'), format='A4', print_background=True, margin={'top': '12mm', 'bottom': '12mm', 'left': '10mm', 'right': '10mm'})
+                br.close()
+            print('wrote brief.pdf')
+        except Exception:
+            # Fallback: Node Playwright (npm global), then a plain message
+            import subprocess, shutil
+            js = ("const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage();"
+                  "await p.goto('file://'+process.argv[1]);await p.pdf({path:process.argv[2],format:'A4',printBackground:true,"
+                  "margin:{top:'12mm',bottom:'12mm',left:'10mm',right:'10mm'}});await b.close();})();")
+            env = dict(os.environ)
+            try:
+                root = subprocess.run(['npm', 'root', '-g'], capture_output=True, text=True).stdout.strip() if shutil.which('npm') else ''
+                env['NODE_PATH'] = root
+                r = subprocess.run(['node', '-e', js, os.path.abspath(out), os.path.join(os.path.abspath(folder), 'brief.pdf')], env=env, capture_output=True, text=True, timeout=120)
+                if r.returncode == 0:
+                    print('wrote brief.pdf (node playwright)')
+                else:
+                    raise RuntimeError(r.stderr[-200:])
+            except Exception as e:
+                print(f'PDF skipped ({e.__class__.__name__}); open brief.html in a browser and print to PDF')
+
+
+if __name__ == '__main__':
+    main()

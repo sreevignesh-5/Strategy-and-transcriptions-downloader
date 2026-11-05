@@ -35,6 +35,7 @@ Write a one-line progress note after each layer.
 ### L0. Frame (5 to 10 min)
 - The household sentence or scene, the viewer decision, the flip hypothesis ("Most think X. Actually Y. It matters because Z."), the story frame (from `epaphra-script`), 3 to 5 viewer questions, the long loop to hold.
 - Repeat check against the 41 videos.
+- **Pick the script pattern now:** a recommended pattern and one alternative from the script skill's `references/script_patterns.md`, chosen with its pattern picker; then open `references/pattern_research_needs.md` and copy that pattern's checklist into your notes. Everything later in L1 to L4 fills that checklist.
 - Exit test: a Tamil viewer would recognise the scene in 10 seconds.
 
 ### L1. Discovery sweep (15 to 25 min)
@@ -49,6 +50,7 @@ Minimum: 20 sources found for a 15 to 20 minute video (12 for 8 to 10 minutes), 
 - 4 to 6 real, dated incidents (who, what, when, where), each with a job (hook, proof, emotion, twist, payoff).
 - A composite character, if the frame needs one, marked as a composite with the real data it rests on (Epaphra says so on air; we must too).
 - The field plan: 2 to 3 proofs only we can show (calls, a visit, a small experiment, an expert) with exact questions.
+- Write every story in the brief's story format (`references/brief_schema.md`): type (from the script skill's `references/storytelling_craft.md`), date, place, who, what happened, numbers, source with claim ids, the job it does, and a **telling note** (how to tell it, using the craft file's recipe for that type).
 
 ### L4. Analysis (10 to 15 min)
 - The household model: per ₹100, one tea shop, one glass of water, cost per km; real rates; recomputed; reconciled with the national figure.
@@ -69,6 +71,9 @@ Minimum: 20 sources found for a 15 to 20 minute video (12 for 8 to 10 minutes), 
 
 ### L7. Package (10 min)
 Fill `references/dossier_and_protocol.md` section 2, save `dossier.md` and `claims.jsonl`, write the gaps, end with the hand-off line.
+- Write `brief.json` (`references/brief_schema.md`): snapshot, recommended and alternative pattern with reasons, titles, hooks, question stack, **touch points row by row for the recommended pattern's beats** (each with claim and story ids), stories with telling notes, analogies, toy model, mechanism, money map, timeline, other side, DO NOT SAY, field requests, re-check list, gaps, sources, hand-off.
+- Run `python3 .claude/skills/epaphra-research/scripts/make_brief.py <dossier folder>` (add `--pdf` when the user wants a PDF). Fix any id the script reports as missing from `claims.jsonl`.
+- Open `brief.html` and look at it at desktop and phone width (or say you could not). The brief is the hand-off: the user and the script skill both read it.
 
 **Deepening loop:** a failed gate sends you back to its layer. Finished early? Spend the time on L3 (stories, field plan) and a second L5 pass, where Epaphra is weakest.
 
@@ -85,6 +90,8 @@ Fill `references/dossier_and_protocol.md` section 2, save `dossier.md` and `clai
 | Other side and the accused's reply | yes | yes |
 | Sponsor or partner noted and quarantined | yes | yes |
 | 15-question error test on every claim | yes | yes |
+| The chosen pattern's checklist (`pattern_research_needs.md`) complete | yes | yes |
+| `brief.html` built, touch points with ids, looked at on desktop and phone | yes | yes |
 
 ## 4. Keep (what Epaphra does well) and beat (what we fix)
 **Keep (E):** personal stakes (all 10 hits); the household sentence (Dark skin 486,051); visible field proof (Leader 289,174, Chess 315,785, Heart 263,819); household rupee models (the ₹300 UPI cap maths); facts and allegations kept apart with the reply (Gadkari segment); admitting gaps on camera.
@@ -97,6 +104,8 @@ Fill `references/dossier_and_protocol.md` section 2, save `dossier.md` and `clai
 - When the work is for NukeIt, its rules in `CLAUDE.md` section 3 also apply. Save to GitHub after every change.
 
 ## 6. Reference files
+- `references/pattern_research_needs.md`: what each script pattern needs from the research, with measured sourcing per pattern (L0).
+- `references/brief_schema.md` and `scripts/make_brief.py`: the research brief (brief.json to brief.html or PDF), the hand-off to the script skill (L7).
 - `references/topic_engine.md`: formula, six tests, pillars, angles, pipes, timing, titles, validation, idea card.
 - `references/source_atlas.md`: Epaphra's path, our path, where facts live by topic type.
 - `references/error_catalogue.md`: 12 error patterns, test-run catches, what to keep, the 15-question test.

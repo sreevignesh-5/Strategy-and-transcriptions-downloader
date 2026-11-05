@@ -42,6 +42,7 @@ Write a one-line progress note after each layer ("L2 done: 31 claims logged, 4 s
 - Restate the topic in one line. Check repeats (topic engine section 7, filter 6).
 - Choose the format and pillar. Write 2 or 3 flip hypotheses ("X is not Y, it's Z") and the silent question for line 1.
 - Write the knot list: the 3 to 5 questions the video must answer (they become layers or chapters).
+- **Pick the script pattern now:** a recommended pattern and one alternative from the script skill's `references/script_patterns.md`, chosen with its pattern picker; then open `references/pattern_research_needs.md` and copy that pattern's checklist into your notes. Everything later in L1 to L4 fills that checklist.
 - **Exit test:** you can say why a Tamil viewer would stop scrolling, in one line, with one fact you still need to prove.
 
 ### L1. Discovery sweep (15 to 20 min)
@@ -65,6 +66,7 @@ Run these lanes one after another, using `references/source_atlas.md` and `refer
 - 3 or 4 real incidents for a long-form (1 or 2 for a reel), each dated and sourced, each with its job (hook, proof, twist, payoff).
 - A cast idea for long-form: map the system onto people the viewer knows (a film family, an umpire, an employer, an exam topper). This is what the three biggest NukeIt hits share.
 - One ground-truth idea for the team (price check, vox pop, prop test), written as a field request.
+- Write every story in the brief's story format (`references/brief_schema.md`): type (from the script skill's `references/storytelling_craft.md`), date, place, who, what happened, numbers, source with claim ids, the job it does, and a **telling note** (how to tell it, using the craft file's recipe for that type).
 
 ### L4. Analysis (10 to 15 min)
 - The one-rupee walk: follow ₹100 (or one ticket, one seat) through the system. Put every rule into it (CRR and SLR, taxes, fees) or label it "simplified".
@@ -87,6 +89,9 @@ Run these lanes one after another, using `references/source_atlas.md` and `refer
 ### L7. Package (10 min)
 - Fill `references/dossier_template.md`. Save `dossier.md` and `claims.jsonl` in `channels/nukeit/research/dossiers/<YYYY-MM-DD>_<slug>/`.
 - Write the gaps honestly. End with the hand-off line for `nukeit-script`.
+- Write `brief.json` (`references/brief_schema.md`): snapshot, recommended and alternative pattern with reasons, titles, hooks, question stack, **touch points row by row for the recommended pattern's beats** (each with claim and story ids), stories with telling notes, analogies, toy model, mechanism, money map, timeline, other side, DO NOT SAY, field requests, re-check list, gaps, sources, hand-off.
+- Run `python3 .claude/skills/nukeit-research/scripts/make_brief.py <dossier folder>` (add `--pdf` when the user wants a PDF). Fix any id the script reports as missing from `claims.jsonl`.
+- Open `brief.html` and look at it at desktop and phone width (or say you could not). The brief is the hand-off: the user and the script skill both read it.
 
 **Deepening loop:** if any exit test or gate fails, go back to the layer that owns it. Do not hand off early. If the work is truly complete before 60 minutes on a long-form, spend the rest on L3 (more real stories) and L5 (a second skeptical pass), which is where NukeIt itself is weakest.
 
@@ -104,6 +109,8 @@ Run these lanes one after another, using `references/source_atlas.md` and `refer
 | Safety fact where money or health is involved | yes | yes |
 | Error test (15 questions) run on every claim | yes | yes |
 | Repeat check against all NukeIt videos, Shorts and the backlog | yes | yes |
+| The chosen pattern's checklist (`pattern_research_needs.md`) complete | yes | yes |
+| `brief.html` built, every touch point with ids, looked at on desktop and phone | yes | yes |
 
 ## 4. What NukeIt does well (keep) and what we do better
 
@@ -129,6 +136,8 @@ Run these lanes one after another, using `references/source_atlas.md` and `refer
 - Save work to GitHub after every change (CLAUDE.md section 5).
 
 ## 6. Reference files (read when the step says)
+- `references/pattern_research_needs.md`: what each script pattern needs from the research, with the channel's measured sourcing per pattern (L0).
+- `references/brief_schema.md` and `scripts/make_brief.py`: the research brief (brief.json to brief.html or PDF) that hands everything to the script skill (L7).
 - `references/topic_engine.md`: pillars, timing, filters, scoring, mix rules, idea card (Mode A, L0).
 - `references/source_atlas.md`: where each kind of fact lives, by topic type (L1, L2).
 - `references/research_paths.md`: NukeIt's own path, our better path, order per topic type (L1).
