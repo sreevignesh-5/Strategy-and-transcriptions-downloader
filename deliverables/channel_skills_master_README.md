@@ -10,6 +10,7 @@ One download with every skill for **NukeIt**, **Epaphra** and **Think School**, 
 | `claude_ai_upload/` | The same 7 skills, one zip each, for uploading in the Claude app. |
 | `mission_pages/` | The NukeIt and Epaphra mission pages (open in a browser). |
 | `sample_outputs/` | 3 research briefs (HTML and PDF) and 6 scripts made with these skills. |
+| `NEW_CHANNEL_PIPELINE.md` | The rulebook for adding any new channel, from transcripts to finished skills (in the GitHub repo it runs from one prompt). |
 
 ## The 7 skills
 

@@ -18,7 +18,7 @@ docs/claude_memory/ in the repo is the master copy of these memory notes. The lo
 
 **Save rule (user, 23 Oct 2026):** after EVERY change, push to GitHub without asking: the changed files, a PROJECT_HISTORY entry, any new preference in CLAUDE.md + docs/claude_memory (+ local memory), and fresh chat copies via `python tools/export_chat.py` (archive/chats/). The user wants the chat history and memory on GitHub so another computer can pull everything.
 
-**Channels:** one folder per channel in channels/ (nukeit/, thinkschool/). A new channel = copy channels/_template/ to channels/<name>/, fill its README, add it to channels/README.md.
+**Channels:** one folder per channel in channels/ (nukeit/, thinkschool/, epaphraa/). A new channel = copy channels/_template/ to channels/<name>/, fill its README, add it to channels/README.md. For a new channel's transcripts and skills, follow docs/NEW_CHANNEL_PIPELINE.md end to end (tools/new_channel_skills.py, channels/skills_registry.json, build_snapshots.py, build_zip.py); the user only gives the channel and link (user request, 9 Nov 2026).
 
 **Working copy:** this desktop chat's folder (Desktop\Transcription download) is NOT the repo (it only keeps audio/ and vocals/). Work in a clone: if none exists, `git clone -c core.longpaths=true https://github.com/sreevignesh5/Nuke-strategy-and-transcriptions-downloader <scratchpad>/repo`, then pull, edit, push there. Direct GitHub use without a local folder: Claude Code on the web (claude.ai/code).
 

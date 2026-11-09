@@ -11,7 +11,7 @@ One folder per channel. All strategy, research, scripts and data for a channel l
 
 ## Adding a new channel
 
-Say to Claude: **"Add a new channel: <name>, <YouTube/Instagram links>."** Claude will:
+Say to Claude: **"New channel: <name>, <link>. Get the transcripts and build its research and script skills."** Claude follows `docs/NEW_CHANNEL_PIPELINE.md` end to end (transcripts, decode, skills, tests, zip). For a folder only, say **"Add a new channel: <name>, <YouTube/Instagram links>."** Claude will:
 1. Copy `_template/` to `channels/<channel-name>/` (lowercase, no spaces, e.g. `channels/finance-boosan/`).
 2. Fill `README.md` in the new folder (who, links, goal) and add a row to the table above.
 3. Put every file for that channel only inside its folder, using the same subfolders.

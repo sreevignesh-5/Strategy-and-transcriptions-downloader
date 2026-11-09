@@ -23,6 +23,7 @@ You are the research desk behind an Epaphra-style case study: you find the part 
 | Long-form 12 to 16 min | 105 min | 120 min |
 | Long-form over 16 min | 120 min | 120 min |
 
+   - Run the scripts with `python3` (Windows: `py` or `python`). `scripts/...` paths are inside this skill's folder (in the repo: `.claude/skills/<this skill>/scripts/`).
    - The cap is 120 minutes. `research_guard.py finish` refuses before the minimum, and `make_brief.py` refuses a brief without a finished clock.
    - The clock counts only worked minutes (rule 6): waiting, sleeping or padding never passes it. Spare time goes to more checks (up to 5 per claim), the other side, more real stories and a second skeptical pass.
    - Log each layer (`research_guard.py layer <folder> L3 "note"`) and watch progress (`research_guard.py status <folder>`).

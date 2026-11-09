@@ -1,0 +1,78 @@
+{
+ "zip_name": "channel_skills_master_2026-11-05",
+ "brain": "channel-strategy-brain",
+ "kit": {
+  "research": [
+   "research_guard.py",
+   "make_brief.py"
+  ],
+  "research_refs": [
+   "brief_schema.md"
+  ],
+  "script": [
+   "check_script.py"
+  ]
+ },
+ "channels": [
+  {
+   "slug": "nukeit",
+   "name": "NukeIt",
+   "folder": "channels/nukeit",
+   "research": "nukeit-research",
+   "script": "nukeit-script",
+   "mission_page": "channels/nukeit/playbook/nukeit_mission_page.html",
+   "example_dossier": "channels/nukeit/research/dossiers/2026-11-05_csk-without-dhoni",
+   "example_tag": "nukeit_csk",
+   "example_scripts": [
+    "channels/nukeit/scripts/longform/CSK_Without_Dhoni_Script_DRAFT.md",
+    "channels/nukeit/scripts/reels/drafts/Reel_CSK_Dhoni_TEST_DRAFT.md"
+   ],
+   "snapshot_recipes": [
+    "nukeit_memory"
+   ],
+   "copy_files": [
+    {
+     "from": "tools/make_script_pdf.py",
+     "to": "nukeit-script/scripts/make_script_pdf.py"
+    }
+   ]
+  },
+  {
+   "slug": "epaphra",
+   "name": "Epaphra",
+   "folder": "channels/epaphraa",
+   "research": "epaphra-research",
+   "script": "epaphra-script",
+   "mission_page": "channels/epaphraa/playbook/epaphra_mission_page.html",
+   "example_dossier": "channels/epaphraa/research/dossiers/2026-11-05_tn-free-200-units",
+   "example_tag": "epaphra_style_eb_bill",
+   "example_scripts": [
+    "channels/nukeit/scripts/longform/Who_Made_Your_EB_Bill_P1_DRAFT.md",
+    "channels/nukeit/scripts/longform/The_500_Unit_Wall_Script_DRAFT.md"
+   ],
+   "snapshot_recipes": [],
+   "copy_files": []
+  },
+  {
+   "slug": "thinkschool",
+   "name": "Think School",
+   "folder": "channels/thinkschool",
+   "research": "thinkschool-research",
+   "script": "thinkschool-script",
+   "mission_page": null,
+   "example_dossier": "channels/thinkschool/research/dossiers/2026-11-05_pvr-inox-popcorn",
+   "example_tag": "thinkschool_style_pvr_inox",
+   "example_scripts": [
+    "channels/thinkschool/scripts/longform/PVR_INOX_Comeback_T1_DRAFT.md",
+    "channels/thinkschool/scripts/longform/PVR_INOX_Popcorn_Script_DRAFT.md"
+   ],
+   "snapshot_recipes": [],
+   "copy_files": [
+    {
+     "from": "channels/thinkschool/research/house_fact_sheet.md",
+     "to": "thinkschool-research/references/house_fact_sheet_snapshot.md"
+    }
+   ]
+  }
+ ]
+}

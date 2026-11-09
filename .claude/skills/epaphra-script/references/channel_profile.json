@@ -1,0 +1,7 @@
+{
+ "channel": "epaphra",
+ "name": "Epaphra",
+ "wpm_longform": 163,
+ "longform_median_words": 2649,
+ "note": "Measured 5 Nov 2026 on spoken words only, 41 videos. Scripts in NukeIt identity: pass --wpm 152."
+}

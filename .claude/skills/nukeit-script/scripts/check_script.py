@@ -26,6 +26,12 @@ What it checks (all found as real errors in the round 4 test drafts):
 Exit code 1 when there is an error, so it can gate a pipeline.
 """
 import json, os, re, sys
+# Windows consoles and pipes may not be UTF-8: never crash on the rupee sign or Tamil text.
+for _stream in (sys.stdout, sys.stderr):
+    try:
+        _stream.reconfigure(encoding='utf-8', errors='replace')
+    except Exception:
+        pass
 
 ID = r'\b([CET]\d{1,3})\b'
 HEDGES = ('says', 'said', 'say ', 'reported', 'reports', 'our maths', 'our math', 'by our', 'about', 'around', 'kittathatta',
@@ -125,9 +131,9 @@ def load_brief(folder):
 
 
 def main():
-    if len(sys.argv) < 2:
+    if len(sys.argv) < 2 or sys.argv[1] in ('-h', '--help'):
         print(__doc__)
-        sys.exit(1)
+        sys.exit(0 if len(sys.argv) > 1 else 1)
     path = sys.argv[1]
     folder = sys.argv[sys.argv.index('--brief') + 1] if '--brief' in sys.argv else None
     text = open(path, encoding='utf-8').read()
@@ -137,8 +143,18 @@ def main():
     b, claims = load_brief(folder)
     # Measured median speaking speeds (spoken words per minute of video, timestamp marks removed, master round 4):
     # NukeIt reels 140, NukeIt long-form 152, Epaphra 163, Think School 173.
+    # Any channel: the script skill's own references/channel_profile.json holds its measured numbers
+    # (the brain writes one for every new channel). A brief may carry "wpm" too. --wpm wins over both.
     ch = str(b.get('channel', '')).lower() or next((c for c in ('thinkschool', 'epaphra', 'nukeit') if c in path.lower()), '')
-    default = 140 if reel else {'thinkschool': 173, 'epaphra': 163, 'nukeit': 152}.get(ch, 152 if tanglish else 173)
+    prof = {}
+    pp = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'references', 'channel_profile.json')
+    if os.path.exists(pp):
+        prof = json.load(open(pp, encoding='utf-8'))
+    known = {'thinkschool': 173, 'epaphra': 163, 'nukeit': 152}
+    lf = b.get('wpm') or (prof.get('wpm_longform') if (not ch or prof.get('channel') == ch) else None) or known.get(ch) or (152 if tanglish else 173)
+    default = (prof.get('wpm_reel') or 140) if reel else lf
+    reel_lo, reel_hi = prof.get('reel_words', [100, 130])
+    reel_median = prof.get('reel_median_words', 107)
     wpm = float(sys.argv[sys.argv.index('--wpm') + 1]) if '--wpm' in sys.argv else default
     errs, warns, notes = [], [], []
 
@@ -187,8 +203,8 @@ def main():
             length_text = str(pe['length'])
             notes.append(f'Length target taken from pattern {pat}: {length_text}')
     m = None if reel else re.search(r'about ([\d,]+) words', length_text)
-    if reel and not 90 <= total <= 135:
-        warns.append(f'Reel length {total} words: NukeIt reels run a median of 107 spoken words (45 s); aim for 100 to 130.')
+    if reel and not (reel_lo - 10) <= total <= (reel_hi + 5):
+        warns.append(f'Reel length {total} words: this channel\'s reels run a median of {reel_median} spoken words; aim for {reel_lo} to {reel_hi}.')
     if m:
         target = int(m.group(1).replace(',', ''))
         if total_eq < 0.85 * target or total_eq > 1.2 * target:

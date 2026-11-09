@@ -39,6 +39,12 @@ import statistics as st
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
+# Windows consoles and pipes may not be UTF-8: never crash on the rupee sign or Tamil text.
+for _stream in (sys.stdout, sys.stderr):
+    try:
+        _stream.reconfigure(encoding='utf-8', errors='replace')
+    except Exception:
+        pass
 
 # ---------- seed phrase banks (SEEDS: verify against the channel's own transcripts before trusting) ----------
 SEEDS = {

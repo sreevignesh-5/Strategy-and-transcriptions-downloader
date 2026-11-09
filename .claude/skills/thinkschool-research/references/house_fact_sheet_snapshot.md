@@ -1,4 +1,4 @@
-<!-- Snapshot 2026-11-05 of channels/thinkschool/research/house_fact_sheet.md. When the repo is open, use and update the live file. -->
+<!-- Snapshot 2026-11-09 of channels/thinkschool/research/house_fact_sheet.md. When the repo is open, use and update the live file. -->
 # House fact sheet (one value per recurring number)
 
 Used by `thinkschool-research` (and useful for every channel). One row per series: value, definition, period, source, date checked. Update a row only with a newer primary source, and say on air when a number changed from an earlier video. Started 5 Nov 2026 with the values checked during the skills build.

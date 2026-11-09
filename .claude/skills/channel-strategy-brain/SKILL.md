@@ -161,6 +161,7 @@ Then: the top 20 replicable rules (ranked by evidence strength and effect size),
 ## The build (about 30% of the effort)
 
 ### Step 9. Build the three deliverables
+In this repo, start with `python3 tools/new_channel_skills.py <slug> --name "..." --folder channels/<folder> --wpm-longform N ...` (both skill folders, the channel-neutral tools from `tools/skill_kit/`, `references/channel_profile.json`, the registry entry). The whole flow, transcripts to zip: `docs/NEW_CHANNEL_PIPELINE.md`.
 Follow `references/deliverable_specs.md` exactly. Builders read the MASTER_DECODE, the verification file, the cards and at least 5 full transcripts (hits and misses) so they hear the voice themselves.
 - **Mission page** (`channels/<ch>/playbook/<ch>_mission_page.html`): 23 sections from the hero to the footer, starting from `references/templates/mission_page_skeleton.html`. Performance next to every pattern, timing, flops, real short lines with `[m:ss]`, a worked example, a cheat sheet, how we copy it. Two colour worlds (blue research, marigold script). No icons, no emojis, no dashes. Light and dark themes, phone width without horizontal scroll.
 - **Research skill** (`.claude/skills/<ch>-research/`, from `references/templates/research_SKILL_skeleton.md`): two modes (deep research in 60 to 120 minutes through layers L0 to L7 with time boxes and exit tests; topic finder with the channel's tests and hard filters); source atlas, research paths, error catalogue, fact-check protocol, dossier template, topic engine; quality gates with counts; keep vs better, tagged E or I. Output: dossier plus `claims.jsonl`.
@@ -186,8 +187,9 @@ Follow `references/deliverable_specs.md` exactly. Builders read the MASTER_DECOD
 ### Step 12. Polish and save (round R5)
 1. Rule sweep on every new file: `python3 .claude/skills/channel-strategy-brain/scripts/measure.py sweep <paths>` (em and en dashes, emojis), then by eye: no emojis in layouts, quotes under 15 words, no `[unclear]` quotes, every claim tagged, plain words.
 2. Render the mission page at 1280 px and 390 px and look at both (pipeline.md S12 has a headless Chrome command). If you cannot render, say so.
-3. Save per `CLAUDE.md`: a dated entry in `docs/PROJECT_HISTORY.md` (what was asked, what was made with paths, open tasks); new user preferences into CLAUDE.md section 3 and `docs/claude_memory/`; `python tools/export_chat.py`; commit and push (branch check per CLAUDE.md section 6); confirm in one line ("Saved to GitHub."). Subagents never run git. With no CLAUDE.md (another repo), save the files and tell the user where they are.
-4. **Reply to the user:** the answer (short), the 3 deliverable paths, how many rounds ran, and the open questions. Very short, unless they ask for detail.
+3. Package: set the channel's `example_dossier`, `example_scripts` and `mission_page` in `channels/skills_registry.json`, then run `python3 docs/skill_build_log/master_v2/build_snapshots.py` and `build_zip.py`, and test the skill folders from a copy outside the repo.
+4. Save per `CLAUDE.md`: a dated entry in `docs/PROJECT_HISTORY.md` (what was asked, what was made with paths, open tasks); new user preferences into CLAUDE.md section 3 and `docs/claude_memory/`; `python tools/export_chat.py`; commit and push (branch check per CLAUDE.md section 6); confirm in one line ("Saved to GitHub."). Subagents never run git. With no CLAUDE.md (another repo), save the files and tell the user where they are.
+5. **Reply to the user:** the answer (short), the 3 deliverable paths, how many rounds ran, and the open questions. Very short, unless they ask for detail.
 
 ---
 

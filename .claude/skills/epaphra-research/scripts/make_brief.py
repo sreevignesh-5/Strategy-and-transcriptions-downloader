@@ -22,6 +22,12 @@ and the beat word budgets add up to the target length. Fix every GAP before scri
 import html, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from research_guard import claim_state, independent_agreeing, elapsed_min, active_minutes, work_share   # the hard research rules (5 Nov 2026)
+# Windows consoles and pipes may not be UTF-8: never crash on the rupee sign or Tamil text.
+for _stream in (sys.stdout, sys.stderr):
+    try:
+        _stream.reconfigure(encoding='utf-8', errors='replace')
+    except Exception:
+        pass
 
 ACCENT = {'nukeit': '#c2410c', 'epaphra': '#0f766e', 'thinkschool': '#1d4ed8'}
 STATUS_CLASS = {'VERIFIED': 'ok', 'PARTLY': 'warn', 'UNVERIFIED': 'bad', 'FAILED': 'bad', 'ELIMINATED': 'bad'}
@@ -152,7 +158,7 @@ def readiness(b, claims, log=None):
 
 def render(b, claims, log=None):
     ch = b.get('channel', 'nukeit')
-    acc = ACCENT.get(ch, '#334155')
+    acc = b.get('accent') or ACCENT.get(ch, '#334155')   # a new channel sets "accent" in brief.json
     parts = []
     # Snapshot
     snap = [('Format', b.get('format')), ('Length', b.get('length')), ('Label', b.get('label')), ('Posting window', b.get('window')),
@@ -300,9 +306,9 @@ td::before{{content:attr(data-label);display:block;font-size:.72rem;font-weight:
 
 
 def main():
-    if len(sys.argv) < 2:
+    if len(sys.argv) < 2 or sys.argv[1] in ('-h', '--help'):
         print(__doc__)
-        sys.exit(1)
+        sys.exit(0 if len(sys.argv) > 1 else 1)
     folder = sys.argv[1]
     b = json.load(open(os.path.join(folder, 'brief.json'), encoding='utf-8'))
     claims = load_claims(folder)

@@ -1,0 +1,13 @@
+{
+ "channel": "nukeit",
+ "name": "NukeIt",
+ "wpm_longform": 152,
+ "wpm_reel": 140,
+ "reel_words": [
+  100,
+  130
+ ],
+ "reel_median_words": 107,
+ "longform_median_words": 949,
+ "note": "Measured 5 Nov 2026 on spoken words only (timestamp marks removed): 12 long-form videos, 68 reels."
+}

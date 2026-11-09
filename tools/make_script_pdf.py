@@ -30,6 +30,12 @@ import re
 import sys
 from pathlib import Path
 from xml.sax.saxutils import escape
+# Windows consoles and pipes may not be UTF-8: never crash on the rupee sign or Tamil text.
+for _stream in (sys.stdout, sys.stderr):
+    try:
+        _stream.reconfigure(encoding='utf-8', errors='replace')
+    except Exception:
+        pass
 
 RUPEE = "\u20b9"
 INK = "#15181a"

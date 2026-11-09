@@ -91,6 +91,9 @@ Nuke-strategy-and-transcriptions-downloader/
 │   ├── DATA_INVENTORY.md  every file and what it is
 │   └── claude_memory/     Claude's memory notes (copied into a new account by Prompt 1)
 ├── deliverables/          channel_skills_master_2026-11-05.zip: all 7 skills in one download (with install README)
+├── docs/NEW_CHANNEL_PIPELINE.md   new channel: transcripts to finished skills (one prompt: STARTER_PROMPTS Prompt 15)
+├── channels/skills_registry.json  every channel and its skills (the build tools read it)
+├── tools/new_channel_skills.py    starts a new channel's skills; tools/skill_kit/ holds the shared skill tools
 ├── channels/              one folder per channel (all strategy lives here)
 │   ├── nukeit/
 │   │   ├── briefs/            long-form brief + reels brief (HTML pages)

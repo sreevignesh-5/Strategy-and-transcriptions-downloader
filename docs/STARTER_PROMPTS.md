@@ -18,6 +18,7 @@ If Git or GitHub sign-in is missing, guide me step by step like I'm a beginner. 
 Run "git config user.name". If it is empty, ask me once which name and email to use, then set them for this repo only.
 Then read CLAUDE.md, docs/MASTER_GUIDE.md, docs/PROJECT_HISTORY.md and everything in docs/claude_memory/.
 Copy the docs/claude_memory/ files into your own memory folder so you remember them in future chats.
+Set up the skills: check that Python 3 runs (on Windows "py" or "python"), then install the PDF extras once: pip install playwright reportlab, then python -m playwright install chromium. Confirm the 7 skills in .claude/skills/ load (nukeit, epaphra and thinkschool research and script, and channel-strategy-brain), and run python3 .claude/skills/nukeit-script/scripts/check_script.py --help to prove the tools work. For transcription work, run the setup script in tools/ (tools/README.md) only when I ask for it.
 Then tell me in 5 short lines: what this project is, what's done, and what's next. Ask me what I want to do.
 ```
 
@@ -30,6 +31,7 @@ Read CLAUDE.md, docs/PROJECT_HISTORY.md and docs/MASTER_GUIDE.md Part 10, run gi
 ## Prompt 3: Write a NukeIt reel script
 
 ```
+Use the nukeit-research skill (Deep Research, hard rules: clock, 3 to 5 checks per fact) on <TOPIC> for a reel, then the nukeit-script skill on its brief.
 Read channels/nukeit/playbook/nukeit_scripting_playbook.md and the finished scripts in channels/nukeit/scripts/reels/.
 Write a reel script on: <TOPIC>.
 NukeIt style, Tanglish, Prabha and Swetha, layers, crisp and info-packed, zigzag lines with gaps.
@@ -114,6 +116,29 @@ If you need exact words, look up the video by its number in channels/thinkschool
 ## Prompt 12: Research a topic Think School style
 
 ```
-Read channels/thinkschool/findings.md section 1.9. Build the 13-step research brief for <TOPIC>.
-Check every number on the web with a source link and date.
+Use the thinkschool-research skill (Deep Research with its hard rules) on <TOPIC>. Give me brief.html and brief.pdf, then save to GitHub.
+```
+
+## Prompt 13: Deep research with a channel skill (any channel)
+
+```
+Use <nukeit|epaphra|thinkschool>-research. Deep research on <TOPIC> for a <reel / N-minute long-form>.
+Follow its HARD RULES: start the research clock, check every fact 3 to 5 times, search until clear, eliminate what stays unclear, and after any HOLD do the DO NOW work at once.
+Give me brief.html and brief.pdf, then save to GitHub.
+```
+
+## Prompt 14: Script from a brief
+
+```
+Use <nukeit|epaphra|thinkschool>-script with the brief in <dossier folder>.
+Pick the pattern, write every beat to its word budget, run scripts/check_script.py until it is clean, then save to GitHub.
+```
+
+## Prompt 15: New channel, from transcripts to skills (one prompt)
+
+```
+New channel: <name>, <YouTube or Instagram link>. Language: <Tamil/Tanglish/English/Hindi>.
+Follow docs/NEW_CHANNEL_PIPELINE.md end to end: get the transcripts, decode the channel with channel-strategy-brain,
+build <slug>-research and <slug>-script with every pattern, the story craft, the hard research rules and the brief,
+test them in 2 patterns, put everything in the zip, save to GitHub and send me the zip.
 ```

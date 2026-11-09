@@ -35,6 +35,12 @@ Independent checks: different publishers or origins. A syndicated copy (PTI, ANI
   reprinted) counts once, under its origin. At least one check of a load-bearing claim is the opened original.
 """
 import argparse, datetime as dt, json, os, sys
+# Windows consoles and pipes may not be UTF-8: never crash on the rupee sign or Tamil text.
+for _stream in (sys.stdout, sys.stderr):
+    try:
+        _stream.reconfigure(encoding='utf-8', errors='replace')
+    except Exception:
+        pass
 
 HEAVY = {'finance', 'policy', 'law', 'health', 'science', 'geopolitics', 'history', 'crime', 'filings'}
 LIGHT = {'business', 'brand', 'marketing', 'culture', 'cinema', 'sports', 'tech', 'trend'}

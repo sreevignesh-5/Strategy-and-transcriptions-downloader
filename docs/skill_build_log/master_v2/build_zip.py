@@ -2,14 +2,15 @@
 """Build the one-download zip of all channel skills (master round 5).
 
 usage: python3 docs/skill_build_log/master_v2/build_zip.py
-Writes deliverables/channel_skills_master_<date>.zip. Run build_snapshots.py first.
+Writes deliverables/<zip_name>.zip (name fixed in channels/skills_registry.json). Run build_snapshots.py first.
 """
-import os, io, zipfile, datetime
+import os, io, json, zipfile
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..'))
 S = os.path.join(ROOT, '.claude', 'skills')
-SKILLS = ['channel-strategy-brain', 'nukeit-research', 'nukeit-script', 'epaphra-research', 'epaphra-script', 'thinkschool-research', 'thinkschool-script']
-today = datetime.date.today().isoformat()
-TOP = f'channel_skills_master_{today}'
+REG = json.load(open(os.path.join(ROOT, 'channels', 'skills_registry.json'), encoding='utf-8'))
+# Registry-driven (9 Nov 2026): the brain, then every registered channel's research and script skill.
+SKILLS = [REG['brain']] + [x for ch in REG['channels'] for x in (ch['research'], ch['script'])]
+TOP = REG['zip_name']          # fixed name: the user wants the same zip name every time
 SKIP = ('__pycache__', '.DS_Store')
 
 
@@ -39,22 +40,19 @@ def skill_zip(name):
 out_dir = os.path.join(ROOT, 'deliverables')
 os.makedirs(out_dir, exist_ok=True)
 out = os.path.join(out_dir, f'{TOP}.zip')
-extras = {
-    'mission_pages/nukeit_mission_page.html': 'channels/nukeit/playbook/nukeit_mission_page.html',
-    'mission_pages/epaphra_mission_page.html': 'channels/epaphraa/playbook/epaphra_mission_page.html',
-}
-for d, tag in (('channels/nukeit/research/dossiers/2026-11-05_csk-without-dhoni', 'nukeit_csk'),
-               ('channels/epaphraa/research/dossiers/2026-11-05_tn-free-200-units', 'epaphra_style_eb_bill'),
-               ('channels/thinkschool/research/dossiers/2026-11-05_pvr-inox-popcorn', 'thinkschool_style_pvr_inox')):
+extras = {}
+for ch in REG['channels']:
+    if ch.get('mission_page') and os.path.exists(os.path.join(ROOT, ch['mission_page'])):
+        extras[f'mission_pages/{os.path.basename(ch["mission_page"])}'] = ch['mission_page']
+    d = ch.get('example_dossier')
     for f in ('brief.html', 'brief.pdf'):
-        extras[f'sample_outputs/briefs/{tag}_{f}'] = os.path.join(d, f)
-for sc in ('channels/nukeit/scripts/longform/CSK_Without_Dhoni_Script_DRAFT.md',
-           'channels/nukeit/scripts/reels/drafts/Reel_CSK_Dhoni_TEST_DRAFT.md',
-           'channels/nukeit/scripts/longform/Who_Made_Your_EB_Bill_P1_DRAFT.md',
-           'channels/nukeit/scripts/longform/The_500_Unit_Wall_Script_DRAFT.md',
-           'channels/thinkschool/scripts/longform/PVR_INOX_Comeback_T1_DRAFT.md',
-           'channels/thinkschool/scripts/longform/PVR_INOX_Popcorn_Script_DRAFT.md'):
-    extras[f'sample_outputs/scripts/{os.path.basename(sc)}'] = sc
+        if d and os.path.exists(os.path.join(ROOT, d, f)):
+            extras[f'sample_outputs/briefs/{ch.get("example_tag", ch["slug"])}_{f}'] = os.path.join(d, f)
+    for sc in ch.get('example_scripts', []):
+        extras[f'sample_outputs/scripts/{os.path.basename(sc)}'] = sc
+for doc in ('docs/NEW_CHANNEL_PIPELINE.md',):
+    if os.path.exists(os.path.join(ROOT, doc)):
+        extras[os.path.basename(doc)] = doc
 
 with zipfile.ZipFile(out, 'w') as z:
     add(z, os.path.join(ROOT, 'deliverables', 'channel_skills_master_README.md'), f'{TOP}/README.md')

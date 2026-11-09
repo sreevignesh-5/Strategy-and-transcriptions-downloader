@@ -15,7 +15,7 @@ Claude Code loads this file automatically at the start of a session when the fol
 3. Refresh the chat copies: `python tools/export_chat.py` (add `--sessions-dir ~/.claude/projects/<slug>` if the opened folder is not the repo). This writes readable copies of the chats into `archive/chats/`.
 4. Commit and push (section 5), then confirm in one line, for example: "Saved to GitHub."
 
-**Channels:** every channel has its own folder in `channels/` (`nukeit/`, `thinkschool/`, ...). When the user gives a new channel, copy `channels/_template/` to `channels/<channel-name>/`, fill its README, add a row to `channels/README.md`, and keep all of that channel's files inside its folder. Shared tools stay in `tools/`, shared docs in `docs/`.
+**Channels:** every channel has its own folder in `channels/` (`nukeit/`, `thinkschool/`, ...). When the user gives a new channel, copy `channels/_template/` to `channels/<channel-name>/`, fill its README, add a row to `channels/README.md`, and keep all of that channel's files inside its folder. Shared tools stay in `tools/`, shared docs in `docs/`. **When the user wants a new channel's transcripts, research skill or script skill, follow `docs/NEW_CHANNEL_PIPELINE.md` end to end** (transcripts, decode with `channel-strategy-brain`, `tools/new_channel_skills.py`, build, 2-pattern test, `channels/skills_registry.json`, `build_snapshots.py`, `build_zip.py`, save, send the zip). The user only gives the channel and its link.
 
 ## 1. What this repo is
 
@@ -45,6 +45,7 @@ The user is not technical and does not use Git. **You (Claude) handle all Git an
 - `channels/thinkschool/`: the Think School files (see `docs/claude_memory/thinkschool-research.md`).
 - `other/`: the recovered Instagram reel transcript (`DeLw2M6mx8n`).
 - `channels/README.md` and `channels/_template/`: the channel list and the starter folder for new channels.
+- `docs/NEW_CHANNEL_PIPELINE.md`: the rulebook for any new channel, from transcripts to finished skills. `channels/skills_registry.json`: every channel and its skills (the build tools read it). `tools/new_channel_skills.py`: starts a new channel's skills. `tools/skill_kit/`: master copies of the channel-neutral skill tools.
 - `deliverables/channel_skills_master_2026-11-05.zip`: the one-download zip of all 7 skills (plus Claude-app upload zips, mission pages, sample briefs and scripts, install README). Rebuild after skill changes: `python3 docs/skill_build_log/master_v2/build_snapshots.py`, then `build_zip.py`. Master v2 logs: `docs/skill_build_log/master_v2/`.
 - `archive/chats/`: readable copies of every chat (refreshed on every save by `tools/export_chat.py`). `archive/*.zip`: the raw session exports.
 - `tools/`: the tools above, setup and cleanup scripts, and the exact package versions that worked.
