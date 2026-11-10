@@ -201,3 +201,101 @@ Format of each card: basics; pattern (structure) and beat map with timestamps; h
 **Claims to check (E):** "about 200 people" first test group (platform statements; check Mosseri's own words); Instagram CEO comments; his follower and email numbers (self-reported).
 
 **Copycat would miss (I):** he refuses to teach what he has not done ("I haven't done that myself, so it's ingenuine for me to give you the playbook"), which raises trust in the rest.
+
+---
+
+## W--tE9w_N_A | How to Become A Master Storyteller (It'll Blow Up Your Business) | ~2026-09-10 | 20.6 min | 4,508 words (219/min) | ~80K views
+
+**Pattern:** P-MASTERCLASS (6 numbered techniques, "for conversion") with a **self-demonstrating spine**: he uses each technique on the viewer and then shows the replay ("if you just rewind to the start of this section, I will demonstrate live").
+
+**Beat map (E):** 0% "Today we're talking about storytelling" + why (business) + 6 techniques + contrast ("stories that entertain vs stories that drive... a purchase") + guarantee + credentials | 3% #1 avatar framing (4 conditions: pain point, competency-matched words, concrete proof, path for more; the 100M circle with a small slice; worked hook: "The fastest way to grow your business on social media is not by going viral... the 3-2-1 conversion strategy... zero to 100K... $100,000 in profit in the first 3 months"; then the hook dissected; 4 pitfalls) | 25% #2 broad to narrow (clarity purification; funnel/upside-down pyramid: context, stakes, strategy, tactics, examples, principles; he replays the section to show it was built in that order = "a little magic trick") | 44% offers (free system, 1:1) | 46% #3 the double aha (one aha earns a save; two ahas earn a follow and a sale; place the CTA right after aha 2, "law of reciprocity"; reveals he engineered the video's own two ahas and CTA) | 58% #4 emotional transformation response (every product sells A to B: Sandcastles, AG1, clothing; 5-step script: aggravate pain, failed traditional method, named new mechanism, real results, offer-ramp CTA; worked example "25 million views... didn't translate into meaningful sales... $55,000 in profit off just 14,000 views... the Conversion Method... Comment method") | 69% #5 double zoom out (over your own shoulder, then god's eye: "what did they say, show, or do that made me trust them"; story: watching Jeremy Haynes, 4 things he does + "bonus number five, he's also kind of a funny guy") | 86% #6 buyer psychology (people risk dollars today for a multiple later; de-risk with client proof, own proof, demonstrated aptitude; he left out his own proof on purpose "so I can make this point hit harder") | 95% close, "Peace."
+
+**Hook (E):** "Today we're talking about storytelling. If you want your videos to perform better and actually move the needle for your business, you need to learn how to tell better stories."
+
+**Frameworks (E):** avatar framing; clarity purification; broad-to-narrow (6 layers); double aha; emotional transformation response (5 steps); double zoom out; buyer psychology (de-risking).
+
+**Shapes (E):** circle of 100M with a slice; funnel / upside-down pyramid; lightbulb; treasure chest of gold; a magnet pulling you in.
+
+**Story craft (I):** the video *is* the example: he announces after the fact that the aha moments and CTA were placed deliberately, which creates a third aha (meta-reveal) and proves aptitude without numbers.
+
+**Copycat would miss (I):** the reveal of his own technique ("I left that out on purpose") turns a lecture into a demonstration; the broad-to-narrow order is also the order of this whole channel's sections.
+
+---
+
+## SJ0OtNuUzls | The BEST & WORST Advice for Growing on Social Media | ~2026-09-10 | 25.6 min | 5,781 words (226/min) | ~87K views
+
+**Pattern:** P-TIER-LIST (each common advice graded S, A, B, C, D or F, then "the nuance" and what to do instead). His first tier-list video ("I haven't actually done an S-tier ranking video").
+
+**Beat map (E):** 0% "best and worst advice... there have never been more people that are sharing horrible content advice that is completely backwards" | 2% credentials, "not going to be the basic stuff", tier list promise | 2% "go more viral" = D tier ("on-target virality equals dollars"; Instagram 0 to ~80K in 4 months, 30,000 emails, 100K revenue) | 11% give everything away free = A tier ("give everything away for free and sell the implementation"; lightbulb moments; 1 to 2% will do it alone) | 20% hooks most important = B tier (4 S's: subject, stakes, speed, super clear; S tier is the idea = topic + angle) | 27% boost your best videos = F tier (paid boosts fill the sample group with people who don't want to be there; "nuke your channel") | 33% use data = S tier (organic as unpaid ads; "data-enabled creativity"; "fish where the fish are") | 45% copy word for word = F tier ("you are an imposter... by definition") | 52% pick a low-competition niche = D tier (start with a skill) | 58% no CTAs = F tier (native embed CTA) | 65% jump on trending formats = C tier (Kumar method vs tier-list format) | 73% more time = better = C tier (return on time is a bell curve; 4 h/week, 7 videos, 30 to 45 min a rep; creative constraints) | 80% "you are the niche" = D tier ("viewers aren't watching the content for you. They're watching it for them") | 87% hire an editor ASAP = A tier ($50 to $150 a video; first 150 videos self-edited, 4 to 6 h each) | 92% hashtags, posting times = F tier ("fugazi"); the cake = 4 things (topic the viewer cares about, non-obvious insight, a way to apply it, consistency) | 96% format feedback ask, mission (1M business owners x $1M), "Peace."
+
+**Hook (E):** "In this video, I'm going to break down the best and worst advice for growing on social media. Cuz the truth is, there have never been more people that are sharing horrible content advice that is completely backwards."
+
+**Frameworks (E):** tier list as structure; on-target virality; give it free, sell implementation; data-enabled creativity; native embed CTA; return on time bell curve; creative constraints; "let the niche be the niche"; the cake vs the icing (4 things).
+
+**Analogies (E):** fishing where the fish are; organic content = paid ads you don't pay for; lightbulb moments; cake and icing; "fugazi".
+
+**Evidence (E):** his own numbers; pattern claims from SFA members ("dozens and dozens of channels"); boosting mechanism explained with the sample-group model.
+
+**Copycat would miss (I):** the grade is said in the first sentence of each item (an instant verdict the viewer can argue with), then the nuance; he admits changing his mind ("something I've changed my mind on significantly in the last 6 months").
+
+---
+
+## vwlK6MbdAto | How to Use Claude To Grow From 0 to 100K Followers (Full Course) | ~2026-09-10 | 49.2 min | 11,863 words (241/min) | ~54K views
+
+**Pattern:** P-TOOL-WALKTHROUGH at full-course length (a named system with 3 stages run live on screen), plus a **role-play persona** ("Dr. Callaway", a fake LA plastic surgeon) so the viewer sees the system work on a niche he does not know.
+
+**Beat map (E):** 0% promise ("entire content workflow from strategy and topics to formats, hooks, scripts, edits, and systems... master class") + credentials + roadmap: "the content growth system" = strategy and positioning (5 skills), video workflow (topic, research, format, hook, script, record, edit), learning loop ("content coach") | 2% two things needed (Claude app + Sandcastles MCP; "MCP is just a fancy word for plugin"; no data = "AI slop... Claude is just guessing") | 5% persona set-up ("I would have fixed this nose a long time ago") | 7% skill 1 niche interviewer (avatar, authority statement, pain points, dream outcome, differentiation; "the chair test"; detailed avatar: 52, Brentwood, spent 80K to 200K on Botox) | 15% skill 2 unique positioning builder (7 attributes: topic selection, substance depth, unique stories or proof, avatar specificity, delivery style, storytelling formats, visual format; "multiply them together"; competitor watch list; "positioning wheel") | 33% skill 3 bullseye builder (5 rings from Elizabeth to all beauty; too narrow = few thousand views, too broad = wrong people; **3-2-1 content strategy**: 7 videos = 3 buckets of 2 + 1 "chaos agent"; broad bucket in ring 4, narrow buckets in rings 1 to 3) | 48% skill 4 topic scanner (400 videos, 180 days, top 130, 73 qualified, top 50 doc; "certain niches have certain topic buckets") | 55% skill 5 format finder ("format = how you structure the information + how you visualize it"; matrix of storytelling structures x visual executions; white space "mirror drawing") | 60% recap of 5 steps | 62% SFA offer | 64% persona retired; topic workflow on his own niche (go down the top 50: "do I have something interesting to say... different than the outlier... relevant and valuable for the person I'm trying to attract"; picks #11 "video scripting architecture"; brain dump with voice) | 71% research = searching other social videos (his winners, top 50, global database), not open web; "substance sheet" | 73% honesty block: "one-shotting writing with Claude is the final frontier... 80 to 90% of the way there"; outputs: 3 text hooks, 3 spoken hooks, 2 scripts | 79% hook engine (power phrase cloud: "physically cannot scroll away", "hypnotizes the scroll") | 82% **how he really writes**: sort own videos by outlier score, read the transcript with "show sections", scan own hooks for "psychology-driven power phrases", rewrite variants ("too corny. Delete"), copy rhythm and sequence never words | 89% record and edit = model a winning video (angles, distance, light, text position, cadence) | 91% learning loop: dashboard audit by topic, hook, format, script tactic ("storytelling is seeming to drop"); channel coach skill | 96% cadence: strategy every 30 days, topic workflow every video, coach every 7 days | 98% SFA pitch, Callaway Marketing IG "0 to 75,000 followers in like 4 months... 30,000 email subs and over a 100,000 in attributable revenue", "every video feel like a completely free course".
+
+**Hook (E):** "In this video, I'm going to explain how to use Claude to grow faster on any social media platform. And this will cover the entire content workflow from strategy and topics to formats, hooks, scripts, edits, and systems."
+
+**Frameworks (E):** content growth system (3 stages); 7 positioning attributes; bullseye (5 rings); 3-2-1 content strategy with a chaos agent; topic scanner top 50; format = structure x visual; substance sheet; power phrases; learning loop (30 / per video / 7 days).
+
+**Shapes and analogies (E):** bullseye rings colour coded; positioning wheel; matrix (structure rows, visual columns); funnel ("come down the funnel"); MCP as a bridge or plug-in; "AI slop".
+
+**Research method shown (E):** his research = outlier videos (own channel sorted by outlier score, competitor watch list, global database), then transcripts and section maps; the web is not his main source. Avatar answers drive every later step.
+
+**Offers (E):** Sandcastles (product he built) throughout; SFA mid-roll at 62% and close; free skills in the description.
+
+**Claims to check (E):** Callaway Marketing IG 0 to 75K in 4 months (self-reported; elsewhere "0 to ~80K"); 30,000 email subs; 100K attributable revenue; Sandcastles database size ("hundreds of thousands of the top creators").
+
+**Copycat would miss (I):** he openly admits the tool's limit three times ("I'll say this for the third time"), which makes the rest believable; the persona lets a beginner see the method work without expertise; he picks the 11th topic, not the 1st, to model judgment ("you're allowed to pass").
+
+---
+
+## TNEyZxihwno | I Blew Up On Social Media in 100 Days to Prove It's Not Luck (Again) | ~2026-09-10 | 37.8 min | 8,932 words (237/min) | ~42K views
+
+**Pattern:** P-PLAYBOOK-TIMELINE (proof story of his own 100-day channel run, taught as a numbered "six-part blueprint", each step closed with "what I did on my channel").
+
+**Beat map (E):** 0% result first: "grown this new Instagram account to over 60,000 followers... 30,000 emails... over a 100,000 in revenue... first 100 days" + the twist "Of my 85 videos posted, only six... more than 100,000 views. None... more than a million. And that was completely on purpose" | 1% promise ("full six-part blueprint... lead machine") + credentials | 3% set the stage: other channels went "mega viral" 100+ times on purpose, "for conversion... you actually don't want to go mega viral" | 4% step 1 content-audience-offer alignment ("start with the offer and work backwards"; his two offers SFA and Sandcastles; target authority statement gives 4 things: topic buckets, power words, core beliefs, objections; "trust to accrue directionally"; accounting vs pop culture example) | 15% step 2 niche strategic positioning (UPA; "the average viewer only has enough brain space to remember one person per lane"; 7 attributes; he chose 4 of 7: substance, delivery style, visual format, one topic bucket; "creative constraints"; "blue ocean... is actually suffocating"; rule: "if I have to get out of this chair to film something, I will not make that format" cuts 30 layouts to 5) | 31% checkpoint recap of steps 1 and 2 ("30 to 60 minutes on both combined") | 32% step 3 the 3-2-1 strategy (option 1 guess vs option 2 data: 20 to 25 channels between 10K and 250K followers; Sandcastles steps; engagement 2% filter to remove brand deals; top 50 to 100; prompt to Claude; "topics are the load-bearing element... everything else... icing... the 80/20"; the failure arc "200 view jail" then off-niche viral that never converts; his niche: people care about hooks, script writing, storytelling, AI workflows, not ideas or recording; proof: videos 4 to 6 got 88K, 88K, 430K; "10K followers in like 12 days") | 60% step 4 data-driven iterative loop ("I view myself as a time allocator"; paid ad 5x analogy; MCP as bridge; Claude found "if-then" hooks flop, declarative hooks win) | 74% step 5 content systems (4 to 5 h/week for 99 posts; batching; 4 idea pipes: own winners remix, competitor outliers, scroll reactions, customer conversations; script = copy the section structure; record 10 in 45 to 60 min; editors 100 to 150 a video; "pay with time or money") | 90% why he mentions Sandcastles so much (disclosure) | 93% step 6 funnel architecture ("Instagram is a rented platform, email's owned"; 10 to 15K emails a month; ~1% of viewers give an email; "buyer activation flows") | 97% fourth channel over 50K, SFA pitch with scarcity ("fixed number of spots"), "Peace."
+
+**Hook (E):** proof numbers first, then a paradox ("only six... more than 100,000 views... completely on purpose").
+
+**Frameworks (E):** content-audience-offer alignment; target authority statement; UPA with 7 attributes; creative constraints; 3-2-1 with chaos agent; topics = load-bearing; data-driven iterative loop; 4 idea pipes; buyer activation flows.
+
+**Analogies (E):** paid ad returning 5x (put money into the winner); MCP as a bridge; blue ocean that suffocates; rented platform vs owned email; "200 view jail"; icing.
+
+**Evidence (E):** own channel numbers (followers, emails, revenue, views of videos 4 to 6), Claude's analysis of his hooks, "hundreds and hundreds" of business owners (unverified).
+
+**Claims to check (E):** follower count differs across videos (60K here, 65K later in the same video, 75K in the Claude course): all self-reported, flag as self-reported; "~1% of viewers give their email" (his own math: 30K emails / 4 to 4.5M views is ~0.7%).
+
+**Copycat would miss (I):** every abstract step is immediately proven on his own channel ("to close the loop... this is exactly what I did"); the counter-intuitive goal (not going viral) is stated with numbers so it is believed, not argued.
+
+---
+
+## 1ilMGCxJBQY | The NEW Personal Brand Strategy Dominating Social Media in 2026 | ~2026-09-10 | 29.5 min | 6,935 words (235/min) | ~119K views (above Q3)
+
+**Pattern:** P-CONCEPT-COINAGE (names a new goal, "micro famous", defines it with a coined metric, explains "why now" with 3 named shifts) then a 2-step playbook (UPA + 3-2-1) taught on his own channel.
+
+**Beat map (E):** 0% era claim + 3 "you don't need" lines ("You don't need to go mega viral... millions of followers... 10 years. All you need is to become micro famous in your niche") + "this wasn't possible just five years ago... because the algorithms have changed... the only time in history" | 2% promise (why possible, why attractive, exact steps) + credentials | 4% definition: micro fame = "authority density per follower"; two-account comparison (2M sports news vs 50K collectibles expert; "be honest, which... is more valuable?" then flip: "the collectibles account... will out-earn") | 8% red food colouring glass metaphor (each non-trusting follower = clear water; "trust dilution") + quick self-test ("Who is the number one person in this niche that you trust the most? Would they say you?... you don't have a follower problem, you have a density problem") | 12% why now: 3 shifts with coined names: **zero ramp virality** ("new account on Monday... banger on Tuesday... a million views and 10,000 followers by Wednesday"), **automatic targeting**, **unlimited scale** (For You feeds, no follower fatigue) = "Goldilocks conditions" | 19% his proof (no short-form 3 years ago, now 2M followers, famous in 2 categories, 7-figure businesses in both) | 21% free offer shortformsystem.co | 23% case study Pat (backpacking review niche: 0 to 100K across IG and TikTok in 1 year, million-view videos, own brand with a 5-figure launch; "Nobody really knows him outside the backpacking niche") | 26% part 1 UPA (his IG: 0 to 60K in 90 days, ~1,000 followers a day; settlers in the 1850s vs beachfront in Hawaii; 7 attributes each with a social-media example; then his own audit of all 7: AI workflows topic, substance depth (credits Eva of Personal Brand Launch), case studies held back on purpose ("feels sleazy... incongruent"), avatar business owners not enough, delivery style + all black + cinematic set, formats commoditised ("Just look at the Kumar thing"), cinematic visuals vs raw ("Lots of the gurus... It's nonsense") = "one of one"; copied style accrues back to the original; **transpositioning**: borrow from distant niches like "the vintage hat niche"; Sandcastles collections 105) | 69% part 2 3-2-1 (same steps as other videos; competitors 25K to 250K; prompt; 2-week re-evaluation, kill and promote buckets) | 89% three questions left (make the video, build a team, evaluate) mapped to SFA and the Sandcastles dashboard | 95% recap, like, subscribe, comment ask ("I look at those comments to help guide the next video"), "Peace."
+
+**Hook (E):** "We are entering a completely new era in personal brand building... you don't need to go mega viral... All you need is to become micro famous in your niche."
+
+**Frameworks (E):** micro fame; authority density per follower; trust dilution; 3 algorithm shifts (zero ramp virality, automatic targeting, unlimited scale) = Goldilocks conditions; UPA 7 attributes; transpositioning; 3-2-1 with chaos agent.
+
+**Analogies (E):** food colouring glass diluted by water; 1850s settlers vs Hawaii beachfront; moat; "ignorance tax".
+
+**Story types (E):** comparison of two hypothetical accounts; client case study (Pat); own channel audit as a worked example.
+
+**Claims to check (E):** "zero ramp virality... wasn't possible 5 years ago" (check platform changes: TikTok For You and Instagram Reels recommendations to non-followers; Mosseri statements on showing new creators to non-followers); "2 million followers" (self-reported, vs "a million" in the intro: inconsistent within the video).
+
+**Copycat would miss (I):** the self-test question turns the concept into a mirror for the viewer; he admits what he did NOT use (case studies) and why, which teaches judgment, not a checklist. Above-Q3 views came from a big promise to a broad audience (personal brand, "2026"), not a tool tutorial.
