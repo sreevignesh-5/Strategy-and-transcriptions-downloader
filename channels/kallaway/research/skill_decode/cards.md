@@ -1830,3 +1830,122 @@ Format of each card: basics; pattern (structure) and beat map with timestamps; h
 **Claims to check (E):** price arithmetic is garbled in the transcript (never quote); Michelin's guide was created to encourage driving and so tyre sales (true history: first guide 1900); "Michelin is now probably more popular for the... list than... tires" (opinion); Wander follower and list numbers are a 2024 snapshot.
 
 **Copycat would miss (I):** the lowest-viewed video on the channel: a niche company most viewers don't know, no hook, no packaging promise, improvised. Same lesson as our own docs data (famous name + strong visual + one lesson). Keep the **Michelin Guide** story as a true, checked analogy for "own the media", and the exposure-vs-purchase gap for the research skill's audience step.
+
+---
+
+## Aca1lAe0Mgo | Do THIS To Blow Up Your Brand in 2025 (SuperUGC Strategy) | ~2025-11-10 (content dates it to late 2024) | 13.1 min | 2,880 words (220/min) | ~35K views (bottom quartile)
+
+**Pattern:** P-CONCEPT-COINAGE (names "super UGC" and "the internet echo"), old way vs new way, two live TikTok search examples, then a worked plan for a B2B brand (HubSpot).
+**Beat map (E, approximate):** 0% "the most important content growth strategy that I've seen in the last 12 months... I call it super ugc... the internet echo" | 8% old model: organic (aesthetic), influencer ("like spinning a roulette wheel"; "most of these massively followed influencers actually don't have real depth"), UGC on the brand account ("people don't like buying from Brands they like buying from other people") | 30% the shift: interest-based feeds mean any fresh account can go viral; creators post from their own new accounts; Tabs Chocolate derivative accounts ("paying them like 300 bucks a month to post 30 videos"; "for every 40 videos that are duds tabs will have one that goes mega viral"); Andrew Tate's clip army as the same mechanism; the 1-in-40 winner becomes the paid ad | 50% live examples: NZT-48 supplement ("my friend Mo created"; a 4.2M-view video), Tabs accounts with discount codes | 68% drawback: knock-off feel; fix with creators' own names | 72% HubSpot plan: 5 to 10 B2B creators with 1K to 10K followers, $1,000 a month for 8 videos, editor, "40 videos at $300 per video that's a $112,000 experiment" (should be $12,000), KPI = booked sales calls, re-run monthly | 97% "peace"
+
+**Hook (E):** "in this video I'm going to walk through the most important content growth strategy that I've seen in the last 12 months now my prediction is that this framework will become the nucleus for all short form brand strategy in the next 2 to 3 years"
+
+**Frameworks (E):** organic / influencer / UGC buckets; super UGC; internet echo (repeated exposure from many accounts); volume of shots on goal; winners become paid ads; activation metric for B2B.
+
+**Analogies (E):** roulette wheel; tidal wave; echo; marketing army; shots on goal.
+
+**Claims to check (E):** "$112,000 experiment" for 40 x $300 (arithmetic error or caption error: 40 x 300 = 12,000); Tabs "$300 a month... 30 videos" and "1 in 40" (anecdote); Andrew Tate's affiliate clip army (widely reported in 2022: verify before reuse); NZT-48 is a friend's product (undisclosed-interest risk). Undisclosed paid creator accounts can break advertising disclosure rules (check ASCI in India, FTC in the US): our skills must flag this.
+
+**Copycat would miss (I):** a brand-marketing tactic video for a creator audience lands bottom quartile. Useful idea for the research skill: **the internet echo** (the same story seen from many accounts) explains why a topic suddenly feels everywhere; a trend check should count how many independent accounts are covering it. Never recommend undisclosed paid content.
+
+---
+
+## I4bES-sGzdM | Social Media Is Now On 'Easy Mode' (Anyone Can Blow Up in 2025) | ~2025-11-10 (content dates it to late 2024: "700,000 followers", YouTube "about 6 months ago") | 14.1 min | 3,360 words (238/min) | ~89K views (above median)
+
+**Pattern:** P-PENDULUM-SHIFTS (5 shifts "beginners are using to grow way faster"), each shift = what changed, why (psychology or algorithm), what it means for a beginner; one strong metaphor (coconut).
+**Beat map (E, approximate):** 0% "right now is the best time to grow on social media it has never been easier"; claims he tested the 5 patterns on himself | 6% shift 1 **retention editing is dead** ("the flashbangs rapid Cuts screaming colors... people are sick of it"; Life of Riza, Sam Sulek, Ben Kalza); **coconut**: edits are the shell, value is the meat ("by the time a viewer actually breaks through the wall... the video's over") | 25% shift 2 **real value** ("you as the Creator are not the message you are the messenger"; order = **skills, then proof, then content**; confession: "I tried to make content about social media strategy in the past but... I didn't actually know anything"; "YouTube University... zero to hero in just 3 months") | 48% shift 3 **super-duper niche** (audience matching now works because platforms are huge: hypothetical "500,000 people that love watching live knitting"; niche > super niche > super-duper niche: "Tech Hardware content for science teachers"; "the Granny's just want to watch the needles they don't want to hear about Taylor Swift"; his own move to AI-only shorts) | 68% shift 4 **consistency + volume** (multiplier with a tight audience match; competitors are distracted; "the dollars are in the depth and the riches are in the niches") | 82% shift 5 **modern content stack** ("short form for gas YouTube for depth and a newsletter for trust"; beginners pick one, short form first) | 93% recap as his own 5 actions, "peace"
+
+**Hook (E):** "right now is the best time to grow on social media it has never been easier now I study content all day long and I've noticed five patterns that beginners are using to grow way faster than normal"
+
+**Frameworks (E):** shell vs meat (edits vs value); messenger not message; skills > proof > content; niche ladder (niche, super niche, super-duper niche); audience matching at platform scale; consistency multiplier; modern content stack (gas, depth, trust).
+
+**Analogies (E):** coconut shell and meat; builder chiselling a wall; knitting grannies; gas, depth, trust.
+
+**Claims to check (E):** "500,000 people that love watching live knitting" (hypothetical, not data); "zero to hero in just 3 months" (opinion); "hundreds of millions of views" from testing the patterns (self-reported).
+
+**Copycat would miss (I):** same niche/consistency advice as cards 83 and 89 (both bottom quartile) but this one beat the median: the title promises relief ("easy mode", "anyone can"), the coconut gives a picture, and the confession adds proof. For our script skill: one vivid household metaphor per big idea (Tamil version: thengaai shell vs thengaai), and frame shifts as good news for the viewer.
+
+---
+
+## wjQpFgLRSCw | How Steven Bartlett Built a Content Machine That Makes $25M/Year | ~2025-11-10 (content dates it to 2024) | 19.8 min | 4,910 words (248/min) | ~53K views (below median)
+
+**Pattern:** creator case study (famous name + money number in the title) turned into a 5-step playbook (podcast clips for shorts) + 2 "hacks" (fake podcasting, multi-account echo).
+**Beat map (E, approximate):** 0% origin story: "in 2019 he recorded his first episode on a $90 mic in his closet with a blanket over his head... that podcast makes over $2 million a month"; problem: podcasts have no "for you" feed | 10% step 1 **native short-form hooks** (punchy host or guest opening; re-record hooks after the episode "wearing the same clothes") | 25% step 2 **clips must interest the ideal listener** (**share test**: would a fellow marketer forward it; Bartlett's hidden desk button to mark moments; broad questions, then "how did that make you feel" follow-ups: "the best most interesting stories come from the second and third follow-ups") | 42% step 3 **pacing, tone, delivery** (guest selection for energy; Trevor Noah clip; a divorce lawyer clip "got 25 million views"; mirror energy to coax it out) | 52% step 4 **visual text hook** ("THE TRUTH ABOUT ADDICTION" in red: "you're lying if you say you didn't look at that") | 58% step 5 **4K video and clean audio** | 62% newsletter plug | 66% hack: **fake podcasting** (renting a studio and faking a conversation; the **fly-on-the-wall effect**; record remote interviews off-centre) | 80% how shorts feed the show: no CTA, guest name on screen, link in bio: "the bread strategy" (rising tide) | 85% **echo effect**: many DOAC TikTok accounts testing styles | 97% "he's probably making 30 to 50K just in AdSense", "peace"
+
+**Hook (E):** "this is Steven Bartlett he's the host of Diary of a CEO one of the fastest growing podcasts in the world in 2019 he recorded his first episode on a $90 mic in his closet with a blanket over his head"
+
+**Frameworks (E):** 5-step podcast-to-shorts playbook; re-recorded hooks; share test; follow-up questions for clippable moments; energy mirroring; visual text hook; fly-on-the-wall effect; no-CTA "rising tide"; multi-account echo.
+
+**Analogies (E):** therapist follow-ups; fly on the wall; rising tide lifts all boats; echo.
+
+**Claims to check (E):** "in 2019 he recorded his first episode" (The Diary of a CEO began in 2017: likely wrong date); "$2 million a month... 25 million a year" (unverified estimate presented as fact); hidden desk button (verify with a Bartlett interview); divorce lawyer clip "25 million views"; "probably making 30 to 50K just in AdSense" (guess); **fake podcasting** is presented as a growth hack: deceptive to viewers, our skills must never suggest it.
+
+**Copycat would miss (I):** a famous name helped (53K vs his 17K Wander teardown), but the dated origin claim and money number are shaky. For the research skill: every origin-story date and revenue number in a case study must be checked against the subject's own words or filings. Keep the **share test** and the "second and third follow-up" rule.
+
+---
+
+## maS69HnjXME | The NEW Way to Win On Social Media in 2025 | ~2024-11-10 | 19.7 min | 4,641 words (235/min) | ~231K views (top quartile)
+
+**Pattern:** P-PENDULUM-SHIFTS / trend list (6 "gold mines"), led by one big named reframe (**variety shows to TV networks**) with a cold-open montage of news voices saying "a new era".
+**Beat map (E, approximate):** 0% cold open montage ("beginning of a new era... it's a new era with regards to social media"); "in the last 28 days I generated 88 million views" | 3% trend 1 **variety show to TV network** (2008 to 2021 = follower graph, personality-led "variety show"; 2021 TikTok "for you" = topic-led; audience matching: science one day, shopping the next throttles both; "pick one topic and Hammer it"; brands become networks of single-format channels: "When you go to watch the office... you are looking forward to the same characters"; **audience content fit**) | 28% virality blueprint plug | 30% trend 2 **traffic, funnel, product**: the creator in-house as the "traffic person" ("$500,000 a year or more"; legal, sales, HR, accounting "will be AI'd away") | 45% trend 3 **big influencers are in trouble** (bought followers; brands will pay for views and engagement; micro and nano creators 2K to 25K; "reach per unit effort"; personal story: corporate job to "tens of thousands a month") | 60% trend 4 **private communities** ("social media stop being social in 2021 now it's just media it's the new TV"; Patreon, Skool, Circle) | 72% trend 5 **AI**: one-of-one personalised content ("such a lonely world"), an anti-AI "Etsy version of content", human-only feeds; AI may learn taste but not the "wacky stuff on the edge"; AR glasses, voice; "coins in Mario flying in the air" when legacy stacks are disrupted | 90% trend 6 **embedded affiliate programs** (TikTok Shop, YouTube Shopping; link in bio stops mattering; short form is "the gas") | 98% "I go viral 50% of the videos I make", "peace"
+
+**Hook (E):** "social media is entering a brand new era [montage] but the good news is there are a bunch of new ways to win that weren't possible before"
+
+**Frameworks (E):** variety show vs TV network; audience content fit; traffic + funnel + product; reach per unit effort; public feeds vs private islands; human-made as the "Etsy" premium; embedded affiliate commerce.
+
+**Analogies (E):** variety show; TV network and The Office; private islands; Etsy; Mario coins; short form as gas.
+
+**Claims to check (E):** "in the last 28 days I generated 88 million views" (self-reported); "from 2008 to 2021 social platforms worked on a follower graph... in 2021 everything changed" (simplified dating); "big influencers... bought their followers" (generalisation); "I go viral 50% of the videos I make" (self-reported); "legal, sales, HR, accounting... will be AI'd away" (opinion).
+
+**Copycat would miss (I):** top quartile despite being a loose trend list because trend 1 is one sticky picture everyone already understands (a TV channel vs a variety show), opened with a cold-open montage of real news voices. The same "social is now media/TV" idea later hit 1.2M (h_yQswsXwhY) when it got the whole video. Rule for the research skill: find the one familiar picture that explains the shift, and give it the whole video.
+
+---
+
+## t5Z-Q1bg1tU | How To Become A Master Storyteller | ~2024-11-10 (content dates it to early 2024: "500,000 followers", "making content for like 18 months") | 11.2 min | 2,613 words (233/min) | ~3.0M views (the channel's #1 video)
+
+**Pattern:** P-LISTICLE of 6 techniques, short and fast; each technique = one named idea + one famous proof (South Park creators, Gary Provost, Steve Jobs, Christopher Nolan, Epic Gardening) + one tactical rule; his own viral Stanley short dissected as proof.
+**Beat map (E, approximate):** 0% "today we're talking about storytelling if you want your content to perform better you need to learn how to tell better stories"; "six favorite storytelling techniques"; credentials | 3% #1 **the dance** (context and conflict: "oh oh no here comes a conflict"; conflicts open loops, context closes them; Trey Parker and Matt Stone NYU clip: replace "and then" between beats with **"but" or "therefore"**; his Stanley Cup short has "four but then conflict loops in the first 30 seconds": 6.7 billion views on the tag, "the Louis Vuitton of drink wear", "10x its Revenue in 4 years", 2019 near-discontinuation, The Buy Guide's 5,000 pastel cups "sold out in 5 days", "the burning car moment") | 32% #2 **rhythm** (ex-rapper and drummer; Gary Provost's "this sentence has five words" passage read aloud; one sentence per line; **jagged edge** check) | 48% #3 **tone** (conversational: Emma Chamberlain, Casey Neistat, Steve Jobs "original keynote from the first iPhone launch in 2008"; talk to one close friend, tape their photo under the lens; "my first 50 videos... I'm talking at you instead of with you") | 60% #4 **direction** (write the end first; the **last dab** = a last line worth sharing that also loops into the first; baseball nine hitter "set the table"; Nolan's Tenet, Inception, Interstellar; write first and last line, then fill the middle) | 72% #5 **story lenses** (a prism over a beam of light; Taylor Swift at the Super Bowl: clothes and reactions = common lens, prediction = rarer, **business impact on the NFL** = his lens, "a category of one", "pulled a million views") | 85% #6 **hook** (first line punchy and "indicative of the plot", not "wait till you see this"; "visual hooks are 10 times more... effective than Audio Only hooks"; Epic Gardening strawberry: "show while you tell") | 97% Wavy World, "peace"
+
+**Hook (E):** "today we're talking about storytelling if you want your content to perform better you need to learn how to tell better stories so in this video I'm going to walk through my six favorite storytelling techniques that will massively improve your content"
+
+**Frameworks (E):** context-conflict dance; but/therefore between beats (never "and then"); sentence-length rhythm and jagged edge; one-friend tone; end-first writing and the last dab; story lenses (common, rarer, rarest angle); plot-clear first line; show while you tell.
+
+**Analogies (E):** a dance; music (drums, crescendo); golf buddies; baseball nine hitter; beam of light through a prism.
+
+**Claims to check (E):** "the first iPhone launch in 2008" (wrong: the keynote was 9 January 2007: error catalogue); Stanley "10x its Revenue in 4 years" (reported as about $73M in 2019 to $750M in 2023: verify), 2019 near-discontinuation and The Buy Guide's 5,000 cups sold out in 5 days (reported by CNBC: verify), the burning car (Nov 2023 viral TikTok: verify); "visual hooks are 10 times more effective" here vs "100 times" in card 92 (number drift, no source); the Gary Provost passage is quoted in full (copyrighted text: our scripts must not reproduce long quotes).
+
+**Copycat would miss (I):** the #1 video is the shortest teaching video on the channel: 6 ideas, each proved by someone famous, with one of his own hits dissected. "But / therefore" is the same rule as NukeIt's "But / So" video flow, so the Tanglish skill can use "Aana" (but) and "Adhanaala" / "So" (therefore) as the beat joints. **Story lenses** is the research skill's angle method: list the common lens, the rarer lens, and the rarest lens we can prove, then pick the rarest that is TRUE.
+
+---
+
+## IywTdYKncqY | How to use psychology to hack viewers brains (& make more money) | ~2024-11-10 (content dates it to early 2024: "zero to half a million followers in 18 months") | 12.0 min | 2,722 words (227/min) | ~81K views (above median)
+
+**Pattern:** P-MECHANISM-THEN-TACTICS: one principle ("emotion to action", and fear drives purchase), a 6-step framework, then two of his own short videos dissected (Brick, Light Phone).
+**Beat map (E, approximate):** 0% "the best way to grow any business is better content... the only thing holding you back... is understanding the psychology of how viewers act online" | 5% "all marketing boils down to one simple principle... emotion to action"; love doesn't reliably trigger purchase; **fear** (FOMO's cousin "fear of missing anything") does; Valentine's flowers bought from "the fear of them not knowing"; gut supplements; "why do McKenzie Bane and BCG have billion dollar businesses... CYA" | 30% don't say the fear outright (you lose trust); **show a relatable example living the fear**: coding course (other industries firing, developers not), running shoes (cool athletes vs ankle longevity); "hide the fear... in a curiosity loop": made-up example lines ("Nikes being sued for all these Runners injuries or 90% of 80-year-olds can't walk because they wore this brand of shoes") | 48% the cycle: establish fear, **tease the solve early**, amplify, then give the full solve ("if you spend the first 90 seconds... hammering the foot pain... many viewers... will churn") | 62% 6-step recap; plug | 68% examples: Brick ("drove over $10,000 in sales... only took me 2 hours"; short form must be more explicit), Light Phone ("2.3 million views and I think it crashed their website"; price heard as "$2.99") | 92% every piece should drive some action (newsletter = fear of not knowing), "peace"
+
+**Hook (E):** "the best way to grow any business is better content it's a cheat code and the only thing holding you back from making better content is understanding the psychology of how viewers act online"
+
+**Frameworks (E):** emotion to action; fear as the purchase driver; show the fear through a relatable example; curiosity loop to hide the fear; tease-amplify-solve cycle; 6-step fear framework.
+
+**Analogies (E):** pulling the thread to the subconscious motive; consultants as insurance (CYA).
+
+**Claims to check (E):** his example hook lines are invented ("90% of 80-year-olds can't walk because they wore this brand of shoes"; Nike lawsuits): **fabricated fear stats are banned in our skills**; Light Phone price heard as "$2.99" (likely $299: caption issue); Brick "$10,000 in sales" and Light Phone "2.3 million views" (self-reported); "the subconscious motivation behind almost every purchase is fear" (opinion, not research).
+
+**Copycat would miss (I):** above median thanks to a promise of hidden psychology + two of his own wins dissected. For our skills: keep the **tease the solve early** rule (don't hold the answer so long that the scared viewer leaves) and "show the stake through a relatable person"; reject fear manipulation and invented stats. In Tanglish scripts, the stake must be a real, checked rupee or life cost.
+
+---
+
+## ECQB_attJUg | I Cracked The Social Media Algorithm (Full Formula Explained) | ~2024-11-10 (his first YouTube video: card 93 calls the virality formula video "the first one on my channel") | 13.1 min | 2,844 words (218/min) | ~73K views (above median)
+
+**Pattern:** P-MECHANISM-THEN-TACTICS as an equation: one metric (share rate) and a 6-variable formula, with his own viral shorts as proof for each variable and a "sweet spot" matrix.
+**Beat map (E):** 0% "Is there a formula for going viral?... yes. I've made over 300 videos. My viral hit rate is about one in six... about 50 videos get over a million views" | 4% **share rate** = shares / views: "If this share rate is above 3%, your content will go viral" | 9% V1 **unique idea**: first to market with a common idea (an Apple event: the edge fades in hours) or an **uncommon idea** ("you have to look in uncommon places... once you find a weird tree, that tree tends to bear fruit often"; tech examples incl. "a third Apple co-founder that actually sold his stock for 2K"); people share for **social currency** | 22% V2 **large applicable audience** (TAM; uncommon ideas risk being "a social inhibitor": the history of licorice); sweet spot = uncommon idea + large audience (Taylor Swift Eras Tour stage build found on a tiny 3D channel; life-size floor plans "8 million views in 6 days") | 41% V3 **unique point of view / story lens** (Messi to Inter Miami told as business impact: "17.5 million views on Instagram, 11 million views on TikTok"); **uncommon + uncommon is too niche** ("Taylor's dad and his business strategy"); the 2 sweet spots: common idea + big audience + unique lens, or uncommon idea + big audience + normal lens | 59% V4 **world-class hook** ("when it gets reposted as an Instagram story, it only plays the first 10 seconds"; view curve decays; "80% of your effort on the first 5 seconds"; curiosity loop test after one sentence; visual hook with text; quick delivery) | 77% V5 **compelling story** (dance of context and conflict; rehooks; "the story is actually not that important if you've nailed the others") | 85% Sandcastles waitlist | 88% V6 **luck** (one reshare from a 100K account; "post the exact same video seven different times... only one or two... would go crazily viral") | 95% "virality equals unique idea plus large applicable audience plus unique point of view plus world-class hook plus compelling story plus luck", asks what to make next, "Peace."
+
+**Hook (E):** "Is there a formula for going viral? This is the million-dollar question I get asked by brands every single day. And the answer is yes."
+
+**Frameworks (E):** share rate (3% line); virality formula (6 variables); first-to-market vs uncommon idea; social currency; applicable audience (TAM); story lens; the two sweet spots and the uncommon-uncommon trap; 10-second reshare window; luck and co-signs.
+
+**Analogies (E):** a weird tree that bears fruit; sharing as currency; Super Saiyan outliers; gasoline on the fire.
+
+**Claims to check (E):** "If this share rate is above 3%, your content will go viral" (his rule of thumb, no data); "a third Apple co-founder... sold his stock for 2K" (Ronald Wayne sold his 10% for $800 in 1976 and later took $1,500 more: verify before reuse); "it only plays the first 10 seconds" when reshared to a story (check current Instagram behaviour); Messi and floor plans view counts (self-reported; the floor plans count grows to 15M in card 80); "80% of your effort on the first 5 seconds" here vs "30 to 50%" in card 93.
+
+**Copycat would miss (I):** this is the seed of the whole channel: share rate first, then idea and audience before hook and story. The **two sweet spots** matrix is the best topic filter in the corpus for the research skill (score common/uncommon idea x audience size x lens; reject uncommon + uncommon). It also admits luck honestly, which matches NukeIt's measured repost noise.
