@@ -231,6 +231,7 @@ The readable copies leave out tool calls and tool output. The raw zips have ever
     - User request: download every long-form transcript of https://www.youtube.com/@kallawaymarketing/videos into GitHub, decode how the channel researches and teaches (story patterns, structure, analogies, shapes and visuals), and build `kallaway-research` and `kallaway-script`, the script skill writing in Tanglish.
     - Done so far: `channels/kallaway/` (README, `data/video_list.tsv`: 103 videos, 41.1 hours); 2 transcripts saved; new `tools/youtube_captions/channel_captions.py` and `.github/workflows/yt-captions.yml`.
     - Blocked: YouTube returned HTTP 429 to this cloud session after 3 videos, and its bot check blocked GitHub's servers at video 1. Per the house rule the downloads stopped; one slow retry is scheduled. Open: if it fails, run the one-line command on the user's PC, or Apify after the user's yes.
+    - Resolved: the user approved Apify and added the `APIFY_TOKEN` repository secret; `channel_captions.py --apify` ran in `yt-captions.yml` and saved the other 101 transcripts (cost about $0.00002). All 103 are in `channels/kallaway/transcripts/longform/` (559,643 words). The repo was renamed to `Strategy-and-transcriptions-downloader` the same day (docs updated).
 
 ## Decisions to keep
 
