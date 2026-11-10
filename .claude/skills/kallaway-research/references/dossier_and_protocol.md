@@ -28,7 +28,7 @@
 `{"id":"C1","claim":"...","value":"...","unit":"...","definition":"...","period":"...","source":"...","url":"...","tier":1,"status":"VERIFIED","load_bearing":true,"checks":[...]}`
 - Checks are added by `research_guard.py check`; never by hand.
 - Status words: VERIFIED (3 independent agreeing checks; 5 with the opened original when load-bearing), ELIMINATED (wrong, or still unclear after searching). Nothing else reaches the brief.
-- Independent = a different publisher or origin. Syndicated copies (PTI, ANI, Reuters reprints, press-release copies) count once.
+- Independent = a different publisher or origin. Syndicated copies (PTI, ANI, Reuters reprints, press-release copies) count once. So do numbers built on the same upstream data: Statista's Instagram country ranking comes from DataReportal (Meltwater), and every user tracker comes from Meta's ad-planning tool, so they count as ONE origin (test run 1, C15). Log the upstream in the check's `--origin`.
 - Self-reported creator numbers: verified only as "X said Y" (check 3 times that they really said it).
 
 ## 4. Special cases for content topics
@@ -49,3 +49,7 @@
 - "YouTube pays after 100,000 Shorts views" (the rule is 10 million in 90 days, or 4,000 watch hours in 12 months, with 1,000 subscribers).
 - "Talking about a goal gives the same dopamine as doing it" (unsupported).
 - Any "share rate above 3% goes viral" style rule (a creator's rule of thumb).
+- "Sends beat likes" or "sends beat watch time" (Mosseri, Jan 2025: sends are "slightly" more important, and only for unconnected reach; watch time, likes and sends are the top three together).
+- "In 2021 Instagram did not care about shares" (the 2021 explainer listed shares for Explore and reshares for Feed; only its Reels list had none).
+- "Our shares = our sends" (the public share count may mix DMs, Story reshares and reposts).
+- "The algorithm gives your post one score" (Instagram says it has no single algorithm; Meta publishes no weights).

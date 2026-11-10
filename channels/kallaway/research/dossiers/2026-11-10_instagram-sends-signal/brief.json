@@ -1,0 +1,270 @@
+{
+ "channel": "kallaway",
+ "channel_name": "Sree (Tanglish content science), Kallaway method",
+ "accent": "#7c3aed",
+ "topic": "Why sends beat likes for reaching new people on Instagram",
+ "checked_on": "2026-11-10",
+ "format": "reel",
+ "length": "about 180 words (about 58 s at 186 words a minute)",
+ "wpm": 186,
+ "label": "TIMELESS",
+ "window": "any time; re-check Instagram's latest statements on recording day",
+ "peg": "Mosseri repeated the point on 26 May 2026 (C8)",
+ "flip": "Most creators chase likes. Actually, for people who do not follow you yet, Instagram's head says sends matter slightly more. It matters because new people are how a small page grows.",
+ "silent_question": "Ennoda reel-ku likes varudhu, aana pudhu followers yen varala?",
+ "viewer_decision": "What to check in insights and what to design for: a reel people send to a friend.",
+ "patterns": [
+  {
+   "id": "KR1",
+   "name": "Breakdown (reel)",
+   "why": "A hidden mechanism with a clean how-it-works chain (C4, C10, C12, C1 to C3).",
+   "length": "about 180 words"
+  },
+  {
+   "id": "KR7",
+   "name": "Myth flip (reel)",
+   "why": "Flips the belief every creator holds: likes decide reach.",
+   "length": "about 180 words"
+  }
+ ],
+ "titles": [
+  "Likes illa, Sends dhaan",
+  "Pudhu aalunga kitta poga oru vazhi"
+ ],
+ "hooks": [
+  {
+   "type": "context lean + stun + snapback",
+   "text": "Unga reel-ku likes varudhu. Aana pudhu followers varala. Instagram head-e sonnaaru: pudhu aalunga kitta poga, like-ai vida send konjam mukkiyam.",
+   "claims": [
+    "C2"
+   ]
+  },
+  {
+   "type": "secret reveal",
+   "text": "2021-la Instagram-oda Reels list-la reshare illa. 2023-la adhu dhaan first.",
+   "claims": [
+    "C10"
+   ]
+  },
+  {
+   "type": "number shock",
+   "text": "Reels oru naalaikku 450 kodi thadava reshare aagudhu, Meta-oda ella app-layum serthu.",
+   "claims": [
+    "C19"
+   ]
+  }
+ ],
+ "questions": [
+  "Send-na enna?",
+  "Like-ku reach aagaadha aalunga yaaru, send-ku yaaru?",
+  "Instagram idha care pannudhu-nu eppadi theriyum?",
+  "Insights-la enna paakkanum?",
+  "Kenjaama send eppadi vaanguradhu?"
+ ],
+ "touch_points": [
+  {
+   "beat": "Hook",
+   "at": "0 to 14%",
+   "use": "Likes come, new followers do not. Stun: aana. Snapback: Mosseri's own words, likes for followers, sends for non-followers. Key visual: the paper-plane icon.",
+   "claims": [
+    "C2"
+   ],
+   "stories": [],
+   "words": 25
+  },
+  {
+   "beat": "Context shock",
+   "at": "14 to 28%",
+   "use": "The list that changed: 2021 Reels list had no reshare; 2023 list puts it first.",
+   "claims": [
+    "C10"
+   ],
+   "stories": [
+    "S1"
+   ],
+   "words": 25
+  },
+  {
+   "beat": "How it works",
+   "at": "28 to 67%",
+   "use": "Meta's own Reels card predicts if you will reshare, share outside Instagram, or skip in under 3 seconds; Mosseri: top three signals watch time, likes, sends; sends per reach = of people who saw it, how many sent it.",
+   "claims": [
+    "C12",
+    "C1",
+    "C9"
+   ],
+   "stories": [],
+   "words": 70
+  },
+  {
+   "beat": "Why it matters",
+   "at": "67 to 89%",
+   "use": "A like stays with people who know you; a send carries the reel to someone new (the wedding-invite forward picture). People already share more in DMs than in Stories or Feed. Scale: 4.5 billion reshares a day across Meta. Check average watch time, likes per reach, sends per reach.",
+   "claims": [
+    "C23",
+    "C19",
+    "C3"
+   ],
+   "stories": [],
+   "words": 40
+  },
+  {
+   "beat": "Outro",
+   "at": "89 to 100%",
+   "use": "One action: open insights, find your reel with the most sends, ask what made someone send it. Genuine send ask tied to the value, never share-bait. Last line loops to line 1.",
+   "claims": [
+    "C28"
+   ],
+   "stories": [],
+   "words": 20
+  }
+ ],
+ "stories": [
+  {
+   "id": "S1",
+   "type": "real document change (then vs now)",
+   "title": "The list that changed",
+   "date": "8 Jun 2021 and 31 May 2023",
+   "place": "Instagram's official blog",
+   "who": "Adam Mosseri, head of Instagram",
+   "what": "In 2021 the most important Reels predictions were watch all the way through, like, entertaining or funny, audio page. In 2023 the list starts with reshare.",
+   "numbers": "",
+   "telling": "Show both lists side by side; ask 'enna maariduchu?'; reveal the first word of 2023. Keep it to two lines.",
+   "source": "Instagram blog 2021 and 2023",
+   "claims": [
+    "C10",
+    "C4"
+   ],
+   "job": "context shock (rarest lens)",
+   "position": "14 to 28%"
+  },
+  {
+   "id": "S2",
+   "type": "local angle (dated news)",
+   "title": "India first",
+   "date": "28 Sep 2025",
+   "place": "India",
+   "who": "Instagram, Meta",
+   "what": "Instagram tested a Reels-first app with a limited group in India where DMs sit one swipe away; Meta said Reels are reshared over 4.5 billion times a day across its apps.",
+   "numbers": "4.5 billion a day (Meta-wide)",
+   "telling": "Use as a 'namma oor' line in long-form or the KR7 proof beat; say it was a limited, opt-in test.",
+   "source": "Meta newsroom, 28 Sep 2025",
+   "claims": [
+    "C19",
+    "C20"
+   ],
+   "job": "proof and local stake",
+   "position": "67 to 89% (or KR7 proof)"
+  }
+ ],
+ "analogies": [
+  {
+   "concept": "Send vs like",
+   "analogy": "A like is a 'nice' in the family WhatsApp group; a send is your aunt forwarding the wedding invite to her friend's family: only the forward reaches people who did not know you.",
+   "leak": "Instagram publishes no weights; the picture shows direction, not size ('slightly', C2)."
+  }
+ ],
+ "mechanism": [
+  "Where people share: Mosseri has said more photos and videos are shared in DMs than in Stories every day, and more in Stories than in Feed (C23).",
+  "Meta's Reels system predicts, per viewer, the chance of a reshare, an outside share, or a skip under 3 seconds (C12).",
+  "Instagram's 2023 explainer: the most important Reels predictions are reshare, watch through, like, audio page (C4); in 2021 resharing was not on that list (C10).",
+  "Mosseri: top three signals watch time, likes, sends (C1); likes slightly more for followers, sends slightly more for non-followers (C2).",
+  "Sends per reach = of the people who saw it, how many sent it to a friend in a DM (C9).",
+  "Scale: over 4.5 billion Reels reshares a day across Meta (C19), up from more than 2 billion in 2023 (C5)."
+ ],
+ "other_side": [
+  "Watch time is still the first signal; sends are only slightly more important, and only for non-followers (C1, C2).",
+  "Mosseri's emphasis moved: in mid 2024 he said send rates mattered more than watch time; in January 2025 he named watch time, likes and sends together (C24). Say 'konjam mukkiyam' for non-followers, never 'sends beat watch time'.",
+  "4.5 billion is across all Meta apps, not Instagram alone (C19).",
+  "Meta's cards list predictions, not weights (C12).",
+  "Sends per reach is a ratio: it goes up when reach goes down (Storrito); compare with your own past reels and watch total sends too.",
+  "A 'send' (DM) is not the same as a 'repost': since August 2025 Instagram also has Reposts on profiles and feeds (C26); Meta's reshare totals (C19) do not split DMs from reposts, so never call 4.5 billion 'DMs'.",
+  "Instagram has no single algorithm: Reels, Feed, Stories and Explore each rank their own way (C30). Sends matter for reach to new people through recommendations, not as one universal score."
+ ],
+ "do_not_say": [
+  {
+   "claim": "Sends give 3 to 5 times the reach of likes",
+   "why": "C7 eliminated: traces to unnamed 'industry data'; Mosseri says 'slightly'"
+  },
+  {
+   "claim": "One DM share is worth 15 likes",
+   "why": "unsourced blog figure (Pulse Advertising, Apr 2026)"
+  },
+  {
+   "claim": "Instagram checks whether your post is a tutorial before predicting sends",
+   "why": "C18 eliminated: below 3 independent sources"
+  },
+  {
+   "claim": "Share this to find out who...",
+   "why": "engagement bait (C28)"
+  },
+  {
+   "claim": "A share rate above 3% means your reel goes viral",
+   "why": "Kallaway's rule of thumb (ECQB_attJUg, u7Sb-GIdBqw); no platform source; Instagram publishes no thresholds"
+  },
+  {
+   "claim": "In 2021 Instagram did not care about shares",
+   "why": "the 2021 explainer listed shares for Explore and reshares for Feed; only the Reels list had no reshare (C10, second skeptical pass)"
+  },
+  {
+   "claim": "Instagram's algorithm gives each post one score",
+   "why": "Instagram says it has no single algorithm; each part of the app ranks its own way, and Meta publishes no weights (C30, C12)"
+  }
+ ],
+ "field_requests": [
+  "Screen-record our own top reel's insights: sends, sends per reach, connected vs unconnected reach (labelled 'our data').",
+  "Post one Trial Reel and compare its sends after 24 hours (C17)."
+ ],
+ "recheck": [
+  "Insights labels (View Rate, sends) in the current app (C14)",
+  "Trial Reels eligibility (C17)",
+  "Any newer Mosseri statement on signals (C8)"
+ ],
+ "gaps": [
+  "No public per-reel send counts for other creators",
+  "Instagram does not publish signal weights"
+ ],
+ "sources": [
+  {
+   "name": "Adam Mosseri reel (Jan 2025), caption via embed",
+   "url": "https://www.instagram.com/reel/DFFyRp-pINJ/"
+  },
+  {
+   "name": "Instagram blog: Instagram Ranking Explained (31 May 2023)",
+   "url": "https://about.instagram.com/blog/announcements/instagram-ranking-explained"
+  },
+  {
+   "name": "Instagram blog: Shedding More Light on How Instagram Works (8 Jun 2021)",
+   "url": "https://about.instagram.com/blog/announcements/shedding-more-light-on-how-instagram-works"
+  },
+  {
+   "name": "Meta Transparency Center: Instagram Reels Chaining (updated 11 Nov 2025)",
+   "url": "https://transparency.meta.com/features/explaining-ranking/ig-reels-chaining/"
+  },
+  {
+   "name": "Meta newsroom: In India, Instagram debuts a Reels-first experience (28 Sep 2025)",
+   "url": "https://about.fb.com/news/2025/09/in-india-instagram-debuts-a-reels-first-experience-for-its-mobile-app/"
+  },
+  {
+   "name": "Meta Q1 2023 earnings call transcript",
+   "url": "https://s21.q4cdn.com/399680738/files/doc_financials/2023/q1/META-Q1-2023-Earnings-Call-Transcript.pdf"
+  },
+  {
+   "name": "Berger and Milkman, What Makes Online Content Viral? (JMR 2012)",
+   "url": "https://faculty.wharton.upenn.edu/wp-content/uploads/2011/11/Virality.pdf"
+  },
+  {
+   "name": "Social Media Today (22 Jan 2025; 26 May 2026; 5 Jun 2024)",
+   "url": "https://www.socialmediatoday.com/news/instagram-shares-algorithm-insights-2025/738034/"
+  },
+  {
+   "name": "Meta newsroom: Trial Reels (10 Dec 2024)",
+   "url": "https://about.fb.com/news/2024/12/trial-reels-try-content-non-followers-first-see-what-perfoms-best"
+  },
+  {
+   "name": "TechCrunch: View Rate (29 Jan 2025)",
+   "url": "https://techcrunch.com/2025/01/29/instagram-gives-creators-more-insight-into-their-reels-performance"
+  }
+ ],
+ "handoff": "Write KR1 Breakdown (recommended) and KR7 Myth flip as Tanglish reels of about 180 words; VERIFIED ids only; genuine send ask, never share-bait."
+}

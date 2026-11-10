@@ -1,0 +1,370 @@
+{
+ "rules": "hard-v1",
+ "started_at": "2026-11-10T06:40:42Z",
+ "format": "reel",
+ "video_minutes": 1.0,
+ "category": "marketing",
+ "min_minutes": 60,
+ "max_minutes": 120,
+ "layers": [
+  {
+   "layer": "L0",
+   "at": "2026-11-10T06:40:50Z",
+   "minute": 0.1,
+   "note": "frame, flip, pattern KR1 and KR7, 3 lenses written"
+  },
+  {
+   "layer": "L1",
+   "at": "2026-11-10T06:42:44Z",
+   "minute": 2.0,
+   "note": "discovery: Instagram blog (Tier 1), Social Media Today, Social Samosa, Buffer, OnlineMarketing.de, t3n; Mosseri original reel found: instagram.com/reel/DFFyRp-pINJ; Meta Q1 2023 reshare figure found"
+  },
+  {
+   "layer": "L2",
+   "at": "2026-11-10T06:46:25Z",
+   "minute": 5.7,
+   "note": "primary extraction: Instagram 2021 and 2023 explainers (Tier 1), Meta Q1 2023 transcript (Tier 1, text extracted), Berger and Milkman paper (Tier 1, text extracted), Threads post (Tier 1); 11 claims"
+  },
+  {
+   "layer": "L3",
+   "at": "2026-11-10T06:48:59Z",
+   "minute": 8.3,
+   "note": "proof and stories: Meta Reels Chaining card (Tier 1), View Rate metric, 2021 vs 2023 explainer change, Meta 2 billion reshares a day, Berger and Milkman; engagement-bait rule for the CTA"
+  },
+  {
+   "layer": "L4",
+   "at": "2026-11-10T06:53:01Z",
+   "minute": 12.3,
+   "note": "analysis: mechanism in steps (C4, C10, C12, C1 to C3, C9), tactic chain (C14, C17), why people send (C6, C16), CTA rule (C13), India angle (C15); C7 eliminated"
+  },
+  {
+   "layer": "L5",
+   "at": "2026-11-10T06:57:13Z",
+   "minute": 16.5,
+   "note": "adversarial pass 1: 20 claims; 18 verified with 3 to 9 checks, Tier 1 originals opened for every load-bearing claim (Mosseri's reel via embed, Instagram 2021 and 2023 blogs, Meta cards, Meta newsroom); C7 eliminated; C18 needs one more check"
+  },
+  {
+   "layer": "L6",
+   "at": "2026-11-10T06:57:56Z",
+   "minute": 17.2,
+   "note": "red team: (1) Mosseri says 'slightly', watch time is still first (C1, C3); (2) 4.5 billion is Meta-wide, not Instagram only (C19); (3) Meta cards list predictions, not weights (C12); (4) ratio caveat (Storrito); (5) CTA must be a genuine ask, never share-bait (C13); (6) India Reels-first app was a limited opt-in test (C20); flip survives as: for NEW people, sends beat likes"
+  },
+  {
+   "layer": "L8",
+   "at": "2026-11-10T07:26:21Z",
+   "minute": 45.6,
+   "note": "Hand-off tested: KR1 and KR7 drafts written from the brief; both pass check_script.py; cold read found missing comment asks and KR7 short, being fixed"
+  }
+ ],
+ "finished_at": null,
+ "notes": [
+  {
+   "at": "2026-11-10T06:40:50Z",
+   "text": "L0: topic = why sends (DM shares) beat likes for reaching new people on Instagram; pillar = how the feed thinks (81K median, 2 of 3 biggest videos); flip hypothesis: most creators chase likes, Instagram's head says sends per reach matters most for non-follower reach; pattern KR1 Breakdown recommended, KR7 Myth flip alternative; repeat check: not in Kallaway list as a reel topic; lenses: common = 'shares are good', rarer = 'sends vs likes per reach', rarest = 'what makes people send: social currency, Berger and Milkman arousal'"
+  },
+  {
+   "at": "2026-11-10T06:43:22Z",
+   "text": "L2: Mosseri's original Jan 2025 reel (instagram.com/reel/DFFyRp-pINJ) found via OnlineMarketing.de, but Instagram returns an empty page to automated fetches; the Threads post of 26 May 2026 opened (Tier 1)"
+  },
+  {
+   "at": "2026-11-10T06:43:45Z",
+   "text": "L2: Social Media Today 31 May 2023 explainer opened: its Reels section lists signal groups (your activity incl. reshared reels) but not the 4 predictions; not counted as a check for C4, no conflict"
+  },
+  {
+   "at": "2026-11-10T06:43:59Z",
+   "text": "L2: Tubefilter (9 Jun 2021) covers the 2021 explainer: Reels predictions = watch all the way through, like, audio page, no reshare; iPhone in Canada (Jun 2023) lists signal groups only; new lead: compare the 2021 and 2023 official lists"
+  },
+  {
+   "at": "2026-11-10T06:45:27Z",
+   "text": "L2: Meta Q1 2023 transcript (Tier 1 PDF) opened and text extracted; also found: AI recommendations about 40% of Instagram content, more than 24% increase in time spent since Reels launched (new lead for context)"
+  },
+  {
+   "at": "2026-11-10T06:47:31Z",
+   "text": "L3: Instagram help page on Recommendation Guidelines (help.instagram.com/313829416281232) renders empty to fetches; creators.instagram.com recommendations post (30 Aug 2022, updated 25 Apr 2023) opened: recommended content held to a higher standard for non-followers"
+  },
+  {
+   "at": "2026-11-10T06:47:42Z",
+   "text": "L3: Gizmodo (29 Jun 2023) confirms Meta published 22 system cards; Popular Science (24 Feb 2022) covers the pilot Feed card; neither lists the Reels Chaining predictions, so not counted for C12; looking for independent descriptions of the Reels card"
+  },
+  {
+   "at": "2026-11-10T06:48:07Z",
+   "text": "L3: Sked Social and Vamp guides opened: neither quotes the Meta Reels card predictions (not counted); C12 has the Tier 1 card plus mLabs; still needs independent confirmations"
+  },
+  {
+   "at": "2026-11-10T06:48:39Z",
+   "text": "L3: Hypebot (27 Feb 2025) opened: Mosseri says Instagram looks at both percentage watched and number of seconds; Instagram blog tips include Trial Reels to test non-follower reach (lead for the tactic beat)"
+  },
+  {
+   "at": "2026-11-10T06:49:44Z",
+   "text": "L4: India audience trackers all derive from Meta's ad-planning tools; script must say 'estimates' and give a range, not one number"
+  },
+  {
+   "at": "2026-11-10T06:50:20Z",
+   "text": "L3: jonahberger.com book page opened: confirms six principles drive popularity but does not name them; need the publisher page or a dated interview for C16"
+  },
+  {
+   "at": "2026-11-10T06:50:41Z",
+   "text": "L3: C16 note: the six principle names are confirmed by the book's table of contents; the one-line meaning of social currency comes from summaries (Shortform), so the script should name the idea, not quote Berger"
+  },
+  {
+   "at": "2026-11-10T06:51:06Z",
+   "text": "L4: tactic chain for the script: (1) View Rate shows if line 1 holds people past 3 seconds (C14); (2) Trial Reels show sends from non-followers in 24 hours (C17); (3) sends per reach is what Mosseri said to watch (C3, C9)"
+  },
+  {
+   "at": "2026-11-10T06:52:00Z",
+   "text": "L5: C13 wording is reported by Social Media Today (5 Jun 2024); searching for Instagram's own best-practices text on engagement bait to reach 3 independent checks"
+  },
+  {
+   "at": "2026-11-10T06:52:46Z",
+   "text": "L5: C7 (sends give 3 to 5x the reach of likes): Buffer says Instagram publishes no weights and Mosseri's own word is 'slightly'; SocialSamosa, OnlineMarketing.de and Social Media Today quote 'slightly more important', no multiplier; searching for any primary source before eliminating"
+  },
+  {
+   "at": "2026-11-10T06:53:44Z",
+   "text": "L5: PetaPixel and gHacks pages on the 24% figure returned 403; YPulse opened instead"
+  },
+  {
+   "at": "2026-11-10T06:54:10Z",
+   "text": "L5: new lead from AI Social Media Now: Meta's Instagram Feed card predicts 'how likely you are to share a post with someone in a direct message'; opening the Feed card now"
+  },
+  {
+   "at": "2026-11-10T06:54:46Z",
+   "text": "L5: Orphiq (2 Sep 2026) opened: says Meta's Reels card includes reshares; cites a Meta statement from Sep 2025 that people reshare Reels more than 4.5 billion times a day (new lead, verifying)"
+  },
+  {
+   "at": "2026-11-10T06:55:26Z",
+   "text": "L5: Meta Q4 2024 call transcript (29 Jan 2025, Tier 1 PDF) opened: 'Reels are already reshared over 4.5 billion times a day'; same origin as the Meta newsroom, so logged as support, not as an extra independent check for C19"
+  },
+  {
+   "at": "2026-11-10T06:56:39Z",
+   "text": "L5: Social Media Today (26 May 2026) quotes Mosseri's latest video: 'like rates matter more for your followers, and send rates matter more for those who don't follow you' -> C2 still current in 2026 (same outlet as an earlier C2 check, so not counted again)"
+  },
+  {
+   "at": "2026-11-10T06:57:36Z",
+   "text": "L5: C18 third source search: Pulse Advertising (14 Apr 2026) and dev.to (Jun 2026) opened; neither quotes the Feed card (Pulse repeats an unsourced 'one DM share = 15 likes', a DO NOT SAY item)"
+  },
+  {
+   "at": "2026-11-10T06:57:56Z",
+   "text": "L6: red team from Storrito (Lydia Sargent): sends per reach rises when reach falls (ratio); script must say compare with your own past reels and watch total sends too"
+  },
+  {
+   "at": "2026-11-10T06:58:33Z",
+   "text": "L7: dossier.md written (15 sections, 2 stories, 3 hooks, mechanism in 5 steps, other side, DO NOT SAY, field requests)"
+  },
+  {
+   "at": "2026-11-10T06:59:27Z",
+   "text": "L7: brief.json written (KR1 recommended, KR7 alternative; 5 touch points with word budgets summing to 180; 2 stories with telling notes; mechanism; other side; DO NOT SAY)"
+  },
+  {
+   "at": "2026-11-10T06:59:57Z",
+   "text": "L5 pass 2: 'don't force it' in C9 rests on Search Engine Journal only; the script must not quote it, only the definition and 'one of the most important signals'"
+  },
+  {
+   "at": "2026-11-10T07:00:35Z",
+   "text": "L5 pass 2: C13 reworded to keep Instagram's June 2024 warning (explicit asks for shares can lose recommendations) next to its clarification; script CTA must be a soft, value-tied send line, never 'send this now'"
+  },
+  {
+   "at": "2026-11-10T07:01:41Z",
+   "text": "L5 pass 2: C16 now has Berger's own words (Talks at Google transcript, 27 Mar 2013): the script may say 'people send what makes them look good to the friend'"
+  },
+  {
+   "at": "2026-11-10T07:03:11Z",
+   "text": "L5 pass 2: why India was chosen differs by outlet (popularity of Reels; 'industry estimates' of 400M+ users; TechCrunch gives no reason): the script will NOT state a reason, only that India got the test"
+  },
+  {
+   "at": "2026-11-10T07:03:25Z",
+   "text": "L7: brief.html rendered at 1280 px and 390 px (no horizontal scroll; violet accent); fixed Tanglish spelling 'Ennoda' in the silent question"
+  },
+  {
+   "at": "2026-11-10T07:03:25Z",
+   "text": "L5 pass 2 (cold re-read): C10 must be said as 'Instagram's own list' with both years on screen; C19 must carry 'across Meta apps'; C12 says predictions, never weights; C2 must keep 'slightly'"
+  },
+  {
+   "at": "2026-11-10T07:03:35Z",
+   "text": "L5: Search Engine Journal (31 Aug 2022) opened for C13: covers the 2022 recommendation guidelines (violence, regulated goods, sexual content), not engagement bait; not counted"
+  },
+  {
+   "at": "2026-11-10T07:04:07Z",
+   "text": "L6 other side: in the same June 2024 interview Mosseri said watch time matters 'a lot less than sends'; in Jan 2025 he listed watch time, likes and sends together; Instagram publishes no weights -> script says 'sends konjam mukkiyam' for non-followers, never 'sends beat watch time'"
+  },
+  {
+   "at": "2026-11-10T07:04:30Z",
+   "text": "L5: C22 second sources: Creator Toolkit recap (404) and Business Insider NL (redirect to homepage) not reachable; Hypebeast and Yahoo pieces are other interviews"
+  },
+  {
+   "at": "2026-11-10T07:04:47Z",
+   "text": "L3 our-data lane (sister repo posts.json, read only): 74 of our reels over 5K views, median 14.0 public shares per 1K views; highest: 'truth about reel length' 40.1 per 1K (113,515 views), 'Editors alert' 37.7 per 1K (417,703 views), '3 box strategy' 34.9 per 1K. Public counter = Instagram's share count, not confirmed as DM sends only: use as on-screen dashboard proof (field request), not as a claim"
+  },
+  {
+   "at": "2026-11-10T07:05:06Z",
+   "text": "L5: Instagram Creators blog (10 Dec 2024) opened: trial reels shown to non-followers first; metrics incl. shares after about 24 hours; optional auto-share to followers if it performs well within 72 hours; same company as the Meta newsroom, so support only, not an extra independent check for C17"
+  },
+  {
+   "at": "2026-11-10T07:05:35Z",
+   "text": "L1 ledger search (per_video_research.md): Kallaway covers shares in u7Sb-GIdBqw (#8 share rate target 3%, 'anything less... not more than 500,000 views'; #19 'no hard CTAs in the video, will nuke your share rate'), ECQB_attJUg (share rate above 3% goes viral), YD2vbag4X8Y and yrqysKjqtfw (AVD + share rate are all that matter). None cites Instagram; his 3% line has no platform source -> add to DO NOT SAY; his 'no hard CTA' advice agrees in spirit with Instagram's engagement-bait guidance (C13)"
+  },
+  {
+   "at": "2026-11-10T07:05:45Z",
+   "text": "L7: dossier updated: 3 eliminated claims in DO NOT SAY, other side extended (2024 vs 2025 emphasis, watch seconds), our-data field note"
+  },
+  {
+   "at": "2026-11-10T07:06:52Z",
+   "text": "L3: C23 lead traced: the DMs > Stories > Feed sharing line is in the 20VC podcast (Jul 2023) and Business Insider (May 2025); Platformer 2022 not found; looking for a third independent outlet"
+  },
+  {
+   "at": "2026-11-10T07:07:17Z",
+   "text": "L5: OnlineMarketing.de (4 Aug 2023) on the 20VC episode supports 'teens spend more time in DMs than Stories than Feed' and 'all the growth in Stories and DMs', not the photo-and-video sharing count in C23; not counted; one more search before deciding"
+  },
+  {
+   "at": "2026-11-10T07:07:40Z",
+   "text": "L7: brief updated: C23 added to the mechanism and the 'why it matters' beat"
+  },
+  {
+   "at": "2026-11-10T07:07:57Z",
+   "text": "L6/L7: C24 (emphasis shift 2024 to 2025) verified with 3 checks and added to the brief's other side"
+  },
+  {
+   "at": "2026-11-10T07:08:40Z",
+   "text": "L6: engagement-bait penalty sizes in vendor blogs ('50 to 90% reach cut') have no primary source -> DO NOT SAY; Instagram's own line stays C13 (intent: genuine ask fine, gimmick share-bait not)"
+  },
+  {
+   "at": "2026-11-10T07:08:59Z",
+   "text": "L5: C23 dated more precisely: Social Media Today (Jul 2024) and Lindsey Gamble trace the line to Instagram's DM-features announcement video (early 2024); 20VC (Jul 2023) and a podcast (Apr 2025) repeat it"
+  },
+  {
+   "at": "2026-11-10T07:09:29Z",
+   "text": "L3 India lane: SocialPilot cites DataReportal Mid-Year 2026 (India 513.55M ad reach, Apr 2026) = same origin as DataReportal, not counted; afaqs (6 Mar 2026): TAM AdEx says Instagram took about 64 to 65% of India's digital ad impressions in 2025 (lead for a long-form India beat, not used in this reel)"
+  },
+  {
+   "at": "2026-11-10T07:09:55Z",
+   "text": "L5: Korea Times and Arab News carry the same Reuters wording for C25 (syndicated copies count once, not logged as checks)"
+  },
+  {
+   "at": "2026-11-10T07:10:50Z",
+   "text": "L5: C24 extra sources tried: Coconote (landing page only), Sendible-style squarespace post (404); C24 stays at 3 independent checks (transcript Tier 1, Lindsey Gamble, Social Media Today)"
+  },
+  {
+   "at": "2026-11-10T07:11:13Z",
+   "text": "L3 real-case lane: Kapwing Trial Reels study (7 Oct 2025, Emily Peng) opened: a trial reel passed 1.3 to 1.4M views (the article gives both), +130 followers, 8.6K profile visits; the 10-day test found trials helped a trend reel (2,258 vs 949 views) but not a product reel; no sends data -> usable as 'Trial Reels are a test, not magic' in long-form after 3 checks; not used in this reel"
+  },
+  {
+   "at": "2026-11-10T07:11:29Z",
+   "text": "L3 India lane: TAM AdEx via Social Samosa (18 Dec 2025): Instagram held 64% of web-publisher digital ad impressions in India, Jan to Sep 2025 (full year 65% per exchange4media and afaqs); a long-form India lead, not used in this reel"
+  },
+  {
+   "at": "2026-11-10T07:11:44Z",
+   "text": "L6: C22 ('almost all reshares are DMs', Jun 2024) may also be outdated: Instagram has since tested and launched feed reposts; checking the reposts launch date so the script never equates Meta's reshare totals with DMs"
+  },
+  {
+   "at": "2026-11-10T07:12:18Z",
+   "text": "L6/L7: C26 (Reposts, Aug 2025) verified with 3 checks and added to other side: never call Meta's reshare total 'DMs'"
+  },
+  {
+   "at": "2026-11-10T07:12:47Z",
+   "text": "L3: The Week (7 Aug 2025): a repost can show your reel to the reposter's followers who don't follow you, and Instagram planned repost insights -> long-form lead: reposts are a second path to non-followers besides sends"
+  },
+  {
+   "at": "2026-11-10T07:13:02Z",
+   "text": "L7: dossier section 16 (long-form extension) written: 10 beats mapped to verified claims and 2 open leads"
+  },
+  {
+   "at": "2026-11-10T07:13:35Z",
+   "text": "L5: indiantelevision (5 Mar 2026) gives the full-year 2025 figure (65%), a different period from C27's Jan to Sep 64%; consistent but not counted as a check"
+  },
+  {
+   "at": "2026-11-10T07:16:06Z",
+   "text": "C25: Korea Times copy is Reuters (same origin as The Star); not logged as an independent check. onlinemarketing.de (10 Feb 2025) has no C8 statement; not used."
+  },
+  {
+   "at": "2026-11-10T07:16:33Z",
+   "text": "C24 wording check: SMT 22 Jan 2025 (C1 origin, not re-counted) confirms the 2025 half verbatim: 'The top three signals that matter most for ranking are watch time, likes and sends.' Script must say 2024 view was 'more than watch time' and 2025 view puts them together; never 'sends beat watch time' now."
+  },
+  {
+   "at": "2026-11-10T07:19:26Z",
+   "text": "C15: NapoleonCat monthly series varies (Jun 2026 553.4M, Sep 2026 532.5M, Oct 2026 570.2M); TechnologyChecker cites Statista/NapoleonCat (derivative, not counted). Script must say 'India dhaan Instagram-oda biggest audience (trackers)' and avoid one exact India number."
+  },
+  {
+   "at": "2026-11-10T07:19:26Z",
+   "text": "Lead dropped: 'India is the leading market for Reels watch time' (attributed to Meta India's Sandhya Devanathan, PTI) could not be found in any opened source; Indian Television piece has other Reels remarks (India first country for Reels on the Watch tab; 77% survey) but no watch-time line. Not a claim."
+  },
+  {
+   "at": "2026-11-10T07:20:58Z",
+   "text": "Other side (L6): C30 added. Use: 'Reels-ku oru ranking, Feed-ku vera'; sends matter most in Reels and Explore reach to non-followers, not a single universal score. Pairs with C12 (Reels card) and C2 (slightly)."
+  },
+  {
+   "at": "2026-11-10T07:21:21Z",
+   "text": "Second skeptical pass C12: Reels Chaining card re-opened (UPDATED NOV 11, 2025). Confirms 'reshare a reel', 'share a reel off Instagram', 'watch less than three seconds' among 9 listed predictions; scores about 100 reels; NO weights published; models and signals 'change frequently'. Script must say 'predict pannum', never 'weight' or 'score number'."
+  },
+  {
+   "at": "2026-11-10T07:21:32Z",
+   "text": "Second skeptical pass C10 (catch): 2021 explainer re-opened. Reels list has no share (confirmed), BUT the same 2021 post lists 'likes, saves, and shares' for Explore and reshares for Feed. So C10 holds only for the Reels list. Hook 2 and story S1 must say 'Reels list', and DO NOT SAY gets: 'In 2021 Instagram did not care about shares'."
+  },
+  {
+   "at": "2026-11-10T07:22:13Z",
+   "text": "Second skeptical pass C19, C20, C25, C23: Meta newsroom 28 Sep 2025 re-opened. Exact: 'people reshare Reels over 4.5 billion times every day, across Meta platforms' (scope Meta-wide; method of reshare not split). Also: 'messaging has become the most popular way to share photos and videos on Instagram' (Meta's own line; supports C23 from a Tier 1 Meta page). '3 billion monthly active users' (C25). 'limited group of users' and 'DMs are now just one swipe away in the navigation bar' (C20). All hold as worded."
+  },
+  {
+   "at": "2026-11-10T07:22:25Z",
+   "text": "Second skeptical pass C1, C2, C3: @mosseri reel DFFyRp-pINJ caption re-opened (verified account). Exact lines confirmed: 'top three signals... watch time, likes and sends'; 'likes are slightly more important for connected content, and sends are slightly more important for unconnected content'; 'average watch time, likes per reach, and sends per reach'. Hook wording 'konjam mukkiyam' matches 'slightly'."
+  },
+  {
+   "at": "2026-11-10T07:22:45Z",
+   "text": "C8 5th source search: Hanami Social 2026 page has no May 2026 item; it paraphrases Jan 2025 as 'sends are more important than likes' (drops 'slightly'): a live example of the distortion our script must avoid. C8 stays at 4 independent checks (Threads original, t3n, SMT, Kompozy); not load-bearing."
+  },
+  {
+   "at": "2026-11-10T07:22:53Z",
+   "text": "C15 4th source search: World Population Review (India 392.5M, 2024) is built on NapoleonCat and DataReportal: derivative, not counted. India first in every tracker (2024 to Oct 2026)."
+  },
+  {
+   "at": "2026-11-10T07:25:28Z",
+   "text": "Field-note scope check: no official Instagram definition found for the 'Shares' count; third-party guides disagree on whether it blends DM forwards with Story reshares and reposts (benly.ai, Lindsey Gamble, techedt). So our public 'shares per 1,000 views' (sister repo reshare_count) must be labelled 'shares (public count)', never 'sends'. Script uses our own insights screen for sends (field request 1) only."
+  },
+  {
+   "at": "2026-11-10T07:27:40Z",
+   "text": "Own-proof found (sister repo, read only): reel Da9kM6jSEQq (19 Jul 2026, analytics: 'the ratio rule: likes by reach, shares by reach'; action 'sort your reels by shares') 113,515 views, 4,555 public shares (40.1 per 1,000; our median 14.0), 6,217 likes. Checked its transcript: it is NOT a repost of the 17 Jul reel-length reel (Da5LWuGTsPw, 16,915 views, 279 shares); it only reuses that reel's caption. So no 'same script twice' comparison. Use as 'our data' on screen, not a claim."
+  },
+  {
+   "at": "2026-11-10T07:30:20Z",
+   "text": "C31 follow-up (after elimination, to see if it can come back): PIB WAVES media page 403; no PIB release for the Mosseri session found by search; indianbroadcastingworld timed out. Search summaries mention a second line ('more time is spent watching videos on Instagram than anything else, and this is even more true in India') but it was not opened. C31 stays ELIMINATED; both lines go to the India-beat lead list for a later run."
+  },
+  {
+   "at": "2026-11-10T07:31:01Z",
+   "text": "C25: Korea Times re-opened: Reuters byline, 'CEO Mark Zuckerberg said on Wednesday'; same Reuters origin as The Star, not counted again. exchange4media and Neowin returned 403."
+  },
+  {
+   "at": "2026-11-10T07:31:41Z",
+   "text": "Skill fix from this run: error catalogue E11 compound claims, E12 scope drift, E13 metric names, questions 13 to 15; 4 new DO NOT SAY lines in dossier_and_protocol.md; checker now applies reel beat budgets and warns on a close with no comment ask."
+  },
+  {
+   "at": "2026-11-10T07:32:32Z",
+   "text": "Skill fix: shared research_guard help text and kallaway protocol now say numbers built on the same upstream data count once (from C15)."
+  },
+  {
+   "at": "2026-11-10T07:33:08Z",
+   "text": "Second skeptical pass C9: SEJ re-opened; its blockquote gives Mosseri's words 'One of the most important signals we use in ranking is sends per reach' and 'out of all the people who saw your video or photo, how many of them sent it to a friend in a DM?'; 'don't force it as a creator' appears only in SEJ's quote, so scripts use the definition, not the 'don't force it' line (unchanged decision)."
+  },
+  {
+   "at": "2026-11-10T07:33:21Z",
+   "text": "C28 5th source search: no further independent outlet carries the Jan 2025 @instagramforbusiness post; ManyChat community thread (Jan 2025) is speculation only. C28 stays at 4 independent checks (Meta Transparency Center Tier 1, Blog du Moderateur, Equerry, Social Media Today); not load-bearing; used only for the CTA rule."
+  },
+  {
+   "at": "2026-11-10T07:33:50Z",
+   "text": "C24 wording: Mosseri hedged the 2024 line with 'in my experience' (TechBriefly, Stacked Marketer). KR7 says '2024-la Mosseri, send rates watch time-ai vida mukkiyam-nu sonnaaru' (a report of what he said, then 2025 puts the three together): fair. Q&A date: coverage 20 to 21 May 2024, so 'end of May' in one newsletter is loose; the dossier says 'mid 2024'."
+  },
+  {
+   "at": "2026-11-10T07:34:11Z",
+   "text": "C4 cross-check: SMT 31 May 2023 summary does not list the Reels predictions (only the Feed list); the Instagram original (C4 check 1, opened) carries the Reels list. Secondary summaries can omit the list: always quote C4 from the original."
+  },
+  {
+   "at": "2026-11-10T07:34:42Z",
+   "text": "C24 date check: SMT 19 May 2024 article quotes the Q&A ('More important than watch time or like and comment counts is send rates'; 'the rate is more important than the count'), so the Q&A was on or before 19 May 2024. SMT origin already counted for C24; not re-counted."
+  },
+  {
+   "at": "2026-11-10T07:35:11Z",
+   "text": "C8 final search: no Social Samosa, TechCrunch or Verge coverage of the 26 May 2026 post; the TechCrunch Threads items are Nov 2024 (Threads ranking, a different topic). C8 stays at 4; used only as the 'live check' line in the snapshot, not in the scripts."
+  },
+  {
+   "at": "2026-11-10T07:35:39Z",
+   "text": "C2 scope (E12): Techsoma (29 Jan 2025) drops 'slightly' and frames likes as followers and sends as new people without the qualifier: a second outlet that widens the claim. The original caption (re-opened today) keeps 'slightly'; our scripts keep 'konjam'."
+  }
+ ]
+}

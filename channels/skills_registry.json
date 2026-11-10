@@ -81,9 +81,12 @@
    "research": "kallaway-research",
    "script": "kallaway-script",
    "mission_page": "channels/kallaway/playbook/kallaway_mission_page.html",
-   "example_dossier": null,
-   "example_tag": "kallaway",
-   "example_scripts": [],
+   "example_dossier": "channels/kallaway/research/dossiers/2026-11-10_instagram-sends-signal",
+   "example_tag": "kallaway_sends_vs_likes",
+   "example_scripts": [
+    "channels/kallaway/scripts/reels/Sends_vs_Likes_KR1_reel_TEST.md",
+    "channels/kallaway/scripts/reels/Sends_vs_Likes_KR7_reel_TEST.md"
+   ],
    "snapshot_recipes": [],
    "copy_files": []
   }

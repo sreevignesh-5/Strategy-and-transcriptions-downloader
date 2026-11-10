@@ -23,6 +23,7 @@ What it checks (all found as real errors in the round 4 test drafts):
   5. Risk words: superlatives and absolutes (biggest, largest, record, only, never, everyone...) in a paragraph
      with no claim id are listed for a manual check (round 4 found "India's biggest" and "best quarter").
   6. House rules: no em or en dashes.
+  7. The close: the last beat should carry one real comment ask (a WARN, not an error).
 Exit code 1 when there is an error, so it can gate a pipeline.
 """
 import json, os, re, sys
@@ -170,7 +171,10 @@ def main():
     pats = b.get('patterns', []) or []
     pat_arg = sys.argv[sys.argv.index('--pattern') + 1] if '--pattern' in sys.argv else None
     other_pattern = bool(pat_arg and pats and str(pats[0].get('id')) != pat_arg)
-    budget = [] if (reel or other_pattern) else [t.get('words') for t in b.get('touch_points', []) or []]
+    # Reels get per-beat budgets too when the brief itself is a reel brief (kallaway test run, 10 Nov 2026:
+    # a 96-word beat against a 70-word budget passed unseen). A long-form brief's budgets never apply to a reel.
+    reel_brief = str(b.get('format', '')).lower().startswith('reel')
+    budget = [] if (other_pattern or (reel and not reel_brief)) else [t.get('words') for t in b.get('touch_points', []) or []]
     named = [x for x in bs if x['name'] != '(before first heading)']
     run = 0.0   # minutes elapsed, narration plus timed field segments
     print(f'{"beat":48} {"words":>6} {"budget":>7} {"at":>6} {"stamp":>6}')
@@ -268,6 +272,10 @@ def main():
         for s in re.split(r'(?<=[.!?])\s+', re.sub(r'\[[^\]]*\]', ' ', p)):   # production notes are not spoken
             if RISK.search(s) and not RISK_OK.search(s) and not re.search(ID, p):
                 warns.append(f'Check this absolute or superlative (no claim id in its paragraph): "{s.strip()[:90]}"')
+
+    # 5b: the close (scorecard item 16; kallaway test run, 10 Nov 2026: both drafts first shipped without a comment ask)
+    if len(named) >= 3 and not re.search(r'comment', named[-1]['text'], re.I):
+        warns.append(f'The close ("{named[-1]["name"][:40]}") has no comment ask: add one real, answerable ask (scorecard item 16).')
 
     # 6: dashes
     nd = text.count('\u2014') + text.count('\u2013')

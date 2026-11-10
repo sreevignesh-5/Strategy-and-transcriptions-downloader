@@ -62,8 +62,12 @@ Also checked and CORRECT: Instagram Trial Reels launched Dec 2024 (#1 source); T
 | E8 Self-reported proof | most videos | Our own numbers only from our dashboards; label "self-reported" | Brief tags |
 | E9 Deceptive tactics | 2 | Never suggest fake podcasts, fake brand accounts or undisclosed paid posts; India: ASCI influencer rules | Script checklist item |
 | E10 Contradicting yourself across videos | 3 topics | Keep a "house positions" file for our channel | Research L0 reads it |
+| E11 Compound claims (found in test run 1, 10 Nov 2026) | C13: a June 2024 video and a Jan 2025 post in one claim; one part had a single outlet | One claim id = one fact; split before checking | research_guard counts checks per claim id, so a split claim shows the weak half |
+| E12 Scope drift (test run 1) | C10: the 2021 Reels list had no reshare, but the same post listed shares for Explore and Feed; secondary blogs drop "slightly" (Hanami, 2026) | Keep the original's surface (Reels, Feed, Explore), app (Instagram vs all Meta apps) and qualifier ("slightly") | DO NOT SAY entries for the wide version |
+| E14 One upstream, many publishers (test run 1) | C15: Statista ranks countries from DataReportal data; all Instagram user trackers come from Meta's ad tool; NapoleonCat's own page showed two different India numbers | Count shared-upstream sources once; for audience sizes say "trackers estimate" and prefer rank over number | `--origin` names the upstream |
+| E13 Metric names (test run 1) | public "shares" counts may mix DM sends, Story reshares and reposts; sends per reach is a ratio that rises when reach falls | Name the exact metric; never call a public share count "sends" | Field notes labelled "shares (public count)" |
 
-## 4. The 12-question test (run on every claim in L5)
+## 4. The 15-question test (run on every claim in L5)
 
 1. Is this number from the original publisher (platform, paper, filing), opened today?
 2. Is the date checked against a dated source (not memory)?
@@ -77,3 +81,6 @@ Also checked and CORRECT: Instagram Trial Reels launched Dec 2024 (#1 source); T
 10. Is any example number invented? Delete it or replace it with a real, checked one.
 11. Is a story a known myth (check the earliest source)?
 12. Does any tactic deceive viewers (fake podcasts, lookalike brand accounts, undisclosed ads)? Then drop it.
+13. Is it ONE fact? If it joins two statements or two dates, split it into two claim ids and check each (E11).
+14. Is the scope the original's scope: the same surface (Reels, Feed, Explore), the same app or all Meta apps, the same audience, and the qualifier kept ("slightly")? (E12)
+15. Is the metric the one named (DM sends vs public shares vs reposts; a ratio vs a count)? (E13)

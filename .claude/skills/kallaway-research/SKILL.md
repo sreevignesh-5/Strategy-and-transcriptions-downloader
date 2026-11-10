@@ -85,7 +85,7 @@ Open each document; every number into `claims.jsonl` with its definition (what i
 - Recompute every derived number.
 
 ### L5. Adversarial verification (15 to 25 min)
-Run `references/error_catalogue.md` section 4 (12 questions) on every claim. Every claim: 3 independent checks; load-bearing ones (hook, title, payoff, the mechanism's key step): 5, including the opened original. Log each with `research_guard.py check`; resolve or eliminate every conflict. Platform rules and features: "latest" search and the help page today.
+Run `references/error_catalogue.md` section 4 (15 questions) on every claim; split any claim that joins two facts into two ids first. Every claim: 3 independent checks; load-bearing ones (hook, title, payoff, the mechanism's key step): 5, including the opened original. Log each with `research_guard.py check`; resolve or eliminate every conflict. Platform rules and features: "latest" search and the help page today.
 
 ### L6. Angle red team (5 to 10 min)
 Does the evidence support the flip and the title? What will a smart creator attack first in the comments? Is any tactic deceptive? Is money kept one step away?
@@ -110,7 +110,7 @@ Does the evidence support the flip and the title? What will a smart creator atta
 | Studies named with year, design and scope | all | all |
 | One picture with its leak written | yes | yes |
 | No invented or example numbers | yes | yes |
-| 12-question error test on every claim | yes | yes |
+| 15-question error test on every claim | yes | yes |
 | The pattern's checklist (`pattern_research_needs.md`) complete | yes | yes |
 | `brief.html` built with "Readiness: OK", looked at on desktop and phone | yes | yes |
 
@@ -127,7 +127,7 @@ Does the evidence support the flip and the title? What will a smart creator atta
 ## 6. Reference files
 - `references/topic_engine.md`: what wins (pillar medians), pipes, idea Legos, scoring out of 30, sweet spots, hard filters, angle round, workflow mapping, mix, idea card.
 - `references/source_atlas.md`: where facts live by topic type, research paths, URLs confirmed on 10 Nov 2026, our own data.
-- `references/error_catalogue.md`: 22 checked claims with verdicts, 10 error types from the read, guardrails and tests, the 12-question test.
+- `references/error_catalogue.md`: 22 checked claims with verdicts, 14 error types (4 added by test run 1), guardrails and tests, the 15-question test.
 - `references/pattern_research_needs.md`: what each pattern (K1 to K10, KR1 to KR8) needs from the research.
 - `references/dossier_and_protocol.md`: the dossier sections, `claims.jsonl` format, status words, special cases for content topics, the DO NOT SAY start list.
 - `references/per_video_research.md`: all 103 cards (claims to check, research moves, what a copycat would miss); search it for the topic before L1.

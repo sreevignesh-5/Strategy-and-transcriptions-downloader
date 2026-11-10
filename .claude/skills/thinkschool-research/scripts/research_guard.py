@@ -32,7 +32,8 @@ Formats: reel | longform.   --minutes: the video's target length (long-form).
 Categories (heavy ones add 15 minutes): finance, policy, law, health, science, geopolitics, history, crime,
   filings (heavy); business, brand, marketing, culture, cinema, sports, tech, trend (light).
 Independent checks: different publishers or origins. A syndicated copy (PTI, ANI, Reuters, a press release
-  reprinted) counts once, under its origin. At least one check of a load-bearing claim is the opened original.
+  reprinted) counts once, under its origin. So do numbers built on the same upstream data (a ranking that
+  cites another tracker): log the upstream as --origin. At least one check of a load-bearing claim is the opened original.
 """
 import argparse, datetime as dt, json, os, sys
 # Windows consoles and pipes may not be UTF-8: never crash on the rupee sign or Tamil text.
