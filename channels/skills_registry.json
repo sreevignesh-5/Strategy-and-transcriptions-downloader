@@ -73,6 +73,19 @@
      "to": "thinkschool-research/references/house_fact_sheet_snapshot.md"
     }
    ]
+  },
+  {
+   "slug": "kallaway",
+   "name": "Kallaway Marketing",
+   "folder": "channels/kallaway",
+   "research": "kallaway-research",
+   "script": "kallaway-script",
+   "mission_page": "channels/kallaway/playbook/kallaway_mission_page.html",
+   "example_dossier": null,
+   "example_tag": "kallaway",
+   "example_scripts": [],
+   "snapshot_recipes": [],
+   "copy_files": []
   }
  ]
 }

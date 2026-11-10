@@ -1,0 +1,14 @@
+{
+ "channel": "kallaway",
+ "name": "Kallaway Marketing",
+ "wpm_longform": 152,
+ "accent": "#0f766e",
+ "note": "Measured on spoken words only (timestamp marks removed) in the brain baseline.",
+ "wpm_reel": 186,
+ "reel_words": [
+  137,
+  222
+ ],
+ "reel_median_words": 180,
+ "longform_median_words": 2300
+}
