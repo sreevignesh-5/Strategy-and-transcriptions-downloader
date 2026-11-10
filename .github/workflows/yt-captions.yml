@@ -1,6 +1,7 @@
 # Download a YouTube channel's captions and stats on GitHub's servers (a different network from the cloud
 # session, which YouTube rate-limits). Triggered by editing a request file, or by hand (Run workflow).
 # The script stops at once on HTTP 429 or a bot check, and the job commits whatever it saved.
+# METHOD=apify in a request file uses the paid Apify actor (repository secret APIFY_TOKEN; only after the user's yes).
 name: YouTube channel captions
 on:
   push:
@@ -28,13 +29,17 @@ jobs:
           python-version: '3.12'
       - run: pip install "yt-dlp>=2026.8.19"
       - name: Fetch every request (or the one asked for)
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
         run: |
           set -e
           if [ -n "${{ github.event.inputs.request }}" ]; then files="tools/youtube_captions/requests/${{ github.event.inputs.request }}"; else files=$(ls tools/youtube_captions/requests/*.env); fi
           for f in $files; do
             set -a; . "$f"; set +a
             echo "Request $f: $URL -> $FOLDER"
-            python tools/youtube_captions/channel_captions.py "$URL" "$FOLDER" --sleep "${SLEEP:-8}" || true
+            extra=""; if [ "${METHOD:-}" = "apify" ]; then extra="--apify --max-usd ${MAX_USD:-0.5}"; fi
+            python tools/youtube_captions/channel_captions.py "$URL" "$FOLDER" --sleep "${SLEEP:-8}" $extra || true
+            unset METHOD MAX_USD
           done
       - name: Commit what was saved
         run: |
