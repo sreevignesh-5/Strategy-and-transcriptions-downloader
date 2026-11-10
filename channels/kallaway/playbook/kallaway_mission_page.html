@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kallaway Mission Page</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:wght@600;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbfaf7; --card:#ffffff; --ink:#1d1d1f; --muted:#5f6168; --line:#e4e1da;
+  --res:#5b3fc4; --res-soft:#efeafd; --scr:#b86e00; --scr-soft:#fdf1df;
+  --good:#1f7a4d; --bad:#b3261e; --chip:#f1efe9; --read:#6b4fbf; --read-soft:#efeafb;
+  --body:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --head:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#121316; --card:#1b1d21; --ink:#ececee; --muted:#a3a6ad; --line:#2d3036;
+    --res:#7fb0ff; --res-soft:#1a2740; --scr:#ffb547; --scr-soft:#3a2a12;
+    --good:#5fd39a; --bad:#ff8a80; --chip:#24272c; --read:#b9a4ff; --read-soft:#2a2340;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#121316; --card:#1b1d21; --ink:#ececee; --muted:#a3a6ad; --line:#2d3036;
+  --res:#7fb0ff; --res-soft:#1a2740; --scr:#ffb547; --scr-soft:#3a2a12;
+  --good:#5fd39a; --bad:#ff8a80; --chip:#24272c; --read:#b9a4ff; --read-soft:#2a2340;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+header.hero{padding:48px 0 28px;text-align:center}
+.eyebrow{font-family:var(--mono);font-size:13px;color:var(--muted);letter-spacing:.02em}
+h1{font-family:var(--head);font-weight:800;font-size:44px;line-height:1.1;margin:10px 0 12px}
+h2{font-family:var(--head);font-size:30px;margin:0 0 6px}
+h3{font-family:var(--head);font-size:21px;margin:22px 0 8px}
+p{margin:6px 0}
+.lead{font-size:20px;color:var(--muted);max-width:760px;margin:0 auto}
+nav.pills{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0}
+nav.pills .wrap{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+nav.pills a{font-size:14px;text-decoration:none;color:var(--ink);background:var(--chip);padding:6px 12px;border-radius:999px}
+section{padding:34px 0;border-bottom:1px solid var(--line)}
+.part{border-radius:14px;padding:18px 20px;margin:0 0 18px}
+.part.res{background:var(--res-soft);border-left:6px solid var(--res)}
+.part.scr{background:var(--scr-soft);border-left:6px solid var(--scr)}
+.part .tag{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.part.res .tag{color:var(--res)} .part.scr .tag{color:var(--scr)}
+.oneline{background:var(--card);border:2px solid var(--ink);border-radius:14px;padding:16px 18px;font-size:20px;text-align:center;margin:14px 0}
+.grid{display:grid;gap:14px}
+.g2{grid-template-columns:repeat(2,1fr)} .g3{grid-template-columns:repeat(3,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.stat .num{font-family:var(--mono);font-weight:700;font-size:30px}
+.stat .lab{font-weight:700;margin-top:2px}
+.stat .mean{color:var(--muted);font-size:15px}
+ul{margin:6px 0 6px 0;padding-left:20px} li{margin:3px 0}
+.ev{font-family:var(--mono);font-size:12.5px;background:var(--chip);border-radius:6px;padding:1px 6px;white-space:nowrap}
+.read{display:inline-block;font-size:12px;font-family:var(--mono);color:var(--read);background:var(--read-soft);border-radius:6px;padding:1px 6px}
+table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card);border-radius:10px;overflow:hidden}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--head);font-size:15px;background:var(--chip)}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px}
+.bars .row{display:grid;grid-template-columns:190px 1fr 92px;gap:10px;align-items:center;margin:6px 0;font-size:15px}
+.bar{height:14px;border-radius:7px;background:var(--res)}
+.bar.flop{background:var(--bad)} .bar.mid{background:var(--muted)}
+.bars .v{font-family:var(--mono);font-size:13px;text-align:right}
+.map{display:flex;width:100%;border-radius:10px;overflow:hidden;border:1px solid var(--line);margin:10px 0 4px}
+.map div{padding:8px 6px;font-size:13px;line-height:1.25;text-align:center;border-right:1px solid var(--bg)}
+.map div:last-child{border-right:0}
+.m1{background:var(--scr);color:#1d1d1f}.m2{background:var(--scr-soft)}.m3{background:var(--chip)}
+.ticks{display:flex;justify-content:space-between;font-family:var(--mono);font-size:12px;color:var(--muted)}
+.pyr{display:flex;flex-direction:column;align-items:center;gap:6px;margin:10px 0}
+.pyr div{text-align:center;border-radius:8px;padding:8px 10px;font-size:15px}
+.p1{width:46%;background:var(--res);color:#fff}.p2{width:70%;background:var(--res-soft);border:1px solid var(--res)}.p3{width:94%;background:var(--chip)}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.vs .card h4{margin:0 0 6px;font-family:var(--head)}
+.bad{color:var(--bad)} .good{color:var(--good)}
+.quote{font-family:var(--mono);font-size:14px}
+footer{padding:28px 0 50px;color:var(--muted);font-size:15px}
+code{overflow-wrap:anywhere;word-break:break-word}
+.quote{overflow-wrap:anywhere}
+@media (max-width:640px){
+  body{font-size:16px}
+  h1{font-size:32px} h2{font-size:25px}
+  .g2,.g3,.vs{grid-template-columns:1fr}
+  .bars .row{grid-template-columns:1fr 70px}
+  .bars .row .name{grid-column:1/3}
+  .map{flex-direction:column}
+  .map div{border-right:0;border-bottom:1px solid var(--bg);text-align:left}
+  .p1,.p2,.p3{width:100%}
+  .ticks{display:none}
+}
+</style>
+<style>
+@media (max-width:720px){nav.pills .wrap{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start}nav.pills a{white-space:nowrap}h1{font-size:32px}.g2,.g3,.vs{grid-template-columns:1fr}.bars .row{grid-template-columns:120px 1fr 64px}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<div class="eyebrow">Channel decode, 10 Nov 2026. 103 videos read in full. Views are YouTube's rounded counts.</div>
+<h1>Kallaway Marketing, decoded</h1>
+<p class="lead">How an English channel about hooks, stories and algorithms wins, and how we write the same engine in Tanglish.</p>
+<div class="oneline">He takes a problem every creator has, names the hidden mechanism with one everyday picture, and fixes it in a few ordered steps proved on real videos.</div>
+</div></header>
+<nav class="pills"><div class="wrap">
+<a href="#big">Big picture</a><a href="#score">Scoreboard</a><a href="#watch">What people watch</a><a href="#research">Research</a><a href="#script">Script and story</a><a href="#hooks">Hooks</a><a href="#patterns">Patterns</a><a href="#decoded">One video</a><a href="#errors">His errors</a><a href="#cheat">Cheat sheet</a><a href="#use">How we use this</a>
+</div></nav>
+<main class="wrap">
+
+<section id="big"><h2>The big picture</h2>
+<p><b>In one line:</b> people come for the craft of attention (hooks, stories, how the feed decides) and leave when he talks money or mindset.</p>
+<div class="pyr"><div class="p1">One hidden mechanism</div><div class="p2">One everyday picture that explains it</div><div class="p3">A few ordered fixes, each proved on a real video</div></div>
+<p><b>So what do we do?</b> Pick topics from the craft of attention, give each idea one Tamil everyday picture, and prove every rule on a real, checked video.</p>
+</section>
+
+<section id="score"><h2>The scoreboard</h2>
+<p><b>In one line:</b> a typical video gets about 60K views; a few huge ones carry the channel.</p>
+<div class="grid g3">
+<div class="card stat"><div class="num">60K</div><div class="lab">Median views</div><div class="mean">Half his videos get more, half less (93 videos with a tier)</div></div>
+<div class="card stat"><div class="num">118K</div><div class="lab">A hit</div><div class="mean">The top quarter starts here; the bottom quarter ends at 42K</div></div>
+<div class="card stat"><div class="num">27%</div><div class="lab">Top 2 videos</div><div class="mean">Two videos (3.0M and 1.2M) hold over a quarter of all views</div></div>
+<div class="card stat"><div class="num">22 min</div><div class="lab">Typical length</div><div class="mean">About 5,000 spoken words at 226 a minute (English)</div></div>
+<div class="card stat"><div class="num">186</div><div class="lab">Our Tanglish speed</div><div class="mean">Words a minute in our own 75 reels (180 words in about 60 s)</div></div>
+<div class="card stat"><div class="num">27</div><div class="lab">His claims checked</div><div class="mean">8 fully correct in the main table; wrong dates, myths and unsourced numbers became our guardrails</div></div>
+</div>
+<p><b>So what do we do?</b> Compare every idea against 60K, not against his 3M outlier.</p>
+</section>
+
+<section id="watch"><h2>What people are willing to watch</h2>
+<p><b>In one line:</b> hooks videos get about 3.4 times his normal views; money videos get about half.</p>
+<div class="bars"><div class="row"><div>Hooks (8)</div><div><div class="bar " style="width:98%"></div></div><div class="v">206K</div></div><div class="row"><div>Storytelling (13)</div><div><div class="bar " style="width:50%"></div></div><div class="v">107K</div></div><div class="row"><div>Personal brand (7)</div><div><div class="bar " style="width:48%"></div></div><div class="v">102K</div></div><div class="row"><div>Psychology and algorithms (9)</div><div><div class="bar " style="width:38%"></div></div><div class="v">81K</div></div><div class="row"><div>Channel median (93)</div><div><div class="bar mid" style="width:28%"></div></div><div class="v">60K</div></div><div class="row"><div>Generic growth lists (17)</div><div><div class="bar mid" style="width:23%"></div></div><div class="v">49K</div></div><div class="row"><div>Money and business (12)</div><div><div class="bar flop" style="width:17%"></div></div><div class="v">36K</div></div><div class="row"><div>Mindset and my year (4)</div><div><div class="bar flop" style="width:11%"></div></div><div class="v">24K</div></div></div>
+<p class="read">Median views by topic, with how many videos in brackets. A small group can swing by luck: a group of 8 needs above 1.62x or below 0.78x to count.</p>
+<div class="vs">
+<div class="card"><h4 class="good">What worked</h4><ul>
+<li>One everyday picture for the mechanism: the algorithm as "one giant matchmaker" <span class="ev">8cQidXgtGmU 1.2M</span></li>
+<li>Ordered fixes for one skill, bad line then fixed line <span class="ev">2byPP_9F0-Q 1.1M</span></li>
+<li>His own viral shorts dissected as proof <span class="ev">t5Z-Q1bg1tU 3.0M</span></li>
+<li>A coined name you can repeat: dopamine ladder <span class="ev">jtmstMt4WLc 684K</span></li>
+<li>Trends with a dated news peg <span class="ev">XxzV82GNolg 254K</span></li>
+</ul></div>
+<div class="card"><h4 class="bad">What people skip</h4><ul>
+<li>Money promises in the title: 0 hits in 10 <span class="ev">median 36K</span></li>
+<li>Mindset and "my year" videos: 4 of 4 in the bottom quarter <span class="ev">median 24K</span></li>
+<li>"Lies" lists with anger and no new mechanism <span class="ev">DFSU-YPRTs8 26K</span></li>
+<li>Future predictions with no dated event <span class="ev">ONquL-tGn-M 32K</span></li>
+<li>A teardown of a brand few people know <span class="ev">8Js_X-64JSM 17K</span></li>
+</ul></div></div>
+<p><b>So what do we do?</b> Keep money one step away: teach the craft, and the viewer connects it to income themselves (his own words: money videos "don't perform very well").</p>
+</section>
+
+<section id="research"><div class="part res"><span class="tag">Research</span>
+<h2>How the research works</h2>
+<p><b>In one line:</b> he mines outliers, breaks them into parts, keeps what worked and remixes the rest; we add hard fact checks.</p>
+<h3>His method</h3>
+<ul>
+<li><b>Outlier score:</b> a video's views divided by its channel's average (100K on a 10K channel = 10x) <span class="ev">pirnGDCZD3Y</span></li>
+<li><b>7 idea Legos:</b> topic, angle, hook, story structure, visual format, key visuals, audio. Keep 2, remix 5.</li>
+<li><b>Shock score:</b> out of 100 people, how many have heard this fact? Only on TRUE facts <span class="ev">_Z11mjFh2zY</span></li>
+<li><b>Story lenses:</b> the common angle, a rarer one, the rarest you can prove <span class="ev">t5Z-Q1bg1tU</span></li>
+<li><b>Sweet spots:</b> a common idea with a rare lens, or a rare idea with a plain lens, both for a big audience <span class="ev">ECQB_attJUg</span></li>
+</ul>
+<h3>Our upgrade</h3>
+<ul>
+<li>60 to 120 worked minutes per topic, 3 to 5 checks per claim, unclear claims eliminated.</li>
+<li>Platform facts only from the platform; science from the paper; real videos with real numbers.</li>
+<li>No invented numbers, even in a demo hook.</li>
+</ul>
+<p><b>So what do we do?</b> Run kallaway-research before every script; it ends in a brief that prints "Readiness: OK".</p>
+</div></section>
+
+<section id="script"><div class="part scr"><span class="tag">Script and story</span>
+<h2>How the script and story work</h2>
+<p><b>In one line:</b> chains of small mysteries (context, then a reveal that beats your guess), joined by "but" and "therefore", with a re-hook at every joint.</p>
+<div class="map"><div class="m1" style="width:4%">Hook</div><div class="m2" style="width:8%">Proof and plan</div><div class="m3" style="width:20%">Point 1 (second best)</div><div class="m2" style="width:20%">Point 2 (best)</div><div class="m3" style="width:40%">Points 3 to N, re-hook at each joint</div><div class="m1" style="width:8%">Close</div></div>
+<div class="ticks"><span>0%</span><span>first point by about 55 s</span><span>100%</span></div>
+<ul>
+<li><b>Intro:</b> context, common belief, contrarian take, proof, plan <span class="ev">7I50PECz7SU</span></li>
+<li><b>Story loops:</b> 3 to 4 in a short, 8 to 10 or more in a long video <span class="ev">SDHKQbKC7gA</span></li>
+<li><b>Joints:</b> "but" or "therefore", never "and then" (Trey Parker and Matt Stone, NYU 2011)</li>
+<li><b>Say it twice:</b> the exact term, then the simplest picture <span class="ev">0f6_pRAIJjI</span></li>
+<li><b>The same story told twice:</b> flat, then with each step named <span class="ev">KyC8r-zitVE 377K</span></li>
+<li><b>Peaks every 2 to 5 minutes</b>, starting high, not slow <span class="ev">wgXGimZvDa4</span></li>
+</ul>
+<p><b>So what do we do?</b> In Tanglish the joints are "aana" and "adhanaala"; the pictures come from Tamil daily life.</p>
+</div></section>
+
+<section id="hooks"><h2>The hook engine</h2>
+<p><b>In one line:</b> line 1 says the topic, line 2 stuns, line 3 snaps back to a true surprise.</p>
+<div class="tablewrap"><table>
+<tr><th>Part</th><th>Job</th><th>Our Tanglish example</th></tr>
+<tr><td>Context lean</td><td>topic plainly, viewer leans in</td><td class="quote">Unga reels 1,000 views-la stuck aagudhaa?</td></tr>
+<tr><td>Stun line</td><td>one contrast word</td><td class="quote">Aana problem unga content illa.</td></tr>
+<tr><td>Snapback</td><td>the opposite direction, still true</td><td class="quote">Problem unga first line. Adhula topic-e illa.</td></tr>
+</table></div>
+<p>Then check the 4 mistakes in order: delay, confusion, irrelevance, disinterest <span class="ev">2byPP_9F0-Q 1.1M</span>.</p>
+<p><b>So what do we do?</b> Pick the key visual for the first 3 seconds first, then write words that match it.</p>
+</section>
+
+<section id="patterns"><h2>Every structure he uses</h2>
+<p><b>In one line:</b> 10 long-form and 8 reel patterns; technique lists and mechanism explainers win most.</p>
+<div class="tablewrap"><table>
+<tr><th>Pattern</th><th>Median</th><th>Hits / misses</th><th>Best example</th></tr>
+<tr><td>Techniques (numbered moves, each proved)</td><td>82K</td><td>5 / 0</td><td>t5Z-Q1bg1tU 3.0M</td></tr>
+<tr><td>Mechanism (one picture, then levers)</td><td>77K</td><td>5 / 2</td><td>8cQidXgtGmU 1.2M</td></tr>
+<tr><td>Diagnostic (mistakes for one skill)</td><td>65K</td><td>2 / 2</td><td>2byPP_9F0-Q 1.1M</td></tr>
+<tr><td>Playbook (steps to a goal)</td><td>64K</td><td>3 / 5</td><td>auPtvaoibgk 149K</td></tr>
+<tr><td>Shifts (trends)</td><td>62K</td><td>3 / 3</td><td>Vcqgw5zWtDQ 376K</td></tr>
+<tr><td>Named ladder (coined levels)</td><td>51K</td><td>2 / 3</td><td>jtmstMt4WLc 684K</td></tr>
+<tr><td>Reframe (beliefs flipped)</td><td>38K</td><td>1 / 5</td><td>h_yQswsXwhY 1.2M</td></tr>
+<tr><td>My story (lessons from a milestone)</td><td>34K</td><td>0 / 2</td><td>MP0eEXUjhhs 49K</td></tr>
+</table></div>
+<p class="read">Length does not predict views: under 15 minutes 73K, 15 to 22 minutes 62K, over 22 minutes 59K (all inside the noise).</p>
+<p><b>So what do we do?</b> Start with techniques, mechanism or hook-doctor patterns; rotate; let length follow the content.</p>
+</section>
+
+<section id="decoded"><h2>One video, decoded: "Give me 15 mins, and I'll make your hooks impossible to skip" (1.1M)</h2>
+<p><b>In one line:</b> one definition, four ordered mistakes, each with a bad line and a fixed line said aloud.</p>
+<div class="tablewrap"><table>
+<tr><th>Where</th><th>What happens</th></tr>
+<tr><td>0%</td><td>"there's only four mistakes you could be making"</td></tr>
+<tr><td>4%</td><td>A hook has one job: help the viewer opt in (clear topic, curiosity for the right person)</td></tr>
+<tr><td>11%</td><td>Mistake 1, delay: the topic in line 3; cut the first two lines</td></tr>
+<tr><td>25%</td><td>Mistake 2, confusion: one long line rewritten as two clear ones</td></tr>
+<tr><td>55%</td><td>Mistake 3, irrelevance: "I struggled" becomes "if you struggled"</td></tr>
+<tr><td>69%</td><td>Mistake 4, disinterest: stated contrast vs implied contrast</td></tr>
+<tr><td>92%</td><td>The four names again as a checklist</td></tr>
+</table></div>
+<p><b>So what do we do?</b> Copy the shape, never the lines; his demo hooks used made-up numbers, ours use real ones or none.</p>
+</section>
+
+<section id="errors"><h2>Where he gets it wrong (our guardrails)</h2>
+<p><b>In one line:</b> wrong dates, myths, unsourced algorithm numbers and invented example numbers.</p>
+<ul>
+<li>"The first iPhone launch in 2008": it was 9 January 2007.</li>
+<li>"Reels launched in 2022": globally on 5 August 2020.</li>
+<li>Paul Revere's "The British are coming": a myth; witnesses say "The Regulars are coming out".</li>
+<li>"An initial sample of about 200 people": no platform source found.</li>
+<li>Sadness spreads most: the 2012 Berger and Milkman study found sadness lowers sharing.</li>
+<li>YouTube pays after "100,000 Shorts views": the rule is 10 million in 90 days (or 4,000 watch hours), with 1,000 subscribers.</li>
+<li>Demo hooks with invented numbers ("$122,000 per year", "45 minutes").</li>
+</ul>
+<p><b>So what do we do?</b> Every number needs a claim id with 3 to 5 checks; the script checker stops anything else.</p>
+</section>
+
+<section id="cheat"><h2>Cheat sheet</h2>
+<div class="grid g2">
+<div class="card"><h3>Before you script</h3><ul><li>Topic from hooks, story or how the feed thinks</li><li>Money one step away</li><li>3 lenses, pick the rarest true one</li><li>Real videos to dissect</li></ul></div>
+<div class="card"><h3>While you write</h3><ul><li>Topic in line 1</li><li>Aana stun, then snapback</li><li>One Tamil picture per idea</li><li>Second-best point first</li><li>Re-hook at every joint</li></ul></div>
+</div>
+</section>
+
+<section id="use"><h2>How we use this</h2>
+<p><b>In one line:</b> kallaway-research finds and checks the topic; kallaway-script writes it in Tanglish for our channel, as a reel or a long video.</p>
+<div class="tablewrap"><table>
+<tr><th>Copy</th><th>Adapt</th><th>Never copy</th></tr>
+<tr><td>Mechanism plus picture, ordered fixes, story loops, re-hooks, coined names, 2-1-3 order</td><td>His proof (his own viral shorts) becomes our own reels data or famous checked videos</td><td>His name, sign-off, product plugs, credentials; fake podcasts or lookalike accounts</td></tr>
+</table></div>
+<p><b>What we do not know:</b> his thumbnails, click rates, retention and exact upload dates; some proofs are only his word.</p>
+<p><b>So what do we do?</b> Make a Tanglish reel in the hook-doctor pattern first; it is the simplest pattern with his strongest evidence.</p>
+</section>
+</main>
+<footer><div class="wrap">Sources: all 103 Kallaway transcripts, YouTube view counts (rounded), 27 claims checked at original sources on 10 Nov 2026. Files: channels/kallaway/research/strategy_decode/.</div></footer>
+</body>
+</html>
