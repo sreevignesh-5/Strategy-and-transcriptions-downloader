@@ -2,13 +2,16 @@
  "channel": "kallaway",
  "name": "Kallaway Marketing",
  "wpm_longform": 152,
- "accent": "#0f766e",
- "note": "Measured on spoken words only (timestamp marks removed) in the brain baseline.",
+ "accent": "#7c3aed",
+ "note": "Tanglish speeds measured on spoken words only: reels from the user's own 75 reels (median 180 words in 59.5 s, 186 a minute, Q1 to Q3 137 to 222 words); long-form uses NukeIt's measured Tanglish long-form 152 a minute (no long-form of our own yet). Kallaway's English: 226 a minute, median 5,042 words.",
  "wpm_reel": 186,
  "reel_words": [
   137,
   222
  ],
  "reel_median_words": 180,
- "longform_median_words": 2300
+ "longform_median_words": 2300,
+ "language": "tanglish (English source channel; our scripts are Tanglish)",
+ "wpm_source_english": 226,
+ "source_median_words": 5042
 }

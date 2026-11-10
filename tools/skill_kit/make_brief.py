@@ -29,7 +29,7 @@ for _stream in (sys.stdout, sys.stderr):
     except Exception:
         pass
 
-ACCENT = {'nukeit': '#c2410c', 'epaphra': '#0f766e', 'thinkschool': '#1d4ed8'}
+ACCENT = {'nukeit': '#c2410c', 'epaphra': '#0f766e', 'thinkschool': '#1d4ed8', 'kallaway': '#7c3aed'}
 STATUS_CLASS = {'VERIFIED': 'ok', 'PARTLY': 'warn', 'UNVERIFIED': 'bad', 'FAILED': 'bad', 'ELIMINATED': 'bad'}
 
 
@@ -73,11 +73,13 @@ def ul(items):
 
 
 # Pattern readiness: what each pattern needs in brief.json besides touch points and stories (master round 4).
-# Codes: NukeIt R1 to R13 (reels) and L1 to L10 (long-form); Epaphra P1 to P13; Think School T1 to T13.
+# Codes: NukeIt R1 to R13 (reels) and L1 to L10 (long-form); Epaphra P1 to P13; Think School T1 to T13;
+# Kallaway (Tanglish) K1 to K10 (long-form) and KR1 to KR8 (reels).
 REQUIRED = {
     'T1': ['timeline'], 'T2': ['mechanism'], 'T4': ['mechanism'], 'T6': ['timeline'], 'T9': ['timeline'], 'T12': ['timeline'],
     'P5': ['toy_model'], 'P6': ['timeline'], 'P7': ['money_map', 'toy_model'], 'P9': ['toy_model'], 'P10': ['timeline'],
     'L1': ['money_map'], 'L2': ['money_map'], 'L4': ['timeline'], 'L6': ['timeline'], 'L9': ['toy_model'],
+    'K1': ['mechanism'], 'K2': ['mechanism'], 'K5': ['timeline'], 'K10': ['timeline'], 'KR1': ['mechanism'], 'KR6': ['timeline'],
 }
 NO_EVIDENCE_OK = ('question', 'sponsor', 'sign-off', 'signoff', 'cta', 'subscribe', 'follow ask', 'share line')
 
