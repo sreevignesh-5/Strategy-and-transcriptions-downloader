@@ -146,6 +146,20 @@ def readiness(b, claims, log=None):
             errs.append(f'{i} is FAILED but cited in the outline: remove it.')
         elif st == 'UNVERIFIED':
             warns.append(f'{i} is UNVERIFIED: it cannot go on air as a fact.')
+    # The brief's own topic, titles and hooks must not say a DO NOT SAY claim (kallaway test run, 10 Nov 2026:
+    # the topic line said "sends beat likes" while the DO NOT SAY list forbade it).
+    def _words(t):
+        return [w for w in re.findall(r"[a-z0-9%]+", str(t).lower()) if len(w) > 3]
+    heads = [('topic', b.get('topic', ''))] + [('title', t) for t in (b.get('titles') or [])] + \
+            [('hook', h.get('text', '') if isinstance(h, dict) else h) for h in (b.get('hooks') or [])]
+    for d in b.get('do_not_say', []) or []:
+        dw = _words(d.get('claim', '') if isinstance(d, dict) else d)
+        if len(dw) < 2:
+            continue
+        for kind, txt in heads:
+            tw = set(_words(txt))
+            if tw and sum(w in tw for w in dw) / len(dw) >= 0.8:
+                errs.append(f'The {kind} "{str(txt)[:60]}" repeats a DO NOT SAY claim: "{(d.get("claim") if isinstance(d, dict) else d)[:60]}". Reword it.')
     partly = [] if not legacy else sorted([i for i in cited if status.get(i) == 'PARTLY'], key=lambda x: (x[0], int(x[1:])))
     budget = [t.get('words') for t in b.get('touch_points', []) or [] if isinstance(t.get('words'), int)]
     m = re.search(r'about ([\d,]+) words', str(b.get('length', '')))

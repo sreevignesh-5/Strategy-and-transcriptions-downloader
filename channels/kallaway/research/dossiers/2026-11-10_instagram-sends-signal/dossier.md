@@ -1,4 +1,4 @@
-# Dossier: Why "sends" beat likes for reaching new people on Instagram
+# Dossier: Why "sends" matter slightly more than likes for reaching new people on Instagram
 
 Test run 1 of `kallaway-research` (10 Nov 2026), under the hard rules (clock started 06:40 UTC; claims in `claims.jsonl`; every check logged by `research_guard.py`). Identity: the user's own Tanglish content-analysis channel (Instagram, reels first).
 
@@ -52,7 +52,7 @@ Test run 1 of `kallaway-research` (10 Nov 2026), under the hard rules (clock sta
 5. How do I get sends without begging? (C28, C16, C6)
 
 ## 9. Numbers table
-See `claims.jsonl` (31 claims; 23 VERIFIED; C7, C13, C15, C18, C22, C27, C29 and C31 ELIMINATED).
+See `claims.jsonl` (32 claims; 24 VERIFIED; C7, C13, C15, C18, C22, C27, C29 and C31 ELIMINATED).
 
 ## 10. Other side
 - Watch time is still the first signal (C1); sends are only "slightly" more important, and only for non-followers (C2).
@@ -72,9 +72,10 @@ See `claims.jsonl` (31 claims; 23 VERIFIED; C7, C13, C15, C18, C22, C27, C29 and
 - "A share rate above 3% goes viral" (Kallaway's own rule of thumb, ECQB_attJUg and u7Sb-GIdBqw; no platform source).
 - "In 2021 Instagram did not care about shares" (the 2021 explainer listed shares for Explore and reshares for Feed; only the Reels list had none, C10).
 - "The algorithm gives your post one score" (no single algorithm, C30; no weights published, C12).
+- "Aim for a 60% view rate at 3 seconds" and "viewers decide in 1.7 seconds" (blog numbers with no platform source; C14 is only the metric).
 
 ## 12. Re-check on recording day
-Insights labels (View Rate, sends) in the current app; Trial Reels eligibility (1,000+ followers, C17); whether Mosseri has said anything newer.
+Insights labels (View Rate, sends) in the current app; Trial Reels eligibility (sources disagree: 200 vs 1,000 followers; check the app on the day and never say a threshold); whether Mosseri has said anything newer.
 
 ## 13. Gaps
 - No public per-reel send counts for other creators; our own insights are the only real example (field request).

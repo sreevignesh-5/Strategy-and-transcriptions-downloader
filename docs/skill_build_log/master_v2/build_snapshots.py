@@ -76,7 +76,9 @@ for ch in REG['channels']:
     d = ch.get('example_dossier')
     if d and os.path.isdir(os.path.join(ROOT, d)):
         name = os.path.basename(d)
-        for kind, files in ((r, ['dossier.md', 'claims.jsonl', 'brief.json', 'brief.html']), (sc, ['claims.jsonl', 'brief.json', 'brief.html'])):
+        # research_log.json travels with the example (kallaway test run, 10 Nov 2026): without it, make_brief.py on a
+        # bundled hard-rule example prints a false 'No research clock' GAP and the example cannot show the clock.
+        for kind, files in ((r, ['dossier.md', 'claims.jsonl', 'research_log.json', 'brief.json', 'brief.html']), (sc, ['claims.jsonl', 'research_log.json', 'brief.json', 'brief.html'])):
             dst = os.path.join(S, kind, 'references', 'examples', name)
             os.makedirs(dst, exist_ok=True)
             for f in files:

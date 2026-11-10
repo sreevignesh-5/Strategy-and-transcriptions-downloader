@@ -1,4 +1,4 @@
-# NukeIt channel memory snapshot (2026-11-09)
+# NukeIt channel memory snapshot (2026-11-10)
 
 A copy of the living repo files this skill reads before any topic or research work, so the skill works without the repo. When the repo is open, the live files win: `docs/STATS.md`, `channels/nukeit/research/longform_topic_backlog.md`, `channels/nukeit/research/longform_topic_research_and_factcheck_2026-10-20.md`. Every past video (titles, dates, views) is in `per_video_research.md`.
 

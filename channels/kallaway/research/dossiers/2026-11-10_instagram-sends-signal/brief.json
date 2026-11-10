@@ -2,7 +2,7 @@
  "channel": "kallaway",
  "channel_name": "Sree (Tanglish content science), Kallaway method",
  "accent": "#7c3aed",
- "topic": "Why sends beat likes for reaching new people on Instagram",
+ "topic": "Why sends matter slightly more than likes for reaching new people on Instagram",
  "checked_on": "2026-11-10",
  "format": "reel",
  "length": "about 180 words (about 58 s at 186 words a minute)",
@@ -183,6 +183,10 @@
  ],
  "do_not_say": [
   {
+   "claim": "Sends beat likes",
+   "why": "Mosseri, Jan 2025: sends are 'slightly' more important, and only for unconnected content (C2); watch time, likes and sends are the top three together (C1)"
+  },
+  {
    "claim": "Sends give 3 to 5 times the reach of likes",
    "why": "C7 eliminated: traces to unnamed 'industry data'; Mosseri says 'slightly'"
   },
@@ -209,20 +213,31 @@
   {
    "claim": "Instagram's algorithm gives each post one score",
    "why": "Instagram says it has no single algorithm; each part of the app ranks its own way, and Meta publishes no weights (C30, C12)"
+  },
+  {
+   "claim": "Aim for a 60% view rate at 3 seconds",
+   "why": "a marketing-blog target with no platform source (E4); Instagram publishes the metric, not a target (C14)"
+  },
+  {
+   "claim": "Viewers decide in 1.7 seconds",
+   "why": "no traceable origin found in this run; not a platform number"
   }
  ],
  "field_requests": [
+  "Our own proof on screen: the 19 Jul 2026 analytics reel (Da9kM6jSEQq) that taught 'shares by reach': 113,515 views, 4,555 public shares (40.1 per 1,000; our median 14.0), labelled 'our data'. Its caption is the 17 Jul reel-length caption, reused: fix on Instagram.",
   "Screen-record our own top reel's insights: sends, sends per reach, connected vs unconnected reach (labelled 'our data').",
   "Post one Trial Reel and compare its sends after 24 hours (C17)."
  ],
  "recheck": [
   "Insights labels (View Rate, sends) in the current app (C14)",
-  "Trial Reels eligibility (C17)",
+  "Trial Reels eligibility: sources disagree (200 vs 1,000 followers); check the app on the day, never say a threshold (C17)",
   "Any newer Mosseri statement on signals (C8)"
  ],
  "gaps": [
   "No public per-reel send counts for other creators",
-  "Instagram does not publish signal weights"
+  "Instagram does not publish signal weights",
+  "India's Instagram audience size: trackers share one data source and their numbers drift (C15 eliminated); Mosseri's 'much higher sharing from Indian users' line has one outlet only (C31 eliminated)",
+  "Instagram publishes no definition saying the public share count is DM sends only; our share numbers are 'shares (public count)'"
  ],
  "sources": [
   {
@@ -264,6 +279,26 @@
   {
    "name": "TechCrunch: View Rate (29 Jan 2025)",
    "url": "https://techcrunch.com/2025/01/29/instagram-gives-creators-more-insight-into-their-reels-performance"
+  },
+  {
+   "name": "Meta Transparency Center: Reducing the distribution of problematic content (updated 25 Apr 2025)",
+   "url": "https://transparency.meta.com/enforcement/taking-action/lowering-distribution-of-problematic-content/",
+   "claims": "C28"
+  },
+  {
+   "name": "Blog du Moderateur (9 Jan 2025), citing @instagramforbusiness on engagement bait",
+   "url": "https://www.blogdumoderateur.com/instagram-5-types-posts-penalises-par-reseau-social/",
+   "claims": "C28"
+  },
+  {
+   "name": "Meta AI blog: How AI powers experiences on Facebook and Instagram (system cards, 29 Jun 2023)",
+   "url": "https://ai.meta.com/blog/how-ai-powers-experiences-facebook-instagram-system-cards/",
+   "claims": "C32"
+  },
+  {
+   "name": "OnlineMarketing.de (21 May 2024): Mosseri Q&A on send rates",
+   "url": "https://onlinemarketing.de/social-media-marketing/instagram-mosseri-shares-wichtiger-als-likes-kommentare",
+   "claims": "C24"
   }
  ],
  "handoff": "Write KR1 Breakdown (recommended) and KR7 Myth flip as Tanglish reels of about 180 words; VERIFIED ids only; genuine send ask, never share-bait."

@@ -31,7 +31,7 @@
  "hooks": [
   {
    "type": "date-stamped cold open",
-   "text": "The year is 2021. India's biggest cinema company has just lost ₹748 crore. Its revenue fell 91.8%.",
+   "text": "The year is 2021. PVR, a cinema company, has just lost ₹748 crore. Its revenue fell 91.8%.",
    "claims": [
     "T41"
    ]

@@ -29,7 +29,7 @@ for _stream in (sys.stdout, sys.stderr):
     except Exception:
         pass
 
-ACCENT = {'nukeit': '#c2410c', 'epaphra': '#0f766e', 'thinkschool': '#1d4ed8'}
+ACCENT = {'nukeit': '#c2410c', 'epaphra': '#0f766e', 'thinkschool': '#1d4ed8', 'kallaway': '#7c3aed'}
 STATUS_CLASS = {'VERIFIED': 'ok', 'PARTLY': 'warn', 'UNVERIFIED': 'bad', 'FAILED': 'bad', 'ELIMINATED': 'bad'}
 
 
@@ -73,11 +73,13 @@ def ul(items):
 
 
 # Pattern readiness: what each pattern needs in brief.json besides touch points and stories (master round 4).
-# Codes: NukeIt R1 to R13 (reels) and L1 to L10 (long-form); Epaphra P1 to P13; Think School T1 to T13.
+# Codes: NukeIt R1 to R13 (reels) and L1 to L10 (long-form); Epaphra P1 to P13; Think School T1 to T13;
+# Kallaway (Tanglish) K1 to K10 (long-form) and KR1 to KR8 (reels).
 REQUIRED = {
     'T1': ['timeline'], 'T2': ['mechanism'], 'T4': ['mechanism'], 'T6': ['timeline'], 'T9': ['timeline'], 'T12': ['timeline'],
     'P5': ['toy_model'], 'P6': ['timeline'], 'P7': ['money_map', 'toy_model'], 'P9': ['toy_model'], 'P10': ['timeline'],
     'L1': ['money_map'], 'L2': ['money_map'], 'L4': ['timeline'], 'L6': ['timeline'], 'L9': ['toy_model'],
+    'K1': ['mechanism'], 'K2': ['mechanism'], 'K5': ['timeline'], 'K10': ['timeline'], 'KR1': ['mechanism'], 'KR6': ['timeline'],
 }
 NO_EVIDENCE_OK = ('question', 'sponsor', 'sign-off', 'signoff', 'cta', 'subscribe', 'follow ask', 'share line')
 
@@ -144,6 +146,20 @@ def readiness(b, claims, log=None):
             errs.append(f'{i} is FAILED but cited in the outline: remove it.')
         elif st == 'UNVERIFIED':
             warns.append(f'{i} is UNVERIFIED: it cannot go on air as a fact.')
+    # The brief's own topic, titles and hooks must not say a DO NOT SAY claim (kallaway test run, 10 Nov 2026:
+    # the topic line said "sends beat likes" while the DO NOT SAY list forbade it).
+    def _words(t):
+        return [w for w in re.findall(r"[a-z0-9%]+", str(t).lower()) if len(w) > 3]
+    heads = [('topic', b.get('topic', ''))] + [('title', t) for t in (b.get('titles') or [])] + \
+            [('hook', h.get('text', '') if isinstance(h, dict) else h) for h in (b.get('hooks') or [])]
+    for d in b.get('do_not_say', []) or []:
+        dw = _words(d.get('claim', '') if isinstance(d, dict) else d)
+        if len(dw) < 2:
+            continue
+        for kind, txt in heads:
+            tw = set(_words(txt))
+            if tw and sum(w in tw for w in dw) / len(dw) >= 0.8:
+                errs.append(f'The {kind} "{str(txt)[:60]}" repeats a DO NOT SAY claim: "{(d.get("claim") if isinstance(d, dict) else d)[:60]}". Reword it.')
     partly = [] if not legacy else sorted([i for i in cited if status.get(i) == 'PARTLY'], key=lambda x: (x[0], int(x[1:])))
     budget = [t.get('words') for t in b.get('touch_points', []) or [] if isinstance(t.get('words'), int)]
     m = re.search(r'about ([\d,]+) words', str(b.get('length', '')))

@@ -54,9 +54,27 @@
    "at": "2026-11-10T07:26:21Z",
    "minute": 45.6,
    "note": "Hand-off tested: KR1 and KR7 drafts written from the brief; both pass check_script.py; cold read found missing comment asks and KR7 short, being fixed"
+  },
+  {
+   "layer": "L7",
+   "at": "2026-11-10T07:36:18Z",
+   "minute": 55.6,
+   "note": "Brief updated: 2 new gaps (India audience size and the India sharing line; public share count definition) and the own-proof field request"
+  },
+  {
+   "layer": "L6",
+   "at": "2026-11-10T07:38:32Z",
+   "minute": 57.8,
+   "note": "Other side and DO NOT SAY final: 2 retention-target myths added; scripts re-checked against the new DO NOT SAY list (clean)"
+  },
+  {
+   "layer": "L8",
+   "at": "2026-11-10T07:39:51Z",
+   "minute": 59.1,
+   "note": "Brief sources updated with the new originals (Meta Transparency, @instagramforbusiness via BdM, Meta AI system cards blog, OnlineMarketing.de)"
   }
  ],
- "finished_at": null,
+ "finished_at": "2026-11-10T07:40:46Z",
  "notes": [
   {
    "at": "2026-11-10T06:40:50Z",
@@ -365,6 +383,58 @@
   {
    "at": "2026-11-10T07:35:39Z",
    "text": "C2 scope (E12): Techsoma (29 Jan 2025) drops 'slightly' and frames likes as followers and sends as new people without the qualifier: a second outlet that widens the claim. The original caption (re-opened today) keeps 'slightly'; our scripts keep 'konjam'."
+  },
+  {
+   "at": "2026-11-10T07:36:07Z",
+   "text": "C2 scope, re-read: Social Samosa (23 Jan 2025) keeps 'slightly' for likes but writes sends 'carry more weight' (drops 'slightly' on the sends side). Already counted for C2; it agrees on direction. Only the original caption has both 'slightly's: quote the caption on screen."
+  },
+  {
+   "at": "2026-11-10T07:36:35Z",
+   "text": "Trial Reels eligibility conflict: guides cite 200 followers for professional accounts (attributed to the Help Center; SuperProfile, others) vs 1,000 (Storrito early 2026; Hotmart citing Mosseri Jul 2025; The Keyword in C17's checks). The Help Center page was not found. Not part of C17's wording; the dossier's '1,000+' re-check note is changed to 'sources disagree (200 vs 1,000); check the app on recording day'. Never say a follower threshold in a script."
+  },
+  {
+   "at": "2026-11-10T07:36:49Z",
+   "text": "C17 cross-check: Storrito (undated, 2026) describes a 72-hour evaluation against an 'internal threshold' (an internal-algorithm claim with no platform source, E4) and 1,000 followers from early 2026. C17's own wording (non-followers first; metrics about 24 hours after sharing, Meta newsroom 10 Dec 2024) is unchanged; scripts never mention 72 hours or a threshold."
+  },
+  {
+   "at": "2026-11-10T07:37:23Z",
+   "text": "C12 background: SiliconANGLE (29 Jun 2023): Meta released 22 system cards, 8 for Instagram incl. Reels Chaining; cards describe 'some of the predictions each system makes'; 'thousands of different signals'. Supports the script line 'Meta-oda system guess pannum' (predictions), and the leak 'no weights' rests on the card itself (C12 check 1)."
+  },
+  {
+   "at": "2026-11-10T07:38:05Z",
+   "text": "C32 narrowed (E11): Fortune agrees on the cards but not on the 8 Instagram cards; 'change frequently' is only on Meta's own pages (one origin). Claim reworded to the part all 3 sources state: Meta began publishing system cards in June 2023 explaining its ranking systems and their predictions."
+  },
+  {
+   "at": "2026-11-10T07:38:23Z",
+   "text": "C14 scope: View Rate launch (29 Jan 2025) is reported by TechCrunch and others; the Mosseri link appears only on low-authority blogs, so scripts say 'Instagram added View Rate', never 'Mosseri said'. Retention targets in blogs (60% at 3 s, 1.7 s decisions) have no origin: DO NOT SAY. PhoneArena 403, BOL 404."
+  },
+  {
+   "at": "2026-11-10T07:38:43Z",
+   "text": "C14 second pass: Net Influencer (30 Jan 2025) re-opened: 'the percentage of viewers who watch beyond the initial three seconds of a Reel', filterable by followers and non-followers. Same meaning as C14's wording (a percentage of viewers, split by followers and non-followers). Holds."
+  },
+  {
+   "at": "2026-11-10T07:38:57Z",
+   "text": "C21 second pass: SMT (25 Feb 2025, Andrew Hutchinson) re-opened: Mosseri: 'If you watched 10 seconds of a minute long video, that is just as many seconds as if it was 10 seconds of a 10 second video'; both percentage and seconds are looked at. C21 holds as worded (early 2025)."
+  },
+  {
+   "at": "2026-11-10T07:39:09Z",
+   "text": "C19 timeline lead: ppc.land reports Meta said 3.5 billion daily Reels reshares in 2024 (between C5's 2B in Apr 2023 and C19's 4.5B in Sep 2025). Not opened or checked: a lead for a long-form 'growth line', not a claim. Some blogs say the 4.5B means DMs or Stories: unverified (Meta's own line only says 'reshare... across Meta platforms'); keep the DO NOT SAY on calling it DMs."
+  },
+  {
+   "at": "2026-11-10T07:39:28Z",
+   "text": "3.5B lead checked: ppc.land (13 Nov 2024) and other outlets report Meta said Reels are shared about 3.5 billion times a day across Facebook and Instagram; dates conflict (one ties it to Q1 2024, a German source to May 2024, another to late 2024) and no Meta original was found. Not logged as a claim: the date is unclear. Long-form growth line uses only C5 (2B, Apr 2023) and C19 (4.5B, Sep 2025)."
+  },
+  {
+   "at": "2026-11-10T07:40:06Z",
+   "text": "C6 second pass: the paper's abstract (JMR 2012, via search of the Wharton faculty PDF and NII record): awe, anger and anxiety (high arousal) more viral; sadness (low arousal) less viral, even after controls for surprise, interest and usefulness; positive content more viral than negative overall. Direction holds (E5/E6). The 6,956 count stays from C6's opened original (check 1)."
+  },
+  {
+   "at": "2026-11-10T07:40:24Z",
+   "text": "C6 scope (E5): Scientific American (14 Apr 2015, by the authors) re-opened: nearly 7,000 NYT homepage articles over three months; the field study is correlational (emotion vs most-emailed list), lab studies measured willingness to share. Scripts may say 'aachariyam, kovam, bayam kudukkura content adhigama share aagudhu-nu oru study (NYT articles)'; never 'causes' and never as an Instagram rule."
+  },
+  {
+   "at": "2026-11-10T07:41:07Z",
+   "text": "Final read of brief.html at phone width: the topic line said 'sends beat likes' (our own DO NOT SAY). Fixed in brief.json and dossier.md to 'matter slightly more than likes'. Lesson: run the DO NOT SAY list over the brief's own title and topic."
   }
  ]
 }

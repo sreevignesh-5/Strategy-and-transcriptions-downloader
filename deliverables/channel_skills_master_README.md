@@ -1,18 +1,18 @@
-# Channel skills, master version (5 Nov 2026, with the hard research rules)
+# Channel skills, master version (5 Nov 2026, with the hard research rules; Kallaway added 10 Nov 2026)
 
-One download with every skill for **NukeIt**, **Epaphra** and **Think School**, plus the **strategist brain**.
+One download with every skill for **NukeIt**, **Epaphra**, **Think School** and **Kallaway Marketing**, plus the **strategist brain**.
 
 ## What is inside
 
 | Folder | What it is |
 |---|---|
-| `skills/` | The 7 skill folders, ready to copy. |
-| `claude_ai_upload/` | The same 7 skills, one zip each, for uploading in the Claude app. |
-| `mission_pages/` | The NukeIt and Epaphra mission pages (open in a browser). |
-| `sample_outputs/` | 3 research briefs (HTML and PDF) and 6 scripts made with these skills. |
+| `skills/` | The 9 skill folders, ready to copy. |
+| `claude_ai_upload/` | The same 9 skills, one zip each, for uploading in the Claude app. |
+| `mission_pages/` | The NukeIt, Epaphra and Kallaway mission pages (open in a browser). |
+| `sample_outputs/` | 4 research briefs (HTML and PDF) and 8 scripts made with these skills. |
 | `NEW_CHANNEL_PIPELINE.md` | The rulebook for adding any new channel, from transcripts to finished skills (in the GitHub repo it runs from one prompt). |
 
-## The 7 skills
+## The 9 skills
 
 | Skill | Use it for |
 |---|---|
@@ -22,6 +22,8 @@ One download with every skill for **NukeIt**, **Epaphra** and **Think School**, 
 | `epaphra-script` | Epaphra-style long scripts (in our own NukeIt identity by default). |
 | `thinkschool-research` | Think School-style case-study research, 60 to 120 minutes (hard rules). Ends with the brief. |
 | `thinkschool-script` | Think School-style scripts (Codebasics identity by default). |
+| `kallaway-research` | Content-science topics in Kallaway Marketing's method (hooks, story, how the feed thinks) and 60 to 120 minute deep research (hard rules). Ends with the brief. |
+| `kallaway-script` | Kallaway-style reels and long-form, written in **Tanglish** for our own channel (10 long-form and 8 reel patterns). |
 | `channel-strategy-brain` | Decode any new channel and build its mission page and skills. |
 
 Every channel skill also carries the brain inside it (`references/brain/`), worked examples (`references/examples/`) and everything taken from the transcripts. **The transcripts are not needed to use them.**
@@ -34,7 +36,7 @@ Use the research skills in **Claude Code**. They follow three hard rules, and th
 
 3. **Real work, no pretending:** the clock counts only worked minutes. Every check and note is time-stamped, and a gap of more than 6 minutes counts as idle, so waiting or sleeping never passes the clock. If the skill tries to finish early, it is refused and gets a "Do now" list (more checks, original documents, conflicts, stories, the other side), and it must start that work at once.
 
-The brief shows a "Ready" box only when all three rules are met. The 3 sample briefs were made before these rules and are marked "legacy".
+The brief shows a "Ready" box only when all three rules are met. The NukeIt, Epaphra and Think School sample briefs were made before these rules and are marked "legacy"; the Kallaway sample ("sends vs likes", 10 Nov 2026) was made under them: 60 worked minutes, 32 claims, 24 verified, 8 eliminated.
 
 ## Install
 
@@ -57,7 +59,7 @@ The brief shows a "Ready" box only when all three rules are met. The 3 sample br
 2. **Check the brief:** its top box must say "Ready". If it shows a GAP, ask the research skill to fill it.
 3. **Script:** "Use nukeit-script with this brief." The skill picks the pattern, writes every beat to its budget, then runs its own checker (`scripts/check_script.py`) for length, timestamps, sources and banned claims before showing you the script.
 
-The same 3 steps work with `epaphra-...` and `thinkschool-...`.
+The same 3 steps work with `epaphra-...`, `thinkschool-...` and `kallaway-...`.
 
 ## What changed in this master version (5 rounds)
 
@@ -67,4 +69,6 @@ The same 3 steps work with `epaphra-...` and `thinkschool-...`.
 4. **Tests:** 6 scripts in 2 patterns per channel. Every first draft came out too short, so the skills now have a length and source checker, word budgets and a readiness check on the brief.
 5. **Self-sufficient:** examples, snapshots, the brain and the pattern files are inside each skill.
 
-Full logs (in the GitHub repo): `docs/skill_build_log/master_v2/`.
+6. **Kallaway Marketing added (10 Nov 2026):** all 103 videos read and decoded; `kallaway-research` and `kallaway-script` (Tanglish). Its end-to-end test also improved the shared tools: the script checker now checks reel beats against the brief's word budget and asks for a comment line in the close; the brief refuses a topic, title or hook that repeats its own DO NOT SAY list; numbers built on the same upstream data count as one source.
+
+Full logs (in the GitHub repo): `docs/skill_build_log/master_v2/` and `docs/skill_build_log/kallaway/test_runs.md`.
