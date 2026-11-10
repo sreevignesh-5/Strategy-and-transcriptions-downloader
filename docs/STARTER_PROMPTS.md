@@ -11,9 +11,9 @@ Paste these into the Claude app's **Code** tab. Each one works on its own; you d
 
 ```
 Download my private GitHub repo straight into this folder by running exactly:
-git clone -c core.longpaths=true https://github.com/sreevignesh5/Nuke-strategy-and-transcriptions-downloader .
+git clone -c core.longpaths=true https://github.com/sreevignesh5/Strategy-and-transcriptions-downloader .
 (The dot at the end matters: it makes this folder the repo, so CLAUDE.md loads by itself next time. core.longpaths lets Windows handle the long file names.)
-If git says the folder is not empty, do NOT clone into a subfolder. Instead run: git init; git remote add origin https://github.com/sreevignesh5/Nuke-strategy-and-transcriptions-downloader; git config core.longpaths true; git fetch origin; git checkout -t origin/main
+If git says the folder is not empty, do NOT clone into a subfolder. Instead run: git init; git remote add origin https://github.com/sreevignesh5/Strategy-and-transcriptions-downloader; git config core.longpaths true; git fetch origin; git checkout -t origin/main
 If Git or GitHub sign-in is missing, guide me step by step like I'm a beginner. If no sign-in window appears (for example on a Mac), tell me to install GitHub CLI and run "gh auth login --web" and then "gh auth setup-git" in a Terminal I open myself.
 Run "git config user.name". If it is empty, ask me once which name and email to use, then set them for this repo only.
 Then read CLAUDE.md, docs/MASTER_GUIDE.md, docs/PROJECT_HISTORY.md and everything in docs/claude_memory/.

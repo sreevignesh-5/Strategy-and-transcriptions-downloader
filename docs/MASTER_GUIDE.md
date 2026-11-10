@@ -12,7 +12,7 @@ This guide assumes you know nothing about GitHub or coding. Follow it step by st
   2. **To work from anywhere.** Any computer or any Claude account can pick up exactly where we stopped.
   3. **To keep a safe backup** with full history. Every saved change can be brought back.
 - **Who can see it?** Only you. It is a **private** repo, so only people you invite can open it.
-- **Where is it?** https://github.com/sreevignesh5/Nuke-strategy-and-transcriptions-downloader
+- **Where is it?** https://github.com/sreevignesh5/Strategy-and-transcriptions-downloader
 
 ---
 
@@ -80,7 +80,7 @@ That's it. From now on, ask in plain words. For example: "write a reel script on
 ## Part 2. What is where (the map)
 
 ```
-Nuke-strategy-and-transcriptions-downloader/
+Strategy-and-transcriptions-downloader/
 ├── README.md              short front page
 ├── CLAUDE.md              rules Claude reads automatically (how to behave)
 ├── docs/

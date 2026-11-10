@@ -181,7 +181,7 @@ These import lines load the notes into every session, even when auto-memory is o
 
   `.gitignore` already blocks most of these.
 - **Before deleting local files or caches:** confirm the work is pushed (`git status` clean, nothing ahead of `origin/main`), show the user the exact list, and wait for a clear yes. Follow section 7.
-- Remote: `https://github.com/sreevignesh5/Nuke-strategy-and-transcriptions-downloader` (private). Branch: `main`.
+- Remote: `https://github.com/sreevignesh5/Strategy-and-transcriptions-downloader` (private). Branch: `main`. (Renamed from `Nuke-strategy-and-transcriptions-downloader` on 10 Nov 2026; old URLs redirect. In an old clone run `git remote set-url origin https://github.com/sreevignesh5/Strategy-and-transcriptions-downloader`.)
 
 ### Published pages (claude.ai artifacts)
 - The links in README "Live pages" belong to the ORIGINAL Claude account: long-form `https://claude.ai/artifact/3SnHc6sWvrtTCShXUDquBR` and reels `https://claude.ai/artifact/SDTHyRgXJN3i74oycje1iA`. Other accounts cannot update them.
