@@ -1,0 +1,46 @@
+# Download a YouTube channel's captions and stats on GitHub's servers (a different network from the cloud
+# session, which YouTube rate-limits). Triggered by editing a request file, or by hand (Run workflow).
+# The script stops at once on HTTP 429 or a bot check, and the job commits whatever it saved.
+name: YouTube channel captions
+on:
+  push:
+    branches: [main]
+    paths: ['tools/youtube_captions/requests/*.env']
+  workflow_dispatch:
+    inputs:
+      request:
+        description: 'Request file name in tools/youtube_captions/requests/ (e.g. kallaway.env)'
+        required: true
+concurrency:
+  group: yt-captions
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  fetch:
+    if: "!contains(github.event.head_commit.message, '[skip ci]')"
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install "yt-dlp>=2026.8.19"
+      - name: Fetch every request (or the one asked for)
+        run: |
+          set -e
+          if [ -n "${{ github.event.inputs.request }}" ]; then files="tools/youtube_captions/requests/${{ github.event.inputs.request }}"; else files=$(ls tools/youtube_captions/requests/*.env); fi
+          for f in $files; do
+            set -a; . "$f"; set +a
+            echo "Request $f: $URL -> $FOLDER"
+            python tools/youtube_captions/channel_captions.py "$URL" "$FOLDER" --sleep "${SLEEP:-8}" || true
+          done
+      - name: Commit what was saved
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add channels/
+          if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
+          git commit -m "Captions: $(git diff --cached --name-only | grep -c '/transcripts/') transcript files [skip ci]"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push origin HEAD:main && break; sleep 5; done
