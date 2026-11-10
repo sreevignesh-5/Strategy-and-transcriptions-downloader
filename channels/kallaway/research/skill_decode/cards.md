@@ -1762,3 +1762,71 @@ Format of each card: basics; pattern (structure) and beat map with timestamps; h
 **Claims to check (E):** Sphere "biggest screen ever built 20 times bigger than an IMAX" (check against Sphere's published specs); his mortgage line uses a made-up number on purpose ("I don't know anything about real estate"): our skills must never do this; Colin and Samir video "60 million views" here vs "50 million" in card 80 (number drift); "visual hooks are probably 100 times more powerful than just spoken word" (no source).
 
 **Copycat would miss (I):** the single most reusable hook engine on the channel and his #4 video: one formula, one famous example, then proof on the viewer's own experience of this hook. For the Tanglish script skill: **context lean, "aana..." stun line, snapback** maps directly onto NukeIt's guess-kill rhythm ("[X]-aa? Illa,"). The snapback must be a TRUE, checked surprise. Pair it with a 3 to 5 word on-screen text and a key visual.
+
+---
+
+## yrqysKjqtfw | I Made 367 Videos and Here's What I Discovered | ~2025-11-10 (content dates it to Dec 2024: "holiday promo", storytelling video "almost 500,000 views already") | 15.1 min | 3,554 words (235/min) | ~31K views (bottom quartile)
+
+**Pattern:** P-REFRAME-LESSONS ("eight brutal truths"), with a paid sponsor read (Spotter Studio) inside truth 3; ends with a backwards content formula.
+**Beat map (E, approximate):** 0% "anybody can win on social media but if you want to grow fast you have to know where to focus your time"; "eight brutal truths... I would have paid thousands to learn" | 3% T1 **virality can be engineered** (human-to-human vs algo-to-human sharing; audience match = algorithm push; **bullseye** grows when you keep hitting it; switching avatars "is like restarting from scratch") | 15% T2 **"people aren't watching videos for you they're watching videos for them"** | 22% T3 **ideas matter way more** ("great ideas can be a 100 times more sharable"; MrBeast's ideas team; **validated outliers** from creators with the same avatar; "the internet is one giant remix"; "Virgil Abloh's 3% rule"; "the reason videos are great is not about the facts it's about the angle"); Spotter Studio sponsor read | 42% T4 **storytelling** ("people may come for the hook but they'll stay for the story"; tension and release "like a wave"; something to root for fast); Sandcastles waitlist | 55% T5 **editing matters way less** ("I could record these as Loom videos with zero graphics and you would still watch") | 62% T6 **visual hook** (first 5 to 30 s; spend "30 to 50%" of time on it; 3 to 5 words on screen; curiosity loop around the pain) | 75% T7 **metrics**: only share rate and AVD matter; signal map: shares = remarkable + emotion, saves = dense neutral info, likes = consensus take, comments = contrarian take; priority "shares comments saves likes views" | 88% T8 **the formula backwards**: product, avatar, pain, story, hook; "become satisfied with the boredom of winning" | 98% "peace"
+
+**Hook (E):** "anybody can win on social media but if you want to grow fast you have to know where to focus your time"
+
+**Frameworks (E):** human-to-human vs algo-to-human; bullseye audience match; validated outliers + remix; angle over facts; tension-release wave; visual hook time budget; engagement signal map (shares, saves, likes, comments); backwards formula (product, avatar, pain, story, hook); boredom of winning.
+
+**Analogies (E):** bullseye that grows; giant remix; wave on the shore; Loom video test; black screen after drop-off.
+
+**Claims to check (E):** "Virgil Abloh's 3% rule" (Abloh did describe changing a design by about 3%: verify the quote and source); "great ideas can be a 100 times more sharable than an average idea" (no data); "people read more than they listen"; title "367 Videos" never explained in the body (title-body gap); point 6 is labelled "spend 80% of your time on the visual hook" but the body says "30 to 50%" (internal mismatch).
+
+**Copycat would miss (I):** the **engagement signal map** is a useful research-skill tool (pick the metric you want, then pick the take: emotional, dense, consensus, or contrarian), and "angle over facts" is the core of the research method: facts are shared, the angle is ours. The video itself, a list of lessons plus a sponsor read, stayed bottom quartile.
+
+---
+
+## ububZUnpi3E | How To Make 6-Figures With Content In 2025 (Full Breakdown) | ~2025-11-10 (content dates it to late 2024: "2 years ago... 360 shorts") | 28.1 min | 7,130 words (254/min, his fastest) | ~39K views (bottom quartile)
+
+**Pattern:** P-PLAYBOOK (4-step "Creator money blueprint") + 5 mistakes; money topic.
+**Beat map (E, approximate):** 0% "making $100,000 in your first year as a Creator... I made 106,000 in my first year" | 3% step 1 **format**: rule = pick the one "that requires the least amount of new skills to learn" so you don't quit; 5 options scored by skills needed: short text (3 skills), newsletter (no algorithm feed: 2 skills), **short form video** (1 skill, one video five places, "LinkedIn... 100 times to reach with a video versus text on Instagram... 50 times to reach with reals"), YouTube ("a professional Creator sport", 5 to 10x the work), podcast ("you should never start with a podcast") | 37% each post = an **ad unit** (trust, someone else's product, your product); "I can charge Brands anywhere from 10 to 20K per short form video" | 42% step 2 **topic and avatar** (skill expertise vs domain expertise; chair exercise; like it + monetisable; stay narrow) | 55% step 3 **make banger content daily** ("you're going to spend 99% of your time in this step"; "360 shorts and I average 1.1 million views per") | 63% step 4 **creator money ladder**: CPMs ($500 to $3,000 a month), UGC ("$2,500 per client"), brand deals ("$2,500... with as few as 10 to 20,000 followers"), owned products | 80% recap | 85% 5 mistakes: "I am the niche"; **virality for virality's sake** (Taylor Swift videos "5 million 10 million 15 million views" broke his tech audience and caused a "three month confusion spiral"); poor bio; resisting systems; **artist vs engineer** spectrum (from a 3 to a 7) | 99% "peace"
+
+**Hook (E):** "today we're talking about monetizing your content specifically making $100,000 in your first year as a Creator now I know this is possible because I made 106,000 in my first year"
+
+**Frameworks (E):** fewest-new-skills format rule; ad unit view of content; skill vs domain expertise; creator money ladder (CPM, UGC, brand deals, products); on-target virality; artist vs engineer spectrum.
+
+**Analogies (E):** content as ad inventory; slope of the learning line; bio as a shop front; artist-engineer dial.
+
+**Claims to check (E):** "LinkedIn... 100 times to reach with a video versus text" and "Instagram... 50 times to reach with reals versus a static image" (no source; likely wrong); "106,000 in my first year" (card 90's revenue figure was garbled); brand deal rates and inbox totals are self-reported.
+
+**Copycat would miss (I):** money again lands bottom quartile. The keeper lesson is **on-target virality**: his own Taylor Swift detour got millions of views but damaged his core audience. Our research skill must reject off-avatar viral topics, even trending ones. "Artist vs engineer" is a good named idea for our own channel's content-analysis videos.
+
+---
+
+## FFVlKn0CskI | How To Make Money As A Creator From Day 1 | ~2025-11-10 (content dates it to 2024: "I am building a free Creator Community") | 11.8 min | 2,871 words (244/min) | ~21K views (bottom quartile, among the lowest)
+
+**Pattern:** P-2X2-MATRIX (products rented/owned x platforms rented/owned) + P-LEVEL-LADDER ("creator money ladder": UGC, affiliate, platform CPMs, brand deals, owned products).
+**Beat map (E, approximate):** 0% "the best ways to make money as a beginner Creator... I call this framework the Creator money ladder" | 4% reframe: "content as Internet Billboards" on the internet super highway | 8% 2x2: rented vs owned products, rented vs owned platforms (ban risk: "ask Andrew Tate or Steve will do it") | 18% rung 1 **UGC** ("$50 to $100 per ugc video"; find brands on TikTok Shop, email partnership managers; 5 clients x 1 video a day = 10K a month) + the creator **cheat code**: "you get paid by others to increase your own earning potential" (UGC doesn't do that) | 38% rung 2 **affiliate** (10 to 30%; brand footer links, Amazon Associates; "TikTok shop... you do need 5,000 followers"; YouTube Shopping affiliate "15,000 subscribers") | 60% rung 3 **platform CPMs** (YouTube "1,000 subscribers and either 4,000 watch hours or 100,000 qualified shorts views in 3 months"; TikTok "10,000 Tik Tok followers and 100,000 qualified views in 30 days"; long-form "$5 to $7 per thousand", Shorts "about 5 cents", TikTok "about 60 cents") | 75% rung 4 **brand deals** (first deal "about $3,000" at ~75K TikTok + 25K Instagram followers, ~6 months in) | 92% rung 5 owned products; part-2 bait, "peace"
+
+**Hook (E):** "in this video I'm going to talk about the best ways to make money as a beginner Creator this includes when to do it how to do it what order to do it in"
+
+**Frameworks (E):** content = internet billboards; rented vs owned 2x2; creator money ladder; "paid to grow your own earning potential" flywheel.
+
+**Analogies (E):** billboards on a super highway; rented vs owned house.
+
+**Claims to check (E):** YouTube Partner Program "100,000 qualified shorts views in 3 months" (wrong: the full YPP Shorts path is 10 million Shorts views in 90 days; the lower tier is 500 subs + 3M Shorts views: error catalogue item); TikTok Creator Rewards 10K followers + 100K views in 30 days (matches TikTok's stated rule: verify current); TikTok Shop 5,000 followers and YouTube Shopping affiliate 15,000 subscribers (thresholds change by country and year: re-check); RPM figures are anecdotal ranges; UGC "$50 to $100 per video" here vs "$2,500 per client" in card 94.
+
+**Copycat would miss (I):** one of the lowest-viewed videos: beginner money advice with thresholds that go stale. For the research skill: platform rules and thresholds must be checked against the platform's own help page on the day of writing (they change often, and he got YPP wrong). The "billboards" reframe is a usable picture for "every post is ad inventory".
+
+---
+
+## 8Js_X-64JSM | Social Media Expert Breaks Down $100M Content Strategy (Full Case Study) | ~2025-11-10 (content dates it to 2024: "550,000 followers", "first time I've ever made this kind of... series") | 24.8 min | 5,346 words (216/min) | ~17K views (the channel's lowest)
+
+**Pattern:** live consulting teardown of one company (Wander, luxury vacation homes): explain the business, audit each channel, then 4 to 5 content ideas; unscripted ("me coming off the dome for 30 to 60 minutes").
+**Beat map (E, approximate):** 0% "a deep dive on how companies should come up with their content strategy... the company Wander" | 5% what Wander is ("a verticalized Airbnb play", 50 to 60 owned homes); price walk with garbled math ("$1,945 a night which for 10 people is $14 a night") | 15% core problem: "the point of exposure with content is not going to match the point of purchase" for a big trip; work backwards from the booking | 22% best channel = **email** ("join 310,000 Wanderers"); 3 ways to grow signups (free account promo, gated lead magnet, scarcity waitlist like streetwear drops) | 32% audit: Instagram (127K; best reels are **collab posts** with travel influencers: **outside-in** vs **inside-out** content), TikTok (2,700 followers), YouTube (home tours + entrepreneur interviews; weak packaging), sponsorships (Not Boring newsletter, My First Million) | 55% ideas: (1) a luxury travel curation account (buy dormant photo-era travel accounts and put a creator on them); (2) **"the Wander list"** modelled on the **Michelin Guide** ("Michelin sells tires... the only way for people to get there was to drive"); "would you rather own Spotify or have to pay every time you want to get on a Spotify playlist"; (3) in-house vertical creators ("wander with Stephanie"); (4) a reality show of entrepreneurs in a Wander house ("layering Tinder... you just need one spark") | 97% "let me know if you want me to make more", "peace"
+
+**Hook (E):** "in this video I'm going to go into a deep dive on how companies should come up with their content strategy this one is about the company W which if you haven't heard about it it's kind of like an upscale Airbnb"
+
+**Frameworks (E):** exposure point vs purchase point; work backwards from the purchase; outside-in vs inside-out content; email as the closest format to purchase; own the media (Michelin Guide) instead of renting it.
+
+**Analogies (E):** Michelin Guide for a tyre company; owning Spotify vs paying for playlists; streetwear drops; tinder and a spark.
+
+**Claims to check (E):** price arithmetic is garbled in the transcript (never quote); Michelin's guide was created to encourage driving and so tyre sales (true history: first guide 1900); "Michelin is now probably more popular for the... list than... tires" (opinion); Wander follower and list numbers are a 2024 snapshot.
+
+**Copycat would miss (I):** the lowest-viewed video on the channel: a niche company most viewers don't know, no hook, no packaging promise, improvised. Same lesson as our own docs data (famous name + strong visual + one lesson). Keep the **Michelin Guide** story as a true, checked analogy for "own the media", and the exposure-vs-purchase gap for the research skill's audience step.
