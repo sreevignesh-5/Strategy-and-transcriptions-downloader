@@ -227,6 +227,10 @@ The readable copies leave out tool calls and tool output. The raw zips have ever
     - Fixed for new computers: the skill tools crashed on Windows consoles when printing the rupee sign (now UTF-8 safe, also `measure.py` and `tools/make_script_pdf.py`); STARTER_PROMPTS Prompt 1 now sets up the skills (Python, PDF extras, a tool check); Prompts 3 and 12 use the skills; new Prompts 13 (deep research), 14 (script from a brief), 15 (new channel); the research skills say how to run the scripts on Windows; `--help` works.
     - Made dynamic: `docs/NEW_CHANNEL_PIPELINE.md` (12 steps and 11 hard rules, transcripts to zip), `channels/skills_registry.json`, `tools/new_channel_skills.py` (tested in a scratch copy), `tools/skill_kit/` (master copies of the shared tools), registry-driven `build_snapshots.py` and `build_zip.py`, `references/channel_profile.json` in each script skill (the checker reads the channel's measured speed from it). CLAUDE.md, channels/README.md, the brain (Step 9 and Step 12), MASTER_GUIDE map and memory point to the pipeline.
     - Audit: `docs/skill_build_log/master_v2/REQUIREMENTS_CHECK.md` (16 requests, where each lives, how it was checked, honest limits). Zip rebuilt under the same name.
+25. **New channel 4: Kallaway Marketing (10 Nov 2026, in progress).**
+    - User request: download every long-form transcript of https://www.youtube.com/@kallawaymarketing/videos into GitHub, decode how the channel researches and teaches (story patterns, structure, analogies, shapes and visuals), and build `kallaway-research` and `kallaway-script`, the script skill writing in Tanglish.
+    - Done so far: `channels/kallaway/` (README, `data/video_list.tsv`: 103 videos, 41.1 hours); 2 transcripts saved; new `tools/youtube_captions/channel_captions.py` and `.github/workflows/yt-captions.yml`.
+    - Blocked: YouTube returned HTTP 429 to this cloud session after 3 videos, and its bot check blocked GitHub's servers at video 1. Per the house rule the downloads stopped; one slow retry is scheduled. Open: if it fails, run the one-line command on the user's PC, or Apify after the user's yes.
 
 ## Decisions to keep
 

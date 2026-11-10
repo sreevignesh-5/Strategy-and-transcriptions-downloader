@@ -118,6 +118,15 @@ Apify is a paid cloud service (a few cents per 200 videos). It needs the user's 
 
 ---
 
+### A whole channel's captions and stats (`tools/youtube_captions/channel_captions.py`, added 10 Nov 2026)
+```bash
+python tools/youtube_captions/channel_captions.py "https://www.youtube.com/@<channel>/videos" channels/<folder> --list-only   # preview
+python tools/youtube_captions/channel_captions.py "https://www.youtube.com/@<channel>/videos" channels/<folder> --sleep 8      # fetch
+```
+- yt-dlp only, no cookies or proxies; resumable; stops at once on HTTP 429 or a bot check and keeps what it saved.
+- Writes `data/video_list.tsv`, `data/video_meta.json` (date, views, likes, comments) and `transcripts/longform/<date>_<id>.txt` ("[m:ss] text").
+- The same script runs on GitHub's servers through `.github/workflows/yt-captions.yml` (edit a file in `tools/youtube_captions/requests/`). On 10 Nov 2026 YouTube blocked both cloud servers; a home PC is the most reliable place to run it.
+
 ## 2. Tanglish Whisper pipeline (`tools/tanglish_whisper/`)
 
 **Why this pipeline exists:** NukeIt's videos have background music and Tamil-English mixing. Plain Whisper either translated the speech into English, looped ("Naan Naan Naan…"), or silently dropped speech. Each step below fixes one of those problems.
