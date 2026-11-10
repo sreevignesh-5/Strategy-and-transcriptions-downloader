@@ -85,3 +85,119 @@ Format of each card: basics; pattern (structure) and beat map with timestamps; h
 **Claims to check:** Stanley numbers (The Buy Guide, 5,000 cups in 5 days, 10x revenue in 4 years); "dopamine is the prediction chemical" and prediction error (reward prediction error research); bottom-up processing in about 200 ms; "lose 50% in the first 30 seconds"; Gary Provost passage attribution; the South Park "therefore/but" rule (NYU talk).
 
 **What a copycat would miss (I):** he teaches the theory with a non-business analogy (casino), proves it with a story everyone knows (a fairy tale told twice), then gives the business version; every rule comes with a bad line and a fixed line; the numbers on his story-arc chart are invented for teaching (I) but make the shape concrete.
+
+---
+
+## tKRDZqXgLcQ | You Will Hate This, But It'll Grow Your Social Media 10x Faster | ~2026-10-30 | 20.5 min | 4,659 words (228/min) | ~98K views
+
+**Pattern:** P-LISTICLE-TREND (numbered "N patterns/opportunities" with a theme thread: "sea of sameness" and "alpha"). 6 items, each = name + why now + how to take advantage + offer plug. Positions are % of words (Apify text, no timings).
+
+**Beat map (E):** 0% "Today we're talking about growing faster... six patterns I'm consistently seeing from all the top channels" (topic + count + contrast "despite all the copycats") | 3% credentials | 4% #1 visual moat (AI editing flood -> sea of sameness -> signature visual style in 6 dimensions: character, set, visual selection, layout, branding/typography, motion; "transpositioning" = borrow from outside your niche) | 19% plug (SFA) | 22% #2 delivery cadence (the same sentence delivered 4 ways: monotone, wrong emphasis, run-on, "Goldilocks"; Pac-Man eating dots; "copy speech" drill; rapper/drummer backstory) | 41% #3 anti-slop protocol (no AI for edit/record/words; the pie chart of niches with dots converging to the middle "cluster") | 55% #4 idea quality (idea = topic + angle + substance; Sandcastles MCP prompt read out word for word; accountant example) | 72% #5 volume while preserving taste (hybrid AI content system; his week: 3 to 4 h writing 7 to 10 scripts, 1 h batch recording; Instagram 0 to 160K in 6 months on 5 h/week) | 87% #6 "you might not hate" low-hanging fruit: 4 S's of hook writing (subject, stakes, simple, super clear) | 95% SFA plug, "Peace."
+
+**Hook (E):** "Today we're talking about growing faster on social media. If you want to actually cut through all the noise and slop that's happening on the feed, this video will explain exactly how to do it." Title uses the contrarian frame "You will hate this, but".
+
+**Frameworks named (E):** visual moat / signature visual style (6 dimensions); transpositioning; delivery cadence; copy speech; anti-slop protocol; "zag while everyone is zigging"; idea = topic + angle + substance; hybrid AI content system; "use data for topics, humans for angle"; 4 S's of hook writing.
+
+**Shapes and analogies (E):** sea of sameness; Pac-Man eating dots (sentence capacity); a pie chart of niches with dots spread, then converging to a centre cluster (3D slice view); "go up the stack of effort"; Goldilocks take.
+
+**Evidence (E):** his own workflow and numbers; "I've studied literally thousands... probably tens of thousands" of hooks (self-claim); no outside data.
+
+**Offers (E):** SFA (Short Form Academy) plugged 5 times; Sandcastles (now a Claude/ChatGPT plugin, MCP); editors intro.
+
+**Voice (E):** "alpha", "arb", "slop", "cooked" (implied), "Goldilocks situation", "All right", "very simply", "Peace."
+
+**Copycat would miss (I):** a single theme sentence ("when there's a sea of sameness, you have to break free") ties 6 loosely related tips; one live demo (the same sentence 4 ways) makes an abstract skill audible.
+
+---
+
+## w-RgtfUnYVo | Give Me 24 Minutes, I'll Give You 10,000 Hours of Content Strategy | ~2026-10-27 | 24.3 min | 5,416 words (223/min) | ~52K views
+
+**Pattern:** P-CONTRARIAN-LIST (8 "unpopular tips": each = popular advice, the "non-obvious reality", why, an example, the reframe in one line).
+
+**Beat map (E):** 0% promise ("eight tips... very unpopular... do the opposite of what everyone else is saying") | 3% credentials incl. "three different seven-figure businesses in 3 years" + "backed by data and my own experiments" | 4% #1 hammer 1 to 2 formats (viewers see hundreds of videos between yours; the channel as a TV show: The Office, Friends, Survivor 51 seasons, 730 episodes) | 12% cohort plug with a deadline | 15% #2 AI for the input, not the output | 24% #3 "be better, stay better" (the niche as a pyramid 0 to 10; average quality drifted from 3 to 6 while you stayed at 5; coaches; Hormozi) | 46% #4 value beats personality for authority sellers ("agitate a pain point, offer a solution, get out of the way"; buyers buy proof at scale from the same avatar) | 53% #5 study 10K to 250K-follower accounts (big accounts get lift from face and name; the 12,000-follower account with an 86x outlier = "pure validated winner") + Sandcastles connector | 63% #6 a value-first CTA in every post ("native embed"; brains are "mashed potatoes"; each video a "sniper shot"; 12 to 15K emails a month) | 75% #7 serve an underserved avatar slice, not virality (story: Chris, 3 restaurants, ~3,000 followers, a 10K-view car video sold out his capacity) | 85% #8 copy topics and power words, never the whole video ("you're a scumbag" for re-uploads) | 97% plug, "Peace."
+
+**Hook (E):** "In this video, I'm going to break down eight tips for growing faster on social media that work surprisingly well. But the trick is all of these are very unpopular and not what you typically hear."
+
+**Frameworks (E):** format + layout = formula; channel as a TV show; AI input vs output; be better, stay better (pyramid); agitate-solve-exit; follower-band research (10K to 250K); outlier ratio (86x); native embed CTA; avatar slice precision; "data for topics and power phrases, creativity for take and angle".
+
+**Stories (E):** Chris the restaurant owner (10K views, sold out); members' "3 to 6 months ago they were crushing" composite.
+
+**Evidence (E):** his email count; TV-show facts (Survivor 51 seasons, 730 episodes: check); otherwise reasoning.
+
+**Copycat would miss (I):** each tip opens by stating the popular advice fairly ("this sounds right logically") before flipping it; the pyramid with moving average line is drawn on screen with numbers.
+
+---
+
+## gEdt3AGLWjI | 7 Claude Skills So Powerful They Feel Illegal | ~2026-10-10 | 24.3 min | 5,737 words (236/min) | ~44K views
+
+**Pattern:** P-TOOL-WALKTHROUGH (numbered workflows/tools, each = name, the question it answers, how it works on screen, his own result, "linked below"). 7 + a "bonus number zero"; best one saved for last ("I buried it cuz I wanted the real OGs to find it").
+
+**Beat map (E):** 0% promise (7 Claude workflows, "the opposite of AI slop", skills free) | 2% credentials (2 spaces: content strategy and AI) | 2% #0 niche interviewer (6 questions -> positioning blueprint) | 5% #1 format finder (heat-map matrix: formats down, visual layouts across; white space) | 14% #2 audience bullseye builder (5 rings from exact avatar to broad psychology; his 130 videos plotted; surprise: one ring wins both views and conversions; "worth millions of dollars to me") | 32% #3 CTA analysis (4 attributes take leads from 8.3 to 31.3 per 1,000 views, "4x") | 39% #4 Hook Genius report (Sandcastles report -> Claude, builds a mini SaaS) | 48% #5 content formula miner (formula = topic + format + visual layout; his 4 x 4 x 1 = 16 formulas) | 65% #6 strategy coach (maps a channel's growth into eras: testing, "two lanes found", consolidation) | 76% #7 positioning canvas (8-skill pack, fictional "Marcus Reyes" Charlotte remodeler; contrarian take vault; "Google AdWords for the brain"; uniqueness mapper on 5 attributes; "as if you paid a strategist $10,000") | 95% "probably the best... ever put on YouTube", comment ask, "Peace."
+
+**Hook (E):** "In this video, I'm going to break down seven Claude-based workflows that will help you grow way faster on social media. And these are the opposite of AI slop."
+
+**Frameworks (E):** niche interviewer; format x layout matrix; audience bullseye (5 rings); CTA attributes; content formula = topic + format + visual layout; channel eras; positioning canvas; contrarian take vault; brand association ("Google AdWords for the brain"); uniqueness on 5 attributes (topic, substance, avatar, format, layout).
+
+**Shapes (E):** heat-map matrix; 5-ring bullseye; ranked formula table; growth eras on a timeline; the eye doctor dropping lenses ("different lenses looking at the data").
+
+**Evidence (E):** his own data (8.3 vs 31.3 leads per 1,000 views; 130 videos); a counter-intuitive finding reported without the numbers ("one of these five rings drives both").
+
+**Offers (E):** Sandcastles MCP needed for data (self-interest declared implicitly); skills free; SFA.
+
+**Copycat would miss (I):** each tool is framed as answering one "million-dollar question"; a surprising personal finding is teased but the ring is not named (a loop the viewer must run the tool to close).
+
+---
+
+## vmsDhY9ITlI | The 'Invisible' Hook That Makes Your Videos Impossible to Skip (Subliminal Influence) | ~2026-10-10 | 22.1 min | 5,011 words (227/min) | ~71K views
+
+**Pattern:** P-CONCEPT-COINAGE + numbered methods: names a new concept ("the lock-in zone"), then 6 methods, each = definition, 2 clip examples (his + another creator), "when to use it vs another".
+
+**Beat map (E):** 0% "there's a key piece of your script you've probably been ignoring. It's called the lock-in zone" + contrast ("everybody talks about the hook... what you say directly after your hook is the real reason") | 3% credentials; hook defined (spoken, text, visual; "beachfront real estate") | 6% lock-in zone defined = the 1 to 3 sentences after the hook; "a ratchet on curiosity... zero to one... 1 to 10" | 11% #1 tease the proof (his CTA video: "increased my leads per video by 4x"; Minnow Lee: "30 million views and 100,000 followers") | 21% #2 tease a favorable transformation (desire hook method; Zuru home design "like playing a video game") | 32% #3 rapidly introduce contrast (wrong story arc; Brier's "hook stacking"; use when the premise is "mid") | 48% sponsor: Meta Ads Creative Studio (60 s read) | 53% #4 frame the magic box (name a method: "dopamine addiction loop... same psychology casinos use"; "term branding") | 61% free doc + SFA plug | 63% #5 objection handling (yapping "follows a set formula"; Jaden's "none of these have anything to do with social media") | 79% #6 bold claim double down (illusion of novelty: "boring" said twice because it is "load-bearing"; Abu Dhabi Autonomous Racing League: "no human driver... drive themselves") | 95% SFA plug, "never been covered", "Peace."
+
+**Hook (E):** "If you want to get more views on your videos, there's a key piece of your script you've probably been ignoring. It's called the lock-in zone."
+
+**Frameworks (E):** lock-in zone; 6 methods (proof, transformation, contrast, magic box, objection handling, double down); "curiosity comes from contrast... A versus B"; term branding; load-bearing word.
+
+**Analogies (E):** beachfront real estate; dead in the water; a ratchet; magic box.
+
+**Evidence (E):** his clips and other creators' clips with their stated results; "the data shows" (Sandcastles, unpublished).
+
+**Sponsor (E):** Meta Ads Creative Studio, read at 48% between methods 3 and 4.
+
+**Copycat would miss (I):** every method ends with a decision rule ("use it when your hook frame is not that interesting... if there is no objection, use a different one"), so the list works as a decision tree.
+
+---
+
+## S-7VkwSU0gs | If I only had 90 days to build a personal brand, I'd do this | ~2026-10-10 | 27.2 min | 5,925 words (218/min) | ~102K views
+
+**Pattern:** P-PLAYBOOK-TIMELINE (a time-boxed plan: "90 days", phases and steps; "first few days... 87 days of the 90 left... first 60 days... phase two").
+
+**Beat map (E):** 0% "Building a personal brand might be the single greatest cheat code in business today" + problem ("most categories are now becoming extremely competitive") + "there is a playbook... working in literally every category" + promise "four-step tactical blueprint" | 2% credentials + "worked with hundreds of business owners" | 3% honest caveat on the title ("obviously... can't be done in 90 days") | 5% positioning Q1 objective: two games (mainstream famous vs category famous; Greg Isenberg/Hormozi/Codie Sanchez vs Peter McKinnon/Jeremy Haynes; "easy to start narrow and expand, very difficult the other way") | 13% Q2 target audience: avatar filter, "viewer drift", target authority statement "I help X with Y in Z way" | 21% Q3 four brand pillars: niche targeting (bullseye, 5 rings, other creators placed on it), contrarian beliefs (take vault; "violently disagreeing" as the trigger; 3 to 5 macro frames), association and common objects (his hat, hoodie, round Ray-Bans; Hormozi's beard; Casey Neistat's taped sunglasses; "Google AdWords of someone's memory"), points of uniqueness (topic, substance, avatar, format, visuals; open vs crowded category) = "personal brand positioning canvas" | 65% Claude workflow plug | 67% phase 1 testing (content formula = topic + format + visual layout; barbecue chef example; 4 test questions: performance, ideal viewer, enjoyment, pride; 3, 5, then 7 a week = ~50 videos in 60 days) | 90% phase 2 double down and cut ("oscillation is the art of content") | 96% close, "Peace."
+
+**Hook (E):** "Building a personal brand might be the single greatest cheat code in business today." (bold claim) + "Everywhere you look, the business owners that are leaning heaviest into content are absolutely exploding." (proof by observation) + "But the problem is..." (contrast).
+
+**Frameworks (E):** two personal-brand games; avatar filter; viewer drift; target authority statement; 4 pillars; take vault; association at scale; Google AdWords for memory; 5 points of uniqueness; positioning canvas; content formula; 2-phase test then scale; the triangle (working, enjoy, represents me).
+
+**Shapes (E):** two tracks; bullseye with 5 rings and named creators placed in rings; "the whole world is your ocean" vs guardrails; triangle of three questions.
+
+**Evidence (E):** creators as examples (no numbers); his own channel history ("2 years ago... nobody was making content here").
+
+**Copycat would miss (I):** an honest caveat about his own title builds trust; the same bullseye shape reappears across videos (a reusable house visual).
+
+---
+
+## 94ezZMYPzls | I Reversed Engineered Social Media Algorithms | ~2026-10-10 | 19.6 min | 4,180 words (213/min) | ~54K views
+
+**Pattern:** P-MECHANISM-THEN-TWO-GAMES (explain the system once, then two strategies side by side for two goals).
+
+**Beat map (E):** 0% "Today we're talking about how social media algorithms actually work" + benefit ("more views with less effort") + sequel proof ("5 months ago I made this video... over 800,000 views") + promise ("both of the main social media games") | 3% sources claimed ("a ton of outlier data as well as comments made by the Instagram CEO himself") | 5% recap of the mechanism: the algorithm's only job; digital fingerprint (video, transcript, audio); fit score; ~200-person sample; nuke / retest / amplify; "200-view jail"; 200 -> 2,000 -> 20,000 -> 200,000 | 12% two levers: help the fit score, make content people engage with | 13% game 1 authority conversion (his Instagram 0 to 95K in ~5 months, 40,000 emails, "over 100,000 in attributable profit in the first 3 months"; none of his videos over 1M "by design"; "the algorithm as a hunting mechanism"; topic filters: new value + extreme expertise; broad + narrow mix; the pie of 100M, slice of 2M, sub-slice of 200K; Dr. Callaway plastic surgeon example; trust-signalling formats (lab coat, 4K); substance "one click above the sophistication level" of the buyer; CTA comments) | 56% SFA plug | 57% game 2 category virality (his tech channels: "over a million followers collectively... seven-figure annual profit"; filter = matches the bio's promise; broaden the TAM; novel angle; proper nouns that compress meaning, "the robot version of the UFC"; controversy in the comments, "light the first match"; raw emotional or top 0.1% visuals; share loop) | 87% big takeaway "specificity drives dollars, broadness drives virality" | 96% mission "help 1 million business owners make at least 1 million dollars from content", "Peace."
+
+**Hook (E):** "Today we're talking about how social media algorithms actually work. If you want to get more views with less effort, the easiest way is to get the algorithms to push you more for free."
+
+**Frameworks (E):** fit score and sample-group model; 200-view jail; two games (conversion vs category virality); broad + narrow mix; one click above sophistication; proper-noun compression; controversy loop; share loop.
+
+**Shapes (E):** orders of magnitude ladder (200, 2,000, 20,000, 200,000); a pie with a slice and sub-slice; a scale from 1 to 10 for sophistication.
+
+**Claims to check (E):** "about 200 people" first test group (platform statements; check Mosseri's own words); Instagram CEO comments; his follower and email numbers (self-reported).
+
+**Copycat would miss (I):** he refuses to teach what he has not done ("I haven't done that myself, so it's ingenuine for me to give you the playbook"), which raises trust in the rest.
