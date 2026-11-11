@@ -4,3 +4,4 @@
 - [NukeIt GitHub repo](nukeit-github-repo.md) - all work is in the user's private repo (address: git remote get-url origin); push after EVERY change incl. chat copies (tools/export_chat.py); channels/ folders; docs/claude_memory is the master copy; keep audio/vocals
 - [Think School research](thinkschool-research.md) - 199 Think School transcripts + analysis, which file to start with, the research-engine goal, missing #164
 - [Repo folders](repo-folders.md) - Strategy/ (all strategy, only it grows), Operations/ (execution plans), Automations/ (content automations, repo_context.py); repo must work under any owner or name
+- [Strategist role](strategist-role.md) - user's Clause 4 duties + time split (Operations/general/...); automations planned only in Automations/BACKLOG.md, build when asked; trend scan pillar-only or "No topic for today"

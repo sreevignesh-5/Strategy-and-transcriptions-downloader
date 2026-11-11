@@ -86,8 +86,10 @@ Strategy-and-transcriptions-downloader/
 ├── Strategy/              ALL strategy work: one dated folder per strategy + an index (README.md)
 │   ├── _template/         copy this for a new strategy
 │   └── nukeit/2026-11-11_growth-strategy/  growth plan + competitor map (HTML), research, data, sources
-├── Operations/            execution and operational plans (empty until needed; README + _template)
-├── Automations/           content automations, run from here (empty until needed)
+├── Operations/            execution and operational plans (README + _template)
+│   └── general/2026-11-11_strategist-role-time-split/  your duties: how often + share of time
+├── Automations/           content automations, run from here (nothing built yet)
+│   ├── BACKLOG.md         12 planned automations, the free stack, trend-scan rules
 │   ├── _template/         copy this for a new automation (README + run.py)
 │   └── _shared/repo_context.py  finds the repo's folder, owner and name at run time
 ├── docs/

@@ -1,6 +1,6 @@
 # Operations
 
-Execution plans and operational plans live here. This folder is empty for now. It grows when we turn a strategy into day-to-day work.
+Execution plans and operational plans live here. It grows when we turn a strategy into day-to-day work.
 
 ## What goes here
 
@@ -37,4 +37,4 @@ Execution plans and operational plans live here. This folder is empty for now. I
 
 | Date | Scope | Plan | Carries out strategy | Status | Folder |
 |---|---|---|---|---|---|
-| | | (empty: the first plan will come from [`../Strategy/nukeit/2026-11-11_growth-strategy/`](../Strategy/nukeit/2026-11-11_growth-strategy/)) | | | |
+| 2026-11-11 | general | Strategist role: Clause 4 duties, how often, and share of time | [`nukeit/2026-11-11_growth-strategy`](../Strategy/nukeit/2026-11-11_growth-strategy/) | Draft (until JD and KPIs arrive) | [`general/2026-11-11_strategist-role-time-split/`](general/2026-11-11_strategist-role-time-split/) |

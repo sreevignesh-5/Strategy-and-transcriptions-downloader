@@ -269,6 +269,19 @@ The readable copies leave out tool calls and tool output. The raw zips have ever
     - New memory note: `docs/claude_memory/repo-folders.md`. Rules added to CLAUDE.md ("Where new work goes", section 3).
     - Older strategy decodes stay in `channels/` because the skills read them there; `Strategy/README.md` lists them.
     - Also fixed a broken README link (the Think School row pointed to `thinkschool` instead of `channels/thinkschool`). Every relative link in the changed files was checked.
+28. **Role time split and the automation backlog (11 Nov 2026).**
+    - User request:
+      - sort the content-strategist duties (Employment Agreement Clause 4: 25 duties + 2 general) into daily, weekly, monthly and every-3-months work, with a share of time;
+      - list which duties a Claude agent can automate, for free, with only a Claude account;
+      - make the trend scan keep only topics in our pillars, or say "no topic for today";
+      - don't build any automations now; save it all for the future in the right folders and update the chat copy and memory.
+    - Made:
+      - `Operations/general/2026-11-11_strategist-role-time-split/README.md`: the duty table (Daily 44%, Weekly 37%, Monthly 11%, every 3 months 5%, as needed 3%), the assumptions, and the duties that need the strategist;
+      - `Automations/BACKLOG.md`: 12 planned automations (6 full, 6 half), the free stack, and the trend-scan rules (4 pillars, 5-question filter, auto-reject list, "No topic for today", never pad).
+    - Updated: the Operations and Automations READMEs (index and backlog link), the MASTER_GUIDE map, CLAUDE.md ("Where things are", section 3 rules, memory import) and the new memory note `docs/claude_memory/strategist-role.md`. Chat copy refreshed.
+    - Open:
+      - update the time split when the JD and KPIs arrive, and after 4 weeks of real time tracking;
+      - build automations only when the user asks.
 
 ## Decisions to keep
 

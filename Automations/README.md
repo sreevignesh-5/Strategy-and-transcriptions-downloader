@@ -1,6 +1,8 @@
 # Automations
 
-Content automations live here, and we run them from here. This folder is empty for now. It grows when we automate a content job.
+Content automations live here, and we run them from here. Nothing is built yet. It grows when we automate a content job.
+
+**Planned for later (not built):** [`BACKLOG.md`](BACKLOG.md) lists 12 automations, the free stack, and the strict rules for the daily trend scan (pillar topics only, or "No topic for today"). Build one only when the user asks.
 
 ## What goes here
 
@@ -64,4 +66,4 @@ python Automations/_shared/repo_context.py
 
 | Name | What it does | Starts by | Output | Status |
 |---|---|---|---|---|
-| | (empty) | | | |
+| | (nothing built yet; planned ones are in [`BACKLOG.md`](BACKLOG.md)) | | | |

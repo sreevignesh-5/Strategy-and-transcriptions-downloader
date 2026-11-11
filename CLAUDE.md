@@ -48,7 +48,8 @@ The user is not technical and does not use Git. **You (Claude) handle all Git an
 
 **Where things are** (the full map is in `docs/MASTER_GUIDE.md` Part 2):
 - `Strategy/`: all strategy work, one dated folder per strategy, with an index in `Strategy/README.md`. The first one is `Strategy/nukeit/2026-11-11_growth-strategy/`: the NukeIt growth plan and the competitor map (HTML), the research reports, data and sources.
-- `Operations/` (execution and operational plans) and `Automations/` (content automations): set up on 11 Nov 2026, empty until we need them.
+- `Operations/`: execution and operational plans. First one: `Operations/general/2026-11-11_strategist-role-time-split/` (the user's Clause 4 duties, how often each is done, and the share of time).
+- `Automations/`: content automations. Nothing is built yet. The planned ones (12, with a free stack and the trend-scan rules) are in `Automations/BACKLOG.md`. Build one only when the user asks.
 - `channels/nukeit/briefs/`: the long-form and reels briefs (HTML). Older versions are in `channels/nukeit/briefs/archive/`.
 - `channels/nukeit/playbook/`: the scripting playbook, the long-form decode notes and the mission page (`nukeit_mission_page.html`). Epaphra's mission page: `channels/epaphraa/playbook/epaphra_mission_page.html`. Kallaway's: `channels/kallaway/playbook/kallaway_mission_page.html`.
 - `channels/<ch>/research/skill_decode/`: the word-by-word forensics of every transcript and the verification logs behind the skills. `docs/skill_build_log/`: how the skills were built (`test_runs.md`: the end-to-end tests).
@@ -95,6 +96,7 @@ These import lines load the notes into every session, even when auto-memory is o
 @docs/claude_memory/nukeit-github-repo.md
 @docs/claude_memory/thinkschool-research.md
 @docs/claude_memory/repo-folders.md
+@docs/claude_memory/strategist-role.md
 
 ## 3. How the user wants work delivered (learned from their corrections)
 
@@ -110,6 +112,9 @@ These import lines load the notes into every session, even when auto-memory is o
 - **When the user rewrites text:** apply their version, fix only spelling and facts, and say exactly what you changed.
 - **Never** reproduce song lyrics. Never write stock "buy" calls; add "not investment advice" where money is discussed.
 - **Folders by kind of work (11 Nov 2026):** strategy in `Strategy/`, execution and operational plans in `Operations/`, content automations in `Automations/`. Strategy work grows only `Strategy/`. See "Where new work goes" at the top.
+- **Automations are planned, not built (11 Nov 2026):** keep ideas in `Automations/BACKLOG.md` and build only when the user asks. Use the free stack only: the Claude plan, GitHub Actions, a free YouTube Data API key, Apify's free credit and Looker Studio.
+- **Trend scans (11 Nov 2026):** keep only topics that fit our 4 pillars and pass the topic filter. If none fit, say "No topic for today" and never pad the list. Full rules: `Automations/BACKLOG.md`, #7.
+- **Chat tables (11 Nov 2026):** when the user asks for a table in chat, give just the simple table, without extra sections.
 - **Owner-proof repo (11 Nov 2026):** everything must keep working if the repo is renamed or moves to another owner. Use relative links, no typed owner or repo names in code or workflows, and `Automations/_shared/repo_context.py` for paths.
 
 ### Working style
