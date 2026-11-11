@@ -33,6 +33,14 @@ Execution plans and operational plans live here. It grows when we turn a strateg
 - House style from [`../CLAUDE.md`](../CLAUDE.md): short points, "we/our" voice, no em or en dashes, no emojis in page layouts.
 - No secrets, no personal phone numbers or bank details, no media files.
 
+## Keep it complete (every time we add something)
+
+1. Copy `_template/` and fill every part of the new README. No blanks.
+2. Add one row to the index below.
+3. Add a dated entry to [`../docs/PROJECT_HISTORY.md`](../docs/PROJECT_HISTORY.md).
+4. If it changes how we work, update [`../docs/claude_memory/`](../docs/claude_memory/) and the local memory copy.
+5. Refresh the chat copy (`python tools/export_chat.py`), then commit and push.
+
 ## Index
 
 | Date | Scope | Plan | Carries out strategy | Status | Folder |

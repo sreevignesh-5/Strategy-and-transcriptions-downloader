@@ -15,5 +15,14 @@ Since 11 Nov 2026 the repo has three top-level folders for work, each with a REA
 - no typed owner or repo names, and no computer paths, in code or workflows (`repo_context.py` in scripts, `${{ github.repository }}` in workflows);
 - find the remote with `git remote get-url origin`.
 
+**Keep-complete rule (user, 11 Nov 2026):** every new item in Strategy/, Operations/ or Automations/ must be complete:
+1. a filled README from `_template/` (no blanks);
+2. a row in that folder's index;
+3. a dated PROJECT_HISTORY entry;
+4. updated memory notes (here and local) if it changes how we work;
+5. a refreshed chat copy, then commit and push.
+
+The checklist is in the root README and in each folder's README ("Keep it complete").
+
 **Why:** the user wants strategy, execution and automation kept apart, so each grows on its own, and wants the repo to survive an ownership change (request of 11 Nov 2026).
 **How to apply:** before saving any new file, decide which of the three folders (or `channels/`) it belongs to, and update that folder's index. Related: [[nukeit-github-repo]].

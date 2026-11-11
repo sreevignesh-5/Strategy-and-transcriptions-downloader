@@ -62,6 +62,14 @@ Check what the automations will see:
 python Automations/_shared/repo_context.py
 ```
 
+## Keep it complete (every time we add something)
+
+1. Copy `_template/` and fill every part of the new README. No blanks.
+2. Add one row to the index below, and remove the idea from [`BACKLOG.md`](BACKLOG.md) once it is built.
+3. Add a dated entry to [`../docs/PROJECT_HISTORY.md`](../docs/PROJECT_HISTORY.md).
+4. If it changes how we work, update [`../docs/claude_memory/`](../docs/claude_memory/) and the local memory copy.
+5. Refresh the chat copy (`python tools/export_chat.py`), then commit and push.
+
 ## Index
 
 | Name | What it does | Starts by | Output | Status |

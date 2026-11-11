@@ -30,6 +30,21 @@ This is everything from our content-strategy work, saved in one place:
 | [`tools/`](tools) | `youtube_captions` (YouTube caption downloader + runbook), `tanglish_whisper` (Demucs + Whisper Tamil pipeline), `transcribe_skill` (any single video or reel), `make_script_pdf.py` (script to PDF, Reel 1 style), setup and cleanup scripts. See [`tools/README.md`](tools/README.md) |
 | [`archive/`](archive) | All 3 chats: readable copies (`archive/chats/`) and raw exports (zips), plus chat 1's working files |
 
+## Strategy, Operations, Automations (new on 11 Nov 2026)
+
+| Folder | What it is for | What is in it now |
+|---|---|---|
+| [`Strategy/`](Strategy) | All strategy work. Only this folder grows when we do strategy | NukeIt growth plan and competitor map (11 Nov 2026) |
+| [`Operations/`](Operations) | Plans that carry out a strategy: calendars, checklists, roles, SOPs | The strategist role: duties, how often, share of time |
+| [`Automations/`](Automations) | Content automations, run from here | Nothing built yet; 12 planned in [`Automations/BACKLOG.md`](Automations/BACKLOG.md) |
+
+**Every time something is added to these folders, it must be complete:**
+1. **Content:** copy that folder's `_template/` and fill every part of its README (no blanks left).
+2. **Index:** add one row to the index in that folder's README.
+3. **History:** add a dated entry to [`docs/PROJECT_HISTORY.md`](docs/PROJECT_HISTORY.md).
+4. **Memory:** if it changes how we work, update the note in [`docs/claude_memory/`](docs/claude_memory) (`repo-folders.md`, `strategist-role.md` or a new one) and the local memory copy.
+5. **Save:** refresh the chat copy (`python tools/export_chat.py`), then commit and push.
+
 ## Live pages (links from the old Claude account)
 
 - Long-form brief: https://claude.ai/artifact/3SnHc6sWvrtTCShXUDquBR

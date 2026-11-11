@@ -282,6 +282,12 @@ The readable copies leave out tool calls and tool output. The raw zips have ever
     - Open:
       - update the time split when the JD and KPIs arrive, and after 4 weeks of real time tracking;
       - build automations only when the user asks.
+29. **"Keep it complete" rule for the new folders (11 Nov 2026).**
+    - User request: make the README clear that Automations, Operations and the other new folders always get proper content and memory updates in future.
+    - Made:
+      - the root README has a new section, "Strategy, Operations, Automations", with what each folder holds now and a 5-step completeness checklist: template filled, index row, history entry, memory update, chat copy and push;
+      - each folder README got the same checklist ("Keep it complete");
+      - the rule was added to `docs/claude_memory/repo-folders.md`.
 
 ## Decisions to keep
 
