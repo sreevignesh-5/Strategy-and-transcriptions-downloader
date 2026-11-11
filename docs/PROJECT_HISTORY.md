@@ -288,6 +288,7 @@ The readable copies leave out tool calls and tool output. The raw zips have ever
       - the root README has a new section, "Strategy, Operations, Automations", with what each folder holds now and a 5-step completeness checklist: template filled, index row, history entry, memory update, chat copy and push;
       - each folder README got the same checklist ("Keep it complete");
       - the rule was added to `docs/claude_memory/repo-folders.md`.
+    - Full check of a fresh clone from GitHub (35 checks: files, indexes, checklists, rules, memory imports, links, dashes, owner-proof code, helper runs, pages and memory match local copies, no secrets). Fixed: an old code comment in `channels/nukeit/research/analysis_scripts/reel_timing.py` that named the owner. Chat copy refreshed.
 
 ## Decisions to keep
 

@@ -1,5 +1,5 @@
-"""Measure real reel timings from the timestamped Tanglish transcripts in the sister repo
-sreevignesh5/Trancription-downloader (channels/nuke.it._/tanglish_all/*.txt, views in all_reels.csv).
+"""Measure real reel timings from the timestamped Tanglish transcripts in the older sister repo
+Trancription-downloader, same GitHub account (channels/nuke.it._/tanglish_all/*.txt, views in all_reels.csv).
 usage: python reel_timing.py <path to Trancription-downloader/channels/nuke.it._>
 Markers are found by simple text patterns, so treat them as approximate (see the notes file)."""
 import re, os, glob, csv, sys, statistics as st
