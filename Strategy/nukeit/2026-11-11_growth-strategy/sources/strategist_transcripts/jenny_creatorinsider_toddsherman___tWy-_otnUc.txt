@@ -1,0 +1,797 @@
+[0:00] Who are you sir, and what do you do at YouTube?
+[0:02] I'm Todd Sherman, I'm the Product Lead for YouTube Shorts.
+[0:05] Jenny, tell us about yourself, what do you do?
+[0:07] I'm Jenny Hoyos and I make YouTube Shorts
+[0:09] and I'm known because I can make anything go viral.
+[0:12] Nice, I love that.
+[0:14] So what kind of YouTube [UNCLEAR 00:00:15] do you make?
+[0:16] Just general entertainment and content for kids.
+[0:19] So a lot of challenges, family content.
+[0:21] Yeah, I've seen you challenge your mum to quite a lot of shopping challenges
+[0:25] creation challenges, some pranks.
+[0:27] Oh yes, I love pranks.
+[0:29] Tell us a bit about Shorts.
+[0:30] I think everybody has an idea what they are, but how do you define a Short on YouTube?
+[0:34] Shorts are a little different than long form
+[0:36] because on long form right now, you see a preview for that video
+[0:41] and then you tap to go watch it.
+[0:43] And in Shorts, obviously, people are swiping in the Feed
+[0:46] and so they get to discover videos
+[0:50] and creators are often asking me, 'What makes a great Short?'
+[0:56] And I think a lot about your videos, and hooking people early.
+[1:00] How much time do you spend on that hook?
+[1:02] Oh my goodness, yeah, the hook is the most important thing.
+[1:05] If people aren't hooked
+[1:06] then they're not even going to see the rest of the video
+[1:09] so the hook is everything.
+[1:13] Actually, coming up with the hook doesn't take very long
+[1:15] because if it's a good hook, it is the idea.
+[1:19] The hook is my idea.
+[1:20] So the hook comes before the idea.
+[1:22] Sometimes I'll have an idea
+[1:23] but if the hook isn't good, I don't make the video.
+[1:25] It's kind of tough to gauge how long it takes to come up with the hook
+[1:29] but once we have a good hook, we know we should make the video, basically.
+[1:33] Yeah, and how long do you think you have to really catch somebody
+[1:36] based on your experience?
+[1:37] Oh my goodness, it's literally the first frame.
+[1:40] I really do think you have one second to hook someone, especially on Shorts.
+[1:45] And so, are you giving them an idea or are you setting an expectation?
+[1:51] What makes a good hook?
+[1:53] OK, yeah, I have a three-step formula
+[1:56] that I always do in my head when I come up with hooks.
+[1:58] And the first thing is shock.
+[2:00] I want some sort of shock factor.
+[2:02] Ideally, it's a visual shock factor.
+[2:05] And then I follow that by establishing expectations
+[2:09] of what the content's going to be about.
+[2:12] So usually, you give a little description of what you're going to do in the video
+[2:18] and then the third thing is giving an expectation
+[2:20] of what's to happen at the end.
+[2:22] You need to know what we are going to get by the end of this video
+[2:24] and how we are going to progress to that.
+[2:27] Because it doesn't matter if someone gets hooked
+[2:29] and they're like, this is a cool video
+[2:30] I saw the cool thing that happened in the hook, and I'm going to leave.
+[2:33] They need to be hooked and stay to the end.
+[2:35] -Then you've got to deliver. -Yes, exactly.
+[2:37] Is there almost a two-way psychological difference?
+[2:40] Because on browsing videos, like long form
+[2:42] you click in, but then to abandon it, you still have to click out.
+[2:47] Where in Shorts, you enjoy maybe more exploration, more discovery potential
+[2:50] because you are in that Feed
+[2:52] but also, it's just so quick to keep swiping if you don't grab their attention.
+[2:56] Yeah, and some users are very impatient.
+[3:00] They want to see great content quickly
+[3:02] which is why I think your videos perform so well.
+[3:05] Then other people are a bit more patient
+[3:08] and willing to watch videos to higher completion rates.
+[3:11] And so that's something we have to take into account in the recommendations.
+[3:15] All that feeds as signals into the recommendations.
+[3:19] If we just back up a sec and say, there is a huge demand
+[3:22] a huge market for short-form video.
+[3:24] I don't think that's new.
+[3:25] Back in the day, I remember television having breaking news segments
+[3:28] or update segments or the more you know or after-school segments.
+[3:33] Those are all short-form content.
+[3:36] But now it's fully digital and anybody can make them.
+[3:39] And I think there's parts of your life where you want that short experience
+[3:43] for the certain amount of time you have.
+[3:44] Yeah, the way I think about short form is that it doesn't just compete
+[3:48] against other short-form video products.
+[3:51] It is sort of trying to serve a set of user needs
+[3:54] that you might think of as snackable entertainment, broadly.
+[3:58] So if somebody comes to YouTube
+[4:00] they may find that they want to watch some Shorts.
+[4:02] Many people do.
+[4:04] But even if you only have a minute, what are the things that you would hire
+[4:09] in order to be entertained for a minute or two?
+[4:11] You might play a quick game, you might read an article
+[4:15] or look at some post on some network.
+[4:20] You might watch short-form video.
+[4:26] You might even do one question on a crossword puzzle on paper, right?
+[4:30] So you can see how they are all entertainment in small moments.
+[4:34] And short-form video is really good at helping you be entertained
+[4:38] in those small moments.
+[4:39] You could also be informed in those small moments.
+[4:41] So it fits in a really unique space.
+[4:45] But I think it's also one that's also as old as time.
+[4:48] -Do you know what I mean? -Yeah.
+[4:49] Is that how you think about it?
+[4:50] You want to tell a complete story in the time that you have?
+[4:53] Yeah, I definitely want to tell a complete story
+[4:55] but also we don't want to get as much information in as possible
+[5:01] in a short amount of time.
+[5:03] There are a few creators who think, Oh, I'm going to be viral on Shorts
+[5:07] if I give as much information as possible, in these 60 seconds
+[5:11] because people want to learn as much as possible.
+[5:13] Then, you're just going to dilute your message.
+[5:15] So I think it's all about those quick moments
+[5:19] just keeping people entertained and like, 'That's a funny joke'
+[5:23] -and onto the next video. -That's what you focus on?
+[5:29] It's weird, I try not to think of a whole story
+[5:34] rather like bits, when I'm making Shorts.
+[5:37] But within those bits, there's its own story.
+[5:41] That's what I think about.
+[5:42] It's almost like a mechanic for telling a different kind of story.
+[5:45] Yeah, even within short form
+[5:47] I think that you'll find creators that have really honed their craft.
+[5:53] You're at the top of your game for this around a minute
+[5:55] but then there's other folks even that it's almost a different style of storytelling
+[6:00] where you're very short, and it's only 15 or something seconds.
+[6:04] It's almost more like a moment or a scene or a vibe.
+[6:08] Before we sat down here, we were talking a little bit about Vine
+[6:12] back in the day, for Vine.
+[6:13] It was very much so like a very...
+[6:15] -Nine seconds? -Seven!
+[6:16] -Seven seconds. -Crazy.
+[6:18] It was just like almost no time to really even set a hook and then deliver.
+[6:24] It would just be so quick.
+[6:25] That was just like a moment or a scene, just one scene.
+[6:30] And so even within Shorts, we see folks focused in that area.
+[6:35] And that's also really approachable
+[6:37] because you would take less effort to make something shorter, right?
+[6:42] Do you think that's a separate audience for a creator?
+[6:44] Like if they are making short Shorts, should they focus on short Shorts
+[6:48] or do you think they can go back and forth between 15 seconds and a minute
+[6:51] on the same channel?
+[6:52] It's hard to generalise advice like this
+[6:54] because we get these questions all the time.
+[6:56] I think that what generally is best is that the creator focuses on the sorts of videos
+[7:03] with a duration that aligns with how they want to tell their story.
+[7:07] Some creators really like to be very casual with it
+[7:10] have a joke that is a little bit of a setup and then a delivery in 10 or 20 seconds.
+[7:16] And they might only spend 20 minutes on that video or less, sometimes even less
+[7:22] especially if they're jumping in on trend
+[7:23] where a concept is working and you can replicate it and jump in.
+[7:28] It doesn't take a lot of time to produce those.
+[7:30] Other creators are high craft and really purposeful with their storytelling
+[7:36] and their production effort and so sometimes people will span both those areas
+[7:42] but usually creators fall in more one or the other
+[7:45] a lighter-weight production process versus one that's a bit more sophisticated
+[7:50] which is where I think you're at.
+[7:52] The level of craft is like...
+[7:53] You were telling us before what it takes for you to make a Short.
+[7:56] Oh yeah, it's about an hour per second.
+[7:59] Per second, so 59.9 seconds is...
+[8:02] -Exactly. -That's a lot of hours.
+[8:04] But if it's only 15 seconds, maybe only 15 hours!
+[8:09] That's still an amazing amount of work.
+[8:11] We're used to traditional entertainment thinking about a lot of movies
+[8:14] in terms of months to make hours, but hours to make seconds is amazing as well.
+[8:18] Yeah, it's actually scary when you think about it like that!
+[8:23] What's the process you go through?
+[8:24] Is it like ideation first and then production?
+[8:27] How do you move through the process?
+[8:29] Yeah, so first things first is ideation
+[8:32] and when it comes to ideation, I think of ideas that are very primitive.
+[8:37] So things that all humans can relate to.
+[8:40] Not because, oh that's so funny and relatable
+[8:43] but no, it's relatable because we all have to drink water
+[8:46] we all have to eat food.
+[8:48] Every human experiences this experience.
+[8:51] Those are what I try to think of when I'm coming up with my ideas
+[8:54] because I wanted to have as many ideas as possible.
+[8:57] From there, we think of the most critical things
+[9:00] for success of the video.
+[9:02] That is number one when trying to produce the video.
+[9:04] We try to think of all the things that could potentially fail
+[9:07] and that's how we produce the video and then I go and film
+[9:10] and it goes to the editors
+[9:11] and it's just a constant back and forth process when getting edited.
+[9:16] But that's the process.
+[9:18] Polishing every second, as well.
+[9:19] Yeah, we polish it a lot.
+[9:22] To be specific, we have the editors do DIT selects and a story cut
+[9:29] and then from there, they will send their story cut and selects
+[9:33] which is basically just the video trimmed to what it will be
+[9:37] without any visual effects or music
+[9:39] and then usually, we will go through five versions of a story cut
+[9:44] and the reason we need the selects, which is basically the raw footage
+[9:47] without the empty pauses, is it helps us get feedback
+[9:52] as to how the story could be improved
+[9:54] and we're manipulating the videos like crazy.
+[9:58] I have one video where I had a conversation with someone, but it was kind of boring
+[10:03] and my editor literally took random parts and made a completely new video
+[10:08] the way it did not play out at all.
+[10:10] It's actually crazy, it's like a jigsaw puzzle.
+[10:14] It's pretty funny.
+[10:15] But that's where most of the time actually goes
+[10:19] just figuring out the edit, the jigsaw.
+[10:23] And then once it's approved
+[10:25] they just do visual effects, music and they wrap it up.
+[10:28] -Then you give it to the Feed. -Exactly.
+[10:30] Is there a mechanic that you have to think about
+[10:32] when you do have casual creators versus leaned-in creators
+[10:36] people making 15 seconds versus an hour
+[10:38] just in terms of how you give all of that an opportunity?
+[10:42] Yeah, it's something we've been thinking a lot about.
+[10:47] One of the things that we are experimenting with is having some coherence in the Feed
+[10:54] around video duration, right?
+[10:57] So if you imagine that you're in the Feed in this example that I'm providing
+[11:03] and you're going in between really high-quality, high production effort videos
+[11:07] and then you swipe to something that is much more user-generated content
+[11:12] and it only took a couple of minutes
+[11:14] there's a real shift there that you can observe.
+[11:17] But on the other hand, if you take all those shorter videos
+[11:20] and bring them together in a feed and figure out which ones are the best ones
+[11:23] and obviously personalise it so that you're getting the things you want
+[11:27] it tends to feel more natural when you're going between them.
+[11:29] You're also interacting more as you go, because the videos are shorter
+[11:33] and so it's a bit more fast paced and punchy
+[11:35] and it also has a vibe of being more approachable.
+[11:38] But we also obviously want to have the best content
+[11:41] that has the highest production effort get the biggest audience also
+[11:45] so coherence around feeds like that
+[11:47] that are concentrated on that content may very well also be good.
+[11:50] So we're starting to experiment with some coherence around the Feed
+[11:54] like sometimes faster paced and really punchy
+[11:57] and then sometimes a little slower paced and longer videos
+[12:00] so that the user can get into a mode
+[12:02] and you maybe, as you're swiping through Shorts, experience some of these things
+[12:06] if you're observing what's happening.
+[12:08] Do you feel that when you're swiping through Shorts, as well?
+[12:10] Do you get into modes?
+[12:12] Yeah, it's really interesting, I never thought about it like that.
+[12:14] I think it's actually very seamless the way YouTube does it.
+[12:18] But, yeah, I think it is kind of like that.
+[12:20] Because when I'm running into those really short videos
+[12:23] I keep getting more short videos
+[12:25] versus when I'm on those longer Shorts, I do get served more.
+[12:28] That makes so much sense.
+[12:29] It would be very jarring if it was like a 60-second Short, then a 10-second Short
+[12:33] then you scroll again and now it's 30.
+[12:35] So, yeah, it makes sense.
+[12:37] We've talked about it's better not to think about algorithms
+[12:40] because you're not making videos for machines
+[12:42] think about audiences, because you're making videos for people.
+[12:44] Do you want to be thoughtful
+[12:46] when you're thinking about which videos you're going to be shown with
+[12:49] or the style of video you're making
+[12:51] or whether you're casual or whether you're doing high production?
+[12:54] Is that something in your planning, like consistency might be beneficial to you?
+[12:58] -From the creator point of view? -Yeah.
+[13:02] I think that we really want to serve creators and meet them where they are.
+[13:05] So if a creator happened to mostly make one-minute videos or 50- or 60-second videos
+[13:09] then that's great
+[13:10] we're going to do our best to find that creator the audience they deserve.
+[13:14] On the other hand, if you're at the opposite end of the spectrum
+[13:17] you're mostly making shorter videos, same thing.
+[13:19] And then, if you live in both those worlds, we're going to try to do our best
+[13:24] so there's nothing in there that would favour a creator if they only focused on one.
+[13:29] But I think when you make shorter videos
+[13:33] in some ways they're in the part of the ecosystem
+[13:35] where you should expect them to be amongst similar videos
+[13:41] from the viewer point of view, right?
+[13:43] So that coherence, I think, benefits viewers
+[13:47] and I'm not sure if it's helpful for creators to know that's what we're experimenting with
+[13:51] but that's what we're trying.
+[13:54] Do you know if there's a bigger audience in 15-second Shorts versus 60-second Shorts?
+[14:01] It's hard to answer because it changes and it's continually changing
+[14:05] as more creators join and they try new things.
+[14:08] One part of the ecosystem may be growing.
+[14:11] We have a lot of very capable, professional creators on YouTube
+[14:16] that love using Shorts
+[14:17] and when they power up the video creation pipeline that they have at their disposal
+[14:22] like great cameras, computers, sophisticated video editing software
+[14:28] they tend to lean towards longer videos
+[14:30] and then folks that are more motivated by wanting to share a cool moment
+[14:36] or join in on a trend or videos of their cats
+[14:42] you can make videos about your cats, by the way, one minute long also
+[14:45] but there's a lot of cat videos that are also shorter.
+[14:48] -They have to be really charming cats. -Yeah.
+[14:53] A lot of that more user-generated content tends to be shorter
+[14:57] and it also gets a lot of audience too
+[15:00] because a lot more people tend to be able to make those shorter videos
+[15:04] because it's like a moment or a scene
+[15:08] as opposed to needing to craft the beginning, middle and end of a storytelling
+[15:12] like a lot of our most capable, sophisticated creators do.
+[15:17] The reason I was asking is on long form we'll often say
+[15:19] if it's the same audience, keep it on the same channel
+[15:22] if it's a different audience, put it on a different channel.
+[15:24] Also for cross-formats, like if you're podcasting and doing Shorts
+[15:27] and going live, think are those videos all serving the same audience?
+[15:32] Because one of the things that we've heard is you have to choose a thumbnail
+[15:35] and you have all these options for thumbnails
+[15:37] and if I'm used to clicking on Jenny's thumbnail
+[15:40] I know exactly what I'm going to get
+[15:41] it's a no-brainer to click any time I want that
+[15:44] but if I don't know what I'm going to get, it's more of a risk.
+[15:46] I'm not sure what she's going to give me
+[15:48] so I'm going to pick this other video that I know what I'm getting.
+[15:51] Shorts is such a different mechanic
+[15:53] because you're in the Feed and you might get that video regardless
+[15:56] so do you have advice for creators
+[15:57] if they're thinking about when they should do multiple channels for Shorts
+[16:01] versus the same channel?
+[16:03] Yeah, now that I heard you reflect on it
+[16:05] I think the one thing I would add about the previous point is that
+[16:09] when we look at what viewers enjoy
+[16:13] it's usually the case that viewers that enjoy a bunch of really short videos
+[16:18] like imagine 10 and 20 seconds, they also enjoy a lot of 60-second videos
+[16:22] and they actually also enjoy 10- and 20-minute videos, right?
+[16:26] And so, a lot of the most engaged people with YouTube span that entire area
+[16:31] and then it's our job to personalise within each of those areas.
+[16:35] In terms of the advice to creators about same channel
+[16:40] we tend to get this question a bunch.
+[16:43] I think if it's the type of content, regardless of the duration of the content
+[16:48] that is related to what you normally make
+[16:52] and let's say you make a bunch of shorter videos
+[16:56] and people are enjoying that
+[16:57] and then they go and check out your longer videos.
+[16:59] If it's a complete disconnect
+[17:01] like if your shorter videos are just about cats
+[17:03] and your longer videos are about aerial photography
+[17:05] that might be a bit of a disconnect
+[17:07] because the expectation may be that your setting in one doesn't apply to the other.
+[17:12] But most creators tend not to do that.
+[17:14] Occasionally, they will experiment with Shorts
+[17:16] as a sort of side creative project that is a real departure.
+[17:21] In some of those cases, they're fine with it being on their same channel
+[17:24] but if they're really trying to grow an audience here
+[17:26] instead of it being a creative offshoot
+[17:29] then sometimes they prefer a separate channel.
+[17:32] Now I have a question.
+[17:33] So we've been talking a lot about video duration
+[17:37] and from what I've seen on my channel and from my understanding
+[17:40] watch time is pretty important.
+[17:42] However, there are times when I do small bite-size things
+[17:46] that are like 15 seconds
+[17:47] and in that case, I really pay attention to rewatchability.
+[17:52] So how important do you think rewatchability is for Shorts?
+[17:57] Some of the best performing very short videos can be very rewatchable.
+[18:03] Sometimes that's very deliberate by the creator
+[18:07] where they will craft a video
+[18:09] that really inspires the viewer to want to watch it again.
+[18:14] Sometimes, it's sort of circumstantial
+[18:17] and it might be more like a random video, more like user-generated content
+[18:22] that was a moment that was just incredible
+[18:25] that you need to rewatch to even figure out what happened.
+[18:29] What just happened there?
+[18:31] I saw something recently where there was a goat outside of a shop
+[18:37] and it stood up on its hind legs and threw its horns through the glass.
+[18:42] It's like, I need to watch this again to understand what happened here.
+[18:48] It felt just as good watching it the second time as the first.
+[18:51] On the other hand, a lot of creators craft and architect a video
+[18:55] where it's like, not only do you want to get past the first loop
+[18:59] you also want to go and watch it again
+[19:01] because maybe there was some trick and you want to see what...
+[19:04] you're basically orchestrating that rewatchability.
+[19:06] So I think it could be important.
+[19:09] It's not like we strictly optimise for two loops or something like this.
+[19:13] When you think about watch time
+[19:15] I would think of it as a proxy for what viewers value.
+[19:20] Are they valuing the video?
+[19:21] The only thing none of us get more of is time
+[19:23] so if they're spending time on it, that's a proxy for it.
+[19:26] But we even go beyond watch time.
+[19:27] You have probably heard us talk before about valued watch time.
+[19:30] We really try to estimate not only did the viewer complete the video
+[19:35] or watch it to a high degree, but did they value it afterwards?
+[19:39] And so that also carries a lot of weight in our systems.
+[19:42] But it's great that creators can tell their story in 60 seconds
+[19:49] but we also want them to be able to have the ability to tell a shorter story.
+[19:54] And so longer isn't necessarily always better
+[19:58] but lots of creators
+[19:59] including yourself, get lots of traction at around that minute mark and that's great.
+[20:03] We get that question a lot.
+[20:04] On long form, you have clickthrough rate and then watch time
+[20:06] or average viewer duration
+[20:08] but that video could be three minutes or it could be 30 minutes
+[20:12] or it could be an hour and a half.
+[20:14] In the Shorts world, we have viewed versus swiped away
+[20:16] which is a great metric, just to see how people are engaging.
+[20:19] Should creators look at watch time on their Shorts?
+[20:21] Is it more like percentage view that matters because the Shorts can be a different length?
+[20:26] Or do you weigh it differently?
+[20:27] How should creators be thinking in those terms?
+[20:29] That metric around viewed versus swiped away is a great one.
+[20:34] A lot of the time when I meet up with a creator
+[20:37] and they're like, 'Hey, why didn't this video perform well?'
+[20:39] we go and look at their analytics and then we look at like 10 of their videos
+[20:44] and then the one they're pointing out, wondering why it didn't perform well
+[20:47] the percentage of people that swiped away was just much higher.
+[20:50] They didn't get them with the hook!
+[20:52] So I would definitely take a look at that
+[20:54] because people aren't just going to watch to the end of their video
+[20:57] unless they're hooked in the beginning or really feel there's something
+[20:59] that they should stick around for.
+[21:02] In terms of the weights in the algorithm
+[21:07] watch time certainly carries weight as a proxy for if the viewer valued it
+[21:13] but we do go beyond that with trying to calculate if people value that.
+[21:17] We have a sophisticated approach there of trying to model out if somebody valued it
+[21:22] with the surveys that we run.
+[21:25] But that doesn't necessarily mean
+[21:26] that a 10-second or a 20-second video is always out-competed by a 60-second video.
+[21:34] What we try and do in recommendations is, independent of duration
+[21:39] figure out if somebody really enjoyed the video
+[21:42] so that we can, you might say, normalise for duration a bit
+[21:46] and so if you're on top of your game and you're making 15-second videos
+[21:50] we want you to be able to do well there and find a great audience.
+[21:53] So you can make those 15-second snacks and you'll be good.
+[21:56] They just need to be rewatchable.
+[21:58] Yeah, well, they could be.
+[22:00] Probably the ones that would perform best, people would probably watch a lot, yeah.
+[22:04] -Because they're great. -Yeah, thank you.
+[22:07] On the other element of it, the more casual creation side
+[22:09] one of the things, and correct me if I'm wrong on this
+[22:11] that I've been observing is back in the day we had forums and then we got to social media
+[22:15] people would just share their opinions on social media
+[22:18] and increasingly, it feels like people just want to share their opinions
+[22:21] through Shorts.
+[22:22] They may not even consider themselves like a capital C Creator
+[22:25] but they'll go on there and talk about the movie they just saw
+[22:28] or the debate that they just watched
+[22:30] and it's their way to share their voice with the world.
+[22:33] And there are whole channels based on reply with Short, where they make a statement
+[22:37] somebody says a comment
+[22:38] they use that comment to make the next Short, comments on that, that makes the next Short.
+[22:42] That seems like conversations are shifting
+[22:44] from text-based medium into more of a visual world.
+[22:49] It's just getting easier and easier to make video, right?
+[22:54] And yeah, a lot of people that may have thousands of subscribers
+[22:58] if you were to catch them outside of the context of this conversation
+[23:03] and ask them, 'What do you do?', they'd say, 'Well, I'm a student'
+[23:06] or 'What are your hobbies?', well, I do this
+[23:08] and they may not even call themselves a creator
+[23:11] but they find it a creative outlet, where they can express themselves
+[23:15] find a little bit of a community of people that have some shared interests with them
+[23:19] or maybe they just have a Derby cat and they just want to share videos of that.
+[23:25] Yeah, because previously, people would say live is maximum engagement
+[23:28] but not very great reach, where Shorts is incredible reach
+[23:31] but you can't build as much of a Community there.
+[23:33] But I think things like reply with Shorts and vertical live in the Shorts Feed
+[23:37] it's making those previous assumptions not correct anymore.
+[23:42] You pick the format you like
+[23:43] and still find your audience and connect with them that way.
+[23:46] Yeah, I've talked to so many creators of all different types
+[23:49] about community and what does it mean.
+[23:54] A lot of creators, if you were trying to choose an alternative phrase
+[23:59] I think what they really mean is like a fandom around their content
+[24:02] and of course, creators having this is amazing
+[24:06] because it's just the validation that keeps them going.
+[24:09] They know that people are loving their content.
+[24:11] There's other ways that this manifests.
+[24:14] In short form especially, I think that you can sort of be part of the Community.
+[24:20] So imagine people are really into gardening, right?
+[24:25] So you might be watching gardening creators and you may say, well I also garden.
+[24:30] And you are joining that Community of creators
+[24:33] and they come to know each other
+[24:35] and you see how that's a different use of Community.
+[24:38] And it's like the loyal viewership and the fandom, both are extremely important
+[24:42] but they're sort of different.
+[24:44] So that word, I think, has different meanings
+[24:47] depending on what you're trying to get out of YouTube, you know what I mean?
+[24:55] You were talking about different things like rewatchability
+[24:59] do you think about shareability when you have the video
+[25:01] this is a video that someone is going to rush and tell their friends they have to watch?
+[25:05] I actually don't really pay attention to shareability.
+[25:11] I like to make my videos as commentable and shareable as possible
+[25:17] but I don't actively look at the shares or comments
+[25:20] as a metric to track whether the video's going to perform or not.
+[25:24] Basically, long story short is I had someone
+[25:27] from my team create a Pearson correlation checker
+[25:30] and they got all our data and analytics and views
+[25:34] and then they correlated views to every single metric
+[25:36] and we saw that things like likes, comments, shares, at least for my channel
+[25:42] from those calculations, didn't really affect video performance.
+[25:45] What did affect video performance were more of the things we were talking about
+[25:49] like viewed versus swiped away, retention, watch time
+[25:53] average view per viewer for rewatchability
+[25:56] things more in relation to time, like you were saying.
+[26:00] How do you think about things like interactions
+[26:02] for example, the ask me sticker or the Add Yours sticker
+[26:08] and ways of sharing Shorts?
+[26:09] How does that factor into your thinking?
+[26:12] In recommendations, we're always looking for strong signals
+[26:17] that predict people enjoying the videos that they get recommended.
+[26:22] So any time there's enough volume on a signal
+[26:27] you know, liking and disliking and commenting
+[26:29] and sharing are ones that have a decent amount of signal.
+[26:33] But not everybody does it on every video, right?
+[26:35] So the average view duration and watch time
+[26:38] and how many people viewed it versus swiped away
+[26:41] that is something that happens on every single video.
+[26:43] And so what we really try and do is take all those signals into account
+[26:48] and then the way these machine learning algorithms work is they can figure out
+[26:54] how strong the signal is with regards to recommending videos
+[26:59] based on some objective that we define.
+[27:01] And so really what we try and do is bring all the signals in
+[27:06] and then be clear to how we're shaping the algorithm
+[27:12] about what the objective is
+[27:13] and ultimately, the objective comes down to people enjoying the videos that they watched
+[27:17] and then it'll figure out how strong the signal is, right?
+[27:20] So that's how it works.
+[27:21] So if I make my cat video and say Add yours and I get like a billion other cat videos
+[27:25] that's a pretty strong signal?
+[27:26] Yeah, that would be a strong signal.
+[27:28] Yeah.
+[27:31] There have been a lot of Shorts features rolled out this year.
+[27:33] Your team is just crushing it.
+[27:34] But we do have more stickers, there's more ways to remix Shorts now.
+[27:39] How do you think about balancing the different interactive parts of Shorts
+[27:44] with people who may be making wholly original Shorts
+[27:47] with people who are still doing 15-second casual chat Shorts?
+[27:52] Is it just multiple tools
+[27:53] and you pick what's best for you and your vision?
+[27:55] Yeah, I think that's really what it is.
+[27:57] I think that we're doing a good job
+[28:00] when we can provide creators a portfolio of tools that they find useful.
+[28:05] Sometimes, creators go all-in on one
+[28:09] and they base their entire channel around that.
+[28:12] Other times, it's more selective
+[28:14] like part of their content planning strategy is I'm going to put a lot of effort
+[28:19] into this video
+[28:20] but then in between those things, I'll use these tools
+[28:23] because they're lighter weight, do some Q&A, respond to comments
+[28:26] and keep their audience engaged and also hear from their audience.
+[28:30] So it really depends on how the creator likes to plan out their content.
+[28:35] How do you think about that when you see a new Shorts feature
+[28:38] like a new way to remix or Green Screen or reply with Shorts or the stickers?
+[28:43] Yeah, I think it's amazing for creators, young creators especially
+[28:48] who want to get into creating content and they don't know how to do it
+[28:52] and they don't have the budget to afford cameras
+[28:56] or things to do with these high production videos.
+[28:59] I personally never use any of those features, just because my videos are higher production
+[29:04] but I think it's very helpful for those who are just getting started for sure.
+[29:10] It feels like a prompt sometimes, I'll go in there and look
+[29:12] and there'll be a comment or a thing
+[29:14] then, oh, I don't have to worry about this right now, I can just do that.
+[29:17] It makes it very easy for them.
+[29:19] Like you said, now there's less time spent on ideas
+[29:22] because they know what's relatable for their audience.
+[29:24] Less time spent editing, because there's the Green Screen feature.
+[29:27] Or even with the remix feature, now you don't need to edit certain stuff in
+[29:31] because it's so easy.
+[29:33] And then you can simply just add a sound and you don't have to go on YouTube
+[29:37] and download the song on one of those scammy websites
+[29:40] that keep doing this weird pop-up
+[29:43] just to download the song and put it in your video.
+[29:45] It just makes it so much easier.
+[29:47] Yeah, I think that really hits the nail on the head.
+[29:52] It really helps lower the barriers for people getting started.
+[29:55] Some creators do like to pull it into their content planning.
+[30:00] But it really makes it easy, you basically have a good starting point.
+[30:03] Low barrier, but still high quality.
+[30:05] Right.
+[30:06] It's still higher quality than someone who actually tries to get a green screen
+[30:10] and actually tries to do it.
+[30:12] It actually looks better, so yeah, it's amazing.
+[30:15] That's a conscious thing too is making sure it's accessible
+[30:18] especially to new and aspiring creators or just people who want to participate.
+[30:22] Yeah, the amazing thing about YouTube is that
+[30:26] we want to make it easy for you to get started
+[30:30] and that might be using some of these tools, might be making shorter videos.
+[30:33] We also want to make it great for creators that are more capable, sophisticated
+[30:39] higher production effort to crush it in Shorts and get a big audience
+[30:44] and then there's also all of long form
+[30:47] and then there's also YouTube in the Living Room.
+[30:49] And so when you think about the number of screens
+[30:52] and the breadth of the ecosystem, what better place to be a creator, right?
+[30:57] There's one thing I've heard and I'm curious for your take on this
+[31:00] a Short isn't just a short long and a long isn't just a long Short.
+[31:03] They can give you the same feeling
+[31:05] but you can't just cut one or glue two together.
+[31:10] Yeah, I completely agree.
+[31:12] Similar to what I was saying earlier, sometimes it's too much information.
+[31:17] If you try to put way too much in a Short, people aren't going to be able to follow
+[31:20] especially since when people are scrolling through Shorts
+[31:25] there's already so much going on
+[31:26] they're seeing so many different types of videos
+[31:28] and now on your video
+[31:29] you're going to tell them 10 different things that are going on.
+[31:32] A long form wouldn't work on a Short and vice versa.
+[31:35] With long form there's more breathing room, so you can't just extend a Short
+[31:40] because that would just be boring.
+[31:43] Is that what you see as well, that it's more of a feeling
+[31:47] and not just a length, a runtime?
+[31:50] I get that some creators want to do the easiest thing
+[31:56] and just chop up their long form and put it in a Short
+[31:59] and I think that that can work.
+[32:01] Podcast clips are popular.
+[32:02] Yeah, that can work, especially if it's a moment that's really interesting.
+[32:08] But I think the best performing content tends to be purposefully made
+[32:14] for aligning with the viewers' expectations.
+[32:18] So that might be very short or it might be around a minute
+[32:21] or if it's 10 or 20 plus minutes on long form
+[32:27] just doing it once and then cutting it down, there's value there
+[32:30] but I think it tends to perform not as good as when you're purposeful
+[32:34] about making content that stands on its own for that part of the ecosystem.
+[32:39] One of the questions we get a lot is how often should you post?
+[32:42] You said that you can do a couple or a few Shorts a week
+[32:45] just given your workload.
+[32:46] But other people are like, if I can post 10 or 20 times a day, should I do it?
+[32:50] Are there reasonable limits that you think about in terms of volume?
+[32:55] I think the first thing to say is that being a creator is a tough job
+[33:01] and that creators should make sure that they run the marathon.
+[33:05] It's not a sprint, it really is a marathon.
+[33:08] And so, that's definitely my advice for creators.
+[33:12] When creators are putting in a tonne of effort
+[33:15] an hour per second - that's wild!
+[33:18] you have to make sure that you pace yourself in a way that does make that sustainable.
+[33:24] On the other hand, if you're making a lot of 10- and 20-second videos
+[33:28] and you're jumping in on a trend
+[33:32] or it's easy because you have a lot of cats around the house
+[33:36] then you might be able to produce just so many more videos
+[33:39] for a given period of time, right?
+[33:42] So they might be able to do it more frequently and they're shorter
+[33:45] and the production effort is lower and I think creators usually know best
+[33:50] and I would just encourage them to run the marathon, not sprint it.
+[33:53] Yeah, I think also sometimes it varies, if you're doing breaking news
+[33:57] maybe your audience has an appetite for I want this as soon as possible
+[34:00] and I want as much as possible and I'll pick the things that interest me
+[34:03] but if you're doing something that is more intentful and more focused
+[34:07] they're fine with those coming out even once a week or something
+[34:10] because that's the product they want.
+[34:12] It's evergreen.
+[34:13] -Yeah. -Yeah, way more evergreen.
+[34:15] That's a good question, how do you think about evergreen
+[34:17] as opposed to topical when it comes to Shorts?
+[34:22] Timeliness and freshness is something that we've been working on
+[34:25] and thinking a lot about.
+[34:27] It's easy to think about some examples
+[34:30] that require an audience within a certain time window.
+[34:34] News content is one of them, but even trend content.
+[34:38] Trends tend to grow over a period of time as people see it, enjoy it.
+[34:44] Some percentage of people participate
+[34:46] and then it'll sort of go away as another trend takes its place.
+[34:49] There's timeliness there.
+[34:52] And so there's certain content that really needs to get to an audience quickly
+[34:57] and really get to all the people that would want to watch it
+[35:00] in a relatively short period of time.
+[35:02] I'm using timeliness to describe that.
+[35:04] There's general freshness though.
+[35:07] We want the ecosystem, I think, generally to be relatively fresh
+[35:11] but there'll be some content
+[35:12] that doesn't depend on something in the zeitgeist to connect with people
+[35:18] and that's where we want to be very deliberate
+[35:22] about making sure evergreen content continues to get an audience over time.
+[35:26] When you think about long-form YouTube, a lot of creators love long form for that.
+[35:29] I think that applies certainly to part of Shorts
+[35:32] but maybe on the shorter end of things
+[35:34] that content tends to have a shorter shelf life
+[35:36] be a bit more trendy or maybe topical, if you want to call it that.
+[35:40] So what approach do you think YouTubers should take?
+[35:44] Should they be hopping on trends?
+[35:46] Should they be making topical content or should they mainly do evergreen?
+[35:49] Should they do a combination, what do you think?
+[35:52] Some creators are trends creators.
+[35:55] And what their content development process looks like is watching Shorts
+[36:01] even watching other platforms, looking at what trends are out there
+[36:05] and then coming up with their take on that joke.
+[36:10] And that takes some time.
+[36:11] Or learning to dance, which also takes some time.
+[36:14] I mean, it would take me forever, because I am not skilled in that way.
+[36:18] That also takes a certain effort.
+[36:20] But their process begins by watching other content
+[36:26] and then getting familiar with the concept
+[36:27] and seeing if it's one that they feel like fits with the type of creator they are
+[36:32] and the type of trends they ride.
+[36:34] Just focusing on that narrow area of trends
+[36:36] there's basically just creators that are focused just on trends, right?
+[36:40] And I think that is a really easy way to get started
+[36:43] because you don't have to come up with a fully original concept.
+[36:48] You spend so much time on the ideation phase.
+[36:52] The vision I have in my head is there's almost like a trash can
+[36:55] of crumpled up papers of all the ideas you didn't go with, right?
+[36:58] -Way too many ideas. -Right.
+[36:59] We probably say yes to one in every 50.
+[37:03] Right, but if you're a trend creator, you can see which idea's working
+[37:07] because now you can see there's thousands of people doing it
+[37:09] and it seems to be catching on.
+[37:11] And so, that's a really easy way to get started.
+[37:15] So I would never prescribe to a creator, like yourself
+[37:18] like, you should do trends, right?
+[37:20] Because it may be something that you want to jump in on every once in a while.
+[37:25] Like I hear from big, successful higher production effort creators
+[37:29] that they feel like it's kind of shoot-from-the-hip content
+[37:32] that they could join every once in a while without a lot of effort
+[37:35] without spending an hour per second.
+[37:37] On the other hand, some creators just like to focus on their craft
+[37:42] and upping their game in their niche, and that's also great.
+[37:46] So I would never prescribe what creators should focus on.
+[37:50] But rather, how are they trying to make progress
+[37:53] how much time do they want to spend, where are they at in their journey, right?
+[37:56] Some creators even start out on trends, like with jokes, like their take on a joke.
+[38:03] They usually pair it with some audio that supports that joke.
+[38:06] But then later, I'll see them try to move into some original jokes.
+[38:10] So it's almost like the way for them to get started on their journey.
+[38:14] So it just really depends.
+[38:16] How do you think about longevity?
+[38:18] Because some say doing the same thing over and over again
+[38:20] and expecting different results doesn't work.
+[38:24] But also, we've seen, over the years doing the same thing over and over again
+[38:27] expecting the same results doesn't always work.
+[38:30] So I know you're still really fresh
+[38:32] but do you think about reinvention and relevancy and those sorts of things?
+[38:36] Oh yeah, definitely.
+[38:40] Yeah, there's a lot to say.
+[38:43] OK, so for one, because I wanted to say this about the trending stuff, for example
+[38:48] I love doing trends, but, back to longevity
+[38:52] I don't want the trend to fall off.
+[38:54] Because most trends usually fall off for a new trend to come in.
+[38:58] So when I put my take on it
+[39:01] I try to think about ways that I can make it something that actually can be evergreen
+[39:06] beyond the shelf life of that trend.
+[39:10] And it goes back to human relatability.
+[39:13] So literally every video I make actually is just evergreen content
+[39:19] and some of them are trends that I'm turning into evergreen content.
+[39:26] Like, for example, when I have buckets
+[39:28] so I used to make a lot of food videos where I would make foods for a dollar
+[39:32] it does get old.
+[39:33] So I try not to do the same thing.
+[39:36] I do like to do the same kind of style and vibe and idea
+[39:42] but execute it in different ways, just so it's always fresh.
+[39:47] Because if the algorithm tries to follow the audience
+[39:49] the audience moves, creators have to move?
+[39:52] Or stay fresh or keep their eyes on what's happening in the meta?
+[39:58] I think over a period of time, viewer preferences inevitably change, right?
+[40:02] You see creators who will innovate, they'll come up with new verticals
+[40:07] and then viewers love it and then some creators want to jump on that
+[40:12] and that's great, I think that's part of the magic of YouTube.
+[40:16] Like, unboxing videos could have never taken off on broadcast television, right?
+[40:20] It's the adaptability of the creator ecosystem
+[40:24] that aligns with viewers over time.
+[40:26] I think that's part of the beauty of it.
+[40:27] So there's something I ask you every year.
+[40:29] Or there's a few things I ask you every year
+[40:31] and I'm always interested if the answer's the same, if the answer changes.
+[40:35] Thumbnails on Shorts.
+[40:37] We can choose custom frames on mobile
+[40:41] and previously, it was, well, some creators don't want to have the extra overhead.
+[40:45] That's become the whole industry of thumbnails on long form.
+[40:49] Is Shorts evolving, do you still think the same?
+[40:51] Are you still waiting for creator feedback on it?
+[40:54] I'd be interested to hear your take.
+[40:56] Do you want to hear her take first? Yeah, what's your take?
+[40:59] Thumbnails are not important
+[41:01] because 99.9% of the views are coming from the Shorts Feed, right?
+[41:06] Most of the views are going to be people who are scrolling
+[41:09] and won't even see your thumbnail.
+[41:11] So as far as video performance, thumbnails do not matter.
+[41:14] What about your channel page if sponsors are looking?
+[41:16] I was just about to say that though!
+[41:18] I will say as far as channel marketing and branding
+[41:23] I think thumbnails are very important.
+[41:27] Something as little as like, with brands
+[41:29] when I send them screenshots of past performing videos
+[41:34] even them just seeing how professional the page looks
+[41:37] or even when I'm saying, look at what I did this for this brand
+[41:40] usually, I'll take a screenshot of the video thumbnails
+[41:44] with the views and the titles, along with the video links
+[41:46] and it makes it look so much better.
+[41:49] So yeah, we do make thumbnails
+[41:56] but it's not important.
+[42:00] It's not important for the audience to make a decision about your video
+[42:04] but it serves the purpose of you having your channel look more professional.
+[42:10] Yes, I want the channel to look professional primarily for branding.
+[42:15] Yeah, this aligns a lot with what I hear.
+[42:17] People are like, 'I get that people aren't depending on it mostly to make a decision
+[42:22] about the video, as you just start watching in the Feed'.
+[42:24] And then the thing I usually hear is
+[42:25] 'But when people go to my channel, I want it to look better'.
+[42:28] -Or the shelf. -So it's something worth thinking about.
+[42:31] Yeah, my concern is people making thumbnails that look way too different
+[42:37] or it goes back to the cook-bake culture, like, even when I do my thumbnails
+[42:42] it looks like literally what happened in the video, just exaggerated a little bit.
+[42:48] Right.
+[42:50] Creators keep asking us about this
+[42:51] but when you talk to creators there's a lot of opinions on it.
+[42:55] Yeah, because some creators
+[42:56] especially long-form creators that are doing Shorts for various reasons
+[43:01] maybe it's a creative outlet or an offshoot or they're trying something new
+[43:06] oftentimes, they want it to feel like a lighter weight thing
+[43:11] compared to their high production effort longer-form videos.
+[43:14] And they're used to spending a lot of time on thumbnails on long form
+[43:18] and they don't want that there.
+[43:20] On the other hand, I talk to Shorts-first creators
+[43:23] and a lot of them say the same exact thing I was just hearing
+[43:26] which is, yeah, but I want my channel to look really good.
+[43:30] So, yeah, we're thinking about it.
+[43:31] Stay tuned and keep giving feedback.
+[43:33] Yeah, stay tuned.
+[43:34] Todd, thanks so much for your time, I appreciate it.
+[43:37] -Jenny, thank you so much. -Yeah, this was great.
+[43:39] You know what to do.
+[43:40] Drop all your comments and questions right down below
+[43:42] and Insiders, keep it real.

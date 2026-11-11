@@ -1,0 +1,2289 @@
+[0:00] Today's guest is Patty [music] Galloway.
+[0:02] He's one of the most sought-after
+[0:03] YouTube strategists in the world. And
+[0:05] that's largely because of the work that
+[0:07] he's done generating over 10 billion
+[0:08] views with clients like Red Bull,
+[0:10] Jester, and the Philadelphia Eagles.
+[0:12] Now, we wanted to [music] bring Patty
+[0:13] back on the show because YouTube is
+[0:16] going through one of the most
+[0:17] significant shifts in its history. More
+[0:20] people are watching YouTube on their
+[0:21] connected TVs [music]
+[0:22] than any other platform.
+[0:24] >> And this shift is having major impacts
+[0:26] on creators. [music] It's changing what
+[0:28] gets seen and what doesn't.
+[0:30] >> Now, the great thing about Patty is that
+[0:31] he's in the weeds day-to-day across
+[0:33] multiple YouTube channels. So, he
+[0:34] [music] brought forward frameworks and
+[0:36] real case studies and real videos that
+[0:39] are working in this new era of YouTube.
+[0:41] Now, if you've never listened to an
+[0:42] episode with Patty Galloway, you're in
+[0:44] for a treat because his accent [music]
+[0:46] is fantastic.
+[0:47] >> Just delightful.
+[0:48] >> I could listen to him talk about
+[0:50] anything.
+[0:50] >> All right. Now, for our episode with
+[0:52] YouTube strategist Patty Galloway.
+[0:54] >> All right, Patty. Welcome back.
+[0:55] >> Thank you.
+[0:55] >> Back by popular demand.
+[0:57] >> Exactly.
+[0:58] >> [laughter]
+[0:58] >> So, you you've brought some graphs.
+[1:00] >> I did.
+[1:01] >> Let's talk about this first one. This is
+[1:03] titled The Great Device Shift. What are
+[1:05] we looking at right now?
+[1:06] >> So, it's a very common talking point
+[1:08] that people are, you know, mentioning a
+[1:09] lot of these days about how YouTube is
+[1:11] going to TV, but myself and my team
+[1:13] wanted to actually dig into what the
+[1:14] data shows about how drastic this shift
+[1:17] actually has been. So, this is a a
+[1:20] really interesting graph where we looked
+[1:21] at some of our biggest clients, and this
+[1:23] is millions worth of view data. And we
+[1:26] noticed this really crazy shift um
+[1:30] around 2023 where you see for the first
+[1:33] time TV starts to lead with our clients
+[1:36] as the biggest device type they have um
+[1:39] for their viewership. If you kind of
+[1:41] look back to 2021 and where it is now, I
+[1:43] almost
+[1:44] sort of find it hard to like even
+[1:45] imagine how quickly viewership behavior
+[1:47] has changed over these years. Like, to
+[1:49] go from what's that, 23, 24% in 2021
+[1:53] to now being over 50% of our clients'
+[1:56] viewership is pretty wild.
+[1:58] >> Yeah, so I think most creators we talk
+[2:00] to now say somewhere between 40 and 50%
+[2:03] of their viewership comes from
+[2:04] television. So, this is like a major
+[2:06] talking point for YouTube because it
+[2:10] really helps attract
+[2:12] advertisers.
+[2:13] Right? There's still a lot of money
+[2:15] spent on television advertising. So,
+[2:17] YouTube's pushing saying, "Hey, look,
+[2:19] people are watching on TV."
+[2:21] >> Has this been led by a change that
+[2:23] creators made or is this led by a change
+[2:26] that YouTube made?
+[2:27] >> I think it's a few things at once. So, I
+[2:29] think about two or three years ago,
+[2:32] people started to realize that long
+[2:34] videos were performing better.
+[2:36] And you start to see the shift. I mean,
+[2:38] like we can actually just go and and
+[2:40] look at one of the graphs I have here
+[2:41] real quick. Just the average length of a
+[2:43] long-form video. So, this is from 100
+[2:45] billion views worth of data and we can
+[2:48] see the the mean and the median there
+[2:50] increasing. It's up 51% since 2020.
+[2:53] Creators in 2020 were making kind of 12,
+[2:56] 15, 16-minute videos on average and
+[2:58] creators today in 2025 and 2026
+[3:01] are topping out at kind of 20
+[3:04] to yeah, 20-minute plus quite
+[3:06] frequently. That's been a big factor in
+[3:07] just the device type shift, you know,
+[3:09] because of longer videos.
+[3:11] >> When was the advent of mid-rolls?
+[3:13] >> That was a long time ago.
+[3:14] >> That was a long time
+[3:14] >> Yeah, that was
+[3:15] >> I don't remember I guess we never made
+[3:17] long enough videos to have mid-rolls.
+[3:18] >> There was a time when it was like you
+[3:19] had to be longer than what, 7 minutes or
+[3:21] 10 minutes or something like that?
+[3:23] >> Yeah.
+[3:24] >> I wonder if this is just by nature of
+[3:27] creators getting more sophisticated and
+[3:29] better at storytelling and production
+[3:32] that naturally you're going to make
+[3:33] longer videos or if it was a mixture of
+[3:36] different incentive structures. I even
+[3:38] think for us it wasn't so intentional to
+[3:40] make longer videos. It just was the
+[3:43] format. Like we were making a podcast so
+[3:44] it was inherently longer.
+[3:45] >> I think you can't overlook the fact that
+[3:47] the YouTube app is and has always been
+[3:49] free.
+[3:50] And the moment that it ended up on TVs
+[3:53] and it was recognizable and people had a
+[3:55] relationship to it, they're going to
+[3:56] watch on their TVs. The longer the
+[3:58] content gets, the better it performs,
+[3:59] the more ads that play, the more
+[4:01] monetization opportunities that came to
+[4:03] creators that they could invest back in
+[4:05] their content, continue to make
+[4:07] higher quality, longer form videos that
+[4:10] then get watched again on screens. It
+[4:11] felt like this perfect storm that led to
+[4:14] this right now.
+[4:15] >> So, can you show us an example of a long
+[4:16] video that has worked for one of your
+[4:19] clients?
+[4:19] >> Yeah, I've got a great great one right
+[4:21] here. So, this is a video that Red Bull
+[4:25] posted a few months ago. Red Bull are
+[4:27] one of our clients.
+[4:28] And it's I skied down Mount Everest,
+[4:30] world first, no oxygen. Now,
+[4:33] let's get the elephant out of the room.
+[4:34] I mean, the concept itself is amazing.
+[4:36] So, you know, that's obviously helped
+[4:38] this video travel as far as it did. It's
+[4:39] got over 30 million views. It was one of
+[4:41] the most viewed videos of Q4.
+[4:44] But, I thought it was interesting
+[4:45] because I know firsthand from working in
+[4:47] YouTube strategy for as long as I have
+[4:49] that 5 years ago, this would have been a
+[4:51] 10-minute video.
+[4:52] We would have made it 10 minutes. Maybe
+[4:53] maybe shorter. It might have been 5 10
+[4:55] minutes.
+[4:56] And now in 2025, because of these trends
+[4:58] we're talking about, because of the TV
+[5:00] device type taking over,
+[5:02] it became a 31-minute video with not too
+[5:05] many cuts, not a really fast-paced edit,
+[5:08] doesn't even have narration. It's a
+[5:09] 31-minute video that's made for TV. A
+[5:12] few years ago, everyone was complaining
+[5:13] about this kind of like
+[5:14] retention editing and, you know, oh,
+[5:16] YouTube is becoming too fast-paced and
+[5:18] all this sort of stuff and
+[5:20] here we are a few years later and one of
+[5:21] the most viewed videos recently has 31
+[5:24] minutes of unstructured footage.
+[5:26] >> This was a refreshing video for that
+[5:28] reason. I told you, but I looked at this
+[5:30] thumbnail for weeks. And I'm a skier and
+[5:32] I didn't click on it.
+[5:33] And then finally, someone told me about
+[5:36] a week ago that it is not edited like a
+[5:39] normal YouTube video. They're like, it's
+[5:40] not stereotypically what you would
+[5:42] expect. It moves way slower. There's a
+[5:44] little bit of text, but then it just
+[5:45] lets this scene unfold. And I was like,
+[5:48] "Okay, I'll check it out." I think for
+[5:49] that reason it was refreshing for a lot
+[5:52] of people. Like, my assumption even with
+[5:53] 31 minutes is that it still would be
+[5:55] highly edited. There'd be a ton of
+[5:57] investment in how it's edited and how
+[5:58] it's cut.
+[5:59] But it moved a lot slower.
+[6:00] >> Like, take us into the room of the
+[6:02] discussion about this video. Is it like
+[6:05] let's try and make this 30 minutes or is
+[6:08] it just the best footage is 30 minutes?
+[6:10] >> I think it's it's a permission thing. I
+[6:12] think three or four years ago
+[6:14] even me myself as a as a strategist, I
+[6:17] don't think I would give a a client
+[6:18] permission to make a video that's that
+[6:20] long and that kind of like
+[6:22] free-flowing. When we see the data,
+[6:24] like, you know, this is the thing. I
+[6:25] think there's a lot of things happening
+[6:26] at once here. There's TV happening.
+[6:28] There's YouTubers realizing they make
+[6:29] more money for making longer videos.
+[6:31] Um and then there's also just
+[6:33] an increase in strategy. Like, people
+[6:35] think more strategically about what to
+[6:36] make and, you know, how to approach
+[6:38] content.
+[6:39] So, when I think about this video, it's
+[6:40] like it was such an incredible feat. How
+[6:43] sad would it have been if it was a
+[6:45] five-minute video? Like, it deserved to
+[6:47] to breathe and be longer. So,
+[6:50] I think the the decision makers and, you
+[6:52] know, everyone involved in this video
+[6:53] was like, "This deserves to be 31
+[6:55] minutes."
+[6:55] >> So, there's something really interesting
+[6:56] with the word permission.
+[6:58] Because I think the thing that I think
+[7:00] about as a viewer of YouTube now
+[7:03] when I sit on my couch and watch a
+[7:05] YouTube video
+[7:06] the switching cost
+[7:08] is so high. And what I mean by that is
+[7:12] to futz around with the remote and get
+[7:14] to another YouTube video or like another
+[7:16] channel
+[7:17] it's too much friction.
+[7:19] So, I actually when I open the app, I'm
+[7:21] looking for a recognizable experience
+[7:25] that's like a show. And the show that my
+[7:27] wife and I watch is from
+[7:29] uh Steven Lim, Adam, and Andrew who have
+[7:32] a new show that's very similar to their
+[7:34] show called Worth It where they try a
+[7:35] bunch of different foods at different
+[7:37] price points. I will save up three of
+[7:39] those episodes which are each in the
+[7:40] 20-minute range until we're ready and
+[7:43] then we'll watch all three in a row, and
+[7:44] that's the end of our YouTube viewing
+[7:46] journey.
+[7:46] >> I would say my viewing behavior is
+[7:48] actually very different on TV. I'm not
+[7:50] sitting down looking for the 20-minute
+[7:52] episode from the creator that I know.
+[7:54] I'm actually looking for the shorter
+[7:56] video from the creator I've never seen
+[7:58] before.
+[7:58] >> Really?
+[7:59] >> Yeah, I'm actually really moving around,
+[8:00] and I think I am now being served. I've
+[8:02] been telling you, I've been watching
+[8:03] more new creators than ever on TV
+[8:06] because I'm finding creators who are
+[8:07] making like 6-to-8-minute videos.
+[8:10] Uh
+[8:11] and I enjoy that feeling of switching
+[8:14] from moment to moment. If I want 20 to
+[8:15] 30 minutes, I'm still reserving that
+[8:18] actually for Netflix, Hulu, HBO. Like,
+[8:21] that to me is a different co-viewing
+[8:23] experience with my wife than if I'm solo
+[8:26] traveling throughout YouTube.
+[8:28] >> Are you advising clients against the
+[8:31] 12-minute video?
+[8:33] >> No, it's one of those things, it's
+[8:34] always hard to
+[8:36] to just say this, you know, some some
+[8:37] piece of content deserves to be short,
+[8:39] you know, but I think my take is usually
+[8:43] that if there's a choice between like
+[8:45] making a a great 12-minute video or a
+[8:48] great 24-minute video, they're both
+[8:50] great, I'll make the great 24-minute
+[8:52] video. Um I know that sounds obvious,
+[8:53] but it's it's one of those things, it's
+[8:55] like because of these trends that we're
+[8:57] talking about, because even some of the
+[8:58] things you're mentioning there, like and
+[9:00] to go onto that point a little bit more,
+[9:02] I think it's really interesting to think
+[9:03] about wanting to make videos that
+[9:06] someone sees on their phone and then
+[9:08] says, "I'm not watching this until I sit
+[9:10] in front of the TV." I actually have a
+[9:11] playlist on one of my YouTube accounts,
+[9:13] which is like watch on TV. And I see a
+[9:15] video, and it's like, if I had never
+[9:16] seen the video before and I saw it on my
+[9:18] phone, I think I'd be like, "Wow, look
+[9:20] at this, you know, monster video with
+[9:22] this crazy feat. This doesn't deserve to
+[9:24] be consumed, you know, on a 6-in screen.
+[9:27] I should put this
+[9:28] on a, you know, 50-in screen in my
+[9:30] living room."
+[9:31] >> I also think creators are starting to
+[9:32] brand their thumbnails in a way that
+[9:35] messages to you that it should be
+[9:37] watched on a TV in a way that feels like
+[9:39] a film.
+[9:40] We spoke about Listers before, but when
+[9:42] you look at the thumbnail for Listers,
+[9:43] the doc about bird watching, it looks
+[9:44] like it's being submitted to a film
+[9:46] festival. There's another one called
+[9:48] Extreme Beachcombing. Have you seen the
+[9:51] thumbnail for that?
+[9:52] And the graphic design, you know, it's I
+[9:54] think it shows like awards and like
+[9:56] credits on the thumbnail, which implies
+[9:58] like I'm not watching that on my phone.
+[10:00] It's 20 plus minutes. It's asking you to
+[10:02] watch on the TV.
+[10:03] >> So, part of this question of permission
+[10:06] or this topic of permission for
+[10:08] creators,
+[10:09] uh
+[10:10] there's been a lot of discussion about
+[10:11] the new homepage layout. Are you
+[10:13] familiar with this?
+[10:14] >> Yeah.
+[10:14] >> So, you know, basically when you open up
+[10:17] YouTube now on desktop, on TV, even on
+[10:19] mobile,
+[10:20] when you open up YouTube, there's a lot
+[10:22] less space for long-form videos because
+[10:25] that's space has been consumed by
+[10:26] short-form videos.
+[10:28] And even when you look at like opening
+[10:30] up on desktop, it's typically two
+[10:32] long-form videos and then an ad as the
+[10:35] first and then a shorts block. That's a
+[10:37] lot less real estate to get to get a
+[10:40] long-form video in front of people. And
+[10:42] I think to quote you from our last
+[10:44] episode,
+[10:45] you know, YouTube is a click-and-watch
+[10:47] platform.
+[10:48] There's There's actually not that many
+[10:50] long-form videos to click on, right,
+[10:51] when you open up YouTube. And it the
+[10:53] suggestion is to dive into shorts. How
+[10:55] is the emerging creator getting affected
+[10:57] by the limited amount of real estate,
+[10:59] the high switching cost?
+[11:00] >> So, I think there's a really big
+[11:02] distinction between like the homepage
+[11:04] layout
+[11:05] and then when a viewer is actually in a
+[11:08] watch [snorts] session.
+[11:09] All right? It's almost like the homepage
+[11:10] layout is like, "What do you want today?
+[11:11] Like, what do you want right now?"
+[11:13] And yeah, look, there's less real estate
+[11:15] than there was before. And I think the
+[11:17] natural reaction is that's kind of
+[11:19] scary. Like, there's, you know, a lot of
+[11:21] us built our careers on long-form.
+[11:23] That's how I built my career. That's how
+[11:24] you guys built your career. So, it's
+[11:26] kind of scary to think that we're going
+[11:27] to just be in a situation where, you
+[11:29] know, our shelf space is declining when
+[11:31] short-form shelf space is increasing,
+[11:33] but
+[11:34] at least when I look at the data and
+[11:36] look at our accelerator, we you know,
+[11:37] we're working with hundreds of students
+[11:39] like you mentioned a year. I think the
+[11:41] actual change between like
+[11:44] you know, it's still so new. So, we're
+[11:45] still like looking at this. I'm not
+[11:46] seeing too much of a decline in
+[11:47] viewership across the channels we work
+[11:49] with, to be honest. What I am seeing is
+[11:51] like an increase in average view
+[11:53] duration because of some of these things
+[11:54] we talked about. Like there's another
+[11:55] graph which I can show you in just a
+[11:57] second which shows that over time as
+[11:59] well, but it's almost like because of
+[12:01] the length situation,
+[12:03] sometimes I'm almost looking at it as
+[12:04] like
+[12:05] clicks are still really important,
+[12:06] especially if you have less real estate,
+[12:08] but it's more about when someone does
+[12:10] click, are they are they staying with
+[12:11] you for longer?
+[12:12] So, there might be less real estate, but
+[12:14] when people click, they're staying with
+[12:15] those viewers for longer. And I always
+[12:17] think it was interesting because when
+[12:18] Shorts was first introduced, I was
+[12:19] talking to you about this points off
+[12:21] air. It's like there was a lot of panic
+[12:23] around this is going to nuke people's
+[12:25] attention span, you know, and no one's
+[12:26] going to watch long-form anymore. People
+[12:28] are going to watch for less. The
+[12:29] attention span of the youth today is
+[12:31] going to fall through the, you know,
+[12:33] it's going to crater. All this stuff.
+[12:34] And you know, we're sitting here 3 years
+[12:37] later after Shorts was introduced and
+[12:40] you know, all of our clients, the
+[12:41] average view duration has gone up. Like
+[12:42] people are watching for longer. So, I I
+[12:45] am a little bit worried about the real
+[12:46] estate thing, about how much space
+[12:47] long-form is getting there, but I do
+[12:50] think
+[12:51] the amount of times you open a homepage
+[12:53] on YouTube, it's different to being in a
+[12:54] session, right? Like it's almost like
+[12:56] you open it up and you're like, what do
+[12:57] you want today? Do you want Shorts? Do
+[12:58] you want long-form? When you start
+[12:59] watching long-form, you're suggested to
+[13:01] long-forms. You're still going to get
+[13:02] some Shorts, but you're getting
+[13:03] long-form suggestions beside you and
+[13:04] you're in this kind of watch session,
+[13:06] but I haven't seen any material
+[13:08] difference in viewership to the clients
+[13:10] we work with just yet.
+[13:11] >> So, let's take a look at the AVD graph
+[13:12] then.
+[13:12] >> Yeah. If you look at the difference
+[13:14] between 2021 to 2025 and we took a
+[13:16] number of our biggest clients and some
+[13:17] students that have gone through the
+[13:18] accelerator that shared their their data
+[13:20] with us, 77% increase in average view
+[13:22] duration on long-form over the last 4
+[13:25] years,
+[13:26] which is pretty significant. Like that's
+[13:27] a that's a meaningful change from 4
+[13:29] minutes 35 to 8 minutes. So, I don't
+[13:32] know exactly how this ties into this
+[13:33] like layout situation, but the way I
+[13:35] look at it is like well, when someone
+[13:37] does make that decision, they're staying
+[13:39] for longer cuz YouTubers are making
+[13:40] longer better videos than they were 4 or
+[13:42] 5 years ago.
+[13:43] >> Yeah, to me this is all about the
+[13:45] switching cost.
+[13:46] We used to switch a lot
+[13:48] from video to video to video to creator
+[13:50] to creator creator. My behavior is not
+[13:52] that anymore. I will settle into a video
+[13:56] much easier now and I'll likely settle
+[13:58] into a channel, which maybe I'm unique
+[14:00] in that, but that is how I operate now.
+[14:03] >> And you know, we know how many people
+[14:04] now are starting to think about their um
+[14:07] channel as
+[14:09] like shows, right? Obviously the the
+[14:11] obvious example is someone like the
+[14:12] amazing Michelle Khare with Challenge
+[14:14] Accepted. Um do you know Sam Elkom?
+[14:16] >> Yeah, he was just he was just here.
+[14:18] >> Yeah. So, he went through our
+[14:19] accelerator, you know, he's making his
+[14:22] own series, you know, which is basically
+[14:24] his like touring around the different,
+[14:25] you know, military and military
+[14:27] equipment.
+[14:27] >> Access Granted.
+[14:28] >> And we actually had someone through our
+[14:29] accelerator, I'll show you here. Um and
+[14:31] she posted this video, which is [snorts]
+[14:34] titled Shredded at 72 the simple routine
+[14:36] behind his insane strength. First of
+[14:38] all, great thumbnail. I I'm so proud of
+[14:40] her for how well she did with that
+[14:41] thumbnail, but if you look at
+[14:44] a show like that, she calls it human.
+[14:46] It's a longevity show and she's thinking
+[14:48] about this and she's a small creator.
+[14:49] Sierra is thinking about that. She's
+[14:50] like, I'm making a show. I'm looking at
+[14:53] Michelle Khare. I'm looking at these
+[14:54] people. I'm making a show for my channel
+[14:56] because of exactly what we're talking
+[14:58] about. When people start bingeing a
+[15:00] channel,
+[15:01] there's multiple videos they want to
+[15:02] watch in a row. They're 20 minutes.
+[15:04] They're 30 minutes.
+[15:05] I think her situation is less about
+[15:08] worrying about the homepage layout and
+[15:10] more worrying about like
+[15:11] when I have someone in the door,
+[15:13] can they watch multiple of this format?
+[15:15] >> Yeah, I I think continuing to center
+[15:17] this conversation around permission is a
+[15:19] really important one because we're all
+[15:21] trying to
+[15:23] gain permission.
+[15:25] And I'm wondering across your clients
+[15:26] like and even what you're seeing, how
+[15:29] you're evaluating views versus returning
+[15:31] views?
+[15:32] >> Yeah, this is a really interesting one
+[15:33] cuz I've actually got a a kind of a cool
+[15:36] little printout to show you here.
+[15:37] >> Wait, you got you got a ton of
+[15:38] printouts, man. That's not surprising at
+[15:40] all. You acted like that was surprising.
+[15:42] You're like, you wouldn't believe it. I
+[15:43] have a printout.
+[15:44] >> This might be familiar to you guys.
+[15:46] >> That is familiar. Two sad guys with
+[15:48] yellow mics.
+[15:49] >> [laughter]
+[15:51] >> I want to bring this one up because we
+[15:52] talked about it on the last podcast. You
+[15:54] know, you called me the view maximizer,
+[15:55] right? Like my job is to grow channels
+[15:58] views. That's what I do and that's what
+[15:59] my team does. But I do think we we kind
+[16:01] of reached a point. I think even the
+[16:03] biggest creators would admit this as
+[16:04] well where we all got so obsessed with
+[16:08] just maximizing views that we kind of
+[16:10] forgot how important a returning viewer
+[16:12] is and how important you know, building
+[16:15] a relationship with your audience is and
+[16:18] I think you you've got like the the
+[16:19] stats on this but I I think you
+[16:20] mentioned like what, 80% of this is
+[16:23] subscribers which is your typical
+[16:24] episode is much less.
+[16:26] >> Much less.
+[16:26] >> Mhm.
+[16:26] >> Especially if an episode you know, does
+[16:29] get caught a bit by the algorithm, does
+[16:31] scale to 500,000, a million views, then
+[16:33] obviously like we're reaching a lot of
+[16:35] new people.
+[16:35] >> So, I have this analogy I I use for this
+[16:38] because I think creators got into this
+[16:40] like super
+[16:42] kind of dangerous mindset of being
+[16:43] terrified of experimenting, terrified of
+[16:46] doing a video that was for them and
+[16:48] their audience as opposed to like the
+[16:50] biggest possible video and I understand
+[16:52] it and I think it, you know, at times
+[16:53] I've probably been
+[16:55] one of the people pushing that agenda
+[16:57] cuz of my focus. But I've always said
+[16:59] there's this analogy where it's like if
+[17:00] you have
+[17:01] let's just use a a soccer analogy. Like
+[17:03] if you have a striker
+[17:04] and he's scoring, you know, five games
+[17:07] in a row, six six games in a row
+[17:10] and then he has a game where he doesn't
+[17:11] score. You know, he might still play
+[17:13] well, but he doesn't score. You're not
+[17:14] going to immediately bench that player
+[17:16] and say you're never playing again. And
+[17:17] I think the YouTube algorithm is quite
+[17:19] similar. Uh Um and people get so afraid
+[17:21] of it thinking that it's going to punish
+[17:22] me for trying something or it's going to
+[17:24] relegate me to the dungeons of no views.
+[17:27] >> [laughter]
+[17:27] >> And it's like
+[17:28] >> And also that that performance from that
+[17:29] player could have been
+[17:31] potentially more valuable if you're to
+[17:33] look at like the game tape, quote
+[17:34] unquote, to see like
+[17:36] did that person maybe not make an
+[17:37] assist, but like the second assist? Like
+[17:39] how much work did that player actually
+[17:41] do during that game
+[17:42] to win?
+[17:44] >> Exactly. So, I think it is a bit of a
+[17:46] trend I'm seeing where I think
+[17:48] not to say that being still very like
+[17:50] strategic with what you make isn't
+[17:51] important, but I think every channel,
+[17:53] like if you want to make a video every
+[17:54] one in four one in five where it's like,
+[17:56] "Look,
+[17:57] this is not something that's like
+[17:58] following all the rules of YouTube and
+[18:00] being the most optimized title
+[18:01] thumbnail, but it's a video that we want
+[18:02] to make and I watched this video and I
+[18:05] thought I knew you guys better after
+[18:07] watching it. I was like, "Wow, that was
+[18:08] really cool. That was honest. That was
+[18:09] vulnerable." and
+[18:10] you know, I think that relationship is
+[18:12] very important to create.
+[18:14] >> I think one
+[18:15] >> One thing I will say about this video
+[18:16] that's that was very different for us
+[18:19] is um
+[18:20] was something we couldn't not make.
+[18:23] >> Mhm.
+[18:24] >> Does that make sense? Like we had no
+[18:25] choice but to make this video. We had
+[18:29] this video was like a therapeutic video
+[18:31] and and we just it was an honest thing
+[18:33] we had to say.
+[18:34] There's no strategy behind it.
+[18:36] >> least strategic thing we did last
+[18:37] >> There's no business case behind this.
+[18:39] It's just we
+[18:42] had to say something. And and I think um
+[18:46] we are entering this era
+[18:48] of YouTube which I have continued to
+[18:50] call the abundance era.
+[18:52] 20 million videos are uploaded to
+[18:54] YouTube every single day. Every video
+[18:56] that I think
+[18:58] about is probably being made right now.
+[19:00] That is like a strategic video, right?
+[19:02] Every video is being made and it's
+[19:04] either being made by another creator or
+[19:07] it's made by AI or it's made by someone
+[19:09] prompting. It's it's made by somebody is
+[19:11] making that right now. So, the only
+[19:14] thing you can think about or should
+[19:16] think about is like what's my thing to
+[19:20] say? What do I actually have to say?
+[19:23] Because hopefully you find a unique
+[19:24] perspective that only you could share.
+[19:26] Now, the scary thing about sharing your
+[19:28] own unique perspective and your own
+[19:29] honesty is that what if nobody cares?
+[19:32] What if nobody watches?
+[19:34] And then I think we have to go back and
+[19:35] and go when you make a video that's very
+[19:38] honest and personal it is insane that
+[19:41] 120,000 people watched it.
+[19:43] >> Yeah.
+[19:43] >> It is insane. Like that's just us
+[19:46] >> saying something about
+[19:47] >> actually one of the most incredible
+[19:48] things that's ever happened to us.
+[19:49] >> Like if you really think about our
+[19:51] entire lives, like that we just said
+[19:53] something extremely niche about who we
+[19:54] are as people and 120,000
+[19:57] people watched it in a month.
+[19:58] >> Yeah.
+[19:59] >> It's mind-blowing.
+[20:00] >> I also want to ask you this question cuz
+[20:02] I've been having this conversation a lot
+[20:04] about what is a lot of views now?
+[20:08] >> [laughter]
+[20:08] >> You know what I mean? Like what is a lot
+[20:10] of views? Like if we're looking at this
+[20:12] world where there's more content than
+[20:14] ever, people are settling into channels
+[20:16] more, like what are we as a community
+[20:20] optimizing for? What's a lot of views?
+[20:22] What's a big audience? What's the what's
+[20:24] the success metric?
+[20:26] >> If you're a small creator, I always say
+[20:27] like if you're if you're breaking
+[20:30] 50 or 100,000 views on a long-form video
+[20:33] you're in the top 0.01% of creators that
+[20:36] have ever existed. Like that is to me
+[20:38] still a big number. And something that
+[20:40] just feels like when you get past 50,
+[20:42] just feels like oh
+[20:45] that's like
+[20:45] >> That's a lot of people.
+[20:46] >> That's a stadium full of people.
+[20:48] >> Yeah. This conversation gets gets really
+[20:50] like interesting because of how much
+[20:53] almost like because of view maximizing,
+[20:54] right? And because of even like dubbing
+[20:57] and like international audiences, it's
+[20:58] like sometimes it's it's hard to look at
+[21:00] a video on the surface and be like is
+[21:02] this good just cuz it has a lot of
+[21:03] views? Like I think
+[21:06] in my opinion like three or four years
+[21:07] ago when you saw a 20 million view
+[21:09] video, you were like, "Whoa." Like that
+[21:12] feels rare. I see 20 20 million view
+[21:14] videos all the time now. You know, and
+[21:15] we've worked on them. Like we just
+[21:16] showed a, you know, 31 million view
+[21:18] video from a client. We've, you know,
+[21:20] so many videos that we worked on this
+[21:22] year that passed 10 million views with
+[21:23] clients.
+[21:24] It feels like that's happening more and
+[21:26] more. So, yeah, the the kind of idea of
+[21:27] what is a high view count is kind of
+[21:29] weird now. One thing I think is true
+[21:31] though is like satisfaction. We talked
+[21:34] about that a little bit last time
+[21:35] satisfaction as a metric. YouTube don't
+[21:36] give us that metric, so therefore we
+[21:38] don't track it and we don't measure it
+[21:39] and we don't judge by it. I bet you the
+[21:41] satisfaction for that video, even though
+[21:42] you maybe didn't teach people lots of
+[21:43] things or whatever, I bet you the
+[21:44] satisfaction for that was high.
+[21:46] Because viewers were like, "Oh, wow. I
+[21:47] feel like I actually got to know Colin
+[21:49] Smear." You know?
+[21:50] So, I think about this a lot with our
+[21:52] clients. Not only like view counts, I
+[21:53] think about it as like
+[21:55] "What does this say about us? What does
+[21:56] it say about the brands?" Like I love
+[21:58] when, you know, we might make a video
+[21:59] with Red Bull and the comments are all
+[22:00] like, "Only Red Bull could do this." And
+[22:02] there's that kind of real like feeling
+[22:04] around the thing.
+[22:05] >> Yeah.
+[22:05] >> That can feel bigger than just like a
+[22:07] huge view count, Con.
+[22:09] >> I think public view counts are becoming
+[22:11] irrelevant for the reason that you just
+[22:13] said. Like when you see a 20 million
+[22:15] view video now, you've seen it a million
+[22:16] times. And we got a short with 44
+[22:18] million views. I think 120,000 views on
+[22:21] this video that we made. I don't think
+[22:22] it matters. I don't think it played into
+[22:23] the decision for a lot of people to
+[22:25] click and watch considering it's
+[22:26] majority subscribers for us.
+[22:28] >> For me actually, I'm and then maybe this
+[22:30] is so counter, but I am turned off by a
+[22:34] 20 million view video.
+[22:36] Like I I am I'm hesitant to click on it
+[22:38] cuz I'm concerned at what made it so.
+[22:41] Like why is this so massive, people?
+[22:43] >> Traditionally, I would have always
+[22:44] thought that YouTube needs to hold on to
+[22:47] public viewership, but now the more that
+[22:49] these videos are being watched on TV and
+[22:51] it feels more like Netflix where
+[22:53] viewership is not public, I'm starting
+[22:56] to sway towards
+[22:58] maybe YouTube should get rid of public
+[23:00] viewership. Maybe it doesn't matter.
+[23:01] >> Well, that made that made me feel a
+[23:02] little bit
+[23:03] >> Paddy's about to throw up.
+[23:04] >> Yeah.
+[23:05] >> Yeah. [laughter] That's but
+[23:06] >> So our company is Viewmaster.
+[23:08] >> Yeah.
+[23:08] >> Yeah, tell me what you think.
+[23:10] >> So, I think from my perspective, the
+[23:11] reason that would make me nervous is
+[23:12] just because of how much I use that to
+[23:14] understand trends and what is the
+[23:16] signal, basically.
+[23:17] >> Paddy, I'm trying to put you out of
+[23:18] business.
+[23:19] >> [laughter]
+[23:19] >> Okay.
+[23:22] Paddy's like,
+[23:23] Oh, no.
+[23:23] >> So, that's interesting. Expand on that.
+[23:25] That that that you you use views to
+[23:26] understand the signal. And I want to
+[23:28] contrast that with, you know, now we're
+[23:31] starting to talk about YouTube on TV,
+[23:33] but what the implications for the
+[23:34] future. With YouTube on TV, it's
+[23:36] starting to feel more like a Netflix or
+[23:38] another streamer.
+[23:40] There's different signals for that
+[23:43] than views. We actually oftentimes don't
+[23:46] know
+[23:47] with those. So, let's talk about like
+[23:49] signals of trends and what the
+[23:51] implications are for the future, the
+[23:53] fact that that graph is probably only
+[23:55] going up in terms of YouTube being
+[23:57] watched on TV.
+[23:58] >> Yeah.
+[23:59] >> What is that?
+[24:00] >> Yeah. I So, I think it's it's one of
+[24:02] those things it it is hard to measure,
+[24:03] but when we think about that video we
+[24:05] showed a while ago from from Red Bull,
+[24:06] like I think something I noticed with
+[24:08] that video
+[24:09] and I don't know if you noticed this,
+[24:10] but you said that like so many of your
+[24:11] friends were like telling you about this
+[24:13] video, right?
+[24:13] >> And that's why I watched it.
+[24:14] >> And that's why you watched it.
+[24:15] >> Similarly to if there's a show on
+[24:16] Netflix I need to watch.
+[24:17] >> There's so many 20, 30 million view
+[24:19] videos that have been uploaded in the
+[24:20] last year that neither none of us have
+[24:22] seen and we've no no one's ever talked
+[24:24] about. They've just, you know, gone into
+[24:25] the ether. Like, what was that? There's
+[24:27] some videos though that seem to just get
+[24:29] this kind of public discourse around,
+[24:31] you know? And it's it's very similar to
+[24:33] when there's a Netflix show or whatever.
+[24:34] It's like, you know,
+[24:36] my mother's calling me saying, "Have you
+[24:37] seen this Squid Game thing?" You know, a
+[24:38] few years ago. It's insane. You know, I
+[24:40] can't believe it. And I'm like, Yeah.
+[24:41] >> Viewership and cultural relevance are
+[24:43] two totally different things.
+[24:44] >> Yes. And it's all about that kind of
+[24:46] like
+[24:47] regrettable watch time versus like watch
+[24:50] time that makes you feel, "Wow, I just
+[24:51] spent time doing something or watching
+[24:53] something that was really special." I
+[24:55] don't want to make too much of a big
+[24:56] prediction, but I really think as we
+[24:58] look at some of the the data we've
+[25:00] shown, some of the examples we've shown,
+[25:01] like
+[25:02] you can't get away with just a great
+[25:04] title and thumbnail with no substance
+[25:06] anymore. And I feel like you you maybe
+[25:08] could
+[25:09] two or three years ago. And I'm sure
+[25:10] people will hear this and disagree cuz
+[25:11] they're like, I just watched a video and
+[25:12] it was terrible, but
+[25:13] I
+[25:14] >> is subjective.
+[25:15] >> Yeah.
+[25:16] >> It's a bit subjective.
+[25:17] >> Mhm.
+[25:17] >> I want to know
+[25:19] what you think about public viewership.
+[25:21] >> So I like it from a trend point of view
+[25:23] of being able to from a strategist's
+[25:25] perspective of being the person who gets
+[25:27] channels more views. I like to look at
+[25:29] it and say that gives me some signal of
+[25:31] what's working. But I think it speaks to
+[25:33] all of our point, that signal has
+[25:35] weakened over the last year, two years
+[25:38] because of, you know, a lot of things
+[25:40] like dubbing and things like that. And
+[25:41] that doesn't mean that international
+[25:43] views aren't still really important.
+[25:44] They are.
+[25:46] But, you know, there could be the same
+[25:48] video and one video has dubbing and one
+[25:49] video doesn't and the video with dubbing
+[25:51] has four times the views. So you might
+[25:53] intuitively be like that's a better
+[25:55] video or that's like a more popular
+[25:56] video, but it's like, well, it's just
+[25:57] cuz the other one didn't have dubbing.
+[25:59] You know, it depends what you're
+[25:59] optimizing for. Like if I'm selling a
+[26:01] product in in America,
+[26:03] you know, uh views overseas aren't as
+[26:05] important to me as, you know,
+[26:07] English-speaking views in America. So I
+[26:09] think it matters a little bit about what
+[26:10] you're optimizing for, but I look at the
+[26:13] the views for a lot of signal in that
+[26:15] sense. And I think taking that away, I
+[26:17] think people will find out other ways to
+[26:19] find like formats on what's working, but
+[26:21] we are in this this interesting stage.
+[26:22] Like one of the other points I was
+[26:24] I was going to bring up is actually
+[26:25] another video which I'll show you here.
+[26:27] So we got this one here, atheist goes to
+[26:29] Christian church for the first time. So
+[26:31] this was someone who went through
+[26:33] um one of our accelerator cohorts last
+[26:35] year. And at the time of joining the
+[26:36] cohort it was like a three, four, 5,000
+[26:39] subscriber channel. Um and then
+[26:42] throughout the cohort they was able to
+[26:43] ideate this with my team, came up with
+[26:45] this format which I think is really
+[26:46] interesting. Like, you know, there's so
+[26:48] many reasons that's viral. Like just
+[26:49] kind of classic uh
+[26:51] interesting story with the click to
+[26:53] answer. The point I was going to make
+[26:54] here is this video was made and I
+[26:57] remember telling this creator, and I
+[26:58] remember my team telling this creator,
+[27:00] you've got to keep digging. You've
+[27:02] struck gold, keep digging. And over the
+[27:04] course of the next 6 months, this video
+[27:06] was basically remade with different
+[27:09] churches, with, you know,
+[27:10] different situations, different
+[27:12] religions. And I think the reason that
+[27:15] happens, this is to tie us all together
+[27:17] here, is because of public view counts.
+[27:20] Because of everyone else seeing, damn,
+[27:21] that video did really well for that
+[27:22] small channel, let me double down on it
+[27:24] really quickly and let's steal it or
+[27:26] let's, you know, adapt it for my
+[27:27] channel.
+[27:27] >> other channels made it?
+[27:29] >> No, he made it. But the reason he made
+[27:31] it is because of the point I was saying
+[27:33] to him, which was like, hey, channels
+[27:34] are going to double down really quickly
+[27:36] on your stuff. And there's a sort of
+[27:38] talking point creators used to have,
+[27:39] which is like, I don't want to over milk
+[27:41] something, which I think is very valid
+[27:43] and fair, but I always make the the
+[27:44] talking point of if you don't milk
+[27:46] something, someone else will. And like
+[27:48] someone else will double down on this
+[27:49] format and get the sort of growth and
+[27:51] success from it. So,
+[27:52] >> But wouldn't it be better if the
+[27:54] viewership wasn't public because less
+[27:55] people would double down on his idea?
+[27:57] And he still would get all the data that
+[27:59] he needs to make the decision to make
+[28:01] this again. He'd still have viewership,
+[28:03] he'd have average view duration,
+[28:04] click-through rate, all the things that
+[28:06] we care about, returning subscribers
+[28:08] versus new viewers. He'd still have all
+[28:11] that data for himself.
+[28:12] >> It might actually award originality
+[28:14] more.
+[28:14] >> Yeah.
+[28:15] >> It would definitely create more
+[28:17] originality because I think it would
+[28:19] play a lot into the audience's
+[28:21] decision-making.
+[28:22] >> I actually disagree. Like, I personally,
+[28:26] I won't click a video if it has
+[28:29] too few views.
+[28:31] That's a problem for me. When I
+[28:32] occasionally, you know, YouTube will
+[28:34] send you a video and it has like
+[28:35] has like 240 views and I'm like, that's
+[28:37] a that's YouTube trying to just slot
+[28:40] someone in here. I'm not interested in
+[28:41] that. But anything above like 10 to
+[28:43] 20,000 in that range, I'm like, I'm
+[28:45] game. Does not matter to me if it has 10
+[28:47] or 20,000 or if it has 50 million.
+[28:49] >> So, I think the other thing about public
+[28:51] viewership, too, and and optimizing for
+[28:53] views, I think what you said is correct
+[28:55] is like, what are we optimizing for as
+[28:57] YouTube creators? Because
+[28:59] you know, I only saw this cuz you
+[29:01] tweeted about this. This never came
+[29:02] across my feed. This is a successful
+[29:05] series, but there's this other
+[29:07] conversation around cultural relevance
+[29:09] and brand relevance. You mentioned
+[29:11] Michelle Khare. Michelle Khare is very
+[29:13] relevant to the YouTube ecosystem. Sean
+[29:15] Evans, even more relevant to the broader
+[29:19] cultural ecosystem.
+[29:21] And
+[29:22] you know, a lot of times, even if we
+[29:24] look back at like Casey Neistat in his
+[29:26] heyday, his viewership was amazing at
+[29:28] that time for for what he was doing, but
+[29:30] it wasn't astronomical. It wasn't Ryan
+[29:33] Trahan, Dude Perfect. But I think
+[29:35] sometimes as as creators right now, you
+[29:39] know,
+[29:40] optimizing purely for views is a
+[29:42] dangerous game because you might get
+[29:44] lost in the cultural relevance
+[29:46] conversation. And to have cultural
+[29:48] relevance is like, what is my story
+[29:51] beyond views? So, like Sam Eckholm's a
+[29:53] great example. He's an awesome creator.
+[29:55] I would bet a lot of people right now
+[29:57] are hearing about him for the first
+[29:58] time. How does he get elevated into the
+[30:01] broader
+[30:02] cultural relevance conversation? He
+[30:03] makes stuff like Cleo Abram makes
+[30:05] somewhat similar stuff, too. And or they
+[30:07] make They're in the same category. Like
+[30:09] he could be in the broader conversation.
+[30:11] >> You know what I just thought about when
+[30:12] you were saying that, which I think is
+[30:13] such a It's made me think of such an
+[30:15] interesting point. I'm not going to name
+[30:17] the creator, but I was on a call with a
+[30:18] creator a few months ago
+[30:20] with I'm just going to say between 50
+[30:22] and 100 million subscribers. So, one of
+[30:23] the biggest creators in the world.
+[30:24] >> Okay.
+[30:25] >> And this creator gets lots of views,
+[30:28] you know, very well known, huge
+[30:30] audience. Kind of talking to me about
+[30:32] like, "Look, I've noticed that like, you
+[30:34] know, I'm not converting as well as I
+[30:35] want when I sell things. I want to kind
+[30:37] of build a better connection with my
+[30:38] audience. I don't think I have that."
+[30:39] He's kind of solved the viral equation,
+[30:42] but he hasn't solved the broader thing.
+[30:44] And, you know, I'd watched a few of his
+[30:45] videos before, you know, beforehand, and
+[30:47] I was like, "They were These were good
+[30:48] videos. They were well made and
+[30:49] whatnot." And I was just sort of asking
+[30:51] him a bit about himself at the start of
+[30:52] the call, just like friendly, not even
+[30:53] trying to figure anything else. And he's
+[30:54] like, you know, "I did this, you know, I
+[30:56] dropped out of school to do YouTube when
+[30:58] I was 15. It was a huge risk. It was all
+[31:00] these things, blah blah blah."
+[31:02] And I was like, "Wow, like admirable.
+[31:04] Like that took a lot of guts and, you
+[31:05] know, wow, what a story." And, you know,
+[31:06] he's telling me bits of his story and
+[31:08] he's just like such an interesting,
+[31:10] likable, young creator.
+[31:12] And then I was like, "Uh does your
+[31:13] audience know that?"
+[31:15] And he goes, "No."
+[31:18] And I'm like, "Why?" Like almost that
+[31:20] personal connection. Feel like sometimes
+[31:22] we just get so caught up in this like
+[31:24] optimize, quick, viral, everything
+[31:26] perfect. People watch humans at the end
+[31:28] of the day and I think like when when
+[31:30] the ability to make big spectacle videos
+[31:33] has been democratized to a certain
+[31:35] degree, like
+[31:37] I think personality just takes over.
+[31:39] That's why people like Ryan, people like
+[31:40] Michelle, I think have that cultural
+[31:42] relevance.
+[31:44] And I was actually just saying to my
+[31:45] friend, just on a phone call earlier,
+[31:47] and we were just talking about, you
+[31:48] know, this podcast and, you know, some
+[31:49] of the things we might talk about. And I
+[31:51] was just saying, you know, if
+[31:53] you flash back to like what, 2018, 2019,
+[31:55] Mr. Beast made a video. I think it was
+[31:57] cutting a table in half with a plastic
+[32:00] knife.
+[32:01] So, I was just joking. I was like, "If a
+[32:02] kid did that today, he would spend 2
+[32:04] weeks cutting his table in half, you
+[32:06] know, destroy his life and get five
+[32:08] views." Because I don't think anyone
+[32:09] would would really care. It's like that
+[32:11] doesn't feel like the sort of video that
+[32:12] would work right now.
+[32:14] Um we're just in a different meta,
+[32:15] different world.
+[32:16] >> I want to talk about also a format
+[32:18] versus a show. When you've pushed people
+[32:22] to build a show or how much you're
+[32:23] pushing people to say build a show.
+[32:25] Because something that I look at on
+[32:27] YouTube right now is that with more
+[32:29] viewership on television, with more of
+[32:31] what I just said that you need some
+[32:33] element of a brand story beyond
+[32:35] viewership, having the casing of a show
+[32:38] is a great way to do that. Hot Ones is
+[32:39] obviously the leading example, but we're
+[32:41] seeing this more recently with, you
+[32:43] know, Drew Ski has his dating show Could
+[32:45] Have Been Love. It's a show.
+[32:47] Quinlan Blackwell has Feeding Starving
+[32:49] Celebrities, that's a show. Speed
+[32:51] launched Speed Ghost Pro, that's a show.
+[32:53] Even when he goes and does like live
+[32:55] streams in Africa, he makes it
+[32:56] appointment viewing. He makes it a
+[32:58] thing. And I think that's the only way
+[33:01] for creators to cross that
+[33:03] threshold of cultural relevance now is
+[33:05] making your thing a thing and and making
+[33:07] it a show.
+[33:07] >> I think using this creator Evan as an
+[33:09] example, this video Atheist Goes to
+[33:11] Christian Church for the first time,
+[33:13] that's a format that he replicated again
+[33:15] and again. And if I find that video
+[33:17] algorithmically or in a vacuum, I'm
+[33:19] like, this guy makes videos. This is a
+[33:21] video he made. But if that has an intro
+[33:24] and it's called like Finding Meaning
+[33:27] and there's a show logo
+[33:28] >> Mhm.
+[33:29] >> and this guy's whole purpose is Finding
+[33:32] Meaning
+[33:33] >> in his life, yeah.
+[33:33] >> in his life, then I am more inclined
+[33:35] probably to go look for the next episode
+[33:37] and to remember the next episode and to
+[33:39] see him as someone different than just
+[33:41] this is a kid making videos about
+[33:42] religion.
+[33:43] >> And maybe that doesn't have to change in
+[33:44] the packaging as much as just like
+[33:47] intro, style, how it's made.
+[33:49] >> title graphic
+[33:50] >> Cuz I think you start Yeah, you start
+[33:51] with a format. I think it starts as a
+[33:53] format and then it goes into something
+[33:54] like I I I even think I don't know all
+[33:56] of like Michelle Khare's story, but I'm
+[33:58] pretty sure it would have started with
+[33:59] like, oh, this is my format. I try
+[34:00] things. I tried this thing. And then
+[34:02] it's like, oh, wow, there's actually a
+[34:03] show here and before you know it,
+[34:04] there's like a name and there's a you
+[34:06] know, [clears throat] you're looking
+[34:07] forward to every episode or whatnot. And
+[34:09] a big distinction I always make is like
+[34:10] it's Top Gear, not Breaking Bad. You
+[34:12] know, it's not necessarily like uh
+[34:15] ongoing deep narrative as much as it as
+[34:17] it is individual episodes that have a
+[34:18] format, so they kind of become the same
+[34:21] thing. Um there's actually another
+[34:23] example of this I'll show you really
+[34:24] quickly. This is a fascinating example.
+[34:26] This is a channel Golden Cobra Family, a
+[34:28] dog channel, went through our
+[34:29] accelerator in 2024,
+[34:32] I think with 11,000 subscribers at the
+[34:34] time of joining. Now I think close to a
+[34:36] million or if not over a million. And he
+[34:38] had this video, Golden Retriever meets
+[34:39] his new sister, puppy sister for the
+[34:41] first time cuz he just adopted this new
+[34:43] Doberman. And I saw that and I was like,
+[34:45] you should do that again. So he did a
+[34:46] video which was like first week
+[34:47] together. And then I remember him making
+[34:50] this point or saying this thing which
+[34:51] was like, "Okay, well that's done well
+[34:53] twice now. I did I did great." Got over
+[34:55] 2 million views during the cohort. I
+[34:57] remember it went viral during the cohort
+[34:58] which was such a wild experience.
+[35:00] But I remember him saying, "Well, you
+[35:01] know, that's that done then, you know?"
+[35:03] Because naturally
+[35:05] you can't get a new dog every week
+[35:06] unless you're unethical, right? You're
+[35:08] not going to just adopt a new puppy
+[35:09] every week like just to make content.
+[35:12] But I was like, "No, you're thinking too
+[35:13] literally. Like I think the format is
+[35:16] dog meets like vulnerable other dog."
+[35:19] That's kind of the format. Like, "Oh,
+[35:20] just like an innocent little puppy, your
+[35:22] dog meeting it, the interaction." So
+[35:23] this creator now their almost their
+[35:25] entire channel has been built around
+[35:27] this format. Like Golden Retriever meets
+[35:28] completely shut down rescue for the
+[35:30] first time. Like there's a limited
+[35:31] amount of dogs you can adopt. There's no
+[35:32] limited amount of dogs that you can make
+[35:34] a video around and you know, showcase in
+[35:36] your videos. So like that's an example
+[35:38] of I think maybe
+[35:40] creators traditionally have been in this
+[35:41] mindset of like I come up with ideas. I
+[35:44] come up with new ideas. I come up with
+[35:45] new ideas. I need five or six different
+[35:47] buckets of content I make around. And
+[35:49] the thing I keep seeing is just these
+[35:50] creators who
+[35:52] honestly their their channel is a
+[35:53] format.
+[35:54] And then over time maybe that
+[35:55] transitions into a show like the Golden
+[35:57] Kobe show.
+[35:57] >> Yeah, so when do you advise this to get
+[36:00] turned into a show?
+[36:01] >> I think it has to feel like a a natural
+[36:02] evolution as opposed to like a big
+[36:04] launch. We as humans always want to just
+[36:06] do these big like
+[36:07] like cut the ribbon, like rip the
+[36:09] band-aid off. It's this now. But I think
+[36:11] it becomes something where it's like
+[36:12] bit of branding mixed in, you know?
+[36:14] Consistent format. And before you know
+[36:16] it it becomes like something that just
+[36:17] feels like a show. I think it's a a slow
+[36:19] shift as opposed to like an immediate
+[36:21] thing.
+[36:22] >> What happens in this video? Like what
+[36:23] how how can it be 15 minutes long?
+[36:27] >> [laughter]
+[36:27] >> You know what I mean? Like
+[36:28] >> Yeah, I feel like the story's over if
+[36:30] I'm being honest. When I look at it, I'm
+[36:31] like
+[36:32] >> I mean, I want to see it happen cuz it
+[36:33] sounds cute.
+[36:34] >> Mhm.
+[36:34] >> But I think once I see it, I'm good. How
+[36:37] is this 15 minutes long?
+[36:38] >> Well, now you're exposing me for not
+[36:39] having watched the video.
+[36:40] >> [laughter]
+[36:41] >> How dare you?
+[36:42] >> This this This creator went through the
+[36:44] cord a long time ago. Great great
+[36:45] person, his name is JJ and you know,
+[36:47] he's got a great team now that helps him
+[36:48] with these these types of videos. They
+[36:49] do a great job. But you know, when you
+[36:51] look at these videos and when I watch
+[36:52] these videos in the past, there's a
+[36:53] story behind the the rescue dog, like
+[36:56] what's happening, their interactions.
+[36:57] It's not just purely oh, they're
+[36:58] meeting. It's like it's a whole story
+[37:00] around this like kind of beautiful
+[37:01] thing, which is the fact that his dog is
+[37:05] incredible with other dogs and can kind
+[37:07] of bring dogs out of their shell. So, it
+[37:08] becomes almost like a transformation.
+[37:10] This dog that's afraid of other dogs
+[37:11] meets this, you know, lovable golden
+[37:13] retriever. And that's the story.
+[37:15] >> We're also seeing creators with shows
+[37:18] distribute those shows on other
+[37:19] platforms. So, making money by
+[37:22] syndication.
+[37:23] >> Yes.
+[37:23] >> The show is showing up on Netflix or
+[37:24] Hulu or Tubi. So, there's also like as
+[37:27] you really continue to grow and some of
+[37:28] these channels are seeing significant
+[37:29] viewership, like there are opportunities
+[37:31] to put your shows on other platforms.
+[37:33] >> I looked at how Amazon Prime Video did
+[37:35] this with Jimmy. And obviously, Beast
+[37:37] Games number one show on Prime Video
+[37:39] right now. It's the signature show.
+[37:40] They've invested a ton of money into it.
+[37:42] But part of that is they've brought on
+[37:44] Jimmy's videos onto Prime Video. But
+[37:47] they are segmented and categorized. So,
+[37:50] there's one that's like Mr. Beast insane
+[37:53] competitions, Mr. Beast sports
+[37:56] competitions, and they're all different
+[37:58] shows. But the the formats have been
+[38:00] organized into shows.
+[38:02] And I think the other example is Jesser
+[38:04] is now on Hulu, balling out with Jesser.
+[38:07] But it is his YouTube videos repackaged
+[38:08] into a show.
+[38:09] >> Yeah.
+[38:10] >> And so again, if we look at like the
+[38:11] democratization of voice has happened,
+[38:13] YouTubers can tell great stories that
+[38:15] capture people's attention. It doesn't
+[38:16] require Hollywood production studios.
+[38:19] But when abundance happens, when there's
+[38:21] so many of us and we're all being
+[38:23] watched on the same screen and there's
+[38:24] limited space, marketing matters a lot.
+[38:27] And that's what a show does. A show
+[38:29] changes the nature of how it's talked
+[38:31] about, how it's perceived, and the
+[38:33] recall of it.
+[38:34] >> Totally. And I think a point I'd make on
+[38:36] this as well that it's about the
+[38:38] optionality of having that opportunity
+[38:40] to make a show. Like you can do that.
+[38:41] You can do that with YouTube now. You
+[38:43] know, I still think we're, you know, not
+[38:45] quite there in terms of like pure
+[38:46] episodic like multi-show narratives, you
+[38:49] know, cuz all the the things we're
+[38:50] talking about now, they still feel like
+[38:52] individual videos that are built into a
+[38:54] show format.
+[38:55] >> And that has to do with the platform,
+[38:56] too. The platform is not set up to bring
+[38:58] you from episode to episode. It's set up
+[39:00] to
+[39:01] send you the next thing they think you
+[39:03] will find the most satisfactory.
+[39:05] >> Yeah.
+[39:05] >> But I think also on that point, it's
+[39:07] like I do stuff There is still a place
+[39:09] for creators who just make incredible
+[39:11] individual videos. I think Red Bull is
+[39:13] an example where I don't think there's
+[39:15] like the Red Bull show. It's just like
+[39:17] Red Bull are known for doing these
+[39:20] you know, spectacles and, you know,
+[39:23] feats.
+[39:24] And
+[39:25] I don't I wouldn't sort of say, "Oh,
+[39:27] we're going to make that into a, you
+[39:28] know, a show." as much as it's like,
+[39:29] "Well,
+[39:30] almost because we have the opportunity
+[39:32] to do that, because we can break
+[39:33] through, because in that placement on TV
+[39:35] where there's two videos, like there's a
+[39:36] high chance maybe we're going to have to
+[39:37] get there for a lot of viewers,
+[39:39] I think it's still a great opportunity
+[39:41] for creators that can do that to still
+[39:43] focus on individual videos. But I think
+[39:44] it's interesting is maybe like, you
+[39:46] know, that video has 8 million views,
+[39:47] which is
+[39:48] like insane. But maybe a bit unrealistic
+[39:51] to think about like, you know, a dog
+[39:53] channel getting 25, 30 million views
+[39:55] every video. Like, so it's kind of their
+[39:57] their way of being able to build
+[39:59] something strong with momentum is maybe
+[40:01] maybe a show. Like that's not 20 million
+[40:03] views every time, but maybe it's like
+[40:04] two or three million views an episode.
+[40:05] >> Do you think there's a future where I
+[40:07] open up YouTube on my TV and instead of
+[40:10] titles and thumbnails for singular
+[40:11] videos, they're all
+[40:14] titles of shows and thumbnails for
+[40:16] shows?
+[40:17] >> Similar to a Netflix.
+[40:18] >> Yeah.
+[40:20] >> What do you think?
+[40:22] >> I could see it as a beta test that they
+[40:26] try for certain people that I think
+[40:29] it may not be in their best interest
+[40:31] because at the end of the day they do
+[40:33] just want you to find the next video
+[40:34] that you find the most enjoyable, not
+[40:37] the video that comes from the creator
+[40:39] you might be watching in that moment.
+[40:40] >> I think it would make sense to surface
+[40:42] shows like that
+[40:44] that you already watch.
+[40:46] In my opinion. If they already know that
+[40:48] you watch Challenging Satan there's a
+[40:50] new episode, you know, I could see that
+[40:51] kind of like being surfaced or displayed
+[40:53] that way, but you know, YouTube has
+[40:55] built its platform on on the kind of
+[40:57] re-organic discoverability of like I
+[41:00] think although we're talking about how
+[41:01] great shows can be, I think there's a
+[41:02] counterpoint which is like does it
+[41:03] become a little bit more gate kept then?
+[41:05] It's like these are the shows that
+[41:06] already exist and like a new creator
+[41:07] starting out, they kind of grow
+[41:10] by coming up with a great individual
+[41:11] idea. It's kind of the the funnel kind
+[41:13] of goes you have ideas lots you come up
+[41:16] with lots of ideas you try lots of
+[41:17] things they most of them fail. This
+[41:18] thing works you try it again. Oh, now
+[41:20] it's a format and then over time now
+[41:22] it's a show. But if it's only shows
+[41:24] being like displayed on TV at different
+[41:25] places like how do you find that initial
+[41:27] like testing ground where you're like
+[41:29] almost pilots?
+[41:30] >> Mhm.
+[41:30] >> And I think that's like
+[41:31] >> Yeah, I believe the beauty of YouTube is
+[41:33] being there for the rise.
+[41:35] The you know, watching Jimmy when he has
+[41:37] far less subscribers and he's making
+[41:40] Minecraft videos or watching Ryan when
+[41:42] he's doing commentary videos or Michelle
+[41:44] when she leaves BuzzFeed and just starts
+[41:46] experimenting or even for our audience
+[41:47] who has been through the many waves of
+[41:49] us and now gets to have a different lens
+[41:51] with what we
+[41:52] >> Yeah, I like the fact that one channel
+[41:55] that I love that I think does this well
+[41:57] is Chris Williamson and Modern Wisdom.
+[41:59] Modern Wisdom is a show on his channel
+[42:00] it's a podcast that he hosts. But then
+[42:02] occasionally he'll do a vlog.
+[42:04] And it's just like
+[42:05] >> And they do well.
+[42:06] >> And they do really well.
+[42:07] >> Yeah.
+[42:07] >> And I
+[42:08] >> That's that's like your that's
+[42:09] >> That's our video.
+[42:10] >> Right.
+[42:10] >> That's this again.
+[42:11] >> Right.
+[42:11] >> Mhm.
+[42:12] >> There's an amazing graph that Nielsen
+[42:14] put out about the most watched shows
+[42:16] from 2020 to 2025. Mostly all of those
+[42:19] shows were not produced in 2025, which
+[42:22] is incredible. But one of those shows is
+[42:24] The Office that's been off the air for
+[42:26] 13 years.
+[42:28] And as we see creators come to TV, like
+[42:32] The Office is one of those shows that
+[42:34] has permission. You get on an airplane,
+[42:35] you open up what they have,
+[42:37] and you're in a paralysis of choice.
+[42:39] Like The Office is probably what you're
+[42:40] going to watch.
+[42:41] And
+[42:42] I think a lot about
+[42:44] how do you create that? I think on
+[42:47] YouTube one of the very few channels
+[42:49] that has that is Good Mythical Morning.
+[42:50] Comfort watching, trust, 3,000 episodes
+[42:54] of one show, permission. Like that to me
+[42:57] is like a very impressive feat. Um but
+[43:00] it's not to say it's the only path. It's
+[43:02] just like when I think about longevity
+[43:05] and brand building, I think a lot about
+[43:06] The Office.
+[43:07] >> That is wild when you think about like
+[43:09] if I was to go on an airplane and just
+[43:10] think about the maybe four or five shows
+[43:12] that would I would be looking for. You
+[43:14] know, the original UK Office came out in
+[43:15] 2001.
+[43:16] >> Yeah.
+[43:16] >> You know, the US Office, Parks and
+[43:18] Recreation. These are yeah, they're
+[43:19] they're they're sort of like brands that
+[43:21] have been around and you just have that
+[43:23] comfort of like I know this is going to
+[43:24] be good.
+[43:25] >> Yeah.
+[43:25] >> Yeah, maybe that's what YouTube needs.
+[43:27] You know, we have the situation where
+[43:29] you go on to YouTube and you don't get
+[43:30] that feeling of I know this is going to
+[43:31] be good. You get this like crazy
+[43:33] discoverability, which is why we all
+[43:35] love it and it's why we're all sitting
+[43:36] here is because of the YouTube
+[43:37] algorithm's discoverability being able
+[43:38] to put us in front of people, which is
+[43:40] crazy. Like 118,000 people like, you
+[43:42] know.
+[43:43] >> Yeah.
+[43:43] >> But I think maybe the difference is you
+[43:46] you're not getting that like
+[43:48] comfortable like I know what I'm
+[43:49] getting, this is the thing I want to
+[43:50] watch that you get with like a series
+[43:52] and a brand that has been built over
+[43:54] time. So maybe the future's a mixture of
+[43:55] both.
+[43:56] >> I'm curious if you could leave us with
+[43:57] like some formats or like a list of
+[43:59] formats that you know is working on
+[44:01] YouTube right now. This is a format
+[44:03] that's been going for YouTube like 100
+[44:05] years of X. We sat down with a YouTube
+[44:07] channel that we absolutely love called
+[44:08] Speed. They did 100 years of camping
+[44:10] gear. Are there certain frameworks and
+[44:12] formats that you're seeing right now
+[44:13] that are just kind of
+[44:15] these are the ones that are working.
+[44:16] >> Every.
+[44:18] >> Every.
+[44:18] >> So, every something. So,
+[44:21] going back to this creator here, this
+[44:23] creator obviously I've I've given a bit
+[44:25] of backstory on him being a
+[44:27] very small channel at the start of last
+[44:29] year and now has over 175,000
+[44:31] subscribers. He's He's told me himself
+[44:32] he's making six figures and getting to
+[44:34] travel the world in the space of like a
+[44:35] year, which is
+[44:37] amazing. He's got had this format, which
+[44:39] is like, you know, atheist goes to
+[44:41] Christian church, you know, Christian
+[44:43] goes to mosque for the first time. He
+[44:45] has this like really interesting like
+[44:46] exploring different religions and having
+[44:47] that contrast as a format. Another
+[44:50] format he has had a lot of success with
+[44:52] is is every. So, I went to every
+[44:54] Christian denomination church. I went to
+[44:56] every insert thing. I've seen that
+[44:59] appearing a lot on YouTube over the last
+[45:01] few months, like doing everything. I
+[45:03] bought every robot vacuum, here's the
+[45:05] best. I read every self-help book,
+[45:08] here's the seven most important lessons.
+[45:10] I think every is a really interesting
+[45:11] format that I'm seeing out there and
+[45:12] it's funny because like when people
+[45:14] think about that, they go like people
+[45:15] take things too literally too literally.
+[45:16] Like they're like, I can't read every
+[45:17] self-help book. I can't read every
+[45:19] business book. It's like, he read a lot.
+[45:20] >> Right, right.
+[45:21] >> You know, to the point where it's
+[45:22] basically every, right?
+[45:23] >> I just thought of a funny title. I
+[45:24] watched every YouTube video, here are
+[45:26] the four best.
+[45:27] >> [laughter]
+[45:27] >> It's just kind of funny. Like cuz it's
+[45:29] it's it's ridiculous.
+[45:30] >> Totally unbelievable.
+[45:31] >> It's totally unbelievable.
+[45:32] >> is still interesting. You're like, okay,
+[45:33] you watched a lot of videos. What are
+[45:34] the
+[45:35] >> four best?
+[45:35] >> Exactly, yeah.
+[45:36] >> Yeah. Any other formats that you're
+[45:37] seeing working?
+[45:38] >> It's a classic format that has been
+[45:39] around a while, but like testing unique
+[45:42] products. I watched a video recently, I
+[45:44] can't remember the exact title, but it
+[45:45] was like, I bought every accessory for a
+[45:47] Tesla or something like that. And it's
+[45:48] just like testing all these different
+[45:50] formats or these different accessories.
+[45:53] >> The other thing I've seen is like the
+[45:54] level thing with the different colors
+[45:57] where it's like every level of blank.
+[46:00] >> Yeah.
+[46:00] >> That's a good one.
+[46:01] >> That's that's been one that has been
+[46:02] >> And it's every again.
+[46:03] >> It's every again, you're right. Wow,
+[46:05] interesting. Why do you think that is?
+[46:06] What's the like psychology behind why
+[46:08] >> It's just like a level of effort that
+[46:10] I'm not going to make as a viewer. It's
+[46:11] a big curiosity gap.
+[46:12] >> Yeah.
+[46:12] >> I'm not going to go out and read every
+[46:14] self-help book or buy every camera or do
+[46:16] all this, but someone did a pretty good
+[46:17] job at least, I'll check it out.
+[46:18] >> And I also think it's it's even tying
+[46:20] back into our first start of this this
+[46:22] episode when we talk about TV and
+[46:23] length, it's like every just feels
+[46:26] whole. It feels like very, you know,
+[46:29] expansive. It's going to cover a lot of
+[46:30] things. It's a big thing, you know.
+[46:32] >> Comprehensive, yeah.
+[46:32] >> Yeah, comprehensive. So, when you look
+[46:34] at like even the you know, the videos
+[46:35] I'm seeing work really well in like
+[46:37] education for education issues. A lot of
+[46:39] it is that thing of like, you know, my
+[46:41] entire playbook or I've made, you know,
+[46:44] we made this video with the creator
+[46:46] Ramit Sethi last year and it was like,
+[46:48] I've made millions of people rich,
+[46:50] here's my entire playbook was the the
+[46:52] title on the thumbnail. And it's like
+[46:54] just feels like you're getting this big,
+[46:56] expansive, whole thing.
+[46:58] >> That that was kind of brought on by like
+[47:00] the Hormozi Simon Sinek vibe, like all
+[47:02] of my business knowledge in
+[47:03] >> Yes.
+[47:04] >> 37 minutes, right? 15 years of And we
+[47:06] did something similar. We did Yeah, but
+[47:08] that's that's really interesting.
+[47:09] >> video, correct me if I'm wrong, but I'm
+[47:10] pretty sure that video probably started
+[47:13] okay, kind of slow and then over time
+[47:14] just
+[47:15] >> a steady grower.
+[47:16] >> Mhm. Yeah. It spans like for you guys
+[47:18] like over a decade, right? Like it's
+[47:20] like so much of your knowledge curated.
+[47:22] There was another really interesting
+[47:23] video that you someone who he went to
+[47:25] the location of the Windows desktop
+[47:27] screensaver.
+[47:28] >> That's very funny. Oh, I saw
+[47:30] >> Yeah.
+[47:30] >> And it was very good.
+[47:31] >> Saw that There's a few reasons why I
+[47:32] like this video because first of all,
+[47:33] the thumbnail is not anything like
+[47:35] spectacular. I don't know exactly how to
+[47:37] like name this format, but there's
+[47:39] something very interesting about this
+[47:40] because what does it tap into? It's like
+[47:43] it it is a little bit of a spectacle.
+[47:44] It's like a real thing. Like this guy's
+[47:45] going to go travel to this place. Like
+[47:47] that's really interesting. It's also
+[47:49] kind of nostalgic.
+[47:50] >> Mhm.
+[47:51] >> Mhm.
+[47:51] >> We It's also a question that we've
+[47:53] always posed to ourselves. Like what is
+[47:54] that? That was such an interesting video
+[47:55] cuz the first two or three he's just
+[47:57] like figuring out where it is.
+[47:59] >> Yeah, I think also the suggestion, what
+[48:01] you just said about the suggestion of
+[48:02] something comprehensive and complete is
+[48:05] a really important one. Where it's like
+[48:07] that in that video, I know the video
+[48:09] ends once he travels to that place.
+[48:11] That's also why building videos are
+[48:12] really helpful. You know, I built this
+[48:14] thing. It's like cool, the video ends
+[48:15] when that thing is built.
+[48:17] >> Yeah, speaking of, look at that. I mean,
+[48:19] that's a crazy thumbnail. Is that a real
+[48:22] Is that How real is that? Cuz sometimes
+[48:23] I look at this stuff, it's very
+[48:24] satisfying, but I'm like, how
+[48:26] exaggerated is that versus how real is
+[48:28] it?
+[48:28] >> And maybe that's what draws the click
+[48:29] for a lot of people.
+[48:30] >> Yeah, that's fair.
+[48:31] >> 17 million views, few things Yeah.
+[48:33] >> You just need to know what it is.
+[48:34] >> Similar to I bought every or I read
+[48:36] every self-help book. You're like, no,
+[48:37] you didn't.
+[48:38] >> [laughter]
+[48:39] >> But I'll see how far you got.
+[48:40] >> 51 minutes. This was made in 2020. You
+[48:42] saw 51 minutes, you'd be like, what? 50
+[48:44] Now it doesn't feel that scary. It's
+[48:45] like, oh, I'm watching on TV. Um it's
+[48:48] actually a fantastic video.
+[48:49] >> So, building a tiny office pod under my
+[48:51] stairs.
+[48:52] >> Yep.
+[48:52] >> Tell me as a creator, why shouldn't use
+[48:55] a more realistic version of what I
+[48:57] actually built? Unless that is the real
+[48:58] version.
+[48:59] >> His his build was actually pretty
+[49:00] impressive. Like it's it's definitely
+[49:02] like
+[49:02] >> Okay, I got to be honest, I'm watching
+[49:04] the video almost exact.
+[49:06] >> Yeah, really?
+[49:07] >> It's It's enhanced.
+[49:07] >> It's almost Okay, hold on. Cuz let's
+[49:09] talk about this video, cuz this is
+[49:11] impressive. This is a very unbelievable
+[49:13] thumbnail.
+[49:14] >> Yeah.
+[49:15] >> Can you just talk about what you like
+[49:16] about the thumbnail and the title? Like
+[49:18] why this is so highly clickable? Cuz
+[49:20] another thing about this channel, Man
+[49:21] Made, is it's 1 year old.
+[49:23] >> I'm pretty sure this creator actually
+[49:24] like applied to our cohort. I might be
+[49:27] in one of our cohorts coming up, which
+[49:29] is hilarious cuz I'm like
+[49:31] you just did it.
+[49:32] >> [laughter]
+[49:32] >> But um the thing to me about this is
+[49:34] like, I mean, first of all, just the
+[49:37] shapes, like the triangular shape, and
+[49:39] then the stairs. I think that already is
+[49:42] just like visually satisfying. Whenever
+[49:43] there's something we really need to
+[49:44] focus on, I love when we have some open
+[49:46] space. It's so interesting. I used to
+[49:48] always think about how good a thumbnail
+[49:49] he'd done wrong. I think if this like
+[49:51] end end of the sort of like room was at
+[49:53] the very end of the thumbnail, I think
+[49:55] you don't look at it and see it as like
+[49:56] this thing that's being placed in
+[49:57] someone's stairs. It just looks more
+[49:59] like, oh, it's just a cool room. I think
+[50:00] if that wasn't there, I think this video
+[50:02] would have 3 million views instead of 17
+[50:04] million views. And that's like such a
+[50:05] tiny design choice having that little
+[50:06] space. The person walking up the stairs,
+[50:09] I bet you anything in his first draft of
+[50:10] this thumbnail that person wasn't there
+[50:12] and then he was like, "Eh, maybe I'll
+[50:13] put someone walking up the stairs." And
+[50:14] then it really creates that feeling of
+[50:15] like like that person doesn't look like
+[50:16] they know he's there.
+[50:18] And I think that helps a lot as well.
+[50:19] And then just the
+[50:20] >> Yeah.
+[50:21] >> The little details like I don't know I
+[50:23] don't even know what this yellow thing
+[50:24] is, but just that little yellow and then
+[50:26] the warmth and one thing I would say
+[50:27] with this format I think is really
+[50:28] interesting as well as like, you know,
+[50:30] kids content on YouTube are are content
+[50:32] that's made for like, you know, a
+[50:33] younger audience. Like
+[50:35] that's kind of honestly
+[50:38] a bulk of YouTube these days. Like
+[50:39] there's so much content out there for
+[50:41] kids. A lot of creators just realized
+[50:43] that the biggest demographic of people
+[50:44] who watch the most
+[50:45] >> They have the most available time.
+[50:46] >> are kids the most available time, so
+[50:48] they end up catering for that. But the
+[50:50] interesting thing about this is it's
+[50:51] been a huge trend in the in the kind of
+[50:53] more kind of like kids like early teen
+[50:55] space to make these like secret rooms. I
+[50:57] built a secret room.
+[50:59] >> This is doing it, but I think this is
+[51:01] done in a way that we could watch.
+[51:03] >> Yeah.
+[51:03] >> It's more for us. So it's like taking
+[51:05] that format and I think that's the thing
+[51:07] like, you know, I I've always kind of
+[51:08] critiqued this mindset of like creators
+[51:10] who think they're too good for like, you
+[51:12] know, this kids content stuff and
+[51:13] they're like, "Oh, you know, that's
+[51:14] terrible. I would never make" There's
+[51:16] there's still things to be learned from
+[51:17] it, you know, there's still you can
+[51:18] still look and say, "Well, what would
+[51:19] this look like if we
+[51:19] >> age it up?"
+[51:20] >> Like I I always think, you know, I
+[51:21] remember someone really like critiquing
+[51:24] Mr. Beast on Twitter one time like, you
+[51:26] know, people seem to love to do.
+[51:28] And they were just like, "Look at this.
+[51:29] Like who would watch this?" And I'm
+[51:31] like, that's like me as a nearly
+[51:32] 30-year-old man like, you know, I'm not
+[51:33] going to turn on Nickelodeon and be
+[51:35] like, "Look at this. Who
+[51:36] >> [laughter]
+[51:37] >> would watch this?" you know. Whereas I
+[51:38] like to go and like, "Look at this. What
+[51:41] happens if we try to make this for guys
+[51:43] in their 20s and 30s?"
+[51:44] >> Right.
+[51:45] >> Cuz I'm like I learn from it.
+[51:46] >> Cuz I'm like, "Yeah, I want to watch
+[51:47] that. That looks cool.
+[51:48] >> This is the first frame.
+[51:50] >> Well done, yeah.
+[51:51] >> But look at that open space that he
+[51:52] created, right?
+[51:52] >> Touche.
+[51:53] >> I'm building a tiny office under my
+[51:55] stairs because I desperately need it if
+[51:57] I'm going to get any work done in my
+[51:58] crazy house. I'll be revealing the final
+[52:00] project to ex-Pittsburgh Steeler and
+[52:02] famous YouTube woodworker John Malecki,
+[52:04] and I've got a feeling that somehow I'm
+[52:06] going to mess this up.
+[52:07] >> I messed up big time.
+[52:09] >> What an incredible intro that was. That
+[52:12] was everything that I did not expect.
+[52:14] >> think that's what's great about it, is
+[52:15] it confirmed the click. Yes, this is
+[52:17] exactly the video that the thumbnail
+[52:19] said it was going to be, but what you
+[52:20] didn't know and didn't expect to get was
+[52:22] that I'm going to be revealing this
+[52:25] to a woodworker who's really an expert
+[52:27] >> Yeah.
+[52:28] >> and a celebrity.
+[52:29] >> Yeah.
+[52:30] >> And then he's gives you the personality
+[52:32] he makes it personal immediately with
+[52:33] that personality of I'm definitely going
+[52:36] to mess this up cut to real time I
+[52:38] messed it up. That's 16 seconds. Yeah. I
+[52:40] mean that is that's like perfect
+[52:41] YouTube.
+[52:42] >> And the thing, right? So it's a 51
+[52:44] minute video. But the intro was 16
+[52:46] seconds.
+[52:46] >> I said this earlier in the episode where
+[52:47] people are always just so like extreme.
+[52:49] Like it's black, it's white, it's you
+[52:50] know, very like rip the band-aid off.
+[52:52] It's you know, but people will start
+[52:54] saying well now you can go slower on
+[52:55] YouTube, you can go longer. And it's
+[52:56] like well you can still take some of the
+[52:57] lessons that made the you know,
+[52:59] retention editing era of like four or
+[53:01] five years ago still special, you know,
+[53:03] it's like
+[53:03] >> can still capitalize on the first 15
+[53:05] seconds as you should and then let it
+[53:07] breathe.
+[53:07] >> This reminds me a lot of that bird
+[53:09] watching doc listers that like once I
+[53:12] understood the personality of it, I
+[53:15] >> so down to watch it from
+[53:16] >> time. And I think here like now that I
+[53:19] know this guy's personality,
+[53:21] I'm so down to watch 50 minutes of his
+[53:23] personality.
+[53:24] >> Yeah, giving someone a glimpse of your
+[53:25] personality in the first 15 seconds is
+[53:27] so important.
+[53:28] >> So important.
+[53:29] >> Like the first time I realized that in
+[53:30] that listers doc they made a really dry
+[53:32] joke.
+[53:32] >> Yes.
+[53:33] >> And it and it was like so deadpan and I
+[53:35] went to myself I was like, huh.
+[53:37] I was like, I'm in. Cuz I'm waiting for
+[53:39] the next one of that.
+[53:40] >> here be my older brother Quentin.
+[53:42] And last year he was diagnosed with a
+[53:44] rare and aggressive form of
+[53:46] early onset bird watcher.
+[53:48] >> Yeah, it's amazing. Wow. That this is a
+[53:50] fantastic video.
+[53:51] >> Insane.
+[53:52] >> What are you seeing in the world of AI?
+[53:54] What's happening with AI on YouTube?
+[53:56] >> I saw a recent data that YouTube shared
+[53:58] that 92% of creators are using AI in the
+[54:01] workflow. I guess it's not that
+[54:02] surprising, but
+[54:03] >> It is crazy that it's almost everyone.
+[54:06] >> Yeah.
+[54:07] >> I would assume that if you extrapolate
+[54:09] that to like human beings in their
+[54:10] workflow, it would be around the same.
+[54:12] Do you think like working humans, that
+[54:14] over 90%
+[54:15] >> maybe we're I think we're potentially in
+[54:17] a bit of a bubble with what we do, but
+[54:19] yeah, I would assume at least, you know,
+[54:20] you say use AI in workflow and I think
+[54:22] people think about like generative video
+[54:24] potentially, but there's just so many
+[54:25] different entry points, whether it's
+[54:27] just like research, workshopping a
+[54:30] title. There's so many different ways to
+[54:32] engage with it.
+[54:32] >> Our clients are, you know, we're using
+[54:34] it in different ways where whether it's
+[54:35] researching, like helping produce
+[54:37] videos,
+[54:38] um like the generative like video is is
+[54:40] not something that I have felt like I've
+[54:42] got to the level at yet that I would
+[54:44] incorporate it in video apart from using
+[54:46] it for like motion graphics or b-roll or
+[54:48] stuff like that. Thumbnails though, like
+[54:51] AI-enhanced thumbnails, you're not, you
+[54:53] know, doing anything crazy. You're just
+[54:55] sort of taking what was in the video and
+[54:56] using AI to create something special.
+[54:57] Like I've got a a thumbnail here. A
+[55:00] client we signed a couple years ago and
+[55:01] this was our a big breakout video with
+[55:03] him, 19 million views, private tour of
+[55:05] an Indian billionaire's secret wildlife
+[55:07] rescue center. That thumbnail, you know,
+[55:09] it's based on what happened in the
+[55:10] video. There's two tigers in the video.
+[55:13] There's, you know, the the monkey, the
+[55:15] hummingbirds. Everything is in the
+[55:16] video, but it is heavily enhanced with
+[55:19] AI. And that was one of the most viral
+[55:20] videos um last December. Got, you know,
+[55:23] 20 million views on a video and that is
+[55:24] a you know, an AI-enhanced thumbnail.
+[55:26] >> To me, that's one end of the spectrum
+[55:28] and that like that is just a reality to
+[55:30] me that's like a new tool.
+[55:32] >> Yeah.
+[55:32] >> It's like
+[55:33] when Photoshop came around and magazines
+[55:36] were around, people would be like,
+[55:37] that's so photoshopped.
+[55:38] >> Mhm.
+[55:39] >> It's it's the equivalent here. Like,
+[55:40] that's very AI,
+[55:42] but we accept it. It's It's a design
+[55:44] tool. It has implications on workflow,
+[55:46] but like, largely I think on YouTube,
+[55:49] that's accepted. There's a few other
+[55:51] elements of AI that are happening, which
+[55:53] comes to the beauty of what social has
+[55:57] been historically has been like, that's
+[55:59] a real person telling me something.
+[56:00] >> So, I saw I think it was one of the head
+[56:02] of product at Instagram. I don't know if
+[56:04] you saw this.
+[56:05] >> Adam Mosseri's post, yeah.
+[56:06] >> It was about like how in the future it's
+[56:08] just going to be easier to identify
+[56:09] something as human
+[56:11] >> Yes.
+[56:11] >> as opposed to AI. And that Maybe that
+[56:13] was the first time I was like, "Whoa.
+[56:15] Like, that that's crazy."
+[56:16] >> That's not one of the heads of product.
+[56:17] That's the head of
+[56:18] >> It's the head of Instagram.
+[56:19] >> Head of Instagram.
+[56:20] So, like, he's being definitive there
+[56:22] saying,
+[56:23] um, you know, what what made creators
+[56:25] great was authenticity, but authenticity
+[56:27] can now be manufactured.
+[56:28] >> Scary.
+[56:29] The answer, which I still don't have
+[56:32] yet, and I want to have, and maybe you
+[56:34] can help with this, is
+[56:36] well, then what does it mean to signify
+[56:38] something as human if it's easier to do
+[56:40] that? How do you do that? What are the
+[56:42] ways to do that? Cuz it's not
+[56:45] lo-fi,
+[56:47] DIY,
+[56:49] it's not, cuz that's going to be
+[56:50] replicated, too. It already has been.
+[56:51] What is it?
+[56:52] >> To me, it's like, there's some things
+[56:53] that are moats
+[56:55] that are very hard to like for that are
+[56:58] harder for AI to cross, right? And I
+[57:00] think,
+[57:01] you know, the obvious answer would be
+[57:02] like, you know, what makes you human?
+[57:04] Like, what the uniqueness about you, but
+[57:06] ultimately, AI can create that narrative
+[57:08] for themselves, you know, pretty easily.
+[57:10] Sometimes it's like access. For example,
+[57:13] like this video that's still on the
+[57:14] table right in front of us here. This is
+[57:15] the first time anyone's ever taken a
+[57:18] YouTube camera into the world's biggest
+[57:20] like wildlife sanctuary in India. It's
+[57:22] called Vantara. AI doesn't have that,
+[57:24] cuz it doesn't know what's there, right?
+[57:26] So, there's there's something to the
+[57:28] fact that this is a video where
+[57:29] someone's actually going and doing
+[57:31] something. I think about that, like,
+[57:32] even with one of our, you know, brand
+[57:34] clients, the Philadelphia Eagles. You
+[57:36] know, I know this might sound like a
+[57:37] tangent, but ultimately, that is Jordan
+[57:39] Mailata, that you know, incredible
+[57:41] football player. Like, I mean, I guess
+[57:42] AI can create a model of him, but it's
+[57:44] not him. You know, we have access to
+[57:45] him, and we can make that in a video.
+[57:47] >> It almost feels like we're competing in
+[57:49] unfair advantages. Like, what what are
+[57:50] our unfair advantages we still have as
+[57:51] as humans over AI? Like, we can go do
+[57:53] something, we can walk to something and
+[57:55] shoot something. We can have access to
+[57:57] something that AI still can't have, but
+[57:58] I'd be lying if I if I said it wasn't
+[58:00] like
+[58:01] a little worrying.
+[58:02] >> The only
+[58:03] mote right now is is brand, and again,
+[58:06] we keep coming back to that. It's like
+[58:07] brand and permission. And then it is
+[58:09] just like having
+[58:10] honest discussions about
+[58:13] what you're trying to say. Because
+[58:15] again, like I said, on YouTube and on
+[58:17] social, everything you think
+[58:20] you should make is going to get made,
+[58:22] right? Like, everything that you and I
+[58:23] could be like, that would be a
+[58:24] strategically a good video. It will
+[58:26] probably get made already. Yeah. So
+[58:27] then, if that's already made,
+[58:30] what's the other thing to make? What do
+[58:31] I actually want to make?
+[58:32] >> Let's think about the channels that we
+[58:33] think have been affected by AI, and not
+[58:35] not necessarily generative video, but
+[58:37] like actually just AI as a, you know,
+[58:39] whether it's chat, you know, Claude,
+[58:41] whatever.
+[58:42] >> I think like the the sort of channels
+[58:44] that maybe are feeling that a little bit
+[58:45] are are the kind of like how-tos.
+[58:48] >> For sure.
+[58:48] >> Five productivity tips. It's already a
+[58:50] video you see these days. You know, I
+[58:51] see a video which is like, how I, you
+[58:54] know, transformed my entire life to be
+[58:56] the most productive person in human
+[58:58] history or something, you know? It's
+[58:59] like, well, why does that have 500,000
+[59:01] views and the video with five
+[59:02] productivity tips is five? It's because
+[59:03] that's a, you know, a unique person
+[59:04] talking about their perspective, their
+[59:05] experience. Even someone like Ali
+[59:07] Abdaal, right? I bet you if you look at
+[59:09] Ali Abdaal's videos now and compare it
+[59:10] to 2020, 2021, I think like, there's
+[59:13] been probably some shifts towards just
+[59:14] like leaning into like, what can only I
+[59:16] say?
+[59:16] >> His experience, his perspective.
+[59:18] >> Yeah. I always think that, like, what
+[59:19] what can I say that others can't? Like,
+[59:21] what can I like cover that others can't?
+[59:23] >> There's a study done around uh the
+[59:25] premise of AI slop, you know, and
+[59:27] essentially suggesting that about 20% of
+[59:30] videos fed to a new YouTube user are
+[59:33] what you'd consider slop. One of the
+[59:35] most prominent channels is a channel
+[59:37] from India called Bandar Apna Dost. I
+[59:40] don't know if you've seen some of the
+[59:41] views on this.
+[59:41] >> I've seen this.
+[59:42] >> You've seen this?
+[59:43] >> Yeah.
+[59:43] >> I mean, these are unbelievable views.
+[59:45] All this to say, space is getting
+[59:48] limited, I think. Or is it ever
+[59:50] expanding? Like is is YouTube this ever
+[59:53] expanding environment where there's
+[59:55] actually just more and more room than we
+[59:57] think? Cuz a lot of the videos you've
+[59:59] shown me, I've never seen, but they have
+[1:00:01] like 20 million views or 8 million
+[1:00:03] views. Like, I've never even seen the
+[1:00:05] thumbnail. So, is it that like YouTube
+[1:00:07] actually just continuously has more and
+[1:00:09] more space for new creators? Or is it
+[1:00:12] that like we are have to get more
+[1:00:14] competitive?
+[1:00:15] >> So, the pie is growing. The data backs
+[1:00:17] this up. There's more viewership on
+[1:00:18] YouTube now than there was in 2019. I
+[1:00:20] think the AI's threat to me is just the
+[1:00:22] volume and the speed at which you can
+[1:00:24] create. And I think any algorithm that
+[1:00:26] is like not very sophisticated struggles
+[1:00:29] with that. So, I think the, you know,
+[1:00:31] YouTube algorithm is very sophisticated,
+[1:00:32] but if I was to say which is more
+[1:00:34] sophisticated, the long-form algorithm
+[1:00:35] or the short-form algorithm, I think the
+[1:00:37] long-form algorithm is much more
+[1:00:38] sophisticated. It's been around for
+[1:00:39] longer, you know, there's more inputs,
+[1:00:41] there's more like, you know, tweaking
+[1:00:42] because it's been around, you know, the
+[1:00:44] recommendation system came into play in
+[1:00:45] I think 2011 or something or 2010.
+[1:00:47] So, where Shorts came out in 2022 or 23,
+[1:00:50] I think Shorts has a harder time like
+[1:00:52] filtering and ranking. I think it's
+[1:00:54] good, it's still like a good algorithm,
+[1:00:55] but I think that's why, I don't know,
+[1:00:57] I'll see more random Shorts I didn't
+[1:00:59] like that I'm like, "How did that get
+[1:01:00] here?"
+[1:01:01] >> Mhm.
+[1:01:01] >> than like [clears throat] on YouTube
+[1:01:02] long-form because it still feels like
+[1:01:04] stronger and more curated. So, the thing
+[1:01:06] I worry about is like if there can be
+[1:01:07] such a big volume of content made, does
+[1:01:10] that, you know, affect those algorithms
+[1:01:11] that aren't as sophisticated? With the
+[1:01:13] long-form audience, I I think if, you
+[1:01:15] know, you if you told me, I don't know
+[1:01:16] how many videos get uploaded a year, I
+[1:01:17] should know that, but let's just say
+[1:01:18] it's like
+[1:01:18] >> What's 20 million a day?
+[1:01:20] >> 20 million a day. I don't know how
+[1:01:22] >> Multiply that by, you know, it's 2
+[1:01:24] billion basically, yeah. Multiply that
+[1:01:26] by 365.
+[1:01:27] >> Yeah, it's a lot of it's a lot. So,
+[1:01:28] there's 20 million a day, right? I think
+[1:01:30] if you told me that that's going to
+[1:01:31] increase to 60 million with AI,
+[1:01:34] I don't really think that affects these
+[1:01:35] sort of videos. I don't really think
+[1:01:37] that affects my clients. I don't think
+[1:01:38] that really affects the the top YouTube
+[1:01:41] content out there because
+[1:01:42] to me, again, YouTube's algorithm, it's
+[1:01:45] it's a ranking algorithm. It doesn't
+[1:01:46] really matter you It doesn't matter how
+[1:01:47] much you feed into a ranking algorithm
+[1:01:49] algorithm, it is feeding out the outputs
+[1:01:51] of, you know, the 20, 30, 40, 50 videos
+[1:01:54] that are going to be consumed by
+[1:01:55] viewers, you know, that are right for
+[1:01:56] viewers. You know, in theory, it could
+[1:01:58] be 100 million videos uploaded a day,
+[1:02:00] and if, you know, 80 million of them are
+[1:02:02] AI slop. That's the question though.
+[1:02:04] Like, if they get good enough where
+[1:02:06] we're like, "Wow, it's not the novelty.
+[1:02:07] These are actually really good long-form
+[1:02:09] videos." then I get concerned, but
+[1:02:12] I don't think it's going to affect
+[1:02:14] things immediately, but
+[1:02:16] it's, you know, it feels like we're on
+[1:02:18] an iceberg that's shifting around a
+[1:02:19] little bit.
+[1:02:20] >> To me, it's similar to the TV
+[1:02:21] conversation that it's not just
+[1:02:22] algorithmic curation that's going to
+[1:02:24] need to happen. There's going to be need
+[1:02:26] to be some level of editorial curation
+[1:02:28] that happens on YouTube, I think.
+[1:02:30] If we get to 80 million videos a day,
+[1:02:32] >> Mhm.
+[1:02:33] >> which actually might come quicker than
+[1:02:34] we think.
+[1:02:35] >> Mhm.
+[1:02:35] >> Right? Like, if we're at 20 million
+[1:02:37] right now with what we just saw with AI
+[1:02:39] video, we might get to 100 million
+[1:02:41] videos a day very quickly. And that then
+[1:02:44] brings up the question of curation.
+[1:02:45] >> How does that word feel to you as a
+[1:02:47] YouTuber?
+[1:02:48] >> I love it.
+[1:02:49] >> You love it?
+[1:02:49] >> I think curation is a great thing that
+[1:02:51] happens. I think curators and
+[1:02:53] tastemakers have always been
+[1:02:56] high value for us in culture.
+[1:02:58] >> Can I make the kind of counterargument
+[1:03:00] though?
+[1:03:00] >> Please.
+[1:03:00] >> One of the things that made YouTube so
+[1:03:01] special is the no curation, the no
+[1:03:04] gatekeepers, the wild west of like, what
+[1:03:06] is getting clicked on and what is get
+[1:03:09] Like, I always think that's so
+[1:03:09] interesting where like, I used to say
+[1:03:11] like, "YouTube algorithm doesn't care
+[1:03:12] who your dad is."
+[1:03:13] >> Mhm.
+[1:03:13] >> You know, and that's not to talk down on
+[1:03:15] anyone that's, you know, made a career
+[1:03:16] in other areas, but like, you know, I
+[1:03:18] think naturally there's a lot of there's
+[1:03:20] a lot of like layers to it. It's like
+[1:03:22] this person likes it, puts it on. Like,
+[1:03:24] there was um I think his name was David
+[1:03:26] Peel. I'm maybe getting his name wrong,
+[1:03:28] but there was a radio host in the UK in
+[1:03:30] like the '70s and '80s. And like if you
+[1:03:32] think about all the biggest bands from
+[1:03:34] like that period of UK music and, you
+[1:03:38] know, The Smiths, Joy Division, all
+[1:03:39] these different bands. He just found
+[1:03:41] their like their their demo tape and was
+[1:03:43] like, "Wow, I'm putting this on." And
+[1:03:44] like
+[1:03:44] >> he birthed so many,
+[1:03:47] you know, musicians, which I think is
+[1:03:48] amazing, but he probably missed lots.
+[1:03:50] You know, he probably it was like, "Oh,
+[1:03:51] I missed that one. That would have been
+[1:03:52] great." And I think that the great thing
+[1:03:54] about algorithms is they are better at
+[1:03:56] not missing things. But when you put so
+[1:03:58] much volume in where it's a 100 million,
+[1:04:00] yeah, it it might get quite difficult
+[1:04:02] even for an algorithm to Yeah, and I I I
+[1:04:04] my career is a result of the lack of
+[1:04:06] curation, which which I love, but I
+[1:04:09] think there it's cyclical. That when you
+[1:04:10] get to that much volume, there has to
+[1:04:13] come back.
+[1:04:14] >> Mhm. I love love curation. What do you
+[1:04:16] think?
+[1:04:18] >> I'm torn. I agree with you that it's a
+[1:04:20] beautiful thing that it doesn't matter
+[1:04:22] who you are if you if you make something
+[1:04:25] good has the opportunity to be seen. I
+[1:04:26] don't think YouTube will lose that
+[1:04:27] though even amidst curation.
+[1:04:29] >> Yeah, those aren't mutually exclusive.
+[1:04:30] >> Yeah, I don't think they're mutually
+[1:04:31] exclusive. I think it's it's fine. You
+[1:04:33] know, Spotify we know has editorial
+[1:04:36] curation and actually I think that's
+[1:04:38] different. I think that's entirely
+[1:04:40] editorial.
+[1:04:41] >> lot of editorial, yeah.
+[1:04:42] >> But I don't think it's mutually
+[1:04:43] exclusive.
+[1:04:43] >> Kind of it goes back to almost like the
+[1:04:45] thing we talk about with shows versus
+[1:04:46] individual videos. Like they don't have
+[1:04:48] to be mutually exclusive. Both can work
+[1:04:50] in the future. But maybe historically
+[1:04:52] only one has worked, which is individual
+[1:04:54] videos. And
+[1:04:55] we're entering that new dawn.
+[1:04:57] >> Well, Paddy, thank you for coming on. I
+[1:04:58] love that this is an annual thing. Good
+[1:05:00] to have you back. The only prediction
+[1:05:03] that I feel like came true from last
+[1:05:05] year is that we all still do YouTube,
+[1:05:06] which is great. It's still a thing.
+[1:05:07] People still watch it. It's getting
+[1:05:09] bigger and bigger.
+[1:05:10] >> Yep. More people are creating for
+[1:05:11] YouTube.
+[1:05:11] >> Hopefully this continues to be an annual
+[1:05:13] thing and we don't get all replaced in
+[1:05:14] the next year.
+[1:05:15] >> [laughter]
+[1:05:16] >> Well, that's a good point. All right,
+[1:05:18] see you.
+[1:05:21] >> [music]

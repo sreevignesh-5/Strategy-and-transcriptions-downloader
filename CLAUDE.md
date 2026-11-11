@@ -17,6 +17,18 @@ Claude Code loads this file automatically at the start of a session when the fol
 
 **Channels:** every channel has its own folder in `channels/` (`nukeit/`, `thinkschool/`, ...). When the user gives a new channel, copy `channels/_template/` to `channels/<channel-name>/`, fill its README, add a row to `channels/README.md`, and keep all of that channel's files inside its folder. Shared tools stay in `tools/`, shared docs in `docs/`. **When the user wants a new channel's transcripts, research skill or script skill, follow `docs/NEW_CHANNEL_PIPELINE.md` end to end** (transcripts, decode with `channel-strategy-brain`, `tools/new_channel_skills.py`, build, 2-pattern test, `channels/skills_registry.json`, `build_snapshots.py`, `build_zip.py`, save, send the zip). The user only gives the channel and its link.
 
+**Where new work goes (user rule, 11 Nov 2026).** Three top-level folders, each with its own README rules, template and index:
+- `Strategy/`: every piece of strategy work (positioning, pillars, growth plans, competitor and market research, expert playbooks). When strategy work is done, **only this folder grows**. New work goes in `Strategy/<scope>/<YYYY-MM-DD>_<short-name>/` (copy `Strategy/_template/`), plus one row in the index in `Strategy/README.md`.
+- `Operations/`: execution and operational plans that carry out a strategy (calendars, checklists, SOPs, roles, trackers). Copy `Operations/_template/`.
+- `Automations/`: content automations, run from there (`python Automations/<name>/run.py`). Copy `Automations/_template/`. Scripts find the repo with `Automations/_shared/repo_context.py`.
+
+Channel raw material (transcripts, briefs, scripts, channel numbers) still goes in `channels/<channel>/`.
+
+**The repo must work under any owner or name (user rule, 11 Nov 2026).**
+- Use relative links in docs.
+- Never type the owner name, the repo name or a computer's folder path in code or workflows. Use `repo_context.py` in scripts, and `${{ github.repository }}` in workflows.
+- Find the remote with `git remote get-url origin`.
+
 ## 1. What this repo is
 
 This is the cloud home of one person's content-strategy work, so the work survives when local files are cleaned up and can be picked up from any computer or Claude account.
@@ -35,6 +47,8 @@ This is the cloud home of one person's content-strategy work, so the work surviv
 The user is not technical and does not use Git. **You (Claude) handle all Git and setup work for them**, explain things in very simple words, and guide them step by step.
 
 **Where things are** (the full map is in `docs/MASTER_GUIDE.md` Part 2):
+- `Strategy/`: all strategy work, one dated folder per strategy, with an index in `Strategy/README.md`. The first one is `Strategy/nukeit/2026-11-11_growth-strategy/`: the NukeIt growth plan and the competitor map (HTML), the research reports, data and sources.
+- `Operations/` (execution and operational plans) and `Automations/` (content automations): set up on 11 Nov 2026, empty until we need them.
 - `channels/nukeit/briefs/`: the long-form and reels briefs (HTML). Older versions are in `channels/nukeit/briefs/archive/`.
 - `channels/nukeit/playbook/`: the scripting playbook, the long-form decode notes and the mission page (`nukeit_mission_page.html`). Epaphra's mission page: `channels/epaphraa/playbook/epaphra_mission_page.html`. Kallaway's: `channels/kallaway/playbook/kallaway_mission_page.html`.
 - `channels/<ch>/research/skill_decode/`: the word-by-word forensics of every transcript and the verification logs behind the skills. `docs/skill_build_log/`: how the skills were built (`test_runs.md`: the end-to-end tests).
@@ -80,6 +94,7 @@ These import lines load the notes into every session, even when auto-memory is o
 @docs/claude_memory/nukeit-scripting-playbook.md
 @docs/claude_memory/nukeit-github-repo.md
 @docs/claude_memory/thinkschool-research.md
+@docs/claude_memory/repo-folders.md
 
 ## 3. How the user wants work delivered (learned from their corrections)
 
@@ -94,6 +109,8 @@ These import lines load the notes into every session, even when auto-memory is o
 - **New deliverable type, new page:** e.g. the reels brief is separate from the long-form brief.
 - **When the user rewrites text:** apply their version, fix only spelling and facts, and say exactly what you changed.
 - **Never** reproduce song lyrics. Never write stock "buy" calls; add "not investment advice" where money is discussed.
+- **Folders by kind of work (11 Nov 2026):** strategy in `Strategy/`, execution and operational plans in `Operations/`, content automations in `Automations/`. Strategy work grows only `Strategy/`. See "Where new work goes" at the top.
+- **Owner-proof repo (11 Nov 2026):** everything must keep working if the repo is renamed or moves to another owner. Use relative links, no typed owner or repo names in code or workflows, and `Automations/_shared/repo_context.py` for paths.
 
 ### Working style
 - **Big work** (topics, briefs, research, decodes):
@@ -181,7 +198,14 @@ These import lines load the notes into every session, even when auto-memory is o
 
   `.gitignore` already blocks most of these.
 - **Before deleting local files or caches:** confirm the work is pushed (`git status` clean, nothing ahead of `origin/main`), show the user the exact list, and wait for a clear yes. Follow section 7.
-- Remote: `https://github.com/sreevignesh5/Strategy-and-transcriptions-downloader` (private). Branch: `main`. (Renamed from `Nuke-strategy-and-transcriptions-downloader` on 10 Nov 2026; old URLs redirect. In an old clone run `git remote set-url origin https://github.com/sreevignesh5/Strategy-and-transcriptions-downloader`.)
+- **Remote:** never assume it. Run `git remote get-url origin`, or `python Automations/_shared/repo_context.py` for the owner, name, address and branch.
+  - On 11 Nov 2026 it was `https://github.com/sreevignesh5/Strategy-and-transcriptions-downloader` (private), branch `main`.
+  - It was renamed from `Nuke-strategy-and-transcriptions-downloader` on 10 Nov 2026.
+- **If the repo is renamed or moves to a new owner:**
+  - GitHub redirects the old address.
+  - In each clone, still run `git remote set-url origin <new address>` once.
+  - Re-add any repository secrets (for example `APIFY_TOKEN`) if they did not move.
+  - Nothing else needs changing: links are relative and scripts find the repo by themselves.
 
 ### Published pages (claude.ai artifacts)
 - The links in README "Live pages" belong to the ORIGINAL Claude account: long-form `https://claude.ai/artifact/3SnHc6sWvrtTCShXUDquBR` and reels `https://claude.ai/artifact/SDTHyRgXJN3i74oycje1iA`. Other accounts cannot update them.

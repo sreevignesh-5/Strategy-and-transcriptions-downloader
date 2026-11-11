@@ -1,5 +1,6 @@
 - [NukeIt project context](nukeit-project-context.md) - Tamil channel NukeIt: what we're building, where briefs, research and data live, how to republish a brief from a new account
 - [NukeIt deliverable preferences](nukeit-deliverable-preferences.md) - voice, length, brief and script formats, titles, openings, speakers, no dashes/emojis, never delete audio/vocals
 - [NukeIt scripting playbook](nukeit-scripting-playbook.md) - decoded hook/knot/payoff/CTA formula + path to full 10.6K-word playbook; read before writing scripts
-- [NukeIt GitHub repo](nukeit-github-repo.md) - all work is in private repo sreevignesh5/Strategy-and-transcriptions-downloader; push after EVERY change incl. chat copies (tools/export_chat.py); channels/ folders; docs/claude_memory is the master copy; keep audio/vocals
+- [NukeIt GitHub repo](nukeit-github-repo.md) - all work is in the user's private repo (address: git remote get-url origin); push after EVERY change incl. chat copies (tools/export_chat.py); channels/ folders; docs/claude_memory is the master copy; keep audio/vocals
 - [Think School research](thinkschool-research.md) - 199 Think School transcripts + analysis, which file to start with, the research-engine goal, missing #164
+- [Repo folders](repo-folders.md) - Strategy/ (all strategy, only it grows), Operations/ (execution plans), Automations/ (content automations, repo_context.py); repo must work under any owner or name

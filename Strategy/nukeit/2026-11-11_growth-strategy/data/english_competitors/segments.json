@@ -1,0 +1,522 @@
+{
+ "thinkschool": {
+  "n": 101,
+  "median_views": 768000,
+  "decline": {
+   "n": 24,
+   "median_x": 1.15
+  },
+  "rise": {
+   "n": 20,
+   "median_x": 0.84
+  },
+  "neither": {
+   "n": 57,
+   "median_x": 0.99
+  },
+  "india": {
+   "n": 36,
+   "median_x": 1.07
+  },
+  "not_india": {
+   "n": 65,
+   "median_x": 0.98
+  },
+  "question": {
+   "n": 63,
+   "median_x": 1.24
+  },
+  "no_question": {
+   "n": 38,
+   "median_x": 0.9
+  },
+  "series_news": {
+   "n": 0,
+   "median_x": null
+  },
+  "non_series": {
+   "n": 101,
+   "median_x": 1.0
+  },
+  "short_le30": {
+   "n": 71,
+   "median_x": 1.3
+  },
+  "long_gt45": {
+   "n": 28,
+   "median_x": 0.66
+  },
+  "brand_in_title_caps": {
+   "n": 0,
+   "median_x": null
+  }
+ },
+ "aevytv": {
+  "n": 14,
+  "median_views": 805500.0,
+  "decline": {
+   "n": 1,
+   "median_x": 0.11
+  },
+  "rise": {
+   "n": 1,
+   "median_x": 0.84
+  },
+  "neither": {
+   "n": 12,
+   "median_x": 1.17
+  },
+  "india": {
+   "n": 7,
+   "median_x": 1.18
+  },
+  "not_india": {
+   "n": 7,
+   "median_x": 0.69
+  },
+  "question": {
+   "n": 2,
+   "median_x": 0.64
+  },
+  "no_question": {
+   "n": 12,
+   "median_x": 1.01
+  },
+  "series_news": {
+   "n": 0,
+   "median_x": null
+  },
+  "non_series": {
+   "n": 14,
+   "median_x": 1.0
+  },
+  "short_le30": {
+   "n": 13,
+   "median_x": 1.16
+  },
+  "long_gt45": {
+   "n": 1,
+   "median_x": 0.11
+  },
+  "brand_in_title_caps": {
+   "n": 0,
+   "median_x": null
+  }
+ },
+ "fulldisclosure": {
+  "n": 11,
+  "median_views": 313000,
+  "decline": {
+   "n": 1,
+   "median_x": 0.62
+  },
+  "rise": {
+   "n": 2,
+   "median_x": 0.47
+  },
+  "neither": {
+   "n": 8,
+   "median_x": 1.14
+  },
+  "india": {
+   "n": 6,
+   "median_x": 1.05
+  },
+  "not_india": {
+   "n": 5,
+   "median_x": 0.62
+  },
+  "question": {
+   "n": 5,
+   "median_x": 0.62
+  },
+  "no_question": {
+   "n": 6,
+   "median_x": 1.22
+  },
+  "series_news": {
+   "n": 0,
+   "median_x": null
+  },
+  "non_series": {
+   "n": 11,
+   "median_x": 1.0
+  },
+  "short_le30": {
+   "n": 9,
+   "median_x": 1.0
+  },
+  "long_gt45": {
+   "n": 0,
+   "median_x": null
+  },
+  "brand_in_title_caps": {
+   "n": 0,
+   "median_x": null
+  }
+ },
+ "backstage": {
+  "n": 83,
+  "median_views": 67000,
+  "decline": {
+   "n": 18,
+   "median_x": 1.63
+  },
+  "rise": {
+   "n": 19,
+   "median_x": 0.82
+  },
+  "neither": {
+   "n": 46,
+   "median_x": 0.94
+  },
+  "india": {
+   "n": 71,
+   "median_x": 0.9
+  },
+  "not_india": {
+   "n": 12,
+   "median_x": 1.43
+  },
+  "question": {
+   "n": 63,
+   "median_x": 1.03
+  },
+  "no_question": {
+   "n": 20,
+   "median_x": 0.9
+  },
+  "series_news": {
+   "n": 32,
+   "median_x": 0.83
+  },
+  "non_series": {
+   "n": 51,
+   "median_x": 1.21
+  },
+  "short_le30": {
+   "n": 77,
+   "median_x": 1.01
+  },
+  "long_gt45": {
+   "n": 6,
+   "median_x": 0.49
+  },
+  "brand_in_title_caps": {
+   "n": 0,
+   "median_x": null
+  }
+ },
+ "anuragbansal": {
+  "n": 39,
+  "median_views": 83000,
+  "decline": {
+   "n": 2,
+   "median_x": 1.14
+  },
+  "rise": {
+   "n": 6,
+   "median_x": 0.94
+  },
+  "neither": {
+   "n": 31,
+   "median_x": 1.24
+  },
+  "india": {
+   "n": 12,
+   "median_x": 1.39
+  },
+  "not_india": {
+   "n": 27,
+   "median_x": 0.96
+  },
+  "question": {
+   "n": 16,
+   "median_x": 1.18
+  },
+  "no_question": {
+   "n": 23,
+   "median_x": 1.0
+  },
+  "series_news": {
+   "n": 0,
+   "median_x": null
+  },
+  "non_series": {
+   "n": 39,
+   "median_x": 1.0
+  },
+  "short_le30": {
+   "n": 39,
+   "median_x": 1.0
+  },
+  "long_gt45": {
+   "n": 0,
+   "median_x": null
+  },
+  "brand_in_title_caps": {
+   "n": 0,
+   "median_x": null
+  }
+ },
+ "offangle": {
+  "n": 49,
+  "median_views": 17000,
+  "decline": {
+   "n": 15,
+   "median_x": 2.94
+  },
+  "rise": {
+   "n": 2,
+   "median_x": 1.06
+  },
+  "neither": {
+   "n": 32,
+   "median_x": 0.71
+  },
+  "india": {
+   "n": 30,
+   "median_x": 0.97
+  },
+  "not_india": {
+   "n": 19,
+   "median_x": 1.12
+  },
+  "question": {
+   "n": 22,
+   "median_x": 0.85
+  },
+  "no_question": {
+   "n": 27,
+   "median_x": 1.18
+  },
+  "series_news": {
+   "n": 0,
+   "median_x": null
+  },
+  "non_series": {
+   "n": 49,
+   "median_x": 1.0
+  },
+  "short_le30": {
+   "n": 49,
+   "median_x": 1.0
+  },
+  "long_gt45": {
+   "n": 0,
+   "median_x": null
+  },
+  "brand_in_title_caps": {
+   "n": 0,
+   "median_x": null
+  }
+ },
+ "howmoneyworks": {
+  "n": 54,
+  "median_views": 893500.0,
+  "decline": {
+   "n": 10,
+   "median_x": 1.0
+  },
+  "rise": {
+   "n": 3,
+   "median_x": 1.12
+  },
+  "neither": {
+   "n": 41,
+   "median_x": 0.92
+  },
+  "india": {
+   "n": 0,
+   "median_x": null
+  },
+  "not_india": {
+   "n": 54,
+   "median_x": 1.0
+  },
+  "question": {
+   "n": 25,
+   "median_x": 0.9
+  },
+  "no_question": {
+   "n": 29,
+   "median_x": 1.06
+  },
+  "series_news": {
+   "n": 0,
+   "median_x": null
+  },
+  "non_series": {
+   "n": 54,
+   "median_x": 1.0
+  },
+  "short_le30": {
+   "n": 54,
+   "median_x": 1.0
+  },
+  "long_gt45": {
+   "n": 0,
+   "median_x": null
+  },
+  "brand_in_title_caps": {
+   "n": 0,
+   "median_x": null
+  }
+ },
+ "modernmba": {
+  "n": 15,
+  "median_views": 304000,
+  "decline": {
+   "n": 6,
+   "median_x": 1.56
+  },
+  "rise": {
+   "n": 4,
+   "median_x": 1.0
+  },
+  "neither": {
+   "n": 5,
+   "median_x": 0.56
+  },
+  "india": {
+   "n": 0,
+   "median_x": null
+  },
+  "not_india": {
+   "n": 15,
+   "median_x": 1.0
+  },
+  "question": {
+   "n": 0,
+   "median_x": null
+  },
+  "no_question": {
+   "n": 15,
+   "median_x": 1.0
+  },
+  "series_news": {
+   "n": 0,
+   "median_x": null
+  },
+  "non_series": {
+   "n": 15,
+   "median_x": 1.0
+  },
+  "short_le30": {
+   "n": 2,
+   "median_x": 0.5
+  },
+  "long_gt45": {
+   "n": 5,
+   "median_x": 2.01
+  },
+  "brand_in_title_caps": {
+   "n": 0,
+   "median_x": null
+  }
+ },
+ "companyman": {
+  "n": 52,
+  "median_views": 143500.0,
+  "decline": {
+   "n": 30,
+   "median_x": 1.16
+  },
+  "rise": {
+   "n": 5,
+   "median_x": 0.72
+  },
+  "neither": {
+   "n": 17,
+   "median_x": 0.8
+  },
+  "india": {
+   "n": 0,
+   "median_x": null
+  },
+  "not_india": {
+   "n": 52,
+   "median_x": 1.0
+  },
+  "question": {
+   "n": 29,
+   "median_x": 1.19
+  },
+  "no_question": {
+   "n": 23,
+   "median_x": 0.72
+  },
+  "series_news": {
+   "n": 0,
+   "median_x": null
+  },
+  "non_series": {
+   "n": 52,
+   "median_x": 1.0
+  },
+  "short_le30": {
+   "n": 52,
+   "median_x": 1.0
+  },
+  "long_gt45": {
+   "n": 0,
+   "median_x": null
+  },
+  "brand_in_title_caps": {
+   "n": 0,
+   "median_x": null
+  }
+ },
+ "johnnyharris": {
+  "n": 18,
+  "median_views": 3550000.0,
+  "decline": {
+   "n": 1,
+   "median_x": 0.73
+  },
+  "rise": {
+   "n": 1,
+   "median_x": 1.83
+  },
+  "neither": {
+   "n": 16,
+   "median_x": 1.0
+  },
+  "india": {
+   "n": 1,
+   "median_x": 0.82
+  },
+  "not_india": {
+   "n": 17,
+   "median_x": 1.04
+  },
+  "question": {
+   "n": 1,
+   "median_x": 2.23
+  },
+  "no_question": {
+   "n": 17,
+   "median_x": 0.96
+  },
+  "series_news": {
+   "n": 0,
+   "median_x": null
+  },
+  "non_series": {
+   "n": 18,
+   "median_x": 1.0
+  },
+  "short_le30": {
+   "n": 2,
+   "median_x": 0.79
+  },
+  "long_gt45": {
+   "n": 8,
+   "median_x": 1.04
+  },
+  "brand_in_title_caps": {
+   "n": 0,
+   "median_x": null
+  }
+ }
+}

@@ -21,7 +21,7 @@ Use this when the only computer available has an AMD graphics card. On Windows, 
    - Template: **RunPod PyTorch**. Disk: 30 GB is enough.
    - Click Deploy, then **Connect, then Jupyter Lab**.
 5. **Upload:**
-   - In Jupyter, open a Terminal and run `git clone https://github.com/sreevignesh5/Strategy-and-transcriptions-downloader repo`.
+   - In Jupyter, open a Terminal and run `git clone <repo address> repo`. To get the address, run `git remote get-url origin` in your own copy of the repo. On 11 Nov 2026 it was https://github.com/sreevignesh5/Strategy-and-transcriptions-downloader.
    - The repo is private, so GitHub asks you to sign in. Use a personal access token you create on GitHub (Settings, then Developer settings, then Fine-grained token, read and write access to this one repo). You type it yourself; never paste it into a chat.
    - Drag your audio zip into Jupyter, then run `cd repo && mkdir -p work/<name> && unzip ../audio.zip -d work/<name>/`.
 6. **Run:** `bash tools/cloud_gpu/run_cloud.sh <name>` (normal mode; batched mode lost words on Tamil in testing). On an RTX 4090, 15 hours of audio takes about 1.5 to 2 hours.
@@ -38,7 +38,7 @@ Use this when the only computer available has an AMD graphics card. On Windows, 
   1. colab.research.google.com, then New notebook.
   2. Runtime, then Change runtime type, then **T4 GPU**.
   3. Upload the audio zip with the Files panel.
-  4. In a cell: `!git clone https://github.com/sreevignesh5/Strategy-and-transcriptions-downloader repo` (sign in as above).
+  4. In a cell: `!git clone <repo address> repo` (the same address as in Option A; sign in as above).
   5. Then: `!cd repo && mkdir -p work/<name> && unzip -q /content/audio.zip -d work/<name>/ && bash tools/cloud_gpu/run_cloud.sh <name>`
   6. Download `repo/work/<name>/results.zip`.
 - Don't pay for Colab Pro just for this. At $10 a month it is over the per-run budget; RunPod is cheaper for one-off runs.

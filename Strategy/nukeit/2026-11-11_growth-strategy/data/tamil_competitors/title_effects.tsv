@@ -1,0 +1,19 @@
+scope	feature	n_with	median_ratio_with	n_without	median_ratio_without	share_of_top_quartile_with_feature
+all 17 channels	tamil_script	387	1.01	253	0.98	0.59
+all 17 channels	question_mark	262	0.99	378	1.02	0.4
+all 17 channels	digit	273	0.98	367	1.01	0.39
+all 17 channels	money_unit	61	1.09	579	0.99	0.11
+all 17 channels	emoji	187	0.99	453	1.0	0.3
+all 17 channels	secret/truth/dark/real words	100	1.2	540	0.98	0.18
+all 17 channels	rise/fall/failed/destroyed	49	1.02	591	0.99	0.11
+all 17 channels	how much/profit/earn	23	1.0	617	1.0	0.04
+all 17 channels	vs	29	0.82	611	1.01	0.04
+in-niche only	tamil_script	180	0.99	180	1.03	0.4
+in-niche only	question_mark	144	0.95	216	1.08	0.36
+in-niche only	digit	199	0.99	161	1.02	0.49
+in-niche only	money_unit	45	0.89	315	1.0	0.16
+in-niche only	emoji	77	0.97	283	1.0	0.26
+in-niche only	secret/truth/dark/real words	52	1.28	308	0.98	0.17
+in-niche only	rise/fall/failed/destroyed	41	1.1	319	1.0	0.19
+in-niche only	how much/profit/earn	22	1.01	338	1.0	0.07
+in-niche only	vs	15	0.65	345	1.01	0.03

@@ -12,7 +12,7 @@ This guide assumes you know nothing about GitHub or coding. Follow it step by st
   2. **To work from anywhere.** Any computer or any Claude account can pick up exactly where we stopped.
   3. **To keep a safe backup** with full history. Every saved change can be brought back.
 - **Who can see it?** Only you. It is a **private** repo, so only people you invite can open it.
-- **Where is it?** https://github.com/sreevignesh5/Strategy-and-transcriptions-downloader
+- **Where is it?** On 11 Nov 2026: https://github.com/sreevignesh5/Strategy-and-transcriptions-downloader. If it is ever renamed or moved to a new owner, GitHub redirects this old address, and Claude can show the current one with `git remote get-url origin`. Nothing inside the repo depends on the address.
 
 ---
 
@@ -83,6 +83,13 @@ That's it. From now on, ask in plain words. For example: "write a reel script on
 Strategy-and-transcriptions-downloader/
 ├── README.md              short front page
 ├── CLAUDE.md              rules Claude reads automatically (how to behave)
+├── Strategy/              ALL strategy work: one dated folder per strategy + an index (README.md)
+│   ├── _template/         copy this for a new strategy
+│   └── nukeit/2026-11-11_growth-strategy/  growth plan + competitor map (HTML), research, data, sources
+├── Operations/            execution and operational plans (empty until needed; README + _template)
+├── Automations/           content automations, run from here (empty until needed)
+│   ├── _template/         copy this for a new automation (README + run.py)
+│   └── _shared/repo_context.py  finds the repo's folder, owner and name at run time
 ├── docs/
 │   ├── MASTER_GUIDE.md    this file
 │   ├── STARTER_PROMPTS.md copy-paste prompts
@@ -94,7 +101,7 @@ Strategy-and-transcriptions-downloader/
 ├── docs/NEW_CHANNEL_PIPELINE.md   new channel: transcripts to finished skills (one prompt: STARTER_PROMPTS Prompt 15)
 ├── channels/skills_registry.json  every channel and its skills (the build tools read it)
 ├── tools/new_channel_skills.py    starts a new channel's skills; tools/skill_kit/ holds the shared skill tools
-├── channels/              one folder per channel (all strategy lives here)
+├── channels/              one folder per channel (transcripts, briefs, scripts, data, decodes)
 │   ├── nukeit/
 │   │   ├── briefs/            long-form brief + reels brief (HTML pages)
 │   │   │   └── archive/       older brief versions (long-form v1)

@@ -1,0 +1,795 @@
+{
+ "thinkschool": [
+  {
+   "id": "tCMzkJxBM5c",
+   "title": "$15 Trillion Money-Making Machine | How BlackRock Became Too Powerful to Ignore",
+   "views": 5400000,
+   "x_median": 7.03,
+   "dur_min": 20.1,
+   "approx_date": "2026-09-11"
+  },
+  {
+   "id": "U4Kvm8Zt-RU",
+   "title": "Saudi’s Dream Turned Into a Nightmare | How Billions Were Spent Chasing an Impossible City",
+   "views": 3800000,
+   "x_median": 4.95,
+   "dur_min": 16.7,
+   "approx_date": "2026-09-11"
+  },
+  {
+   "id": "WcckBmkauBQ",
+   "title": "The Dirty AI lie : How the GREATEST bet in human history started to crack in June 2026?",
+   "views": 3600000,
+   "x_median": 4.69,
+   "dur_min": 20.9,
+   "approx_date": "2026-07-11"
+  },
+  {
+   "id": "e1cwjeP5Ofs",
+   "title": "India's Biggest Economic Threat | Why Jaishankar Is Warning Every Indian About the 4F Crisis?",
+   "views": 2800000,
+   "x_median": 3.65,
+   "dur_min": 16.6,
+   "approx_date": "2026-10-14"
+  },
+  {
+   "id": "0MDuF2Pn2TQ",
+   "title": "12 Years of BJP: Progress or Propaganda? | India’s Rise Comes at What Cost?",
+   "views": 2400000,
+   "x_median": 3.12,
+   "dur_min": 82.1,
+   "approx_date": "2026-09-11"
+  },
+  {
+   "id": "ky6jesFvIqY",
+   "title": "Elon Musk & Dario’s Final Warning | Why the AI Race Is Getting Dangerously Out of Control?",
+   "views": 2300000,
+   "x_median": 2.99,
+   "dur_min": 19.2,
+   "approx_date": "2026-10-11"
+  },
+  {
+   "id": "BZv_N4I_THQ",
+   "title": "How to SELL ANYTHING to ANYONE? | The Cold Calling Masterclass | Saad Khaja",
+   "views": 2300000,
+   "x_median": 2.99,
+   "dur_min": 67.6,
+   "approx_date": "2026-09-11"
+  },
+  {
+   "id": "MGRTpIyJRIk",
+   "title": "Democracy Is Being Manipulated? | Why India’s Voter List Has Triggered Nationwide Protests?",
+   "views": 2200000,
+   "x_median": 2.86,
+   "dur_min": 21.4,
+   "approx_date": "2026-10-11"
+  }
+ ],
+ "aevytv": [
+  {
+   "id": "-VPYbJxPvzY",
+   "title": "Why Delhi Can't Fix It's Air Pollution",
+   "views": 2600000,
+   "x_median": 3.23,
+   "dur_min": 20.2,
+   "approx_date": "2025-12-11"
+  },
+  {
+   "id": "8YdAAYPfwnI",
+   "title": "We went to Germany to see if it is really Dying",
+   "views": 1380713,
+   "x_median": 1.71,
+   "dur_min": 24.6,
+   "approx_date": "2026-10-21"
+  },
+  {
+   "id": "4tXPfdbJOQc",
+   "title": "What Psychedelic Drugs ACTUALLY Do To Your Brain",
+   "views": 1000000,
+   "x_median": 1.24,
+   "dur_min": 28.8,
+   "approx_date": "2026-09-11"
+  },
+  {
+   "id": "YsbasckKbyA",
+   "title": "The Dumb Design Of Indian Cities",
+   "views": 1000000,
+   "x_median": 1.24,
+   "dur_min": 24.4,
+   "approx_date": "2026-06-11"
+  },
+  {
+   "id": "uKogHkImQnw",
+   "title": "Why Indians are still OBSESSED with white skin",
+   "views": 1000000,
+   "x_median": 1.24,
+   "dur_min": 25.4,
+   "approx_date": "2026-01-11"
+  },
+  {
+   "id": "_QRNDItGI9E",
+   "title": "I Investigated Ozempic: The Good, the Bad, and the Lies...",
+   "views": 1000000,
+   "x_median": 1.24,
+   "dur_min": 24.8,
+   "approx_date": "2025-12-11"
+  },
+  {
+   "id": "Ky4d6rLbOKE",
+   "title": "Yes, people are leaving Keralam, but the reason might surprise you",
+   "views": 952000,
+   "x_median": 1.18,
+   "dur_min": 23.7,
+   "approx_date": "2026-10-31"
+  },
+  {
+   "id": "Ou8Mj-lxd2Y",
+   "title": "Is North India Stealing from South India? | Delimitation Explained",
+   "views": 934000,
+   "x_median": 1.16,
+   "dur_min": 25.6,
+   "approx_date": "2026-03-11"
+  }
+ ],
+ "fulldisclosure": [
+  {
+   "id": "as3xcoWkk4M",
+   "title": "Why Living In India Is Impossible Now",
+   "views": 899000,
+   "x_median": 2.87,
+   "dur_min": 21.8,
+   "approx_date": "2026-02-11"
+  },
+  {
+   "id": "nqNmvM9SKsI",
+   "title": "They DONT Want You To Understand Taxes. That’s The Point.",
+   "views": 535000,
+   "x_median": 1.71,
+   "dur_min": 21.1,
+   "approx_date": "2026-05-11"
+  },
+  {
+   "id": "iA2-IxxAEIE",
+   "title": "Why Day Trading Is (Almost) Always A Bad Idea",
+   "views": 390000,
+   "x_median": 1.25,
+   "dur_min": 20.2,
+   "approx_date": "2026-04-11"
+  },
+  {
+   "id": "4AUkgPQ3NAU",
+   "title": "I Investigated India’s Richest People. Something Does Not Add Up…",
+   "views": 373000,
+   "x_median": 1.19,
+   "dur_min": 14.7,
+   "approx_date": "2026-05-11"
+  },
+  {
+   "id": "lb4PSWzgvrY",
+   "title": "How Are Medicines So Cheap In India?",
+   "views": 342000,
+   "x_median": 1.09,
+   "dur_min": 35.1,
+   "approx_date": "2026-10-11"
+  },
+  {
+   "id": "-baPVVWr-PA",
+   "title": "Are Indian Lawyers Exploited? | Short Film",
+   "views": 313000,
+   "x_median": 1.0,
+   "dur_min": 24.5,
+   "approx_date": "2026-03-11"
+  },
+  {
+   "id": "6Z1G4w2RGbI",
+   "title": "Did India Fake Its Economic Success Story?",
+   "views": 193000,
+   "x_median": 0.62,
+   "dur_min": 21.8,
+   "approx_date": "2026-07-11"
+  },
+  {
+   "id": "ltpgW6hqxgQ",
+   "title": "Is Reservation Killing Careers?",
+   "views": 194000,
+   "x_median": 0.62,
+   "dur_min": 22.9,
+   "approx_date": "2025-12-11"
+  }
+ ],
+ "backstage": [
+  {
+   "id": "AKylomlPymY",
+   "title": "Why is Aman Gupta’s Boat Failing? - Indian Startups News 307",
+   "views": 1000000,
+   "x_median": 14.93,
+   "dur_min": 10.1,
+   "approx_date": "2026-04-11"
+  },
+  {
+   "id": "cBjIBmyFBvM",
+   "title": "Why Indian Beauty Brands are Failing?",
+   "views": 773000,
+   "x_median": 11.54,
+   "dur_min": 14.9,
+   "approx_date": "2025-12-11"
+  },
+  {
+   "id": "SEGJ-fHEWO0",
+   "title": "Why Zerodha and Groww are pivoting to 'Wealth Management'?",
+   "views": 443000,
+   "x_median": 6.61,
+   "dur_min": 15.4,
+   "approx_date": "2026-09-11"
+  },
+  {
+   "id": "mM1HvvAGxEI",
+   "title": "How Ola Cabs Lost 99% of its Valuation?",
+   "views": 296000,
+   "x_median": 4.42,
+   "dur_min": 11.4,
+   "approx_date": "2026-10-11"
+  },
+  {
+   "id": "Ql2oW3FqAsg",
+   "title": "Why are 'Used-Car Startups' Failing in India?",
+   "views": 254000,
+   "x_median": 3.79,
+   "dur_min": 10.6,
+   "approx_date": "2026-07-11"
+  },
+  {
+   "id": "xAJ7T4G5TVo",
+   "title": "Why is Sugar Cosmetics Failing? - Indian Startups News 329",
+   "views": 248000,
+   "x_median": 3.7,
+   "dur_min": 11.2,
+   "approx_date": "2026-10-11"
+  },
+  {
+   "id": "fb-XpOwx0i0",
+   "title": "How Snapdeal Became IRRELEVANT?",
+   "views": 220000,
+   "x_median": 3.28,
+   "dur_min": 10.5,
+   "approx_date": "2026-01-11"
+  },
+  {
+   "id": "efewRRClOYs",
+   "title": "Why SoftBank doesn't like India anymore?",
+   "views": 211000,
+   "x_median": 3.15,
+   "dur_min": 11.0,
+   "approx_date": "2026-04-11"
+  }
+ ],
+ "anuragbansal": [
+  {
+   "id": "wBMUyKGgKO8",
+   "title": "How Milky Mist Built a ₹11,000 Crore Dairy Business Without Selling Milk",
+   "views": 1000000,
+   "x_median": 12.05,
+   "dur_min": 14.1,
+   "approx_date": "2026-09-11"
+  },
+  {
+   "id": "7KWX8BjBpi8",
+   "title": "Why Toyota Sells Maruti Cars Instead of Making Its Own",
+   "views": 543000,
+   "x_median": 6.54,
+   "dur_min": 8.4,
+   "approx_date": "2026-03-11"
+  },
+  {
+   "id": "M-Pk-mIkBEo",
+   "title": "Colour Is Free. So Why Do Brands Pay This Company Millions?",
+   "views": 328000,
+   "x_median": 3.95,
+   "dur_min": 13.9,
+   "approx_date": "2026-05-11"
+  },
+  {
+   "id": "3imUr4zJxUg",
+   "title": "Same Product, Different MRP: The Truth About Pricing in India",
+   "views": 298000,
+   "x_median": 3.59,
+   "dur_min": 11.7,
+   "approx_date": "2026-02-11"
+  },
+  {
+   "id": "UjfBn6irrPk",
+   "title": "Nvidia's Biggest Customers Are Leaving: Why Did Nvidia Spend $12.9 Billion on a FREE Website?",
+   "views": 283000,
+   "x_median": 3.41,
+   "dur_min": 13.3,
+   "approx_date": "2026-09-11"
+  },
+  {
+   "id": "1Sg_lTFKE48",
+   "title": "Why Everyone Is Wearing This Watch With No Display Screen?",
+   "views": 274000,
+   "x_median": 3.3,
+   "dur_min": 13.6,
+   "approx_date": "2026-06-11"
+  },
+  {
+   "id": "GmOE3UxiTjM",
+   "title": "How Birla Spent ₹10,000 Crore to Shake Asian Paints in Just 2 Years",
+   "views": 238000,
+   "x_median": 2.87,
+   "dur_min": 16.0,
+   "approx_date": "2026-09-11"
+  },
+  {
+   "id": "vw4L5sbC7LY",
+   "title": "Why is Protein Powder Getting So Expensive?",
+   "views": 217000,
+   "x_median": 2.61,
+   "dur_min": 13.9,
+   "approx_date": "2026-10-11"
+  }
+ ],
+ "offangle": [
+  {
+   "id": "vW3nqfSuZ6k",
+   "title": "The End Of Bewakoof  | Business Case Study",
+   "views": 659000,
+   "x_median": 38.76,
+   "dur_min": 11.5,
+   "approx_date": "2026-02-11"
+  },
+  {
+   "id": "k8sVl1uRjKo",
+   "title": "Claude AI Just Destroyed the IT Industry in a Week",
+   "views": 440000,
+   "x_median": 25.88,
+   "dur_min": 12.5,
+   "approx_date": "2026-05-11"
+  },
+  {
+   "id": "ZHekPacxP5s",
+   "title": "How Corporate Jobs Are Destroying Marriages in India",
+   "views": 354000,
+   "x_median": 20.82,
+   "dur_min": 11.1,
+   "approx_date": "2025-12-11"
+  },
+  {
+   "id": "0WlRS1xBh9g",
+   "title": "BBQ Nation: From ₹6,500 Crore to a Massive Downfall | BBQN Business Case Study",
+   "views": 183000,
+   "x_median": 10.76,
+   "dur_min": 12.1,
+   "approx_date": "2026-08-11"
+  },
+  {
+   "id": "d7qffeSw8ek",
+   "title": "The Well Deserved Downfall of Dubai",
+   "views": 120000,
+   "x_median": 7.06,
+   "dur_min": 9.9,
+   "approx_date": "2026-04-11"
+  },
+  {
+   "id": "OkMM7M8hLLk",
+   "title": "The DownFall of Lahori Zeera | Business Case Study",
+   "views": 103000,
+   "x_median": 6.06,
+   "dur_min": 11.0,
+   "approx_date": "2026-06-11"
+  },
+  {
+   "id": "N9zenNvPjX0",
+   "title": "The End of Goa?",
+   "views": 97000,
+   "x_median": 5.71,
+   "dur_min": 12.2,
+   "approx_date": "2025-12-11"
+  },
+  {
+   "id": "1YRqt5HjPLk",
+   "title": "End of Subway? | Business Case Study",
+   "views": 95000,
+   "x_median": 5.59,
+   "dur_min": 13.8,
+   "approx_date": "2026-07-11"
+  }
+ ],
+ "howmoneyworks": [
+  {
+   "id": "QmWyQ-BCD8E",
+   "title": "Why A National Debt Default Now Looks Genuinely Possible... (sort of)",
+   "views": 3000000,
+   "x_median": 3.36,
+   "dur_min": 18.6,
+   "approx_date": "2026-09-11"
+  },
+  {
+   "id": "5XyslxsPLQ4",
+   "title": "We (Still) Don't Know How Epstein Got So Rich...",
+   "views": 3000000,
+   "x_median": 3.36,
+   "dur_min": 23.0,
+   "approx_date": "2026-02-11"
+  },
+  {
+   "id": "mUBBqAjVuco",
+   "title": "WTF Is Happening To The Car Market?",
+   "views": 2200000,
+   "x_median": 2.46,
+   "dur_min": 22.9,
+   "approx_date": "2026-07-11"
+  },
+  {
+   "id": "4rmkiGMknpg",
+   "title": "Can Meta Actually Survive This?",
+   "views": 1800000,
+   "x_median": 2.01,
+   "dur_min": 19.2,
+   "approx_date": "2026-09-11"
+  },
+  {
+   "id": "w-DVTHH1ux8",
+   "title": "50% Of AI Data Centers Have Quietly Been Cancelled Or \"Delayed\"",
+   "views": 1700000,
+   "x_median": 1.9,
+   "dur_min": 16.9,
+   "approx_date": "2026-05-11"
+  },
+  {
+   "id": "6DXZMXZCY0I",
+   "title": "If We Tax Rich People... They Will Just Leave!",
+   "views": 1700000,
+   "x_median": 1.9,
+   "dur_min": 13.5,
+   "approx_date": "2025-12-11"
+  },
+  {
+   "id": "EhbkCW3iTvA",
+   "title": "How American Real Estate Is Delaying The Inevitable... For Now",
+   "views": 1600000,
+   "x_median": 1.79,
+   "dur_min": 20.6,
+   "approx_date": "2026-10-28"
+  },
+  {
+   "id": "O53HJcDA8v4",
+   "title": "The End Of Budget Tourism",
+   "views": 1600000,
+   "x_median": 1.79,
+   "dur_min": 19.0,
+   "approx_date": "2026-06-11"
+  }
+ ],
+ "modernmba": [
+  {
+   "id": "PU1zr8ka-0s",
+   "title": "Why Buffets Suddenly Disappeared",
+   "views": 836000,
+   "x_median": 2.75,
+   "dur_min": 38.6,
+   "approx_date": "2026-10-11"
+  },
+  {
+   "id": "knDVq5wSAUk",
+   "title": "How Pizzerias Really Make Money",
+   "views": 666000,
+   "x_median": 2.19,
+   "dur_min": 49.6,
+   "approx_date": "2026-01-11"
+  },
+  {
+   "id": "BJ3PhlQ609w",
+   "title": "How Microsoft Wasted $113 Billion on Xbox",
+   "views": 650000,
+   "x_median": 2.14,
+   "dur_min": 45.9,
+   "approx_date": "2026-07-11"
+  },
+  {
+   "id": "2vibT_eZdD4",
+   "title": "How A Single Hedge Fund Killed Chipotle",
+   "views": 612000,
+   "x_median": 2.01,
+   "dur_min": 46.4,
+   "approx_date": "2026-06-11"
+  },
+  {
+   "id": "DU4tPoV7HMk",
+   "title": "Why Adults Spend Billions on Pokémon Cards",
+   "views": 474000,
+   "x_median": 1.56,
+   "dur_min": 52.2,
+   "approx_date": "2025-12-11"
+  },
+  {
+   "id": "JAmLnjhHEgQ",
+   "title": "The $60 Omakase Is Killing the $250 One",
+   "views": 336000,
+   "x_median": 1.11,
+   "dur_min": 46.0,
+   "approx_date": "2026-08-11"
+  },
+  {
+   "id": "UhhZu0ZHdw4",
+   "title": "Why the West Can't Build a Cheap EV",
+   "views": 307000,
+   "x_median": 1.01,
+   "dur_min": 35.3,
+   "approx_date": "2026-06-11"
+  },
+  {
+   "id": "AM1HJUC7YNg",
+   "title": "Nobody Makes Money Renting Cars",
+   "views": 304000,
+   "x_median": 1.0,
+   "dur_min": 31.3,
+   "approx_date": "2026-08-11"
+  }
+ ],
+ "companyman": [
+  {
+   "id": "P2V-vFct8FY",
+   "title": "Gatorade vs. Powerade",
+   "views": 626000,
+   "x_median": 4.36,
+   "dur_min": 12.5,
+   "approx_date": "2026-09-11"
+  },
+  {
+   "id": "fHVbFtTbEgo",
+   "title": "Sega vs. Nintendo",
+   "views": 376000,
+   "x_median": 2.62,
+   "dur_min": 12.5,
+   "approx_date": "2026-10-11"
+  },
+  {
+   "id": "mrG4vD37Rqo",
+   "title": "The Decline of Fazoli's...What Happened?",
+   "views": 371000,
+   "x_median": 2.59,
+   "dur_min": 11.2,
+   "approx_date": "2026-10-11"
+  },
+  {
+   "id": "P6bN1WjZVSQ",
+   "title": "Popeyes - The Rise and Fall?",
+   "views": 316000,
+   "x_median": 2.2,
+   "dur_min": 11.0,
+   "approx_date": "2026-10-29"
+  },
+  {
+   "id": "w4q6i-8fvHI",
+   "title": "Red Robin - The Rise and Fall?",
+   "views": 308000,
+   "x_median": 2.15,
+   "dur_min": 11.3,
+   "approx_date": "2026-10-11"
+  },
+  {
+   "id": "7ZijxLnlDxo",
+   "title": "The Decline of QVC...What Happened?",
+   "views": 283000,
+   "x_median": 1.97,
+   "dur_min": 11.4,
+   "approx_date": "2026-03-11"
+  },
+  {
+   "id": "ZULCU7n1_Gs",
+   "title": "The Decline of Jell-O...What Happened?",
+   "views": 260000,
+   "x_median": 1.81,
+   "dur_min": 11.4,
+   "approx_date": "2026-09-11"
+  },
+  {
+   "id": "WKK5c5FDSoc",
+   "title": "The Decline of Noodles & Company...What Happened?",
+   "views": 256000,
+   "x_median": 1.78,
+   "dur_min": 11.7,
+   "approx_date": "2026-06-11"
+  }
+ ],
+ "johnnyharris": [
+  {
+   "id": "bLOEhycMG78",
+   "title": "The Modern Middle East, Explained",
+   "views": 7900000,
+   "x_median": 2.32,
+   "dur_min": 186.3,
+   "approx_date": "2026-04-11"
+  },
+  {
+   "id": "GV8KGcFqeLc",
+   "title": "Is Fascism Back?",
+   "views": 7900000,
+   "x_median": 2.32,
+   "dur_min": 60.2,
+   "approx_date": "2026-03-11"
+  },
+  {
+   "id": "-DDbYSg0Alw",
+   "title": "The REAL reason the US can’t beat Iran",
+   "views": 6500000,
+   "x_median": 1.91,
+   "dur_min": 39.5,
+   "approx_date": "2026-08-11"
+  },
+  {
+   "id": "axRhjqd-rus",
+   "title": "The REAL reason China built so much",
+   "views": 5919784,
+   "x_median": 1.74,
+   "dur_min": 50.4,
+   "approx_date": "2026-10-21"
+  },
+  {
+   "id": "nAFw5i39m9I",
+   "title": "China’s Dirty Money Problem, Explained",
+   "views": 4500000,
+   "x_median": 1.32,
+   "dur_min": 33.3,
+   "approx_date": "2026-05-11"
+  },
+  {
+   "id": "x-XdOaZPhBw",
+   "title": "Why This Island Could Trigger World War 3",
+   "views": 4500000,
+   "x_median": 1.32,
+   "dur_min": 29.1,
+   "approx_date": "2026-01-11"
+  },
+  {
+   "id": "4S25FfbFw4M",
+   "title": "Oligarchy is worse than you think",
+   "views": 4300000,
+   "x_median": 1.26,
+   "dur_min": 48.8,
+   "approx_date": "2026-07-11"
+  },
+  {
+   "id": "PpyPB3BF-hQ",
+   "title": "What Being a BILLIONAIRE Really Looks Like",
+   "views": 3900000,
+   "x_median": 1.15,
+   "dur_min": 36.5,
+   "approx_date": "2025-12-11"
+  }
+ ],
+ "magnates": [],
+ "wendover": [
+  {
+   "id": "gLkbK8h_9fc",
+   "title": "How the Channel Tunnel Works",
+   "views": 2300000,
+   "x_median": 2.3,
+   "dur_min": 23.4,
+   "approx_date": "2026-09-11"
+  },
+  {
+   "id": "2iHPVsyv4GU",
+   "title": "How Taiwan is Preparing to Get Invaded",
+   "views": 1800000,
+   "x_median": 1.8,
+   "dur_min": 16.9,
+   "approx_date": "2026-08-11"
+  },
+  {
+   "id": "gokC5fXEM00",
+   "title": "How Red Bull Built Its Empire",
+   "views": 1700000,
+   "x_median": 1.7,
+   "dur_min": 16.9,
+   "approx_date": "2026-03-11"
+  },
+  {
+   "id": "hIOW2HKgzPk",
+   "title": "Why Fast Food Got So Expensive",
+   "views": 1500000,
+   "x_median": 1.5,
+   "dur_min": 19.4,
+   "approx_date": "2026-06-11"
+  },
+  {
+   "id": "5qjvluMnyAw",
+   "title": "How the Iran War Spiked Oil Prices",
+   "views": 1500000,
+   "x_median": 1.5,
+   "dur_min": 17.2,
+   "approx_date": "2026-05-11"
+  },
+  {
+   "id": "624QcAMbLxI",
+   "title": "Okinawa vs the US Military: The Decades-Long Feud",
+   "views": 1300000,
+   "x_median": 1.3,
+   "dur_min": 18.7,
+   "approx_date": "2026-02-11"
+  },
+  {
+   "id": "uBpgTgFF1ek",
+   "title": "New Zealand's Australia Problem",
+   "views": 1200000,
+   "x_median": 1.2,
+   "dur_min": 17.9,
+   "approx_date": "2025-12-11"
+  },
+  {
+   "id": "PXuQ5ZEBfTA",
+   "title": "Why Botswana Got So Wealthy",
+   "views": 1100000,
+   "x_median": 1.1,
+   "dur_min": 18.7,
+   "approx_date": "2026-10-11"
+  }
+ ],
+ "economicsexplained": [
+  {
+   "id": "QtZfbWOkoIY",
+   "title": "Australia May Have Just Solved The Housing Crisis",
+   "views": 1700000,
+   "x_median": 2.93,
+   "dur_min": 14.2,
+   "approx_date": "2026-10-11"
+  },
+  {
+   "id": "jknb1YE6zdY",
+   "title": "Finally a Country Is Taxing Its Billionaires",
+   "views": 1400000,
+   "x_median": 2.41,
+   "dur_min": 13.5,
+   "approx_date": "2026-09-11"
+  },
+  {
+   "id": "TsfsoaNFyTQ",
+   "title": "Economics Is A Junk Science",
+   "views": 1200000,
+   "x_median": 2.07,
+   "dur_min": 17.1,
+   "approx_date": "2026-09-11"
+  },
+  {
+   "id": "4kSd7zyXGo0",
+   "title": "Why New Zealand Is the Only Safe Haven Left",
+   "views": 1100000,
+   "x_median": 1.9,
+   "dur_min": 13.3,
+   "approx_date": "2026-09-11"
+  },
+  {
+   "id": "J9PzjUlyzAY",
+   "title": "The Economy Gave Up On Young People ... It's Starting To Show",
+   "views": 1100000,
+   "x_median": 1.9,
+   "dur_min": 20.0,
+   "approx_date": "2026-07-11"
+  },
+  {
+   "id": "5xEX3LyIp04",
+   "title": "What Happens When No One Wants to Trade With You?",
+   "views": 1000000,
+   "x_median": 1.72,
+   "dur_min": 28.4,
+   "approx_date": "2026-04-11"
+  },
+  {
+   "id": "rqlDPfdXQOk",
+   "title": "Why Europe's GDP Growth Is Crippling Its Economy",
+   "views": 994000,
+   "x_median": 1.71,
+   "dur_min": 15.6,
+   "approx_date": "2026-10-11"
+  },
+  {
+   "id": "FZWLIOKUcIo",
+   "title": "Living Paycheck to Paycheck? So Is Everyone Else",
+   "views": 878000,
+   "x_median": 1.51,
+   "dur_min": 17.5,
+   "approx_date": "2026-10-21"
+  }
+ ]
+}

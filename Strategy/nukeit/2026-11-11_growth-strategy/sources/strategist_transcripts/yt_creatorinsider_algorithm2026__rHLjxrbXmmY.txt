@@ -1,0 +1,1086 @@
+[0:00] this
+[0:01] worry that like oh well if my
+[0:03] subscribers don't like it then YouTube's
+[0:05] going to decide for everyone that it's
+[0:08] not a good video. So first, it's not
+[0:10] only your subscribers who will see it,
+[0:12] and two, the algorithm really wants to
+[0:15] um know what's best for each viewer, not
+[0:18] just based on an overall aggregate
+[0:20] opinion. The fact that someone else
+[0:22] doesn't like something that I like
+[0:24] shouldn't prevent me from seeing it.
+[0:25] >> Yes. I'm Rene Ritchie, your creator
+[0:27] liaison, and I am talking today to Todd
+[0:30] Bouprey, who is senior director of
+[0:32] growth and discovery at YouTube. Todd,
+[0:34] what does your team work on?
+[0:36] >> So my team works on a variety of things,
+[0:38] but most of it is about recommending
+[0:41] content to viewers, uh whether that be
+[0:44] on the homepage, on the watch
+[0:45] experience, through notifications,
+[0:49] and we're really just trying to get the
+[0:50] right content to the right viewer at the
+[0:51] right time.
+[0:52] >> So I went my scour the internet, uh
+[0:55] every nook and cranny, and I was trying
+[0:57] to see the most common questions that
+[0:58] creators had about like {quote} the
+[1:01] algorithm. And one that comes up a lot
+[1:04] is sort of this idea that I as a creator
+[1:07] make a video and then I upload it to
+[1:09] YouTube and then the recommendation
+[1:11] system, the algorithm, pushes that out
+[1:14] to varying degrees of success.
+[1:16] Um how does it actually work?
+[1:18] >> Yeah, so I hear a lot of of the language
+[1:21] that creators use does kind of involve
+[1:23] this pushing, the algorithm pushing
+[1:25] content to viewers. While we do push
+[1:27] notifications to people's devices if
+[1:30] they're opted in, most of the
+[1:31] recommendations are more pulled for each
+[1:35] viewer. And so the way to think about it
+[1:37] is when a viewer opens their app or
+[1:40] turns on their TV,
+[1:42] um
+[1:42] that's when the recommendation system is
+[1:45] activated for that viewer. And the
+[1:48] decisions that the recommendation system
+[1:50] makes are generated at that moment,
+[1:53] considering the what we understand about
+[1:56] the viewer and what they've watched
+[1:57] before, what the current context is.
+[2:00] Like, what time of day is it? What Which
+[2:03] device are they watching from? And so,
+[2:06] what the system does at that moment is
+[2:09] it takes that information and
+[2:10] understands and then brings in candidate
+[2:14] videos that might be a good match for
+[2:16] that viewer and then ranks them for that
+[2:19] viewer. And so, each viewer gets a
+[2:21] different ranking um for for each video.
+[2:25] Um you're going to get a different
+[2:26] ranking that I'm going to get. And so, I
+[2:29] think the more that creators can think
+[2:31] about the recommendation system as
+[2:33] optimizing for each viewer as opposed to
+[2:37] very content-centric
+[2:39] >> Yeah.
+[2:39] >> you know, we're not really like looking
+[2:40] at a video and saying, "Let's go
+[2:43] figure out who the audience is going to
+[2:45] be." It's looking at each viewer and
+[2:47] saying, "What are the best videos and
+[2:50] posts and other formats um for this
+[2:53] viewer at this moment um giving
+[2:55] everything we understand."
+[2:57] >> So, to your point, there might be a
+[2:59] video that has an absolute metrics that
+[3:01] are very high, but you might love it and
+[3:03] I might not, and you have to take that
+[3:05] into account.
+[3:06] >> That's right.
+[3:06] >> Yeah. So, another widely held belief is
+[3:09] that as soon as a video is uploaded, you
+[3:11] test it with our subscribers. And if our
+[3:14] subscribers aren't as engaged, like the
+[3:16] video is just cooked.
+[3:18] >> Yeah, so when you think about uh ranking
+[3:21] a video
+[3:23] um and you know at any given time,
+[3:26] there's, you know
+[3:28] thousands, millions of people loading
+[3:29] their home pages, loading loading watch
+[3:32] pages that have recommendations on them.
+[3:34] And if you think right after you upload
+[3:36] a video
+[3:37] who are the viewers that are probably
+[3:40] going to see it at the top and most
+[3:42] prominently?
+[3:43] Yeah, the more history that a viewer has
+[3:46] with a channel and the topic probably
+[3:49] it's going going rank higher for those
+[3:51] viewers than the viewers who've never
+[3:52] watched the channel before. But, when we
+[3:55] look at the data, it's not, you know,
+[3:57] it's not like, "Oh, you're only getting
+[4:00] your very, you know, core users who've
+[4:03] watched your channel, you know, every
+[4:05] upload right at the beginning." We see
+[4:08] diverse audiences that actually end up
+[4:11] getting your video uh visible, maybe
+[4:14] because they're scrolling farther. And
+[4:16] so, it's not just like it's your core
+[4:18] audience in the first hour or even
+[4:21] minutes.
+[4:22] Um I've looked at channels and I see
+[4:24] like that the majority of their audience
+[4:27] can be non-subscribers. And even in the
+[4:30] first hour um videos are reaching people
+[4:33] who've never watched the channel before.
+[4:35] So, it is a mix.
+[4:37] And the other thing to remember, though,
+[4:39] is like it doesn't only matter like
+[4:43] uh who saw this video in this hour in
+[4:46] terms of like how the algorithm
+[4:49] understands it. It's not just looking at
+[4:51] the overall opinion of everybody in that
+[4:54] hour as one,
+[4:55] you know, performance metric. It's
+[4:58] learning
+[4:59] for different audiences. So, it can
+[5:02] learn that
+[5:03] for subscribers, this video is not, you
+[5:07] know, [clears throat] performing well.
+[5:09] And for people who haven't watched the
+[5:10] channel, it is. And so,
+[5:13] you know, we're going to use the
+[5:15] relevant data for each viewer. So, this
+[5:19] worry that like, "Oh, well, if my
+[5:21] subscribers don't like it, then
+[5:23] YouTube's going to decide for everyone
+[5:25] that it's not a good video." So, first,
+[5:28] it's not only your subscribers who will
+[5:29] see it. And two, the algorithm really
+[5:32] wants to
+[5:33] um know what's best for each viewer, not
+[5:36] just based on an overall aggregate
+[5:38] opinion. Like, um
+[5:41] I always like to think about how the
+[5:43] fact that someone else doesn't like
+[5:45] something that I like shouldn't prevent
+[5:47] me from seeing it.
+[5:48] >> Yes. Yeah. I've also stopped looking at
+[5:50] my metrics for the first couple hours
+[5:52] because I realized if someone is on
+[5:54] their phone waiting for coffee and a
+[5:56] notif- notification comes in, they might
+[5:57] click it immediately especially if it's
+[5:59] a shorter video. But if it's a long
+[6:01] video, like an hour-long documentary or
+[6:04] like very like challenge video, they
+[6:07] might wait until they're at their TV at
+[6:08] night or on the weekend to watch with
+[6:10] their family. And so, I think that whole
+[6:13] idea of like instant results is is
+[6:14] something of the past.
+[6:16] >> Yeah, I think creators do tend to
+[6:18] overfocus on, you know, the immediate
+[6:21] data and know that from the
+[6:23] recommendation system's perspective,
+[6:25] we're not basing decisions just on those
+[6:28] initial moments. Every day there's
+[6:31] billions of new
+[6:33] uh impressions that flow through the
+[6:34] system that we're constantly learning
+[6:36] from. And that's why you see that, you
+[6:39] know, yes, a lot of videos have their
+[6:41] peak moments in the first day, but a lot
+[6:43] of videos also get the majority of their
+[6:46] views, you know, a month or or later if
+[6:50] it's evergreen content. We're not going
+[6:52] to stop
+[6:54] you know, trying to see if there's
+[6:55] viewers that um
+[6:57] would be interested in it.
+[6:58] >> All of my evergreen videos are my
+[7:00] biggest videos and they took several
+[7:01] months to become my biggest videos. But
+[7:04] the other thing is I will see a
+[7:05] thumbnail and I'll be like, "No, Todd."
+[7:07] And I'll see it again and I'll be like,
+[7:08] "No, Todd." But maybe like the sixth or
+[7:10] seventh or 10th time I click on it and
+[7:12] then I really enjoy it. And I can't be
+[7:14] alone in that.
+[7:14] >> Yeah, we This is one of the things that
+[7:17] we struggle with sometimes because we
+[7:19] when we survey users about their
+[7:21] experiences with recommendations, one of
+[7:23] the things they tell us is that they
+[7:26] often see
+[7:27] the same video recommended too many
+[7:29] times. And they're like, "Why do you
+[7:31] keep showing this? I want something
+[7:33] new." And so, we are sensitive to that
+[7:36] and we've run all sorts of experiments
+[7:37] where we say, "Well, what if we say
+[7:40] uh you you wouldn't be recommended a
+[7:42] video more than eight times. We do see
+[7:44] that people do engage sometimes,
+[7:47] uh,
+[7:47] you know, it takes a few tries, uh, but
+[7:49] we're we're trying to get smarter about
+[7:51] it so that, you know, if if it's truly
+[7:54] likely that
+[7:56] you tend to save your hour-long videos
+[7:59] for watching on the TV in the evenings,
+[8:02] then, you know, we will probably try to
+[8:05] do a better job of making it front and
+[8:08] center when you you have the right
+[8:11] context, and less so,
+[8:14] um, when you're in a different context
+[8:16] and it's just not really relevant to
+[8:17] you, cuz we don't want to waste your
+[8:19] time,
+[8:20] uh, recommending things at the wrong
+[8:22] time.
+[8:23] >> YouTube nor creators want the wrong
+[8:25] video recommended to the wrong person.
+[8:27] >> That's right. I worked with one creator
+[8:28] one time who's, uh, had had a viewer who
+[8:33] was missing out on on recent uploads
+[8:37] from that, and, uh, we worked with a
+[8:39] viewer to get permission to go into the
+[8:42] system and and see if we could find a
+[8:43] bug in in what the system was doing, and
+[8:47] what we actually found is that that
+[8:49] viewer had been recommended, uh, the
+[8:52] recent uploads 19 times, and they didn't
+[8:54] notice. If if you have a viewer that
+[8:56] typically watches from 50 different
+[8:58] channels regularly, like you were saying
+[9:01] earlier, some days you just don't have
+[9:03] enough time to consume everything you're
+[9:05] interested in. Some days you may not
+[9:07] scroll far enough.
+[9:09] Maybe you only scrolled through your top
+[9:11] 30.
+[9:11] >> What happens to me is I have an
+[9:13] idealized Renee who wants to watch every
+[9:14] video that I that has come out from
+[9:17] every creator, every topic that I care
+[9:18] about, but I have 10 minutes to watch.
+[9:21] All other things being equal, I would
+[9:22] love to have watched that video, but in
+[9:24] the moment I chose something else.
+[9:25] >> Yeah, we had these same challenges even
+[9:27] when it was just the subscriptions feed,
+[9:30] because, as you mentioned earlier,
+[9:32] there's often just more content that
+[9:34] people want going than they're going to
+[9:38] have time to browse through and and
+[9:40] watch.
+[9:41] >> So the best thing you can do is just
+[9:42] tell that viewer to go to your channel
+[9:44] and watch a bunch of videos.
+[9:45] >> Yeah, you could always go to the
+[9:46] channel, you could always go to the
+[9:47] subscriptions feed and catch up on the
+[9:50] things you've asked for.
+[9:52] >> So what then does really matter for the
+[9:55] algorithm for the recommendation system?
+[9:57] I know creators would love you to say
+[9:58] like one magic number, um but is there
+[10:01] something that you look for and does it
+[10:02] depend on like phone versus TV and
+[10:05] morning versus night and all those
+[10:07] factors?
+[10:07] >> starting at the broadest perspective,
+[10:09] like what we really what matters is that
+[10:12] we're delivering a a great valuable
+[10:14] experience that makes users feel like
+[10:17] they want to come back to YouTube, not
+[10:20] just today and you know, spend some time
+[10:22] today, but that they're going to feel
+[10:24] good the next time they have a moment,
+[10:26] uh what app are they going to turn to?
+[10:28] We'd like them to feel like YouTube
+[10:29] delivers the most value and that and
+[10:32] that that sustains over years.
+[10:35] Um so that's what our North Star is, is
+[10:37] long-term user value.
+[10:39] Um in terms of
+[10:41] how we incorporate that into um a
+[10:45] particular
+[10:47] ranking decision, we have to look at at
+[10:50] many different metrics because
+[10:53] no metric on its own is a good indicator
+[10:56] of value. You could look at like
+[10:58] views, um click-through rate and that
+[11:01] will only show you, you know, maybe how
+[11:03] attractive the thumbnail and the idea
+[11:05] were.
+[11:06] >> a viral video, like click-through rate
+[11:08] and average view duration will go down
+[11:09] as the views go up. So it gets kind of
+[11:11] confusing for me.
+[11:12] >> Right, so we we do see that in in
+[11:15] click-through rate that the more
+[11:17] impressions something gets, the broader
+[11:19] the audience is reached and that tends
+[11:22] to make those aggregates um
+[11:25] look lower than if you're only targeting
+[11:29] uh just the core fans. Um so
+[11:32] click-through rate is one metric, you
+[11:34] know, watch time is another metric, but
+[11:37] you know, it's not always that the time
+[11:39] you spent is valued, which is why we
+[11:41] also bring in the surveys. And, you
+[11:44] know, even with the time, we look at
+[11:46] both the absolute time you spend as well
+[11:48] as the relative time because,
+[11:51] um,
+[11:51] you know, it may mean something
+[11:53] different if you spent, um,
+[11:56] 5 minutes watching a,
+[11:59] you know, 2-hour-long
+[12:02] video versus a 5-minute video. Um, and
+[12:06] and maybe maybe there's a video that
+[12:08] didn't deliver at the end of the that
+[12:11] that you kind of hung on for a a long
+[12:13] time hoping for a payoff at the end and
+[12:15] it just didn't deliver. We don't want to
+[12:17] just assume that all time is valuable,
+[12:19] which is why we bring in those surveys
+[12:21] to ask people, um, not just about their
+[12:24] behavior,
+[12:25] but to understand what was satisfying to
+[12:28] them.
+[12:29] Um,
+[12:30] we look at likes, we look at dislikes,
+[12:32] we look at comments. All these things,
+[12:35] none of them by themselves are good
+[12:37] enough indicator to just only look at
+[12:39] that metric because it only tells you
+[12:41] part of the story. Um, and so we do look
+[12:44] at, you know, many many metrics.
+[12:47] >> Yeah.
+[12:47] >> And and one of the main things that's
+[12:49] changed over the past few years is, you
+[12:52] know, you might ask, well, which which
+[12:54] of those is weighted the most? Which is
+[12:55] the most important? And it, you know,
+[12:57] the system doesn't even work that
+[12:59] there's
+[13:00] a
+[13:01] a waiting for each of these that is the
+[13:03] same for everyone. It actually doesn't
+[13:05] even work such that it's the same for
+[13:07] you at all times. The system now can
+[13:10] learn that different different factors
+[13:13] can have different, um, indicators of
+[13:16] value, um, on different platforms, for
+[13:19] example. Maybe on television,
+[13:21] uh, the time you spend it might be more
+[13:23] or less important than what what you
+[13:25] click on, uh, and the click through rate
+[13:28] versus on mobile maybe it's it's a
+[13:30] whether you like or dislike because
+[13:32] that's easier to do on mobile than it is
+[13:34] on on a TV maybe.
+[13:37] And so now the answer is there isn't an
+[13:40] answer a single answer but all of this I
+[13:43] think is focusing on the wrong thing
+[13:45] because
+[13:47] um
+[13:48] if you're a creator and you're trying
+[13:51] just as we are to understand value, I
+[13:53] think that you need to look at a lot of
+[13:55] different things yourself and those
+[13:59] things should be coming from the
+[14:00] audience.
+[14:01] >> Yeah.
+[14:02] >> And so
+[14:03] you know, some of those are going to be
+[14:04] your metrics that you look in in
+[14:06] analytics. And I guess what I would say
+[14:08] is look at things relative to each
+[14:09] other. If something tends to have a
+[14:12] lower,
+[14:13] you know, percent watched or a lower
+[14:15] absolute watch time relative to other
+[14:17] videos that are similar length, then
+[14:19] that's probably something you can learn
+[14:21] from. Look at your retention graphs on
+[14:24] your videos to see where people are
+[14:26] relatively dropping off.
+[14:28] Look at your like rates and see which
+[14:31] which ones are doing better or or not.
+[14:34] But then
+[14:36] don't just look at numbers. You know,
+[14:38] listen to your audiences as well.
+[14:40] >> One of the ways I think you're very
+[14:41] thoughtful about this is you don't want
+[14:44] to punish channels for things. So like
+[14:46] you said the algorithm will look at
+[14:48] comments but creators can turn off
+[14:51] comments. They can moderate comments.
+[14:52] They don't have to worry that absolute
+[14:54] number of comments or they can turn off
+[14:57] ads and not have to worry about their
+[14:59] video getting lower reaches cuz ads are
+[15:01] off. That is something that you're very
+[15:02] thoughtful about.
+[15:04] >> Yeah, we're we're careful not to have
+[15:06] the system kind of make a decision based
+[15:08] on any one factor and we, you know, like
+[15:12] when we started looking at integrating
+[15:13] comments, it was very important to us
+[15:15] that we didn't penalize people that for
+[15:18] for whatever reasons they choose not to
+[15:20] have comments on, we don't want that the
+[15:23] system to understand that to mean like
+[15:25] people just aren't engaging with this
+[15:28] content. So, we do look
+[15:31] out for those considerations so that we
+[15:33] can um represent the true value and not
+[15:36] just some artifact. Creators seem to
+[15:40] worry a lot about
+[15:43] uh kind of what the algorithm thinks of
+[15:44] their channel and has the algorithm
+[15:47] decided that their channel is like in
+[15:50] one category versus another.
+[15:52] >> going to punish me, Todd, if I make a
+[15:54] mistake?
+[15:54] >> Yeah, or like do I have the freedom to
+[15:56] try something different from what my
+[15:58] channel has shown before? And and this
+[16:00] is where I'd go back to
+[16:02] you know, the system isn't trying to
+[16:05] find a single category for your content.
+[16:08] Um and in fact, we
+[16:11] are very video-centric.
+[16:13] >> This might seem silly to you, but one of
+[16:15] the biggest breakthroughs I had was
+[16:17] realizing that puddles don't cause rain.
+[16:19] Um because like you could look at a
+[16:21] puddle and it's raining and think that
+[16:23] the puddles caused it to rain, but
+[16:24] really the rain caused the puddles. And
+[16:26] with a lot of these things,
+[16:28] um for example, people think that
+[16:30] YouTube is pushing longer videos now,
+[16:32] but people are watching on television
+[16:34] and they want longer videos. And so,
+[16:37] YouTube is recommending those longer
+[16:38] videos. YouTube isn't pushing them.
+[16:40] They're as you're saying like pulling
+[16:41] them. These are audience sort of
+[16:44] decisions that the algorithm is
+[16:45] following.
+[16:46] >> Yeah, we aim to not have the algorithm
+[16:49] like have a point of view on you know,
+[16:52] oh well, you know, right now we think
+[16:56] that this is this is what audiences
+[16:59] want. We want the data to tell us that
+[17:02] answer. And so, my job is to listen to
+[17:06] what viewers are are telling YouTube
+[17:08] about their experiences at YouTube. And
+[17:11] what we've heard over the past few years
+[17:13] has been that viewers sometimes feel
+[17:16] overwhelmed with all the choices that
+[17:18] they have.
+[17:19] And
+[17:21] this happens both on mobile, and I think
+[17:24] one of the reasons why short-form video
+[17:26] has been successful, not just on
+[17:29] YouTube, but across the market, has been
+[17:32] it eases the burden of decision-making.
+[17:35] You don't necessarily need Yes, you can
+[17:37] search for content, and yes, you could
+[17:40] look at thumbnails and decide on the
+[17:41] home page which short form you want to
+[17:43] watch, but you can also just say, "Just
+[17:45] give me something different. Just give
+[17:46] me something else." And and not have to
+[17:50] put a lot of effort into choosing. When
+[17:53] you're trying to be entertained, you
+[17:54] don't want it to feel like work.
+[17:57] So, we've seen that on the short form
+[17:59] end.
+[18:00] On televisions, we hear similar things.
+[18:02] Like, viewers don't want to be picking
+[18:04] up the remote every 5 to 10 minutes to
+[18:06] make a new video decision. This is why
+[18:09] series tend to work on television
+[18:11] because viewers can think about it and
+[18:14] decide a series they want to try, and
+[18:16] then they don't have to decide again
+[18:19] maybe for hours.
+[18:20] >> Yeah.
+[18:20] >> And and so, this sort of decision
+[18:23] fatigue does drive us to make sure that
+[18:26] we're
+[18:27] delivering to those needs that that
+[18:29] viewers have. And so,
+[18:31] that can lead to
+[18:33] more growth in longer videos and more
+[18:36] growth in super short videos that are
+[18:38] put in the the swipeable format.
+[18:42] It's not like YouTube is saying, "Oh,
+[18:45] well, we want long videos, so let's
+[18:47] let's juice that." It's really being
+[18:49] pulled from the audience.
+[18:51] >> One of the questions we've been getting
+[18:52] a lot recently as well is the redesign
+[18:55] of the home page on desktop and the much
+[18:57] bigger thumbnails. And creators asking,
+[18:59] "Has that affected recommendations?"
+[19:02] >> Yeah, specifically, I've heard people
+[19:05] were concerned that
+[19:07] it might drive less viewership on uh,
+[19:12] long-form because there's fewer
+[19:15] uh,
+[19:16] long-form, you know, thumbnails uh, on
+[19:19] the page. Um, and actually the, you
+[19:22] know,
+[19:23] this this change is probably now
+[19:25] coming up on a couple years.
+[19:28] Um, it actually drove more uh,
+[19:31] attention and engagement around
+[19:33] long-form.
+[19:34] Um, and you know, one of the
+[19:35] counterintuitive things that that we
+[19:37] learned over the years
+[19:39] is that often less is more. We used to
+[19:42] have much smaller thumbnails on mobile.
+[19:44] >> Yeah.
+[19:44] >> Um, under the assumption that density
+[19:46] and choice were, you know, we'd have the
+[19:49] most success if we could show you as
+[19:51] many things as possible so that you'll
+[19:53] find one that that you like. But what
+[19:56] what ends up happening with viewers is
+[19:58] like I was alluding to earlier,
+[20:00] um, sometimes choice is overwhelming and
+[20:02] they just don't choose anything. And so
+[20:04] we ran lots of experiments before we
+[20:07] rolled that out. And uh, we had the same
+[20:10] concern about, you know, what it might
+[20:12] do to to viewership and we wouldn't have
+[20:15] we wouldn't have launched that change if
+[20:17] if it uh, reduced viewership. Um, and it
+[20:21] helped um,
+[20:22] grow long-form and short-form. And uh,
+[20:27] it it seems to be making it easier for
+[20:30] people to decide what to watch.
+[20:32] >> One of the things that interests me too
+[20:33] is like I think people don't understand
+[20:35] how much you test. Like maybe they
+[20:37] assume you just decide something one day
+[20:38] and implement it. Uh, but you see often
+[20:41] on social media people say, "Oh, oh, the
+[20:43] the homepage changed." And it's really
+[20:44] just a very small experiment running.
+[20:46] Uh, is that how you learn and how you
+[20:48] figure out which changes make sense?
+[20:50] >> Yeah, there's hundreds of experiments
+[20:52] um,
+[20:54] that are running at any given time.
+[20:56] Think of it as like we're trying to
+[20:57] climb a mountain
+[20:58] >> Yeah.
+[20:58] >> to the to the peak of of potential of
+[21:01] what YouTube can be. And often times
+[21:03] when you climb a mountain, you can't
+[21:05] just like look at the peak and go
+[21:06] straight for it, although that would be
+[21:08] nice.
+[21:09] >> Yeah.
+[21:09] >> Often what you're doing is you're you're
+[21:11] going back and forth on switchbacks. And
+[21:13] if you're paying too much attention to
+[21:15] the direction that that maybe we're
+[21:17] going as we climb this mountain back and
+[21:20] forth, you might you might be just kind
+[21:23] of thrown off. Like, "Oh, are they going
+[21:24] this way? Oh, are they going this way?"
+[21:26] Like, no, we're we're going to the peak
+[21:29] and and that's
+[21:30] you know, our eyes are on maximum value
+[21:33] for viewers. So,
+[21:36] I encourage you as a creator to join us
+[21:39] on that mission and kind of recognize
+[21:41] that um
+[21:43] you know, we have the same goals, which
+[21:44] are to satisfy audiences. But, know that
+[21:48] we are and have a long track record of
+[21:51] growing the pie for everyone. And that's
+[21:55] how we reach the peak.
+[21:57] >> To go back to the idea about having
+[21:59] different topics, I think one of the
+[22:01] things that's hard for creators is
+[22:02] understanding that when you do switch
+[22:04] topics, they could have very different
+[22:06] audiences and very different view
+[22:08] potentials. Uh because we see cases
+[22:10] where a video blows up that's an outlier
+[22:13] and gets way more views than average.
+[22:14] And then the creator worries, "Oh,
+[22:15] they're not going to know my audience
+[22:16] anymore." Or a video just bombs and gets
+[22:18] way fewer.
+[22:19] >> I'm going to give like a personal
+[22:20] example. When I did a big phone review,
+[22:22] I could count on hundreds of thousands
+[22:24] of views. If I did an accessibility
+[22:26] video, I'd maybe get like a few
+[22:28] thousand, 10,000 views because just the
+[22:30] audience for that wasn't as big. Almost
+[22:32] like you do the big blockbuster movie,
+[22:34] you get way more box office than if you
+[22:36] do the little arthouse movie. And I
+[22:38] think we just have to set our
+[22:39] expectations as part of that. We can do
+[22:41] anything we want, we just can't get a
+[22:43] billion views for everything we want.
+[22:45] >> Yeah, I think it's it's unhealthy for
+[22:47] creators to always just aim for the high
+[22:50] water mark of of their
+[22:53] their channels because different view
+[22:54] different content does have different
+[22:56] appeal. And you know, if you're
+[22:58] experimenting in a new area, it may take
+[23:01] a while to
+[23:03] for both audiences to warm up to you in
+[23:06] that area, for you to develop your skill
+[23:10] in knowing how to be masterful in that
+[23:14] content area.
+[23:15] Um it's like starting if you're a if
+[23:17] you're a restaurant and you're used to
+[23:19] making sushi and then you want to branch
+[23:21] out into pasta.
+[23:23] >> Yeah.
+[23:23] >> You know, you open the pasta restaurant,
+[23:25] it may not be successful on day one.
+[23:28] Just like your sushi restaurant wasn't
+[23:30] necessarily successful on day one. I
+[23:32] think it's important to have patience.
+[23:34] Um
+[23:35] and and
+[23:36] give it a chance and and see how it
+[23:38] works and this kind of goes into another
+[23:41] question I hear about is like, well,
+[23:43] should I do it on the same channel or a
+[23:45] different channel? The advice that we
+[23:47] give around channels is really to align
+[23:50] channels with audiences. So, if you
+[23:54] think that, you know, this
+[23:57] to use the sushi restaurant and the
+[24:00] pasta restaurant, if you think there's a
+[24:02] connection between them and it's going
+[24:04] to be the same diners in both, then, you
+[24:07] know, the same viewers of both topics,
+[24:11] then you can try it on the same channel.
+[24:13] But if if you really suspect that, oh,
+[24:15] well, the sushi is like an upscale, you
+[24:18] know, omakase and the the pasta is going
+[24:21] to be a quick
+[24:23] quick,
+[24:24] you know, grab and go type thing, then
+[24:26] you probably want a different brand for
+[24:28] that, right? Because you're really
+[24:30] trying to give different value
+[24:32] propositions and I encourage creators to
+[24:34] think about channels similar to brands
+[24:37] and make it easy for audiences to know
+[24:40] whether
+[24:41] they should expect the same thing or
+[24:43] not. But also recognize that it's okay
+[24:46] if you don't make the right choice
+[24:49] between those because the system doesn't
+[24:52] only work
+[24:53] if you make the right choice. So, for
+[24:55] example, um there are uh tactics that we
+[24:59] use in the recommendation system to
+[25:01] recommend things across channels. Yeah.
+[25:03] So, even if you do create a separate
+[25:05] channel,
+[25:06] we can figure out that oh, people who
+[25:08] watch this channel also watch this
+[25:10] channel and direct them.
+[25:13] Um
+[25:14] and if you
+[25:17] if you make a mistake and put them on
+[25:19] the same channel
+[25:20] and it isn't the consistent audience, we
+[25:23] do try to even within a channel uh
+[25:27] distinguish the videos. Yeah. So, if we
+[25:30] can see that a particular viewer
+[25:33] uh when they consume this channel, they
+[25:35] tend to only consume the short content
+[25:37] versus the long content, then we will
+[25:40] try to, you know, focus focus the
+[25:44] recommendations on the things that they
+[25:45] actually want to watch and not on the
+[25:48] things they don't want to watch. Or if
+[25:50] they like this particular topic, like
+[25:52] maybe they like your accessibility
+[25:53] content and they don't like iPhone
+[25:56] reviews.
+[25:57] Um we're going to try to recognize, oh,
+[25:59] well, this is a good video for this
+[26:01] viewer because they like the topic. Um
+[26:04] so, we're going to be smart about that
+[26:06] and not just like,
+[26:08] you know, well, there's only one way. I
+[26:10] encourage uh creators not to have that
+[26:12] kind of black and white thinking cuz
+[26:14] that's not how it actually works.
+[26:15] >> And that's similar, for example, doing
+[26:17] long-form and shorts on the same
+[26:18] channel, podcast, live streams.
+[26:20] >> Yeah. To the extent that there's a
+[26:22] viewer who's into all those things, we
+[26:24] want to show all those things to that
+[26:26] viewer. But as we get signals from a
+[26:29] viewer that they only care about um
+[26:32] one subset of that, it whether it's a
+[26:35] format, a length, a topic, we're going
+[26:38] to try to to match to what the viewer
+[26:41] uh is most interested in.
+[26:42] >> I think one of the things that's
+[26:43] challenging is that there's no one
+[26:45] answer for everything for every creator.
+[26:48] A lot of it really does depend also on
+[26:50] what the creator's goals are. There are
+[26:51] some creators who just want maximum
+[26:54] views
+[26:55] and there are other creators who want
+[26:56] maximum revenue. And there are a lot of
+[26:58] creators who get way fewer views but a
+[27:00] way more money. And there are other
+[27:02] creators who just want to share their
+[27:04] voice. They have a particular opinion on
+[27:06] any like it could be on entertainment or
+[27:08] on politics or on something and they
+[27:10] just want to get that in front of the
+[27:11] world or in front of the audience that
+[27:13] they care about regardless of absolute
+[27:15] views or or or money. And all of these
+[27:18] things go into a a very personal
+[27:20] decision for the creator about do I want
+[27:21] to accrue everything on one channel even
+[27:24] if it feels like some videos are getting
+[27:25] less views than others or do I want to
+[27:28] like will I manage multiple channels so
+[27:29] I can feel like my podcasts are doing
+[27:31] well on this channel versus my shorts on
+[27:33] that channel. It all feels very
+[27:34] personal.
+[27:35] >> Yeah, and I encourage creators to be
+[27:38] thoughtful about what their goals are
+[27:41] and
+[27:43] recognize that sometimes your goal with
+[27:46] a video is not to maximize viewership.
+[27:48] Sometimes it's to educate people about a
+[27:52] product that you want to sell to a
+[27:55] subset that are going to be really into
+[27:57] that. And so this is why kind of going
+[27:59] back to that high watermark
+[28:02] recognize that
+[28:04] people have varied interests. Your
+[28:06] audience is not all the same.
+[28:08] Um you have some core fans. You have
+[28:10] some casual fans. You have some people
+[28:12] watching you for the first time ever.
+[28:15] And uh plan your content such that you
+[28:19] address all those different needs and
+[28:22] set your expectations
+[28:24] um according to
+[28:26] you know, you're going to have more
+[28:28] views from things that are more broadly
+[28:30] appealing.
+[28:31] >> And I think that also confuses creators
+[28:33] sometimes. We'll look at videos
+[28:35] suggesting my video and they'll be from
+[28:37] a wide range of topics and
+[28:40] we'll go like oh once again, the
+[28:41] algorithm doesn't understand my
+[28:42] audience.
+[28:43] >> Yeah, so people what you're talking
+[28:46] about specifically is some people go
+[28:48] into the traffic sources and suggested
+[28:50] and then look at what videos are
+[28:53] um driving views
+[28:56] um the most.
+[28:58] And assume that this represents kind of
+[29:00] some understanding of the algorithm's
+[29:02] targeting. And I think that yes, while
+[29:06] while there there were impressions
+[29:09] on those videos, um I think the
+[29:12] important thing to recognize is that
+[29:15] the reason that a video can appear next
+[29:18] to another video is not simply just
+[29:20] because it's related.
+[29:22] >> Yeah.
+[29:22] >> And we see that as we've moved the
+[29:26] recommendations on the watch page from
+[29:28] only being related videos to videos that
+[29:31] can be relevant for a number of reasons,
+[29:33] you know, most of which is like the
+[29:36] viewers interested in watching the
+[29:37] video. And so a lot of those results
+[29:40] um you see are personalized results
+[29:43] based on what the viewers interests are.
+[29:45] In fact, we today still see
+[29:48] um the number one place that people are
+[29:51] watching videos from channels they're
+[29:54] subscribed to is actually on the watch
+[29:56] page in that suggested list. So, I know
+[29:59] a lot of people think about the
+[30:00] subscriptions feed as as one place
+[30:03] people go
+[30:04] uh to catch up on their subscriptions,
+[30:06] but that's actually quite small relative
+[30:09] to the people who just see something
+[30:11] from a channel they're interested in
+[30:12] while they're watching a different
+[30:13] channel. And it's super common for users
+[30:16] to want to
+[30:17] change the channel. Um and so that's why
+[30:20] you might see things that are unrelated.
+[30:21] They're not related because it's the
+[30:23] same topic, but they're connected
+[30:25] because there was a viewer that that
+[30:28] both that watched both videos. And uh we
+[30:31] want to reach that viewer uh for you,
+[30:34] not just when they're uh happen to be on
+[30:37] the same topic. And and you end up
+[30:38] getting a lot more views that way. So, I
+[30:41] I wouldn't worry when you see that
+[30:43] successful cross topic
+[30:46] um traffic happening for you.
+[30:48] >> One of the things you told me that was
+[30:49] really impactful was think like a
+[30:50] viewer. And I think like at a certain
+[30:52] point my creator brain and my viewer
+[30:54] brain separated because I would see that
+[30:56] and wonder about it, but also as a
+[30:58] viewer, I would go and watch a cooking
+[31:00] video and then in the sidebar there
+[31:02] might be a sports video and I would just
+[31:03] click on that because I'm interested in
+[31:05] that as well and then maybe from there I
+[31:06] click on a tech video and to me it's
+[31:08] like exactly that, changing the channel.
+[31:10] But to the creator on the back end it's
+[31:11] like, "Why is a cooking video
+[31:13] recommending my sports video?"
+[31:15] >> Yeah, you got to remember that many
+[31:17] viewers watch hundreds of channels and
+[31:19] they're not all related. People have
+[31:22] very diverse interests.
+[31:23] >> Last time we talked you mentioned about
+[31:26] trying to help newer videos that may not
+[31:29] have an obvious audience yet by giving
+[31:31] them some visibility on the homepage. I
+[31:34] know I'm still getting videos that have,
+[31:36] you know, tens, dozens, hundreds of
+[31:38] views.
+[31:39] And most of the time they're very like
+[31:41] they're very key to my interest. I don't
+[31:42] watch all of them, but they are things
+[31:43] that I would watch. Is that ongoing and
+[31:46] how is that working?
+[31:47] >> When a new channel publishes for the
+[31:49] first time, there are zero viewers
+[31:51] who have that channel in their history.
+[31:54] Does that mean that they're not
+[31:55] appealing to any viewer?
+[31:57] No, and that's why we have parts of the
+[31:59] system that don't depend on an
+[32:02] individual viewer's history with that
+[32:04] channel.
+[32:05] And we're going to be using other
+[32:07] signals that we have about the fit
+[32:10] between that content and that viewer
+[32:12] that aren't dependent on that viewer
+[32:14] having history with the channel. We're
+[32:16] still trying to make those as relevant
+[32:18] as possible, so we'll look at things
+[32:20] like the user's topical preferences and
+[32:24] what we understand about what this video
+[32:25] is about
+[32:27] to try to make those matches when when
+[32:29] we don't have the history and then we
+[32:32] hope that
+[32:33] we'll find some viewers who are
+[32:35] interested and then build from there.
+[32:38] And if we don't, then maybe that video
+[32:42] just won't get more impressions.
+[32:45] >> And you still and YouTube does care
+[32:46] about creators making it. That's
+[32:48] something that YouTube tracks.
+[32:49] >> Yeah, we care about how many videos have
+[32:53] a chance by being seen by viewers, and
+[32:58] you know, we've talked before about how
+[33:00] every day in recommendations, there's
+[33:03] hundreds of millions of videos that get
+[33:06] seen by someone.
+[33:07] And we think that the recommendation
+[33:09] system is better when it it understands
+[33:12] more videos. And so, we do care about
+[33:15] how many videos have a chance, and then
+[33:18] we also care about whether those videos
+[33:23] led to success for creators. And so, we
+[33:25] have things that we track about how
+[33:27] creators are growing through the
+[33:29] ecosystem, and are they making a certain
+[33:32] amount of revenue to be sustainable as a
+[33:34] creator. Those are all things that we
+[33:36] track and set goals to improve on.
+[33:39] >> Sometimes the metrics are really hard.
+[33:40] For example, we have creators who will
+[33:42] turn off embeds or uncheck sub feed and
+[33:45] notification because they worry that if
+[33:48] retention is bad on an embed, it'll
+[33:51] it'll hurt their video on the home page.
+[33:54] Or if people like don't watch it in the
+[33:56] sub feed, or if their subscribers don't
+[33:57] like it, it'll hurt them on search,
+[33:59] maybe. Can you explain a little bit
+[34:01] about how you think about the traffic
+[34:02] sources?
+[34:03] >> Yeah, so for traffic sources, I think
+[34:06] one of the main things to keep in mind
+[34:09] is when we're ranking videos in the home
+[34:12] page context,
+[34:14] what's most valuable for us to look at
+[34:17] from a data perspective is how well
+[34:19] videos perform in that home page
+[34:21] context. So, if people have a very
+[34:24] different behavior when they come in
+[34:26] through an embed or through an ad or
+[34:28] through a link from a friend,
+[34:31] if that isn't predictive of what they're
+[34:33] going to do when they're shown a video
+[34:34] on the home page, it doesn't make sense
+[34:36] for us to weight that information very
+[34:38] much. In terms of like not notifying
+[34:41] subscribers,
+[34:42] um some creators
+[34:45] experiment with that, and some claim
+[34:47] that it helps them, others
+[34:51] not so much. I don't I wouldn't advise
+[34:54] people to turn off
+[34:56] uh notifying subscribers. Remember that
+[34:59] we're not just using one audience's
+[35:02] perspective to decide for all other
+[35:05] audiences. We're trying to learn
+[35:06] differently. How do subscribers react?
+[35:08] How do non-subscribers react? How do
+[35:11] people who've never watched this channel
+[35:12] react? Those are
+[35:14] those are different audiences with
+[35:16] different expectations and different
+[35:17] behaviors, and so
+[35:20] you're not going to be We're not going
+[35:22] to decide just based on the first hour
+[35:25] or first 1,000 people who see a video
+[35:29] whether it's worthy for everyone to see.
+[35:32] And so, if you uncheck that box, I feel
+[35:35] like you're
+[35:37] you're not allowing the system
+[35:39] to connect with a subset of viewers who
+[35:43] are going to be interested. And this
+[35:45] This whole subset thing I think is
+[35:47] really important. If you go into your
+[35:49] subs feed
+[35:50] >> Mhm.
+[35:51] >> traffic source under browse features,
+[35:53] >> Cuz you can expand it and see each
+[35:55] individual traffic source.
+[35:56] >> I encourage you to spend time looking at
+[35:58] that because it does give you one slice
+[36:03] of metrics that is not
+[36:06] uh primarily influenced by an algorithm.
+[36:08] >> Yeah.
+[36:09] >> And so, you can kind of see how one
+[36:12] audience, your subscribers, is reacting
+[36:14] to that to your to your upload, and you
+[36:16] can look relative to other videos
+[36:19] um at the click-through rate and the
+[36:21] watch time and things like that to get a
+[36:23] better sense of
+[36:26] you know, the audience isn't really that
+[36:27] different from video to video in your
+[36:29] subscribers feed. It's always your
+[36:30] subscribers. And so look at that to kind
+[36:33] of get a sense
+[36:35] you know, if you see that people are
+[36:38] clicking less, it's probably something
+[36:40] to do with the content and not who the
+[36:43] video was targeted to because the
+[36:45] targeting isn't changing. So, yes, you
+[36:48] can you can learn
+[36:50] that's kind of a clean way to isolate
+[36:53] the content from the algorithm. Now, one
+[36:56] thing you'll notice while you're in
+[36:57] there is probably all your videos have
+[37:00] about maybe a 10% or less click-through
+[37:02] rate.
+[37:03] >> Yeah.
+[37:04] >> That means that even your best videos
+[37:07] 90% of the time
+[37:10] your subscribed audience isn't deciding
+[37:12] to watch.
+[37:13] >> The people who press subscribe and then
+[37:14] went deliberately to the subscriber feed
+[37:16] to look.
+[37:17] >> Yeah. So, that says a few things. One is
+[37:20] that the signal of subscribe isn't as
+[37:22] strong as
+[37:24] a lot of people think because it doesn't
+[37:26] mean I'm going to watch it 100%. It
+[37:28] might mean I'm going to watch it 10%.
+[37:31] Um another thing it tells you is that
+[37:34] that's normal.
+[37:35] >> Yeah.
+[37:35] >> It's normal for an audience that has
+[37:39] been interested in your channel to not
+[37:41] be interested in every upload.
+[37:43] So, if you think that like your
+[37:45] subscribers
+[37:47] aren't aren't going to click on a video,
+[37:49] well, your subscribers aren't going to
+[37:51] click on
+[37:52] most of your videos.
+[37:53] >> And so don't worry so much. We already
+[37:55] know how to deal with the fact that 90%
+[37:58] plus
+[37:59] of even a loyal previously loyal
+[38:02] audience isn't going to resonate with
+[38:05] every video. And so, we've built the
+[38:08] system to find the subset of subscribers
+[38:12] and fans who who are going to be
+[38:15] interested in each video. So, don't over
+[38:17] index on
+[38:20] the aggregate stats.
+[38:21] >> Yeah. I I love that we also have new
+[38:23] casual and and regular viewers now
+[38:26] because I think when you see, let's say
+[38:28] 10,000 or 100,000 views per video, you
+[38:30] just start to think it's the same 10,000
+[38:32] or the same 100,000 or the same million
+[38:34] people watching every video, but when I
+[38:36] looked at that stat, it turns out it was
+[38:38] a lot of very different people watching
+[38:40] each video. The number of people who
+[38:42] actually did watch a high percentage of
+[38:43] videos was very low.
+[38:44] >> Yeah, I think creators also just
+[38:46] underestimate how much other channels
+[38:50] >> Yeah.
+[38:50] >> their fans watch and
+[38:53] that the portion of their audience
+[38:56] that watches every video is so tiny.
+[39:00] >> Todd, I could literally talk to you for
+[39:01] the next 8 hours, but I know we have to
+[39:03] get you back to work hand serving every
+[39:05] video to every recommendation on
+[39:07] YouTube.
+[39:07] >> also know that creators need to get back
+[39:09] to work. They don't have all day to
+[39:11] listen to me talk and, you know, we say
+[39:14] focus on your audience, uh, not the
+[39:16] algorithm. So, hopefully this helped you
+[39:19] get your algorithmic fix for now and,
+[39:23] uh, you can go back to focusing on your
+[39:24] audience.
+[39:25] >> And you know the drill. Comments,
+[39:27] questions, thoughts, drop them all below
+[39:30] and keep it real.

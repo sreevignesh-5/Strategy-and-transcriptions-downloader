@@ -1,0 +1,504 @@
+[0:00] thumbnails is our service that is all
+[0:01] thumbnails all the time so if you're a
+[0:03] creator and you have great videos and
+[0:05] you don't have a lot of experience
+[0:06] making thumbnails and you don't want to
+[0:08] make thumbnails
+[0:09] this is the service for you we have a
+[0:11] team of graphic designers led by one of
+[0:13] our strategists making sure that you
+[0:14] have the best thumbnails possible for
+[0:16] the kind of video you're making
+[0:18] we have a lot of different pricing
+[0:19] packages that sounds like something
+[0:21] you'd be interested in
+[0:22] definitely check out
+[0:23] monsterthumbnails.com and with that
+[0:24] let's talk about the algorithm
+[0:33] and we're going to do so with this as a
+[0:36] quick primer when we're talking about
+[0:37] the algorithm we're talking about a set
+[0:39] of recommendation algorithms which means
+[0:41] they're not really here for
+[0:43] creators they're here for viewers when
+[0:45] you log on to youtube the algorithm uses
+[0:47] information it has about you to
+[0:48] determine what kind of videos you might
+[0:50] be interested in
+[0:51] because if it gives you videos that
+[0:52] you'll enjoy you're much more likely to
+[0:54] stay on the platform for much longer and
+[0:56] if you stay on the platform for longer
+[0:58] you are much more valuable to an
+[1:00] advertiser
+[1:01] as a creator youtube's algorithms don't
+[1:02] really care about you one way or another
+[1:05] they care about the viewer because
+[1:07] that's what creates advertising revenue
+[1:09] to that end the algorithm isn't really
+[1:10] thinking about promoting anything or
+[1:13] demoting anything
+[1:14] it's really thinking about what to give
+[1:17] to a viewer so let's talk about what
+[1:19] you're giving to your viewer so let's
+[1:20] pretend that this
+[1:21] is your video this kit kat right here if
+[1:23] you've been following this series on
+[1:25] youtube for beginners you've put it in
+[1:27] a lovely package it's a very appealing
+[1:29] thing in itself
+[1:30] and you've mentioned what it is it's
+[1:32] kind of like a chocolate
+[1:33] crisp wafer thing i guess it's a wafer
+[1:36] there's like a wafer cracker in there
+[1:37] yeah crisp wafers so you have this
+[1:39] chocolatey crisp wafer snack that you
+[1:41] think a lot of people will really enjoy
+[1:43] and you go ahead and upload it to
+[1:45] youtube
+[1:45] which is sort of like this except
+[1:48] honestly this really doesn't
+[1:50] sell the scale of how many videos you're
+[1:52] being uploaded with
+[1:54] if this were to scale model and the
+[1:56] kitkat was your video
+[1:58] we would need about a planet's worth of
+[2:00] candy and i don't mean like the planet's
+[2:02] supply of candy i mean like a planet
+[2:05] that is just candy kind of scale this is
+[2:09] called the video corpus and this
+[2:11] is a massive body of videos that the
+[2:13] algorithm is going to draw from
+[2:16] when it recommends videos to a viewer
+[2:18] it's a lot
+[2:19] there's a lot to take in some of that
+[2:21] stuff similar
+[2:22] some of it's very different there's a
+[2:24] lot going on so how is youtube taking
+[2:26] this and creating a home page where your
+[2:29] video winds up in front of other people
+[2:31] this happens on the viewers side and
+[2:33] it's called candidate generation what
+[2:34] happens is we're going from this massive
+[2:36] corpus of videos and we're getting down
+[2:38] to a smaller but
+[2:39] still very very large list of videos
+[2:42] that might be of interest to the viewers
+[2:44] so
+[2:44] in this case let's say we have a viewer
+[2:46] who logs onto youtube and they've
+[2:47] mentioned
+[2:48] that they like chocolaty things well we
+[2:51] can start to sort some of this stuff out
+[2:53] pretty much right away the lollipops you
+[2:56] know
+[2:56] can get out of here let's say by past
+[2:58] experience we know that they don't like
+[3:00] coconut so we're just going to expel
+[3:02] almond joy do they like peanut butter
+[3:04] let's say no so we have some other
+[3:05] things that kind of meet the criteria
+[3:10] so based on the kind of viewer we have
+[3:12] we are going to generate out a
+[3:14] smaller body of content that are
+[3:16] potential candidates for like the home
+[3:18] page or search page whatever it can look
+[3:20] a little bit different depending on
+[3:21] where you are on the youtube platform
+[3:22] for example if you're searching it's
+[3:23] sort of like if you said
+[3:24] hey give me everything that's chocolaty
+[3:26] whereas if you're on the home page it
+[3:28] might be based on what you've had in the
+[3:29] past
+[3:30] but either way we have this smaller
+[3:31] subset of candidates that we're going to
+[3:33] put in front of a viewer again there's a
+[3:35] lot of space limitation though
+[3:36] if you scroll down forever you might get
+[3:38] to these eventually but you can only put
+[3:40] a few
+[3:41] options at the top which are kind of the
+[3:42] prime real estate spots
+[3:44] so at this point we're looking at the
+[3:45] viewer and their viewing habits and also
+[3:47] people like them
+[3:48] in case we don't have a ton of
+[3:50] information so depending on what
+[3:51] candidates we have we might be like
+[3:52] yeah these had kind of a low ctr amongst
+[3:55] people like this so we're not really
+[3:56] gonna
+[3:57] worry about those for right now this
+[3:59] one's a little bit older the other
+[4:00] videos on here are fresher
+[4:02] uh so we want to go with that speaking
+[4:04] of video terms i'm pretty sure all of
+[4:05] this candy is well within its
+[4:07] expiry date and then based on what's
+[4:09] kind of remaining we're going to rank
+[4:10] them into an order that we think is best
+[4:12] for keeping somebody on the platform
+[4:14] which doesn't necessarily mean that it's
+[4:16] like the three most likely videos at the
+[4:18] top although that's a pretty good guess
+[4:20] let's say that this person
+[4:21] really really loves m ms and i only have
+[4:24] so much space to show
+[4:25] like yeah i have three m m packs here
+[4:28] that i can put
+[4:29] uh but that pushes everything else down
+[4:30] and maybe they're not in the mood for m
+[4:32] ms so i'll put one eminem for sure
+[4:34] at the top but then i'll put in a few
+[4:36] other variety things
+[4:38] just to kind of gauge what their mood is
+[4:40] here at the start of their viewing
+[4:41] journey so the algorithm is now going to
+[4:43] present its platter to the viewer and
+[4:45] show them and say hey got all these
+[4:47] lovely treats for you
+[4:49] so at this point your viewer's going to
+[4:50] pick one and let's say it's yours
+[4:52] hooray so they've selected your video
+[4:54] and this does a couple things for
+[4:56] us data wise first off if anyone very
+[4:58] similar to our viewer comes by
+[5:00] your video is now understood to be one
+[5:02] that that viewer appreciated so anyone
+[5:04] like them it stands to reason that they
+[5:05] will also appreciate
+[5:07] this as a choice you're much more likely
+[5:09] in those type of viewers
+[5:10] to make it into candidate generation and
+[5:12] much more likely to be ranked amongst
+[5:13] people like that
+[5:14] it can still be tough because again
+[5:15] we're dealing with like this in terms of
+[5:17] videos but having a data point
+[5:19] about who kind of likes our videos helps
+[5:21] us cut through this noise the next time
+[5:23] that a similar viewer comes by it also
+[5:25] sends back data about what this viewer
+[5:27] didn't pick so
+[5:28] hey presented with these options at the
+[5:30] kind of the top ranked
+[5:31] they didn't pick these ones now
+[5:33] obviously this can happen for a bunch of
+[5:34] reasons and not being selected one time
+[5:37] isn't like a death sentence like it's
+[5:38] not like get out of here
+[5:40] mince forever that was probably very
+[5:43] loud you can come back from one person
+[5:44] not picking up your video but
+[5:46] it does mean that your ctr is going to
+[5:48] be lower than if the person did click on
+[5:50] it
+[5:50] so all of that data is going to be
+[5:52] recorded and then basically everything
+[5:54] goes back to the corpus until it has to
+[5:56] do it again
+[5:56] like a third of a nanosecond later
+[6:00] if we understand these basic principles
+[6:02] it can tell us a lot about our channel
+[6:04] and what we need to be doing to make our
+[6:06] channel as good
+[6:07] as possible for instance it can explain
+[6:09] to us how we can expect our channel to
+[6:11] grow so in our first instance
+[6:13] maybe our viewer picks out of this
+[6:15] subset but there are some common through
+[6:16] lines with this in other candies so we
+[6:18] have one viewer who had really specific
+[6:20] desires and we were in that ranking list
+[6:22] and we pick it out okay what about a
+[6:24] viewer who's similar but not the same so
+[6:26] their recommendations
+[6:28] might look like this you know instead of
+[6:31] blanking them we have peanut m ms you
+[6:34] know it's pretty similar but not quite
+[6:36] the same
+[6:36] we get picked out of this again it's
+[6:37] like huh there is some variance in the
+[6:40] people who like kit kats
+[6:41] so let's try it with a little bit wider
+[6:44] audience than just
+[6:45] m ms and stickers so we get an almond
+[6:47] joy
+[6:49] milky way and you're in here
+[6:52] you get out to a wider audience now it's
+[6:54] like okay let's say they still pick kit
+[6:56] kats it's like
+[6:57] oh man even in this other different
+[6:59] wider audience
+[7:00] the kit kat's still being picked let's
+[7:03] go even wider so as you keep succeeding
+[7:05] with slightly different viewers you're
+[7:06] going to be
+[7:07] expanded out into a wider wider audience
+[7:09] that has a bunch of different
+[7:10] preferences until eventually you're
+[7:12] going to find audience members
+[7:13] that were never really into kitkats at
+[7:15] all they want the the dum-dums lollipop
+[7:17] so once you get out of that wider
+[7:18] audience and people start picking
+[7:20] other things off the platter youtube's
+[7:22] going to go okay we've kind of hit like
+[7:24] the widest audience that this thing goes
+[7:26] for
+[7:26] we're starting to get into people that
+[7:27] aren't really interested in this thing
+[7:29] let's calm it down
+[7:33] these are things that we can extrapolate
+[7:34] out from google white papers and they
+[7:36] logically follow so that tells us a bit
+[7:38] about how the audience for our video
+[7:40] grows when there are
+[7:41] so so many videos to choose from
+[7:44] it also can explain to us the importance
+[7:45] of having really clear metadata and a
+[7:47] really clear value proposition
+[7:49] somebody goes man i'm in the mood for
+[7:50] something that's really chocolatey and
+[7:52] crispy that's a kitkat that's your video
+[7:54] so having packaging and titles and tags
+[7:56] and descriptions that makes it really
+[7:58] clear
+[7:58] what you are makes it much easier for
+[8:01] youtube to connect
+[8:02] you with your audience this is why using
+[8:05] deceptive tags and titles
+[8:07] never really works out for you very well
+[8:09] let's say that you think
+[8:11] that fruit candies are more popular like
+[8:13] that suckers are the most popular thing
+[8:15] out there so
+[8:16] you label your kitkat as
+[8:19] a lollipop okay you do that this is a
+[8:23] lollipop
+[8:24] somebody comes onto the site and youtube
+[8:26] happens to know that they really like
+[8:28] lollipops
+[8:29] but let's say you successfully index
+[8:31] yourself as a lollipop video well an
+[8:32] interviewer who's interested in
+[8:34] lollipops is going to see this
+[8:35] if you're into lollipops what do you
+[8:38] think are the chances
+[8:39] that this person's actually going to
+[8:41] pick a kit kat
+[8:42] not very good even if lollipops are more
+[8:44] popular if somebody's looking for
+[8:46] lollipops and youtube knows that they
+[8:47] like
+[8:48] lollipops being in here doesn't help you
+[8:50] because you're going to be up against
+[8:52] actual lollipops they're going to choose
+[8:54] those way over yours so what's going to
+[8:56] happen is they're going to pick this or
+[8:57] they're going to pick
+[8:58] this so they're going to pick this and
+[8:59] youtube's going to see that nobody's
+[9:01] picking this
+[9:01] and they're not going to keep
+[9:02] recommending it can't really find an
+[9:05] audience
+[9:06] meanwhile somebody says that they want
+[9:08] something that's chocolatey and crispy
+[9:10] and
+[9:10] your video is listed as a lollipop so
+[9:12] it's not even gonna be in that candidate
+[9:14] generation
+[9:15] uh what's chocolatey and crispy here i
+[9:16] guess in almond joy and peanut m
+[9:18] ms maybe they pick almond joy somebody
+[9:21] was forced to eat an
+[9:22] almond joy because you didn't label your
+[9:25] kitkat correctly
+[9:27] the other thing that's important to keep
+[9:28] in mind about the algorithm is that each
+[9:31] user's individual history matters to
+[9:33] them as well so somebody chose your
+[9:34] kitkat before
+[9:36] youtube's going to say hey that creator
+[9:38] gave them something that they really
+[9:39] liked
+[9:40] so the next time you put something out
+[9:42] they're much more likely to see it
+[9:45] which can create an interesting issue
+[9:47] when your next video is a twix
+[9:48] so a viewer who's watched one of your
+[9:50] videos in the past and really loves kit
+[9:52] kats
+[9:53] comes by to youtube again you have a new
+[9:54] video out so youtube's going to put that
+[9:56] into their candidate generation along
+[9:58] with
+[9:58] a bunch of other stuff including a
+[10:01] kitkat that somebody else
+[10:02] uploaded so you again have a ranking
+[10:05] system that's set up and
+[10:06] surprise surprise that viewer is here
+[10:08] for kitkat so they choose the kitkat
+[10:10] again
+[10:11] if we have a bunch of viewers like that
+[10:13] suddenly your new video isn't getting
+[10:15] selected
+[10:15] by the people who have been your
+[10:17] audience in the past youtube's gonna go
+[10:19] huh this isn't really working out with
+[10:20] their audience that they typically have
+[10:22] that's pretty weird we're gonna kind of
+[10:24] stop showing it to people because
+[10:26] we don't really have a specific audience
+[10:28] for this and sure
+[10:29] some people like twix and they're going
+[10:30] to come to your video because they like
+[10:32] twix and now those people are in your
+[10:33] past watch history
+[10:35] as are the people who liked kit kats so
+[10:38] some combination of people who like
+[10:40] twix and some people who like kitkats is
+[10:42] kind of seen as
+[10:43] your audience so what the heck's gonna
+[10:45] happen when your next video
+[10:47] is a reese's peanut butter cup do people
+[10:49] that like twix and kitkats like reese's
+[10:51] peanut butter cups
+[10:52] maybe some of them do but a lot are
+[10:54] probably just going to find more twixes
+[10:56] and more kitkats meaning that you've
+[10:58] basically created an
+[11:00] audience of people who wants one thing
+[11:02] and then you keep
+[11:03] serving them different things this is
+[11:05] called audience fragmentation and it's
+[11:07] what happens when you do a bunch of
+[11:08] different things
+[11:09] one after the other after the other
+[11:11] after the other because now you have
+[11:12] people that like reese's peanut butter
+[11:14] cups
+[11:15] when you upload the next thing who's
+[11:17] youtube supposed to even give it to we
+[11:18] have people that like peanut butter
+[11:20] based candy
+[11:21] people who want chocolatey crispy things
+[11:23] people who want
+[11:24] twix which i think is like a cookie
+[11:27] where would we even send it it's hard to
+[11:29] say
+[11:29] what's the click-through rate gonna be
+[11:31] which of the audience members do we
+[11:32] serve this to
+[11:33] how many do we serve it to we're not
+[11:35] really sure what this channel is
+[11:37] and who really likes it because it's
+[11:39] really inconsistent
+[11:40] with who does and doesn't enjoy it
+[11:42] youtube's actually been playing around
+[11:44] with this and what they've been calling
+[11:45] loyalty metrics which we don't have
+[11:47] yet but it sounds like we should be
+[11:48] getting them eventually
+[11:51] as well as some metrics on churn which
+[11:53] we might not get which is basically
+[11:55] people who've dropped off your videos
+[11:57] it's really really powerful
+[11:58] if we can produce things that people
+[12:00] will always come back for
+[12:02] and always choose and while what we
+[12:06] choose specifically matters like there's
+[12:07] probably more people that like
+[12:09] reese's than like almond joy just
+[12:11] because coconut's kind of a
+[12:13] odd flavor cell in candy that's my hot
+[12:16] take
+[12:17] some choices are probably more popular
+[12:19] than others right like informally at our
+[12:20] office
+[12:21] almond joys are just not tremendously
+[12:23] popular but i would rather have
+[12:25] one channel that can produce over and
+[12:28] over again
+[12:29] almond joys consistently because you're
+[12:31] going to set yourself up for a
+[12:32] consistent
+[12:32] audience who knows what you're producing
+[12:34] and who likes what you're producing
+[12:36] and you'll demonstrate to the algorithm
+[12:37] that you work really well with this
+[12:39] subset of people so they'll know
+[12:41] who to show it to and it'll work
+[12:43] consistently well
+[12:45] every time and because you have that
+[12:47] consistency and performance youtube will
+[12:49] over time
+[12:50] find more like-minded people who like
+[12:52] that thing
+[12:53] and you'll be exposed to more and more
+[12:55] and more people
+[12:56] understanding the youtube algorithm is
+[12:57] pretty much as easy as understanding
+[12:59] giving people candy
+[13:00] you start with a massive subset of
+[13:02] candies you narrow it down based on what
+[13:04] you're pretty sure another person
+[13:06] will like and then based on what they
+[13:08] pick you
+[13:09] emphasize the things that they like and
+[13:11] avoid the things that they never seem to
+[13:12] pick that's more
+[13:13] important to understand to youtube than
+[13:15] it is to you but if you understand that
+[13:17] you can take advantage of it by setting
+[13:19] yourself
+[13:20] up so that you can consistently
+[13:21] demonstrate that you are
+[13:23] the best with this kind of person and
+[13:25] youtube will handle the heavy lifting
+[13:27] of finding people like that who will
+[13:29] enjoy your video and click on it if
+[13:31] you're just starting out on youtube you
+[13:33] don't need to be an expert in machine
+[13:34] learning you don't need to be
+[13:36] a master of statistics or math or
+[13:39] know exactly the mathematical functions
+[13:41] of the algorithm
+[13:42] the best most important thing that you
+[13:44] can do for your youtube channel is to
+[13:45] create something that's
+[13:46] quality and consistent so that people
+[13:48] know what they're getting into and
+[13:50] youtube knows what to expect in terms of
+[13:52] who's going to like your videos so that
+[13:53] you can skip
+[13:54] having to go through all of this and
+[13:57] just
+[13:57] connect your audience with the thing
+[14:00] that they're going to like so as a
+[14:02] beginner that should tell you
+[14:03] everything you need to know about how
+[14:05] the algorithm works
+[14:06] specifically much more important than
+[14:08] knowing this specific wording quirk or
+[14:11] this specific time quark it's much more
+[14:13] important that you just create and
+[14:14] deliver on a consistent
+[14:16] super awesome value proposition and if
+[14:18] you do that you will be
+[14:20] way ahead of the game with that thank
+[14:22] you so much for watching check out these
+[14:24] other videos on audience development and
+[14:25] the algorithm over here
+[14:27] if you like this video be sure to leave
+[14:28] a like to let us know that you liked it
+[14:30] and want to see more like it and if you
+[14:31] haven't already subscribe to little
+[14:33] monster for more videos on audience
+[14:34] development
+[14:35] every single week see you next time
+[14:38] i really like hundred grand
+[14:41] i'll eat it after i record this but i am
+[14:44] i am going to eat it

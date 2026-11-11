@@ -1,0 +1,164 @@
+[0:00] your YouTube channel is not a channel so
+[0:04] for this one we're gonna have to do a
+[0:06] little bit of a deduction so first of
+[0:09] all we know views within the first 48
+[0:11] hours matter matter a lot right so in
+[0:16] reverse engineering the algorithm one we
+[0:18] showed that the percentage of
+[0:20] subscribers who viewed in the first two
+[0:22] days the higher that percentage was the
+[0:25] greater the lifetime views in fact it
+[0:28] was so strong that with about a 92%
+[0:31] accuracy we could predict within the
+[0:33] first 72 hours how many views a video
+[0:36] was going to do in 30 60 90 180 days so
+[0:42] we also know that subscribers and people
+[0:45] who have watched your other videos are
+[0:47] most likely to be served your new videos
+[0:49] and why do we know this well we know
+[0:52] this because of the collaborative
+[0:53] filtering process right and we also know
+[0:56] this because watch history is such an
+[0:58] important target for both the
+[1:03] collaborative filter excuse me the
+[1:06] Canada generation filter and the ranking
+[1:08] filter so we observe that the most
+[1:11] important signals are those that
+[1:12] describe a user's previous interaction
+[1:14] with the item itself and other similar
+[1:17] items alright so we know those viewers
+[1:22] are most likely to be served a video if
+[1:24] it also matches a topic so here are two
+[1:28] lines I didn't highlight in the previous
+[1:29] slides but are extremely important so
+[1:32] first when was the last time the user
+[1:36] watched a video on this topic and users
+[1:40] prefer fresh content though not at the
+[1:42] expense of relevancy so this shows us
+[1:48] the importance of topic and theme in
+[1:51] making a recommendation to a viewer so
+[1:54] we know because of collaborative
+[1:57] filtering YouTube will serve your video
+[1:59] to similar viewers right
+[2:01] and we know that YouTube is likely to
+[2:04] not serve your new videos to viewers who
+[2:07] have not clicked on them previously so
+[2:10] this is another graph from reverse
+[2:11] engineering part one and what this one
+[2:13] showed
+[2:13] was that if your previous two uploads
+[2:16] had a low percentage of your subscribers
+[2:20] watch in the first 48 hours your next
+[2:22] video no matter what it was would also
+[2:25] have a low percentage of your
+[2:27] subscribers watch right so when we had a
+[2:30] previous upload to uploads that would
+[2:32] get 6% on average of our subscribers to
+[2:35] watch in the first 48 hours we'd have a
+[2:37] very high % watch the next one however
+[2:40] when it was bad it was really bad okay
+[2:45] so therefore we can deduce for a channel
+[2:49] to really prosper on YouTube it can have
+[2:51] only one value proposition for its
+[2:54] audience and that's why your YouTube
+[2:56] channel is not a channel right if we
+[3:00] think about a channel as an encompassing
+[3:02] brand that has multiple shows right your
+[3:06] YouTube channel is not that your YouTube
+[3:09] channel is a page right more importantly
+[3:12] it's a page on a single topic if you
+[3:14] want to prosper so let's take a look at
+[3:16] three examples we have WatchMojo fun
+[3:20] toys collector Disney toys review now my
+[3:25] favorite channel and markiplier so
+[3:28] WatchMojo top 10 lists right almost
+[3:32] every video is a top 10 list the
+[3:34] audience knows exactly what it's getting
+[3:35] has one value problem fun toys collector
+[3:40] Disney toys review almost all kinder
+[3:43] eggs generally small kids toys but 90%
+[3:47] of videos kinder eggs and then
+[3:49] markiplier now you might be saying well
+[3:52] that's the example that disproves your
+[3:55] rule however the difference is is that
+[3:57] markiplier is value proposition is
+[3:59] markiplier that's the theme that he's
+[4:02] selling his audience that's the topic
+[4:03] he's selling his audience his viewership
+[4:06] might wane a little or grow a little
+[4:08] from game to game right if he posts
+[4:10] minecraft or you know five nights video
+[4:13] that one's going to probably do a couple
+[4:15] million more than some of his other
+[4:16] stuff but the real value prop here for
+[4:20] him for his core audience is markiplier
+[4:25] we can also deduce
+[4:27] that for a video to really prosper on
+[4:30] YouTube it can have only one value
+[4:33] proposition and therefore requires
+[4:35] simple clean metadata so one of my
+[4:40] partners at little monster pointed out
+[4:44] to me that in a previous presentation I
+[4:47] had said something incorrectly and that
+[4:49] was that metadata didn't matter anymore
+[4:52] and the way I meant it and should have
+[4:56] said it was that for ranking and search
+[5:00] probably not that helpful right
+[5:03] we know YouTube is looking at a lot of
+[5:04] other signals however is incredibly
+[5:07] important in terms of YouTube's
+[5:12] understanding what your video is about
+[5:14] so let's take a look at a hypothetical
+[5:16] here let's say someone comes to YouTube
+[5:20] and they love Star Wars biggest Star
+[5:24] Wars fans in the world and let's say all
+[5:28] the things being equal YouTube has a
+[5:30] choice between two videos to feature to
+[5:32] them do you think YouTube wants to
+[5:35] feature the video that's about you know
+[5:37] Star Wars obi-wan Ray lightsabers and 20
+[5:42] other things or the video that's just
+[5:44] about Star Wars and just Star Wars my
+[5:47] belief is that they're gonna give more
+[5:50] weight in an algorithm to the one that
+[5:52] is just about Star Wars and the reason
+[5:56] being is that YouTube only has so many
+[5:57] signals to understand what your video is
+[5:59] about and what they want to do is they
+[6:03] want to match the viewer the viewers
+[6:05] interests with the best possible video
+[6:10] for that the way they do that is by
+[6:13] looking at your metadata and if your
+[6:15] metadata is muddy they're gonna say well
+[6:17] this video is about these 20 things
+[6:19] versus this video that's only about this
+[6:21] one thing that this person really loves
+[6:23] the most
+[6:24] all right so just a real quick short
+[6:27] case study we were working with a
+[6:30] company called Fandango movie clips
+[6:33] they're a really big channel on YouTube
+[6:35] back in September and October through
+[6:40] the new year
+[6:41] and by all accounts Fandango movie clips
+[6:45] is one of the most successful channels
+[6:47] on YouTube right 160 million monthly
+[6:50] views throughout all of 2016 and they
+[6:54] asked us if we could take a look at some
+[6:55] of the stuff they did and see if we
+[6:57] could provide any recommendations to
+[6:59] help their algorithm or to help them
+[7:00] grow their audience and we sat down we
+[7:03] did a lot of research what we found was
+[7:05] that there was some really solid
+[7:07] opportunities around metadata and around
+[7:10] starting sessions with them and we made
+[7:12] those recommendations and in March they
+[7:17] did 280 million views right they began
+[7:20] implementing what we were suggesting in
+[7:24] November December and just saw immediate
+[7:27] tremendous growth and that's the power
+[7:29] of the algorithm right power of the
+[7:31] algorithm is unbelievably important when
+[7:35] it comes to programming
+[7:48] [Music]

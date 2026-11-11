@@ -238,6 +238,37 @@ The readable copies leave out tool calls and tool output. The raw zips have ever
     - Skill fixes from the test: `check_script.py` (all 4 script skills and `tools/skill_kit/`) now checks reel beats against the brief's word budget and warns when the close has no comment ask; the shared `research_guard.py` help says numbers from the same upstream data count once; `make_brief.py` (all 4 research skills) now refuses a brief whose topic, titles or hooks repeat its own DO NOT SAY list (it caught our own topic line, and one hook in the Think School PVR example, fixed: "India's biggest cinema company" in 2021 became "PVR, a cinema company"); the Kallaway error catalogue has 4 new error types and 3 new test questions; 4 new DO NOT SAY lines.
     - Found in our own data (read only): the 19 Jul 2026 analytics reel (Da9kM6jSEQq, 4,555 public shares on 113,515 views) carries the 17 Jul reel-length caption, reused.
     - Zip rebuilt under the same name with the 2 new skills. Open: the user picks one fixed sign-off line for their reels; the test reels are drafts, not approved.
+26. **NukeIt growth strategy and competitor map (11 Nov 2026, Claude Code desktop, opened in `Desktop\Content`, not the repo).**
+    - User request: read the ChatGPT "2027 Content Strategy" share chat (147 messages), then act as a pro content strategist and give two point-by-point HTML pages:
+      - every action point from start to end, saying what the user does and what to delegate (the user keeps strategy, story, flow and scripting);
+      - a competitor analysis of Tamil channels (in niche or not) plus up to 10 English ones (Aevy TV, Full Disclosure, Think School type), showing how each sells its content.
+      - Research was to take 2 to 3 hours, be data-driven, and use top strategists' own videos (transcripts) as sources.
+    - Made: `Strategy/nukeit/2026-11-11_growth-strategy/`:
+      - `NukeIt_Growth_Action_Plan.html`: 44 actions tagged YOU or DELEGATE in 5 phases, team hire order, weekly rhythm, scoreboard, expert rules with deep links;
+      - `NukeIt_Competitor_Analysis.html`: 17 Tamil and 10 English channels;
+      - research reports, data tables, 41 strategist transcripts, and the ChatGPT chat itself.
+    - Key findings:
+      - Long-form is rising: last 4 videos median about 43K; Credit cards and IRCTC were the fastest starts ever.
+      - Shorts fell: the last 13 have an 11.3K median, against 148K in May to June 2026.
+      - 56% of days since Jan 2025 had no upload.
+      - A faceless AI-thumbnail wave entered the niche (Biznez Stories, Paisa Stories, Mr.Tamilan), with low like rates.
+      - Nobody in Tamil owns marketing and consumer psychology.
+      - From 1 Feb 2027, Shorts earn only above 10M Shorts views per 90 days (checked at the YouTube blog).
+    - How: 5 research agents ran in parallel (about 2.3 agent-hours). The session was opened outside the repo, so the one-agent rule in CLAUDE.md was not loaded. It applies from now on.
+    - Open:
+      - the team picks the weekly slot and the series name;
+      - the "Your action points now" list in the plan;
+      - turn the phases into an Operations plan when ready.
+27. **Strategy, Operations and Automations folders; an owner-proof repo (11 Nov 2026).**
+    - User request: a top-level `Strategy` folder where all strategy goes (only it grows when strategy work is done); `Operations` for execution and operational plans; `Automations` for content automations, run from there. The last two are empty for now. Everything must keep working if the repo's ownership changes.
+    - Made:
+      - `Strategy/`, `Operations/` and `Automations/`, each with a README (what goes in and what does not, how to add, rules, index) and a `_template/`;
+      - `Automations/_shared/repo_context.py`: finds the repo root, owner, name, address and branch at run time from GitHub Actions variables or git. Tested 4 ways: in the repo, from another folder, as Actions under a new owner, and with a remote moved to another owner.
+    - Docs now say how to find the address instead of assuming it: CLAUDE.md section 5, MASTER_GUIDE, STARTER_PROMPTS Prompt 1, `tools/cloud_gpu/README.md`, and the memory notes.
+    - Nothing working depended on the owner name: the captions workflow already used relative paths, and `tools/export_chat.py` finds its own folder.
+    - New memory note: `docs/claude_memory/repo-folders.md`. Rules added to CLAUDE.md ("Where new work goes", section 3).
+    - Older strategy decodes stay in `channels/` because the skills read them there; `Strategy/README.md` lists them.
+    - Also fixed a broken README link (the Think School row pointed to `thinkschool` instead of `channels/thinkschool`). Every relative link in the changed files was checked.
 
 ## Decisions to keep
 
@@ -253,6 +284,8 @@ The readable copies leave out tool calls and tool output. The raw zips have ever
 | Never delete audio, vocals or any audio/video file | The user's decision, 21 Oct 2026 |
 | Never push the saved Instagram HTML pages, not even cleaned | They hold the logged-in viewer's session data |
 | One agent only for big work, no subagents (5 Nov 2026) | Subagents used tokens too fast; time is fine, tokens are not |
+| Strategy in `Strategy/`, plans in `Operations/`, automations in `Automations/` (11 Nov 2026) | Each kind of work grows in its own place; strategy work grows only `Strategy/` |
+| The repo must work under any owner or name (11 Nov 2026) | The user may change the repo's ownership; relative links and `repo_context.py` keep everything working |
 
 ## What's next
 

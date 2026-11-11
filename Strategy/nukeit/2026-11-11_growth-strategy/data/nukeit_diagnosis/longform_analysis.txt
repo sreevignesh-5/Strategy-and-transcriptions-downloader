@@ -1,0 +1,93 @@
+Long-form videos: 15; total views 877,390; median 14,906; mean 58,493
+Fetched 2026-11-11T13:00:26 .. ; subscribers now 89300
+
+| # | Upload | Day | Video | Length | Views | x median | Likes | Like % | Comments | Comm % | Age d | Views/day (life) | Oct 20 views | Gain since | Gain/day since | Gain % | Type |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 2025-01-25 | Sat | Pepsi family | 5:28 | 197,818 | 13.27 | 4,865 | 2.46 | 541 | 0.273 | 655 | 302 | 197,539 | +279 | 13 | 0.1% | System map (brand owners) |
+| 2 | 2025-06-27 | Fri | Shrinkflation | 4:28 | 10,520 | 0.71 | 500 | 4.75 | 94 | 0.894 | 502 | 21 | 10,438 | +82 | 4 | 0.8% | Single trick |
+| 3 | 2025-07-04 | Fri | Kinder Joy | 5:41 | 14,906 | 1.00 | 522 | 3.50 | 94 | 0.631 | 495 | 30 | 14,826 | +80 | 4 | 0.5% | Single trick |
+| 4 | 2025-07-12 | Sat | Land | 6:21 | 21,147 | 1.42 | 1,022 | 4.83 | 94 | 0.445 | 487 | 43 | 20,980 | +167 | 8 | 0.8% | Single trick |
+| 5 | 2025-07-26 | Sat | Brand quiz | 20:53 | 9,300 | 0.62 | 313 | 3.37 | 51 | 0.548 | 473 | 20 | 9,170 | +130 | 6 | 1.4% | Game/quiz |
+| 6 | 2026-04-22 | Wed | Who Runs India | 6:52 | 106,863 | 7.17 | 4,205 | 3.93 | 292 | 0.273 | 203 | 526 | 105,913 | +950 | 43 | 0.9% | System map (civic power) |
+| 7 | 2026-05-08 | Fri | IPL | 5:57 | 324,475 | 21.77 | 4,044 | 1.25 | 481 | 0.148 | 187 | 1,735 | 324,218 | +257 | 12 | 0.1% | System map (IPL money) |
+| 8 | 2026-05-14 | Thu | Gold | 7:10 | 14,243 | 0.96 | 673 | 4.73 | 61 | 0.428 | 181 | 79 | 14,033 | +210 | 10 | 1.5% | Macro/news |
+| 9 | 2026-07-21 | Tue | Jana Nayagan | 7:02 | 8,550 | 0.57 | 481 | 5.63 | 82 | 0.959 | 113 | 76 | 8,354 | +196 | 9 | 2.3% | Film forecast |
+| 10 | 2026-07-23 | Thu | NEET | 4:46 | 6,244 | 0.42 | 258 | 4.13 | 53 | 0.849 | 111 | 56 | 6,088 | +156 | 7 | 2.6% | Policy debate |
+| 11 | 2026-08-01 | Sat | RTE | 5:51 | 4,384 | 0.29 | 216 | 4.93 | 18 | 0.411 | 102 | 43 | 4,024 | +360 | 16 | 8.9% | Policy debate |
+| 12 | 2026-09-25 | Fri | GTA 6 | 7:28 | 58,694 | 3.94 | 764 | 1.30 | 92 | 0.157 | 47 | 1,249 | 47,512 | +11,182 | 508 | 23.5% | Gaming business |
+| 13 | 2026-10-10 | Sat | Banks | 8:08 | 14,326 | 0.96 | 366 | 2.55 | 29 | 0.202 | 32 | 448 | 12,843 | +1,483 | 67 | 11.5% | Money system (banks) |
+| 14 | 2026-10-23 | Fri | Credit cards | 13:24 | 55,875 | 3.75 | 1,086 | 1.94 | 82 | 0.147 | 19 | 2,941 | new | new | new | new | Money system (credit cards) |
+| 15 | 2026-10-31 | Sat | IRCTC | 10:36 | 30,045 | 2.02 | 506 | 1.68 | 41 | 0.136 | 11 | 2,731 | new | new | new | new | Money system (IRCTC/rail) |
+
+Exact titles (as returned by yt-dlp today) and changes vs Oct snapshot:
+- 2025-01-25 Pepsi family: 'This One Family Controls Pepsi, KFC, Pizza Hut & More!' | tags 25 | chapters 0 
+- 2025-06-27 Shrinkflation: "They're STEALING Your Food! REAL TRUTH Explained #shrinkflation" | tags 25 | chapters 0 
+- 2025-07-04 Kinder Joy: 'This Chocolate Was BANNED in the US but Loved in India!' | tags 27 | chapters 0 
+- 2025-07-12 Land: 'Don’t Buy Land Until You Know This One Thing' | tags 26 | chapters 5 
+- 2025-07-26 Brand quiz: 'Only 1% Can Guess All These Brands! Can you?' | tags 25 | chapters 6 
+- 2026-04-22 Who Runs India: 'Who Really Runs India? 😳 From Councillor to PM Full Breakdown (Tamil) #tvk' | tags 22 | chapters 6 
+- 2026-05-08 IPL: 'IPL Is NOT Cricket 😳 It’s a ₹50,000 Crore Business Empire #tamil' | tags 23 | chapters 4 
+- 2026-05-14 Gold: "India's Secret Gold Move😳 #tamil" | tags 23 | chapters 5 
+- 2026-07-21 Jana Nayagan: 'Can Jana Nayagan REALLY Cross ₹1,000 Crore? 😳 #tamil' | tags 27 | chapters 8 
+- 2026-07-23 NEET: 'Why Are Students Protesting at Jantar Mantar? | NEET Explained🤯 #tamil' | tags 30 | chapters 0 
+- 2026-08-01 RTE: 'What Happens When Rich & Poor Kids Studied Together? 🤯 #tamil' | tags 23 | chapters 6 
+- 2026-09-25 GTA 6: 'The Genius Business Strategy Behind GTA 6 🤯 #tamil' | tags 29 | chapters 6 DURATION CHANGED 502s -> 448s (-54s)
+- 2026-10-10 Banks: '\u2060The Truth About Banks Nobody Explains | In Tamil' | tags 25 | chapters 5 
+- 2026-10-23 Credit cards: 'How Credit Card Really Work in Tamil' | tags 22 | chapters 5 
+- 2026-10-31 IRCTC: 'Who Profits When Trains Are Full? | IRCTC Explained In Tamil' | tags 26 | chapters 6 
+
+Tiers vs median 14,906: hit (>=3x, 44,718+) 5: ['Pepsi family', 'Who Runs India', 'IPL', 'GTA 6', 'Credit cards']; average 5: ['Kinder Joy', 'Land', 'Gold', 'Banks', 'IRCTC']; miss (<0.75x) 5: ['Shrinkflation', 'Brand quiz', 'Jana Nayagan', 'NEET', 'RTE']
+100K+: 3 ['Pepsi family', 'Who Runs India', 'IPL']; 50K+: 5 ['Pepsi family', 'Who Runs India', 'IPL', 'GTA 6', 'Credit cards']; under 10K: ['Brand quiz', 'Jana Nayagan', 'NEET', 'RTE']
+Top 3 share of long-form views: 629,156 / 877,390 = 72%
+Subscriber ratio: median 17% of 89.3K subs
+
+Gaps between uploads (days): 153, 7, 8, 14, 270, 16, 6, 68, 2, 9, 55, 15, 13, 8
+Median gap 13.5; longest: 270 d (2025-07-26 -> 2026-04-22); 153 d (2025-01-25 -> 2025-06-27); 68 d (2026-05-14 -> 2026-07-21); 55 d (2026-08-01 -> 2026-09-25)
+Uploads in 2025: 5
+Uploads in 2026: 10
+By month: 2025-01: 1 (Pepsi family); 2025-06: 1 (Shrinkflation); 2025-07: 3 (Kinder Joy, Land, Brand quiz); 2026-04: 1 (Who Runs India); 2026-05: 2 (IPL, Gold); 2026-07: 2 (Jana Nayagan, NEET); 2026-08: 1 (RTE); 2026-09: 1 (GTA 6); 2026-10: 3 (Banks, Credit cards, IRCTC)
+
+Length vs views Spearman (all 15): 0.11; excl quiz: 0.24
+  <6 min: n=6 median 12,713 [Pepsi family 197,818, Shrinkflation 10,520, Kinder Joy 14,906, IPL 324,475, NEET 6,244, RTE 4,384]
+  6-8 min: n=5 median 21,147 [Land 21,147, Who Runs India 106,863, Gold 14,243, Jana Nayagan 8,550, GTA 6 58,694]
+  8-10 min: n=1 median 14,326 [Banks 14,326]
+  10+ min: n=3 median 30,045 [Brand quiz 9,300, Credit cards 55,875, IRCTC 30,045]
+2026 era (n=10) median 22,186; length Spearman 0.32
+
+Topic type vs views:
+  System map: n=3 median 197,818 [Pepsi family 197,818, Who Runs India 106,863, IPL 324,475]
+  Gaming business: n=1 median 58,694 [GTA 6 58,694]
+  Money system: n=3 median 30,045 [Banks 14,326, Credit cards 55,875, IRCTC 30,045]
+  Single trick: n=3 median 14,906 [Shrinkflation 10,520, Kinder Joy 14,906, Land 21,147]
+  Macro/news: n=1 median 14,243 [Gold 14,243]
+  Game/quiz: n=1 median 9,300 [Brand quiz 9,300]
+  Film forecast: n=1 median 8,550 [Jana Nayagan 8,550]
+  Policy debate: n=2 median 5,314 [NEET 6,244, RTE 4,384]
+
+Title features (median with vs without):
+  question mark: with n=6 median 8,925 | without n=9 median 21,147
+  emoji: with n=7 median 14,243 | without n=8 median 18,026
+  #tamil hashtag: with n=6 median 11,396 | without n=9 median 21,147
+  says 'Tamil' (any form): with n=10 median 22,186 | without n=5 median 14,906
+  has number/₹: with n=4 median 33,997 | without n=11 median 14,906
+  names mass object/brand: with n=7 median 55,875 | without n=8 median 12,382
+
+Like% vs views Spearman: -0.73; Comment% vs views: -0.68
+Median like% 3.50; median comment% 0.411
+
+Description features:
+  Pepsi family: len 3204; timestamps no; sources yes; disclaimer yes; nukemarketing no; IG link none; links to other NukeIt videos 0
+  Shrinkflation: len 2180; timestamps no; sources no; disclaimer no; nukemarketing yes; IG link none; links to other NukeIt videos 0
+  Kinder Joy: len 1887; timestamps no; sources no; disclaimer no; nukemarketing yes; IG link none; links to other NukeIt videos 0
+  Land: len 2181; timestamps no; sources no; disclaimer no; nukemarketing yes; IG link none; links to other NukeIt videos 0
+  Brand quiz: len 1590; timestamps no; sources no; disclaimer no; nukemarketing yes; IG link none; links to other NukeIt videos 0
+  Who Runs India: len 1535; timestamps no; sources no; disclaimer no; nukemarketing no; IG link none; links to other NukeIt videos 1
+  IPL: len 2803; timestamps no; sources yes; disclaimer yes; nukemarketing no; IG link none; links to other NukeIt videos 0
+  Gold: len 2564; timestamps no; sources yes; disclaimer yes; nukemarketing no; IG link none; links to other NukeIt videos 0
+  Jana Nayagan: len 3314; timestamps yes; sources no; disclaimer yes; nukemarketing yes; IG link nuke.it._; links to other NukeIt videos 0
+  NEET: len 2875; timestamps no; sources no; disclaimer yes; nukemarketing yes; IG link nuke.it._; links to other NukeIt videos 0
+  RTE: len 2534; timestamps yes; sources no; disclaimer yes; nukemarketing yes; IG link nuke.it._; links to other NukeIt videos 0
+  GTA 6: len 3317; timestamps no; sources no; disclaimer yes; nukemarketing yes; IG link nuke.it._; links to other NukeIt videos 0
+  Banks: len 3448; timestamps yes; sources yes; disclaimer yes; nukemarketing yes; IG link nuke.it._; links to other NukeIt videos 0
+  Credit cards: len 3231; timestamps yes; sources yes; disclaimer yes; nukemarketing yes; IG link nuke.it._; links to other NukeIt videos 0
+  IRCTC: len 3784; timestamps yes; sources yes; disclaimer yes; nukemarketing yes; IG link nuke.it._; links to other NukeIt videos 0

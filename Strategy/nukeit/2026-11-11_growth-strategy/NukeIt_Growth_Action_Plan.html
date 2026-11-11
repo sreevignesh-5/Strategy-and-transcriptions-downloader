@@ -1,0 +1,544 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NukeIt Growth Plan</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+Tamil:wght@500;700&display=swap">
+<style>
+/* Layout: a field manual. One reading column; every action is a checkable row with an owner tag; phases are sequence cards. */
+:root{
+  --bg:#f5f6f8; --surface:#ffffff; --surface-2:#eef0f4; --line:#d9dde5;
+  --ink:#141826; --ink-2:#4a5163; --ink-3:#6b7286;
+  --accent:#c56a00; --accent-soft:#fdf0dc; --accent-ink:#8a4a00;
+  --you:#b35f00; --you-soft:#fdf0dc;
+  --dlg:#0f7c74; --dlg-soft:#dcf3f0;
+  --tool:#4b5bd6; --tool-soft:#e6e9fb;
+  --good:#1d7a3e; --good-soft:#e1f3e7; --bad:#b3261e; --bad-soft:#fbe4e2; --warn:#8a5a00; --warn-soft:#fff1d1;
+  --f-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --f-body:"Inter","Segoe UI",system-ui,-apple-system,sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,"Cascadia Mono",Consolas,monospace;
+  --f-tamil:"Noto Sans Tamil","Latha","Nirmala UI",sans-serif;
+  --r:10px;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f121a; --surface:#161a25; --surface-2:#1d2230; --line:#2b3243;
+    --ink:#eceef4; --ink-2:#b4bacb; --ink-3:#8e95a8;
+    --accent:#f0a33a; --accent-soft:#3a2a12; --accent-ink:#f6c17a;
+    --you:#f0a33a; --you-soft:#3a2a12; --dlg:#4fd1c5; --dlg-soft:#11302d; --tool:#9aa6ff; --tool-soft:#232a4d;
+    --good:#5fd38a; --good-soft:#123222; --bad:#ff8a80; --bad-soft:#3a1716; --warn:#f6c46a; --warn-soft:#3a2c10;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+    --bg:#0f121a; --surface:#161a25; --surface-2:#1d2230; --line:#2b3243;
+    --ink:#eceef4; --ink-2:#b4bacb; --ink-3:#8e95a8;
+    --accent:#f0a33a; --accent-soft:#3a2a12; --accent-ink:#f6c17a;
+    --you:#f0a33a; --you-soft:#3a2a12; --dlg:#4fd1c5; --dlg-soft:#11302d; --tool:#9aa6ff; --tool-soft:#232a4d;
+    --good:#5fd38a; --good-soft:#123222; --bad:#ff8a80; --bad-soft:#3a1716; --warn:#f6c46a; --warn-soft:#3a2c10;
+    color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 var(--f-body);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 64px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.wrap{max-width:920px;margin:0 auto}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;line-height:1.15;margin:0}
+h1{font-size:clamp(30px,5.4vw,48px);letter-spacing:-.02em;font-weight:700}
+h2{font-size:clamp(21px,3vw,27px);letter-spacing:-.01em;font-weight:700}
+h3{font-size:17px;font-weight:650}
+p{margin:0}
+a{color:var(--accent-ink)}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+.num{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+.eyebrow{font:600 11.5px/1 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3)}
+.ta{font-family:var(--f-tamil);font-weight:700}
+.mast{padding-block:40px 24px;display:grid;gap:14px}
+.mast .lede{font-size:17px;color:var(--ink-2);max-width:64ch}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{display:inline-flex;align-items:center;gap:6px;font:500 12px/1 var(--f-mono);padding:6px 9px;border-radius:999px;background:var(--surface);color:var(--ink-2);border:1px solid var(--line)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:13px;color:var(--ink-2);align-items:center}
+.toc{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-block:1px solid var(--line);margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px)));padding:10px max(16px,env(safe-area-inset-left,0px))}
+.toc-in{max-width:920px;margin:0 auto;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;align-items:center}
+.toc a{flex:none;text-decoration:none;font:500 12.5px/1 var(--f-body);color:var(--ink-2);padding:7px 10px;border-radius:999px;border:1px solid var(--line);background:var(--surface)}
+.toc a:hover{color:var(--ink);border-color:var(--ink-3)}
+.toc a.now-link{border-color:var(--accent);color:var(--accent-ink);font-weight:600}
+section{padding-block:36px 4px;display:grid;gap:16px;scroll-margin-top:64px}
+.sec-head{display:grid;gap:6px}
+.sec-head p{color:var(--ink-2);max-width:66ch}
+.points{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.points>li{display:grid;gap:4px;padding:11px 0;border-bottom:1px solid var(--line)}
+.why{font-size:13.5px;color:var(--ink-2)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font:600 11px/1 var(--f-mono);letter-spacing:.03em;padding:4px 7px;border-radius:5px;white-space:nowrap}
+.t-you{background:var(--you-soft);color:var(--you)}
+.t-dlg{background:var(--dlg-soft);color:var(--dlg)}
+.t-ev{background:var(--surface-2);color:var(--ink-2);font-weight:500}
+.t-good{background:var(--good-soft);color:var(--good)}
+.t-bad{background:var(--bad-soft);color:var(--bad)}
+.t-warn{background:var(--warn-soft);color:var(--warn)}
+.t-inf{background:var(--tool-soft);color:var(--tool)}
+.act{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.act>li{display:grid;grid-template-columns:22px 1fr;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}
+.act>li input{width:18px;height:18px;margin:3px 0 0;accent-color:var(--accent);cursor:pointer}
+.act>li .body{min-width:0;display:grid;gap:5px}
+.act>li.done .what{text-decoration:line-through;color:var(--ink-3)}
+.what{font-weight:560}
+.done-when{font-size:13px;color:var(--ink-3)}
+.done-when b{color:var(--ink-2);font-weight:600}
+.analogy{display:grid;grid-template-columns:auto 1fr;gap:10px;background:var(--accent-soft);border-radius:var(--r);padding:12px 14px;font-size:14.5px}
+.analogy .lbl{font:700 11px/1.75 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--accent-ink)}
+.phase{display:grid;gap:12px;padding:18px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+.phase.now{border:2px solid var(--accent)}
+.phase-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 12px;align-items:baseline}
+.phase .goal{font-size:14px;color:var(--ink-2)}
+.progress{display:flex;align-items:center;gap:10px;font:500 12px/1 var(--f-mono);color:var(--ink-3)}
+.progress .track{width:120px;height:6px;border-radius:3px;background:var(--surface-2);overflow:hidden}
+.progress .fill{height:100%;background:var(--accent);width:0;transition:width .2s}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{text-align:left;padding:9px 11px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 11px/1.3 var(--f-mono);letter-spacing:.05em;text-transform:uppercase;color:var(--ink-3);background:var(--surface-2);white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td.n{font-family:var(--f-mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.box{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:16px;display:grid;gap:8px;align-content:start;min-width:0}
+.box ul{margin:0;padding-left:18px;display:grid;gap:5px;font-size:14px}
+.pill-row{display:flex;flex-wrap:wrap;gap:8px}
+.pillar{flex:1 1 200px;border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:14px;display:grid;gap:6px;min-width:0}
+.pillar .pct{font:700 22px/1 var(--f-mono);color:var(--accent-ink)}
+.pillar p{font-size:13.5px;color:var(--ink-2)}
+.oneliner{border-left:4px solid var(--accent);padding:6px 0 6px 14px;font:600 clamp(18px,2.6vw,22px)/1.35 var(--f-display)}
+.reset{font:500 12px/1 var(--f-mono);background:none;border:1px solid var(--line);border-radius:999px;color:var(--ink-3);padding:6px 10px;cursor:pointer}
+.foot{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--ink-3);display:grid;gap:8px}
+.foot ul{margin:0;padding-left:18px;display:grid;gap:4px}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}.progress .fill{transition:none}}
+@media (max-width:520px){body{font-size:14.5px}.phase,.box{padding:14px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="mast">
+  <span class="eyebrow">NukeIt · Growth action plan · Start to end</span>
+  <h1>How NukeIt becomes a big Tamil channel</h1>
+  <p class="lede">Every action point, in order, with who owns it. You own strategy, story, flow and scripts. Everything else is delegated, with a "done when" so you can check it.</p>
+  <div class="meta-row">
+    <span class="chip">Built 11 Nov 2026</span>
+    <span class="chip">Your channel data + 27 competitors + top strategists</span>
+  </div>
+  <div class="legend">
+    <span><span class="tag t-you">YOU</span> you do it</span>
+    <span><span class="tag t-dlg">DELEGATE · role</span> hand it off, you check it</span>
+    <span><span class="tag t-ev">data</span> the evidence</span>
+    <span><span class="tag t-inf">inference</span> our judgement, to test</span>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections"><div class="toc-in">
+  <a href="#now" class="now-link">Your actions now</a>
+  <a href="#where">Where we stand</a>
+  <a href="#strategy">The strategy</a>
+  <a href="#why">Why (from your chat)</a>
+  <a href="#p1">Days 1-30</a>
+  <a href="#p2">Days 31-90</a>
+  <a href="#p3">Months 4-6</a>
+  <a href="#p4">Months 7-12</a>
+  <a href="#rules">Packaging rules</a>
+  <a href="#team">Team</a>
+  <a href="#week">Weekly rhythm</a>
+  <a href="#score">Scoreboard</a>
+  <a href="#experts">Expert rules</a>
+  <a href="#risks">Risks</a>
+  <button class="reset" type="button" id="resetBtn">Clear ticks</button>
+</div></nav>
+
+<!-- ============ NOW ============ -->
+<section id="now">
+  <div class="phase now" data-phase>
+    <div class="phase-top">
+      <div><span class="eyebrow">Do this first · next 7 days</span><h2>Your action points now</h2></div>
+      <div class="progress"><span class="track"><span class="fill"></span></span><span class="count">0/0</span></div>
+    </div>
+    <p class="goal">Stop the leaks, lock the rhythm, and brief the team. Nothing here needs a new video.</p>
+    <ul class="act">
+      <li><input type="checkbox" id="n1" aria-label="done"><div class="body"><span class="tags"><span class="tag t-you">YOU</span></span><span class="what">Fix one weekly long-form slot (same day, same time) and never miss it.</span><span class="why">56% of days since Jan 2025 had no upload at all (gaps of 122, 202 and 54 days). YouTube's team and Paddy Galloway say frequency is not an algorithm lever. A fixed slot still matters because it gives you 50 tries to learn from, a team rhythm, and a habit for regular viewers. Suggested test: Friday 6 PM IST, fresh for the 8-10 PM TV prime time. Check Studio's "When your viewers are on YouTube" after 4 weeks.</span><span class="tags"><span class="tag t-ev">data: 56% blank days</span><span class="tag t-inf">slot is a test</span></span></div></li>
+      <li><input type="checkbox" id="n2" aria-label="done"><div class="body"><span class="tags"><span class="tag t-you">YOU</span></span><span class="what">Name the money series and commit to it as a weekly franchise.</span><span class="why">Banks → Credit cards → IRCTC gave the two fastest starts in channel history (2,941 and 2,731 views a day). Candidate name: <span class="ta">யாருக்கு லாபம்?</span> ("Who profits?"). It is already your IRCTC title.</span><span class="tags"><span class="tag t-ev">data: Credit cards = 3.9x Banks</span></span></div></li>
+      <li><input type="checkbox" id="n3" aria-label="done"><div class="body"><span class="tags"><span class="tag t-you">YOU</span></span><span class="what">Pick the next 4 long-form topics from the existing repo backlog using the filter in "Packaging rules", and write title + thumbnail for each before any script.</span><span class="done-when"><b>Done when:</b> 4 approved packages (3 title options and 1 thumbnail brief each) sit in the tracker.</span></div></li>
+      <li><input type="checkbox" id="n4" aria-label="done"><div class="body"><span class="tags"><span class="tag t-you">YOU</span></span><span class="what">Stop long-form teaser Shorts: at most 1 per long video, built as its own story that ends on a question only the long video answers, with the related-video link set. Every other Short is standalone.</span><span class="why">Since September, teaser Shorts got a 6.5K median against 35K for standalone ones, and they did not lift the long videos. YouTube's Rene Ritchie: Shorts convert only with a reason to click plus the link.</span><span class="tags"><span class="tag t-ev">data: 6,484 vs 35,266</span></span></div></li>
+      <li><input type="checkbox" id="n5" aria-label="done"><div class="body"><span class="tags"><span class="tag t-you">YOU</span></span><span class="what">Brief the team with this plan: who owns what, the weekly rhythm, the upload checklist.</span><span class="done-when"><b>Done when:</b> every role in the Team section has a named person (or "hiring").</span></div></li>
+      <li><input type="checkbox" id="n6" aria-label="done"><div class="body"><span class="tags"><span class="tag t-dlg">DELEGATE · channel manager</span></span><span class="what">Fix the broken Instagram link in the channel header.</span><span class="why">It points to instagram.com/nuke_it__ ("Profile isn't available"). The real account is @nuke.it._ (21.8K).</span></div></li>
+      <li><input type="checkbox" id="n7" aria-label="done"><div class="body"><span class="tags"><span class="tag t-dlg">DELEGATE · channel manager</span></span><span class="what">Set a channel trailer for new visitors (IPL or Credit cards) and a featured video for subscribers.</span><span class="why">Today a new visitor first sees RTE (4.4K) and NEET (6.2K). Your 324K and 198K hits aren't on the home page.</span></div></li>
+      <li><input type="checkbox" id="n8" aria-label="done"><div class="body"><span class="tags"><span class="tag t-dlg">DELEGATE · designer + manager</span></span><span class="what">Rewrite the banner and description: Tamil, the promise, the upload day.</span><span class="why">Current: "Brands, Business, Marketing Explained Like Never Before!" No Tamil, no money promise, no schedule.</span><span class="done-when"><b>Done when:</b> banner says what NukeIt explains + "New video every [day] [time]".</span></div></li>
+      <li><input type="checkbox" id="n9" aria-label="done"><div class="body"><span class="tags"><span class="tag t-dlg">DELEGATE · channel manager</span></span><span class="what">Set the video language to Tamil on every upload; fix the 7 long videos tagged English and the mis-tagged Shorts.</span><span class="why">7 of 15 long videos say "en". 10 of the 50 newest Shorts say English or Korean. Competitors are tagged "ta".</span></div></li>
+      <li><input type="checkbox" id="n10" aria-label="done"><div class="body"><span class="tags"><span class="tag t-dlg">DELEGATE · channel manager</span></span><span class="what">Replace the 5 "dump" playlists with one playlist per series/pillar, each with a description. Add end screens and description links to related NukeIt videos on all 15 long videos.</span><span class="why">The back catalogue earns 130 views a day in total. 0 of 15 descriptions link to another NukeIt video.</span></div></li>
+      <li><input type="checkbox" id="n11" aria-label="done"><div class="body"><span class="tags"><span class="tag t-dlg">DELEGATE · channel manager</span></span><span class="what">Accept YouTube's new Partner Program terms in Studio before 31 Jan 2027.</span><span class="why">From 1 Feb 2027, Shorts earn ad money only above 10M Shorts views per 90 days. Long-form earnings stay. Source: YouTube blog, 10 Aug 2026.</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ WHERE ============ -->
+<section id="where">
+  <div class="sec-head">
+    <span class="eyebrow">Diagnosis · exact data, 11 Nov 2026</span>
+    <h2>Where NukeIt stands</h2>
+  </div>
+  <ul class="points">
+    <li><b>89.3K subscribers, 28.3M lifetime views. 97% of views come from Shorts.</b></li>
+    <li><span class="tags"><span class="tag t-good">Working</span></span><b>Long-form is finally taking off.</b> The last 4 long videos have a median of about 43K, against 14.9K all-time. Credit cards (13 min) and IRCTC (11 min) had the fastest starts ever.</li>
+    <li><span class="tags"><span class="tag t-good">Working</span></span><b>Your winning DNA is clear.</b> Map a whole money system around something Tamils use or love, then end on "and you pay for it". IPL, Pepsi family and Who runs India hold 72% of long-form views.</li>
+    <li><span class="tags"><span class="tag t-bad">Broken</span></span><b>The Shorts engine is stalling.</b> The newest 13 Shorts have an 11.3K median, against 53.6K all-time and 148K at the May-June peak.</li>
+    <li><span class="tags"><span class="tag t-bad">Broken</span></span><b>You keep disappearing.</b> Three blackouts of 122, 202 and 54 days with no uploads at all.</li>
+    <li><span class="tags"><span class="tag t-bad">Broken</span></span><b>Old videos earn almost nothing.</b> 130 views a day across 11 back-catalogue videos. IPL earns 12 a day.</li>
+    <li><span class="tags"><span class="tag t-warn">Fix</span></span><b>Thumbnails.</b> Statement text has a 55.9K median, question text 8.9K. The same outfit and stare in 10 of 15 makes videos look alike. Small labels are unreadable on a phone.</li>
+    <li><span class="tags"><span class="tag t-warn">Fix</span></span><b>Losing topics are known.</b> Policy debates and forecasts (NEET 6.2K, RTE 4.4K, Jana Nayagan 8.6K) are the bottom three.</li>
+    <li><span class="tags"><span class="tag t-warn">Fix</span></span><b>Hard to find.</b> NukeIt showed up in 2 of 35 generic Tamil business searches; Mr.Tamilan showed up in 7.</li>
+  </ul>
+  <div class="analogy"><span class="lbl">Analogy</span><p>A tea shop with great tea that opens on random days loses its regulars. NukeIt's tea is good (the last 4 videos prove it). The shop just needs fixed hours.</p></div>
+</section>
+
+<!-- ============ STRATEGY ============ -->
+<section id="strategy">
+  <div class="sec-head">
+    <span class="eyebrow">The strategy on one page</span>
+    <h2>What NukeIt is, and how it grows</h2>
+  </div>
+  <p class="oneliner">NukeIt shows Tamil people who really profits from the things they buy, use and love, and how brands play with their minds.</p>
+  <ul class="points">
+    <li><b>Niche (from your chat, kept):</b> Business &amp; Marketing Explained Through Storytelling, for ordinary Tamil viewers, not business students.</li>
+    <li><b>Moat:</b> real hosts and real proof (bills, shop owners, factories) in a niche being flooded by faceless AI channels.</li>
+    <li><b>Engine:</b> 1 long video a week (10-15 min) as the growth and money engine, plus 4 standalone Shorts a week as the discovery engine.</li>
+  </ul>
+  <div class="pill-row">
+    <div class="pillar"><span class="pct">35%</span><h3>Business stories &amp; models</h3><p>Hidden owners and system maps of mass Tamil worlds (IPL, Pepsi family). Decline and paradox of brands Tamils use. Tamil Nadu company stories.</p><span class="tags"><span class="tag t-ev">system maps 197.8K median</span><span class="tag t-ev">decline 1.15-2.94x</span></span></div>
+    <div class="pillar"><span class="pct">25%</span><h3>Marketing &amp; consumer psychology</h3><p>"Why brands do this to you." Nobody in Tamil owns this, and it is the main Shorts lane.</p><span class="tags"><span class="tag t-ev">"Why…" Shorts 80.9K median</span><span class="tag t-ev">0 Tamil owners</span></span></div>
+    <div class="pillar"><span class="pct">25%</span><h3>Industry deep dives</h3><p>Money systems (banks, cards, UPI, IRCTC), "where your ₹100 goes" with real bills, inside Tamil Nadu businesses.</p><span class="tags"><span class="tag t-ev">money series 30-56K</span><span class="tag t-ev">factory format ~4x</span></span></div>
+    <div class="pillar"><span class="pct">15%</span><h3>Trending</h3><p>Only when it hits the wallet or a mass Tamil passion (gold price, IPL, Budget, festival sales). Never policy debate or politics.</p><span class="tags"><span class="tag t-ev">IPL in-season 324K</span><span class="tag t-bad">NEET 6.2K</span></span></div>
+  </div>
+  <ul class="points">
+    <li><b>AI:</b> inside the pillars, only when it touches the viewer's money or daily life. Tech and startup topics run 0.66x in Tamil case-study channels.</li>
+    <li><b>Finance:</b> a layer in every video ("who profits"), never advice. The GTA video had to lose its 54-second "buy this stock" segment.</li>
+    <li><b>Shorts revenue is not the goal.</b> From Feb 2027 it needs 10M Shorts views per 90 days. Shorts exist to be discovered and to win subscribers.</li>
+  </ul>
+</section>
+
+<!-- ============ WHY ============ -->
+<section id="why">
+  <div class="sec-head">
+    <span class="eyebrow">Your ChatGPT chat vs the data</span>
+    <h2>What you decided, and what the data says</h2>
+  </div>
+  <div class="tbl">
+  <table>
+    <thead><tr><th>You said in the chat</th><th>Data says</th><th>So we</th></tr></thead>
+    <tbody>
+      <tr><td>Business focus, educate people</td><td>Your hits are business systems people already care about</td><td><span class="tag t-good">Keep</span></td></tr>
+      <tr><td>No finance pillar (not certified)</td><td>"Who profits" money stories work without advice (Credit cards 55.9K)</td><td><span class="tag t-good">Keep</span> money as a layer</td></tr>
+      <tr><td>Marketing as the lens</td><td>Nobody in Tamil owns it; your top Shorts live there</td><td><span class="tag t-good">Keep</span> as its own pillar</td></tr>
+      <tr><td>Curious, common-man titles</td><td>Name the mass object (55.9K vs 12.4K). Statements beat questions on your channel (21.1K vs 8.9K)</td><td><span class="tag t-warn">Adjust</span> curious statements, tested</td></tr>
+      <tr><td>Trending as a pillar</td><td>Trending works only through money or mass passion. Policy trends flopped</td><td><span class="tag t-warn">Adjust</span> strict filter</td></tr>
+      <tr><td>Merge business stories + models</td><td>Your system-map videos are both at once</td><td><span class="tag t-good">Keep</span></td></tr>
+      <tr><td>10-18 minute videos</td><td>Your 10-13 min videos had the best starts; in-niche winners run 11-19 min</td><td><span class="tag t-good">Keep</span> 10-15 min</td></tr>
+      <tr><td>12 videos in 90 days</td><td>Winners post 1-3 a week. Your blackouts cost you most</td><td><span class="tag t-good">Keep</span> as the minimum</td></tr>
+      <tr><td>"Views is all we drive on"</td><td>Shorts views no longer pay below 10M per 90 days; returning viewers compound</td><td><span class="tag t-warn">Adjust</span> chase return viewers</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="analogy"><span class="lbl">Analogy</span><p>Views are rain. Returning viewers are the well. Rain is nice, but the channel lives on the well.</p></div>
+</section>
+
+<!-- ============ PHASE 1 ============ -->
+<section id="p1">
+  <div class="phase" data-phase>
+    <div class="phase-top">
+      <div><span class="eyebrow">Phase 1 · Days 1-30</span><h2>Build the weekly machine</h2></div>
+      <div class="progress"><span class="track"><span class="fill"></span></span><span class="count">0/0</span></div>
+    </div>
+    <p class="goal">Goal: 4 long videos on 4 fixed slots, 16 standalone Shorts, and an upload checklist that never skips a step.</p>
+    <ul class="act">
+      <li><input type="checkbox" id="a1" aria-label="done"><div class="body"><span class="tags"><span class="tag t-you">YOU</span></span><span class="what">Publish 4 long videos, one per week, on the fixed slot. 10-15 minutes each.</span><span class="done-when"><b>Done when:</b> 4 uploads, 0 missed weeks.</span></div></li>
+      <li><input type="checkbox" id="a2" aria-label="done"><div class="body"><span class="tags"><span class="tag t-you">YOU</span></span><span class="what">Package before you script: write 3 titles and a thumbnail brief, pick the strongest, then write the script to deliver that promise.</span><span class="why">If you can't sell the title, don't cook the dish.</span></div></li>
+      <li><input type="checkbox" id="a3" aria-label="done"><div class="body"><span class="tags"><span class="tag t-you">YOU</span></span><span class="what">Script to your proven DNA: a rupee or data shock in 10 seconds, the question by 45 seconds, the system map, a withheld reveal, "you pay for it", a wallet takeaway, the next episode teased.</span><span class="tags"><span class="tag t-ev">every winner hooks in ~10s</span></span></div></li>
+      <li><input type="checkbox" id="a4" aria-label="done"><div class="body"><span class="tags"><span class="tag t-dlg">DELEGATE · thumbnail designer</span></span><span class="what">3 thumbnail variants per long video, loaded into YouTube's Test &amp; Compare.</span><span class="why">Test &amp; Compare picks the winner by watch time, not clicks, so a misleading thumbnail can't win.</span><span class="done-when"><b>Done when:</b> every long video goes live with 3 variants.</span></div></li>
+      <li><input type="checkbox" id="a5" aria-label="done"><div class="body"><span class="tags"><span class="tag t-dlg">DELEGATE · research assistant</span></span><span class="what">A fact-check log for every script: claim, number, source link, date checked. Sources go in the description.</span><span class="done-when"><b>Done when:</b> no script reaches the shoot without a filled log.</span></div></li>
+      <li><input type="checkbox" id="a6" aria-label="done"><div class="body"><span class="tags"><span class="tag t-you">YOU</span><span class="tag t-dlg">DELEGATE · Shorts editor</span></span><span class="what">4 standalone Shorts a week: "Why [brand/object]…", ad breakdowns, two-host skits. You write or approve the hook; the editor builds the Short.</span><span class="why">Best length on your channel: 40-50 seconds (61.5K median). A hook that kills an obvious guess: 143K median vs 16.5K on Instagram.</span></div></li>
+      <li><input type="checkbox" id="a7" aria-label="done"><div class="body"><span class="tags"><span class="tag t-dlg">DELEGATE · channel manager</span></span><span class="what">Run the upload checklist on every video: language Tamil, chapters, sources, end screen, playlist, link to the previous episode, pinned comment, a Post on upload day, replies in the first hour.</span><span class="done-when"><b>Done when:</b> the checklist is ticked for every upload.</span></div></li>
+      <li><input type="checkbox" id="a8" aria-label="done"><div class="body"><span class="tags"><span class="tag t-dlg">DELEGATE · Shorts editor</span></span><span class="what">Post every Short natively on Instagram Reels too. New scripts only: never repost the same script.</span><span class="why">Same-script reposts got a ~3.5K median.</span></div></li>
+      <li><input type="checkbox" id="a9" aria-label="done"><div class="body"><span class="tags"><span class="tag t-you">YOU</span></span><span class="what">A 30-minute review every Monday: each video's 7-day numbers against the channel median (see Scoreboard). Write a predicted score out of 10 before each release and compare.</span></div></li>
+      <li><input type="checkbox" id="a10" aria-label="done"><div class="body"><span class="tags"><span class="tag t-you">YOU</span></span><span class="what">Hand scripts over as two columns: voice on the left, visuals and assets on the right. Review a rough "shame draft" (voice + rough visuals) before the full edit.</span><span class="why">Editors can then build without you in the room (Johnny Harris's process).</span></div></li>
+      <li><input type="checkbox" id="a11" aria-label="done"><div class="body"><span class="tags"><span class="tag t-dlg">DELEGATE · Shorts editor</span></span><span class="what">Diagnose the Shorts drop: export "viewed vs swiped away" for the last 30 Shorts and mark where viewers leave.</span><span class="why">The fall from 148K (May-June) to 11.3K is measured under the same view-counting rules, so it is real. YouTube says most Shorts flops lose people at the hook.</span><span class="done-when"><b>Done when:</b> you have a one-page note on the 3 most common drop-off causes.</span></div></li>
+      <li><input type="checkbox" id="a12" aria-label="done"><div class="body"><span class="tags"><span class="tag t-you">YOU</span></span><span class="what">Start an idea bank: every idea needs proof (a 3x+ outlier on a Tamil, Hindi or English channel) before it gets a package.</span><span class="why">Paddy Galloway's rule: only greenlight ideas with a proven ceiling.</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ PHASE 2 ============ -->
+<section id="p2">
+  <div class="phase" data-phase>
+    <div class="phase-top">
+      <div><span class="eyebrow">Phase 2 · Days 31-90</span><h2>Find the repeatable winners</h2></div>
+      <div class="progress"><span class="track"><span class="fill"></span></span><span class="count">0/0</span></div>
+    </div>
+    <p class="goal">Goal: 8 more long videos (12-13 in 90 days), 2 new formats tested, and data-backed decisions on what to scale.</p>
+    <ul class="act">
+      <li><input type="checkbox" id="b1" aria-label="done"><div class="body"><span class="tags"><span class="tag t-you">YOU</span></span><span class="what">Make 2 sequels to proven hits (a new IPL money story in season, a new "hidden owner" in the Pepsi-family style).</span><span class="why">Your hits are system maps of mass worlds, and the series effect is proven. No sequel has been made yet.</span></div></li>
+      <li><input type="checkbox" id="b2" aria-label="done"><div class="body"><span class="tags"><span class="tag t-you">YOU</span></span><span class="what">Test format 1: "Where your ₹100 goes", with a real shop owner and a real bill on camera.</span><span class="why">Biznez Stories proved the demand (2.2M, 1.1M) with fictional owners. You add proof.</span></div></li>
+      <li><input type="checkbox" id="b3" aria-label="done"><div class="body"><span class="tags"><span class="tag t-you">YOU</span><span class="tag t-dlg">DELEGATE · producer</span></span><span class="what">Test format 2: inside a Tamil Nadu business (factory, market, warehouse). The producer arranges access and permits.</span><span class="why">Gobinath's factory videos run about 4x his median; no business channel does this.</span></div></li>
+      <li><input type="checkbox" id="b4" aria-label="done"><div class="body"><span class="tags"><span class="tag t-you">YOU</span></span><span class="what">Test a "What went wrong with [brand Tamils used]?" episode.</span><span class="why">Decline titles beat rise titles on all 5 English channels with enough data. Pick a brand with a fresh angle, not Tata Nano or Dabbawala (already done on 3 channels each).</span></div></li>
+      <li><input type="checkbox" id="b5" aria-label="done"><div class="body"><span class="tags"><span class="tag t-you">YOU</span></span><span class="what">One collaboration with an adjacent Tamil creator, using YouTube's Collaborations feature (up to 10 creators per video).</span><span class="why">The Tamil explainer world grows through a small guest circuit (Madurai Veeran on Epaphra: 889K and 804K). YouTube's study: about +25% first-week views with a similar-size partner. Best around a news moment (IPL, Budget, gold).</span></div></li>
+      <li><input type="checkbox" id="b9" aria-label="done"><div class="body"><span class="tags"><span class="tag t-dlg">DELEGATE · thumbnail designer</span></span><span class="what">Repackage the back catalogue: new thumbnails and titles for the 5 best old videos, run through Test &amp; Compare.</span><span class="why">11 old videos earn 130 views a day in total. YouTube "never gives up on a video", so better packaging can restart them.</span></div></li>
+      <li><input type="checkbox" id="b6" aria-label="done"><div class="body"><span class="tags"><span class="tag t-dlg">DELEGATE · thumbnail designer</span></span><span class="what">Build a host-expression and outfit library (6+ looks). Test 2-3 huge Tamil words against English text.</span><span class="why">Madan Gowri and A2D use huge Tamil words; your thumbnails are English-only. Let Test &amp; Compare decide.</span></div></li>
+      <li><input type="checkbox" id="b7" aria-label="done"><div class="body"><span class="tags"><span class="tag t-dlg">DELEGATE · channel manager</span></span><span class="what">Ask your core viewers to use Hype in each video's first 7 days.</span><span class="why">Hype is open to channels with 500-500K subscribers in India; it only works in the first week.</span></div></li>
+      <li><input type="checkbox" id="b8" aria-label="done"><div class="body"><span class="tags"><span class="tag t-you">YOU</span></span><span class="what">Day-90 decision meeting: scale the top 2 formats and drop any format under 0.75x the median after 3 tries.</span><span class="done-when"><b>Done when:</b> the plan for days 91-180 lists what was cut and what was doubled.</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ PHASE 3 ============ -->
+<section id="p3">
+  <div class="phase" data-phase>
+    <div class="phase-top">
+      <div><span class="eyebrow">Phase 3 · Months 4-6</span><h2>Scale what works</h2></div>
+      <div class="progress"><span class="track"><span class="fill"></span></span><span class="count">0/0</span></div>
+    </div>
+    <p class="goal">Goal: a 2-week buffer of finished videos, a second editor, and the first money beyond ads.</p>
+    <ul class="act">
+      <li><input type="checkbox" id="c1" aria-label="done"><div class="body"><span class="tags"><span class="tag t-you">YOU</span></span><span class="what">Build a buffer: 2 finished long videos ready before they go live, so a sick week never breaks the slot.</span></div></li>
+      <li><input type="checkbox" id="c2" aria-label="done"><div class="body"><span class="tags"><span class="tag t-you">YOU</span></span><span class="what">Hire a second long-form editor (or a motion designer) so research, edit and graphics run in parallel.</span></div></li>
+      <li><input type="checkbox" id="c3" aria-label="done"><div class="body"><span class="tags"><span class="tag t-you">YOU</span></span><span class="what">Test one monthly 20-25 minute flagship built for TV viewing (chapters, slower pace).</span><span class="why">More than half of YouTube's TV watch time in India is on 21+ minute videos. Keep the weekly 10-15 minute slot unchanged.</span><span class="tags"><span class="tag t-inf">test, not a rule</span></span></div></li>
+      <li><input type="checkbox" id="c4" aria-label="done"><div class="body"><span class="tags"><span class="tag t-dlg">DELEGATE · channel manager</span></span><span class="what">Measure the English auto-dub: share of watch time from the English track and top countries. Keep it if it is meaningful.</span><span class="why">The Singapore Short with an English track got 90K views and the most comments since June. Over 15% of watch time on Indian channels comes from abroad. Review each auto-dub before it goes live, and judge it on total watch time per audio track after 60 days.</span></div></li>
+      <li><input type="checkbox" id="c5" aria-label="done"><div class="body"><span class="tags"><span class="tag t-dlg">DELEGATE · sponsorship manager</span></span><span class="what">Build a sponsor list (fintech, banking, insurance first) and land the first topic-matched sponsor, read after the opening question.</span><span class="why">Finance brands are the fastest-growing creator sponsors in India (20-30% a year). Wait until 12 straight weeks are done.</span></div></li>
+      <li><input type="checkbox" id="c6" aria-label="done"><div class="body"><span class="tags"><span class="tag t-dlg">DELEGATE · channel manager</span></span><span class="what">Run Posts polls so viewers vote on the next episode.</span><span class="why">Company Man runs a topic-voting site; Posts on NukeIt have been dormant for about 3 months.</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ PHASE 4 ============ -->
+<section id="p4">
+  <div class="phase" data-phase>
+    <div class="phase-top">
+      <div><span class="eyebrow">Phase 4 · Months 7-12</span><h2>Own the category</h2></div>
+      <div class="progress"><span class="track"><span class="fill"></span></span><span class="count">0/0</span></div>
+    </div>
+    <p class="goal">Goal: be the first name Tamil viewers think of for "how business and brands really work".</p>
+    <ul class="act">
+      <li><input type="checkbox" id="d1" aria-label="done"><div class="body"><span class="tags"><span class="tag t-you">YOU</span></span><span class="what">Move to 2 long videos a week, but only if the buffer and the team hold.</span><span class="why">In-niche winners publish 2-3 a week. Quality must not drop: your policy batch in July came just before a 54-day blackout.</span></div></li>
+      <li><input type="checkbox" id="d2" aria-label="done"><div class="body"><span class="tags"><span class="tag t-you">YOU</span></span><span class="what">Launch a second named series from the strongest Phase 2 format (for example the marketing-tricks or decline format).</span></div></li>
+      <li><input type="checkbox" id="d3" aria-label="done"><div class="body"><span class="tags"><span class="tag t-you">YOU</span></span><span class="what">Plan one owned product (a newsletter, a marketing workshop or a course) so income doesn't depend on ads.</span><span class="why">Every benchmark that lasts owns something: Aevy (school), Backstage (app), Think School (courses), Company Man (Patreon).</span></div></li>
+      <li><input type="checkbox" id="d4" aria-label="done"><div class="body"><span class="tags"><span class="tag t-dlg">DELEGATE · channel manager</span></span><span class="what">Refresh the thumbnails and titles of the 10 best evergreen videos once a quarter with Test &amp; Compare.</span><span class="why">Old videos earn 130 views a day; better packaging can wake them up.</span></div></li>
+      <li><input type="checkbox" id="d6" aria-label="done"><div class="body"><span class="tags"><span class="tag t-dlg">DELEGATE · channel manager</span><span class="tag t-inf">test</span></span><span class="what">Test a human-voiced Hindi audio track on the 5 videos with the most watch time. Judge it on that track's total watch time after 60 days.</span><span class="why">YouTube can't auto-dub Tamil into Hindi, so this needs a voice artist. Paddy Galloway says the same video with dubbing can reach about 4x the views; YouTube reports 25%+ of watch time from other languages for creators who add tracks.</span></div></li>
+      <li><input type="checkbox" id="d5" aria-label="done"><div class="body"><span class="tags"><span class="tag t-you">YOU</span></span><span class="what">Yearly review: refresh this plan with new competitor and channel data.</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ RULES ============ -->
+<section id="rules">
+  <div class="sec-head">
+    <span class="eyebrow">Packaging rules · from your data and competitors</span>
+    <h2>Topic filter, titles, thumbnails</h2>
+  </div>
+  <div class="two">
+    <div class="box"><h3>Topic filter (all 5 must be yes)</h3>
+      <ul>
+        <li>Is it something Tamils buy, use, love or fear losing?</li>
+        <li>Is there a hidden "who profits" system with 3+ players?</li>
+        <li>Is there a rupee or data shock for the first 10 seconds?</li>
+        <li>Can we prove it with sources, bills or access?</li>
+        <li>Is it a new angle, not the crowded list (Tata Nano, Dabbawala, Maruti)?</li>
+      </ul>
+      <p class="why">Auto-reject: policy debates, politics, forecasts, foreign or unknown subjects, pure tech.</p>
+    </div>
+    <div class="box"><h3>Title rules</h3>
+      <ul>
+        <li>Name the mass object or brand (55.9K vs 12.4K).</li>
+        <li>A curious statement over a question (21.1K vs 8.9K).</li>
+        <li>No "#tamil" or emoji in long-form titles (21.1K without vs 11.4K with).</li>
+        <li>60 characters or fewer; a ₹ number when it shocks.</li>
+        <li>Test every title with Test &amp; Compare instead of guessing.</li>
+      </ul>
+    </div>
+    <div class="box"><h3>Thumbnail rules</h3>
+      <ul>
+        <li>One face, one real object or brand, 2-4 huge words.</li>
+        <li>Text complements the title; never repeat it, never contradict it.</li>
+        <li>Check at phone size (168 px): if a label can't be read, delete it.</li>
+        <li>Vary expression and outfit; no 4-7 face collages unless they're famous.</li>
+        <li>No film posters or stills (strike risk).</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TEAM ============ -->
+<section id="team">
+  <div class="sec-head">
+    <span class="eyebrow">Delegation</span>
+    <h2>Who does what</h2>
+    <p>You are the director. You decide what the story is and how it is told. You don't hold the camera.</p>
+  </div>
+  <div class="tbl">
+  <table>
+    <thead><tr><th>Hire order</th><th>Role</th><th>Owns</th><th>Your check</th></tr></thead>
+    <tbody>
+      <tr><td class="n">-</td><td><span class="tag t-you">YOU</span> strategist</td><td>Topics, story, flow, scripts, final title and thumbnail call, weekly review, team briefs</td><td>The scoreboard every Monday</td></tr>
+      <tr><td class="n">-</td><td>Hosts (Swetha, Prasanna)</td><td>On camera, skits, voice</td><td>Delivery matches the script's hook</td></tr>
+      <tr><td class="n">1</td><td><span class="tag t-dlg">Thumbnail designer</span></td><td>3 variants per video, phone-size check, expression and outfit library, back-catalogue repackaging</td><td>Test &amp; Compare result</td></tr>
+      <tr><td class="n">2</td><td><span class="tag t-dlg">Researcher · fact-checker</span></td><td>Sourced research document, fact-check log, legal flags (clips, allegations)</td><td>No claim without a source</td></tr>
+      <tr><td class="n">3</td><td><span class="tag t-dlg">Long-form editor · motion designer</span></td><td>Edit, maps, on-screen numbers, sound, chapters. Two edits in flight for a weekly slot</td><td>Rough cut 5 days before the slot</td></tr>
+      <tr><td class="n">4</td><td><span class="tag t-dlg">Shorts editor</span></td><td>4 standalone Shorts a week, Instagram Reels, swipe-away diagnosis. Ideally someone who also thinks like a strategist</td><td>Shorts median vs 30K target</td></tr>
+      <tr><td class="n">5</td><td><span class="tag t-dlg">Producer · channel manager</span></td><td>Upload checklist, Test &amp; Compare, playlists, Posts, first-hour replies, analytics log, shop and factory access</td><td>Checklist ticked per upload</td></tr>
+      <tr><td class="n">6</td><td><span class="tag t-dlg">Sponsorship manager</span></td><td>Sponsor deck, pitches, contracts (month 4+)</td><td>Fit with the topic; few, honest ads</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<!-- ============ WEEK ============ -->
+<section id="week">
+  <div class="sec-head">
+    <span class="eyebrow">Operating rhythm</span>
+    <h2>One week, four videos in motion</h2>
+    <p>Every week, four videos sit at four stages. That is how the slot never slips.</p>
+  </div>
+  <div class="tbl">
+  <table>
+    <thead><tr><th>Video</th><th>This week's stage</th><th>Owner</th></tr></thead>
+    <tbody>
+      <tr><td class="n">N</td><td>Publish on the slot, run the checklist, first-hour replies, Monday review</td><td><span class="tag t-dlg">Manager</span> <span class="tag t-you">YOU</span></td></tr>
+      <tr><td class="n">N+1</td><td>Edit, graphics, 3 thumbnails, chapters</td><td><span class="tag t-dlg">Editor · Designer</span></td></tr>
+      <tr><td class="n">N+2</td><td>Script final, fact-check log closed, shoot</td><td><span class="tag t-you">YOU</span> <span class="tag t-dlg">Research · Hosts</span></td></tr>
+      <tr><td class="n">N+3</td><td>Topic picked, package written (3 titles + thumbnail brief), research brief started</td><td><span class="tag t-you">YOU</span> <span class="tag t-dlg">Research</span></td></tr>
+      <tr><td class="n">Shorts</td><td>4 standalone Shorts scripted Monday, edited mid-week, posted on a fixed schedule</td><td><span class="tag t-you">YOU</span> <span class="tag t-dlg">Shorts editor</span></td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<!-- ============ SCORE ============ -->
+<section id="score">
+  <div class="sec-head">
+    <span class="eyebrow">Measure</span>
+    <h2>Scoreboard and decision rules</h2>
+  </div>
+  <ul class="points">
+    <li><b>Judge on YouTube's clock.</b> Day 1 is only a packaging alarm. Days 7-14 give the packaging verdict. Day 28+ gives the idea verdict. Compare with the median of your last 10 long videos and with the score you predicted.</li>
+    <li><b>Clean test of the content:</b> how the video does with subscribers (subscriptions feed) before strangers arrive.</li>
+    <li><b>Hit</b> = 2x the median or more → make a sequel. <b>Miss</b> = under 0.75x → find the cause before repeating the topic type.</li>
+    <li><b>Find the broken step:</b>
+      <span class="why">Few impressions → the topic. Low click-through vs your own average → the title or thumbnail. A big drop in the first 30 seconds → the hook. Viewers leave mid-video → the story. Many views but few subscribers → no next episode to watch.</span></li>
+    <li><b>Loyalty number:</b> returning and "regular" viewers (watched in 6 of the last 12 months) in Studio. This is the well, not the rain.</li>
+    <li><b>Shorts:</b> judge by views and subscribers gained. Ignore Shorts ad revenue.</li>
+  </ul>
+  <div class="tbl">
+  <table>
+    <thead><tr><th>90-day target</th><th>Now</th><th>Target</th></tr></thead>
+    <tbody>
+      <tr><td>Long videos published</td><td class="n">4 in last 90 days</td><td class="n">12-13, 0 missed weeks</td></tr>
+      <tr><td>Long-form median (last 10)</td><td class="n">~15K all-time · ~43K last 4</td><td class="n">≥ 30K</td></tr>
+      <tr><td>Long videos ≥ 100K</td><td class="n">3 ever</td><td class="n">+2</td></tr>
+      <tr><td>Standalone Shorts median</td><td class="n">11.3K (last 13)</td><td class="n">≥ 30K</td></tr>
+      <tr><td>Back catalogue views a day</td><td class="n">130</td><td class="n">400+</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="why">Targets are our proposal from your own numbers (last-4 median, standalone Shorts history), not a promise of growth.</p>
+</section>
+
+<!-- ============ EXPERTS ============ -->
+<section id="experts">
+  <div class="sec-head">
+    <span class="eyebrow">What top strategists say</span>
+    <h2>Expert rules behind this plan</h2>
+  </div>
+  <p class="why">From 41 transcripts of talks and interviews (about 430K words) plus YouTube's own Help pages. Each link opens the video at the quoted moment.</p>
+  <ul class="points" id="expert-list">
+    <li><b>Only make ideas with a proven ceiling.</b> If a topic already did 3x+ for someone (Tamil, Hindi or English), add Tamil stakes and make it. <span class="why">Paddy Galloway, strategist for MrBeast and others · <a href="https://www.youtube.com/watch?v=Z2uoA3bhJT0&amp;t=608" target="_blank" rel="noopener">masterclass 10:08</a> · Aprilynne Alter · <a href="https://www.youtube.com/watch?v=BSx1r5kj_OE&amp;t=241" target="_blank" rel="noopener">4:01</a></span></li>
+    <li><b>Packaging is about half the game, so do it before production.</b> Many titles, 3 truly different thumbnails; kill ideas you can't package. <span class="why">Paddy Galloway · <a href="https://www.youtube.com/watch?v=Z2uoA3bhJT0&amp;t=162" target="_blank" rel="noopener">2:42</a>, <a href="https://www.youtube.com/watch?v=Z2uoA3bhJT0&amp;t=4820" target="_blank" rel="noopener">1:20:20</a> · Ed Lawrence, Film Booth · <a href="https://www.youtube.com/watch?v=MRz5QwkAJqw&amp;t=325" target="_blank" rel="noopener">5:25</a> · MrBeast production handbook (2024)</span></li>
+    <li><b>Turn hits into shows.</b> "Top Gear, not Breaking Bad." Test any format with one question: can we make this every week for 52 weeks? <span class="why">Paddy Galloway · <a href="https://www.youtube.com/watch?v=WyiGFFTnIS4&amp;t=2029" target="_blank" rel="noopener">New Rules 2027, 33:49</a> · <a href="https://www.youtube.com/watch?v=L9CO1FcRHCM&amp;t=5563" target="_blank" rel="noopener">New Rules 2025, 1:32:43</a></span></li>
+    <li><b>Do 30-50 videos at 1-2 a week before judging the channel.</b> Frequency is not an algorithm lever, but reps are how a team learns. <span class="why">Paddy Galloway · <a href="https://www.youtube.com/watch?v=HEiAiPGatwc&amp;t=2476" target="_blank" rel="noopener">Jay Clouse interview 41:16</a></span></li>
+    <li><b>Confirm the click within about 10 seconds.</b> Show what the thumbnail promised, then open the next question. <span class="why">Paddy Galloway · <a href="https://www.youtube.com/watch?v=Z2uoA3bhJT0&amp;t=6320" target="_blank" rel="noopener">1:45:20</a> · Samir, Colin and Samir · <a href="https://www.youtube.com/watch?v=Yl_HLGoWWJE&amp;t=1301" target="_blank" rel="noopener">21:41</a></span></li>
+    <li><b>Every video must work for core, casual and new viewers.</b> Use everyday words; no jargon in titles. <span class="why">Paddy Galloway · <a href="https://www.youtube.com/watch?v=HEiAiPGatwc&amp;t=853" target="_blank" rel="noopener">14:13</a></span></li>
+    <li><b>Judge on the right clock.</b> Day 1 is a packaging alarm, days 7-14 the packaging verdict, day 28+ the idea verdict. Many videos get most of their views a month later. <span class="why">Todd Beaupré, YouTube discovery lead · <a href="https://www.youtube.com/watch?v=rHLjxrbXmmY&amp;t=406" target="_blank" rel="noopener">Algorithm 2026, 6:46</a> · Paddy Galloway · <a href="https://www.youtube.com/watch?v=Z2uoA3bhJT0&amp;t=6036" target="_blank" rel="noopener">1:40:36</a></span></li>
+    <li><b>Run Test &amp; Compare on every upload.</b> YouTube picks the winner by watch time, so honest packaging wins. <span class="why">YouTube Help · <a href="https://support.google.com/youtube/answer/16391400" target="_blank" rel="noopener">Test &amp; Compare</a> · Todd Beaupré with MrBeast's thumbnail lead Chucky · <a href="https://www.youtube.com/watch?v=HP-rqigfw2s&amp;t=1588" target="_blank" rel="noopener">26:28</a></span></li>
+    <li><b>Shorts don't hurt long-form, but rarely convert unless you engineer it:</b> a reason to click plus the related-video link. Big Shorts views can be "empty views". <span class="why">Rene Ritchie, YouTube Creator Liaison · <a href="https://www.youtube.com/watch?v=5hPeXyLVtNk&amp;t=1059" target="_blank" rel="noopener">17:39</a> · Samir · <a href="https://www.youtube.com/watch?v=Yl_HLGoWWJE&amp;t=4178" target="_blank" rel="noopener">1:09:38</a></span></li>
+    <li><b>Fix weak Shorts at the hook.</b> Check "viewed vs swiped away"; most flops lose people in the first second. First frame must read without sound; one idea per Short. <span class="why">Todd Sherman, YouTube Shorts lead · <a href="https://www.youtube.com/watch?v=n3jsYK_-aRU&amp;t=124" target="_blank" rel="noopener">2:04</a> · Jenny Hoyos · <a href="https://www.youtube.com/watch?v=_tWy-_otnUc&amp;t=1212" target="_blank" rel="noopener">20:12</a></span></li>
+    <li><b>Keep the taste decisions; delegate the rest in order.</b> Thumbnail designer first, researcher-fact-checker second, then a second editor, a Shorts pod, a producer. <span class="why">Johnny Harris · <a href="https://www.youtube.com/watch?v=zq4b96m1AvM&amp;t=2820" target="_blank" rel="noopener">47:00</a> · Derral Eves · <a href="https://www.youtube.com/watch?v=2wWpJEvFcbM&amp;t=3650" target="_blank" rel="noopener">1:00:50</a> · Paddy Galloway · <a href="https://www.youtube.com/watch?v=Z2uoA3bhJT0&amp;t=162" target="_blank" rel="noopener">2:42</a></span></li>
+    <li><b>Write the process down when you delegate.</b> A two-column script (voice left, visuals right) and a rough "shame draft" let editors work without you in the edit. <span class="why">Johnny Harris · <a href="https://www.youtube.com/watch?v=zq4b96m1AvM&amp;t=1024" target="_blank" rel="noopener">17:04</a>, <a href="https://www.youtube.com/watch?v=zq4b96m1AvM&amp;t=1754" target="_blank" rel="noopener">29:14</a> · Ganesh Prasad, Think School · <a href="https://www.youtube.com/watch?v=pZS16wCPma8&amp;t=1065" target="_blank" rel="noopener">17:45</a></span></li>
+    <li><b>Collabs add about 25% first-week views</b> with a similar-size partner (YouTube's own study), and don't hurt your other videos. <span class="why">Rene Ritchie · <a href="https://www.youtube.com/watch?v=DhpJmXEqtSs&amp;t=41" target="_blank" rel="noopener">Collabs 0:41</a></span></li>
+    <li><b>Dub in depth, not breadth.</b> Dub your top videos by watch time. Dubs keep about 75% of the original's watch time per view. Tamil auto-dubs go only into English today. <span class="why">YouTube auto-dub lead · <a href="https://www.youtube.com/watch?v=90HF5s0qlm0&amp;t=201" target="_blank" rel="noopener">3:21</a> · Todd Beaupré · <a href="https://www.youtube.com/watch?v=dhYIb72L1hU&amp;t=705" target="_blank" rel="noopener">11:45</a></span></li>
+    <li><b>Accuracy is the brand.</b> A sourced research document per video, expert review, public corrections. <span class="why">Johnny Harris · <a href="https://www.youtube.com/watch?v=zq4b96m1AvM&amp;t=1836" target="_blank" rel="noopener">30:36</a> · Ganesh Prasad · <a href="https://www.youtube.com/watch?v=qfDrrTi2uh0&amp;t=991" target="_blank" rel="noopener">16:31</a></span></li>
+    <li><b>Spend on clarity, not cameras.</b> Maps, on-screen numbers, clean audio. Use AI for research and B-roll, never for the script. <span class="why">Paddy Galloway · <a href="https://www.youtube.com/watch?v=Z2uoA3bhJT0&amp;t=7856" target="_blank" rel="noopener">2:10:56</a> · Johnny Harris · <a href="https://www.youtube.com/watch?v=zq4b96m1AvM&amp;t=1510" target="_blank" rel="noopener">25:10</a></span></li>
+    <li><b>Asian-language audiences often click text-heavier thumbnails.</b> Test bigger Tamil text. <span class="why">Paddy Galloway · <a href="https://www.youtube.com/watch?v=HEiAiPGatwc&amp;t=1787" target="_blank" rel="noopener">29:47</a></span></li>
+    <li><b>Build regular viewers on purpose:</b> a consistent feel, series playlists, an obvious next video. <span class="why">Rene Ritchie · <a href="https://www.youtube.com/watch?v=FHBSDRr1XB0&amp;t=1332" target="_blank" rel="noopener">22:12</a></span></li>
+  </ul>
+  <div class="box"><h3>Where experts disagree</h3>
+    <ul>
+      <li><b>Shorts → long-form:</b> YouTube says channels doing both grew faster. Practitioners report weak conversion. Your data: teaser Shorts didn't lift long videos.</li>
+      <li><b>Length:</b> Paddy and Colin &amp; Samir favour longer videos for TV. YouTube says it just follows demand. Your data: length has almost no link to views (Spearman 0.11).</li>
+      <li><b>Narrow vs varied topics:</b> older advice says variety hurts. YouTube (2026) says an off-topic video doesn't hurt the channel. Keep the pillars anyway: they build regular viewers.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ RISKS ============ -->
+<section id="risks">
+  <div class="sec-head">
+    <span class="eyebrow">Protect the channel</span>
+    <h2>Risks and guardrails</h2>
+  </div>
+  <ul class="points">
+    <li><span class="tags"><span class="tag t-bad">Legal</span></span><b>No film clips, posters or stills.</b> Producers' bodies have issued strikes, even over posters in thumbnails. 3 strikes in 90 days ends the channel.</li>
+    <li><span class="tags"><span class="tag t-bad">Legal</span></span><b>News footage: under 10-15 seconds, only while commenting on it.</b> ANI allegedly demanded ₹18-50 lakh over 10-11 second clips.</li>
+    <li><span class="tags"><span class="tag t-bad">Legal</span></span><b>No copyrighted footage in Shorts over 60 seconds.</b> A claimed Short over a minute is blocked worldwide. A claim also removes auto-dub and Hype.</li>
+    <li><span class="tags"><span class="tag t-bad">Legal</span></span><b>No personal allegations, no political attacks, no "buy this stock".</b> Tamil Nadu police arrested political YouTubers in 2025 and 2026.</li>
+    <li><span class="tags"><span class="tag t-warn">Policy</span></span><b>No AI-voice or template videos.</b> YouTube's 2025 "inauthentic content" rule targets mass-produced videos across the whole channel.</li>
+    <li><span class="tags"><span class="tag t-warn">Brand</span></span><b>Name confusion:</b> A2D (2.7M) promotes a "NukePC" app. Keep NukeIt's visual identity distinct.</li>
+  </ul>
+  <div class="foot">
+    <p>Built from: NukeIt exact channel data (11 Nov 2026), the repo decode (68 reels, 15 long videos, 167 Shorts), 17 Tamil and 10 English competitors, YouTube Help and blog pages, and the strategists listed above. Companion file: <b>NukeIt_Competitor_Analysis.html</b>.</p>
+  </div>
+</section>
+
+</div>
+<script>
+(function(){
+  var KEY='nukeit-plan-v1';
+  var state={};
+  try{ state=JSON.parse(localStorage.getItem(KEY)||'{}')||{}; }catch(e){ state={}; }
+  function save(){ try{ localStorage.setItem(KEY,JSON.stringify(state)); }catch(e){} }
+  function refresh(){
+    document.querySelectorAll('[data-phase]').forEach(function(ph){
+      var boxes=ph.querySelectorAll('input[type=checkbox]');
+      var done=0; boxes.forEach(function(b){ if(b.checked) done++; });
+      var c=ph.querySelector('.count'), f=ph.querySelector('.fill');
+      if(c) c.textContent=done+'/'+boxes.length;
+      if(f) f.style.width=(boxes.length?Math.round(done/boxes.length*100):0)+'%';
+    });
+  }
+  document.querySelectorAll('.act input[type=checkbox]').forEach(function(b){
+    b.checked=!!state[b.id];
+    b.closest('li').classList.toggle('done',b.checked);
+    b.addEventListener('change',function(){
+      state[b.id]=b.checked; save();
+      b.closest('li').classList.toggle('done',b.checked);
+      refresh();
+    });
+  });
+  var r=document.getElementById('resetBtn');
+  if(r) r.addEventListener('click',function(){
+    state={}; save();
+    document.querySelectorAll('.act input[type=checkbox]').forEach(function(b){ b.checked=false; b.closest('li').classList.remove('done'); });
+    refresh();
+  });
+  refresh();
+})();
+</script>
+</body>
+</html>

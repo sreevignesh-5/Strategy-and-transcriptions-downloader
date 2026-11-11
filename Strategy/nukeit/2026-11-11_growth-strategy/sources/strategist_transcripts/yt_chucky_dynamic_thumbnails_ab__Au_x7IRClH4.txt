@@ -1,0 +1,1412 @@
+[0:00] Hello insiders, I'm Rene Ritchie, your
+[0:02] creator liaison, and I am talking to
+[0:04] Chucky, who works on a channel you might
+[0:06] have heard of. It's called Mr. Beast,
+[0:08] and it is biggest channel on the planet
+[0:11] right now. Uh, no pressure.
+[0:13] >> Yeah, that seems to be the case.
+[0:13] [laughter]
+[0:14] >> Also, Todd Bouprey, who runs discovery
+[0:16] and growth at YouTube. He is the one who
+[0:18] painstakingly, hand by hand, is giving
+[0:20] every Mr. Beast video to every viewer
+[0:22] who wants it, every hour of every day.
+[0:25] >> And other channels, too.
+[0:26] >> And other And other channels as well,
+[0:27] absolutely. And we're going to discuss,
+[0:29] I think broadly and specifically, some
+[0:30] of the new and cool tools that creators
+[0:33] have to help us better understand, uh,
+[0:35] just how the system works and how we can
+[0:38] work with the system. And you can
+[0:40] correct me if I'm wrong with this, but I
+[0:41] think sometimes people look at numbers,
+[0:43] and numbers can sort of tell you what
+[0:45] happened, but it's hard to predict just
+[0:47] based on numbers what will happen. Like,
+[0:50] my CTR is high, but I'm not getting any
+[0:52] views. All these things can be like
+[0:54] super confusing, but what I like about a
+[0:56] lot of the stuff that YouTube is rolling
+[0:57] out is that, famously, for you, you can
+[1:00] AB test a lot of things now. Uh,
+[1:02] famously, like, whether your mouth is
+[1:04] open or closed.
+[1:05] >> Yeah. I mean, the way that I look at it,
+[1:07] we also agree on this, is that, you
+[1:09] know, at the end of the day, those
+[1:10] numbers are humans, right? So, you are
+[1:12] actually getting mass data back that is
+[1:14] just all humans. It's like just sitting
+[1:16] in front of a thousand people and
+[1:17] watching them watch your video, and as
+[1:19] soon as one of them looks at your phone
+[1:20] being like, "Okay, well, maybe that was
+[1:21] a little bit boring, so I should cut
+[1:23] that." Or, as soon as they start talking
+[1:24] to each other, maybe they're actually
+[1:26] like laughing about something that had
+[1:27] happened in the video. That is what data
+[1:29] is for you. So, when I look at these
+[1:31] retention charts, I have a better
+[1:32] understanding of how viewers are, you
+[1:33] know, engaging and interested in my
+[1:35] content.
+[1:36] >> I love that. And with the AB testing,
+[1:38] you had an opportunity to try several
+[1:40] different, like, up to three different
+[1:41] thumbnails, and YouTube would show it to
+[1:43] three different segments of the
+[1:44] audience, and if there was a statistical
+[1:46] winner, you could make that the
+[1:48] thumbnail. And then we went on to
+[1:50] titles. How have you been thinking about
+[1:51] title AB testing with and/or by itself?
+[1:55] >> Yeah, I mean,
+[1:57] we can test with different titles and
+[1:59] different thumbnails now, which is
+[2:00] really cool. So, it allows us to, you
+[2:01] know, focus on the packaging. If you
+[2:03] think about the packaging as a whole,
+[2:05] it's the title, the thumbnail, and the
+[2:07] overall idea. The idea is not really
+[2:09] changing, but your goal is to package it
+[2:11] as most like accurate as possible, while
+[2:14] also making it clickable. So, it really
+[2:16] allows us now to actually better
+[2:19] understand what the viewer wants to
+[2:20] watch because you can make a title and
+[2:23] it could have three different
+[2:24] thumbnails, but not all three represent
+[2:26] the title equally. So, having the
+[2:28] opportunity to single-handedly say,
+[2:30] "Well, this title and thumbnail match.
+[2:31] This title and thumbnail match." And
+[2:33] they get multipliers almost on that on
+[2:35] the click because you know strategically
+[2:36] that title and thumbnail go better
+[2:38] together than another title and
+[2:40] thumbnail. So, I really enjoy that cuz
+[2:42] it allows us to just test a lot.
+[2:44] >> Do you uh consider the video intro part
+[2:47] of the packaging decision-making?
+[2:50] >> Yeah, I do. I uh
+[2:51] Originally, we didn't. And then you guys
+[2:54] famously introduced autoplay on the home
+[2:56] feed, and I was just like, "Wow, this is
+[2:59] this changes how the user experiences
+[3:01] it." And so, nowadays, it's very
+[3:03] important for us to consider that the
+[3:05] intro uh meets the same expectations.
+[3:07] Because your thumbnail's there, but if
+[3:09] someone stops, it instantly plays the
+[3:11] video. The thumbnail disappears. So, you
+[3:13] know, we're you know, Jimmy's spoken
+[3:14] about this so many times. It's very
+[3:16] important for us to deliver immediately
+[3:17] on expectations. Cuz today's day and
+[3:20] age, we just don't have the same uh
+[3:22] retention the attention span, really,
+[3:24] that they had maybe 20 years ago. Today,
+[3:27] we want something immediately. We want
+[3:29] to also be able to trust. How many times
+[3:30] have you been lied to on the internet
+[3:32] where you just don't want to fall for
+[3:33] that kind of stuff anymore. So, making
+[3:35] sure that we meet expectations is really
+[3:36] important on the intro, as well.
+[3:38] >> You mentioned uh
+[3:40] the auto playing into the video on the
+[3:42] home page.
+[3:43] Um
+[3:44] the other recommendation surface that we
+[3:46] have is uh what we call suggested
+[3:49] traffic source.
+[3:50] Um
+[3:51] and that's that traffic source we don't
+[3:54] auto play off of the thumbnail.
+[3:56] >> correct?
+[3:57] >> Depends on what platform you're on, but
+[3:58] yeah. Um, it's the recommendations you
+[4:01] see while you're watching the video. Um,
+[4:04] do you look differently at packaging by
+[4:07] traffic source to to
+[4:11] do you find it's helpful at all to
+[4:12] acknowledge that like suggested is more
+[4:14] maybe thumbnail-centric, whereas home
+[4:17] might be more intro-centric, or is that
+[4:19] not something you've gone deep on?
+[4:21] >> It's definitely something we've thought
+[4:23] about, right? Like anytime you look at a
+[4:25] product, you have to think about the
+[4:26] user experience. So, the best thumbnail
+[4:28] is going to get someone to stop
+[4:30] scrolling. The intro is going to get
+[4:31] them to click. So, you want to optimize
+[4:33] for the title and thumbnail. But again,
+[4:34] at the end of the day, if you make
+[4:35] something a little bit more misleading,
+[4:37] like a a more misleading title and
+[4:39] thumbnail, and they click off the video,
+[4:41] I mean, that's not a good signal as
+[4:42] well. So, I try to make the something
+[4:44] that has the like, you know, it's the
+[4:46] most clickable, but also meets
+[4:47] expectations. So, ultimately, there's no
+[4:49] different strategy from suggested into
+[4:52] let's say browse. And obviously, all
+[4:54] devices are very different on how
+[4:56] suggested is displayed across them.
+[4:58] But I wouldn't say I necessarily focus
+[5:00] on one or the other. I think I just
+[5:01] think of the video as a whole, because I
+[5:02] think the user experience matters from
+[5:05] all areas. And, you know, I don't think
+[5:08] I don't necessarily think that
+[5:09] thumbnails
+[5:10] matter as much as the entire package
+[5:13] together, title, thumbnail, intro.
+[5:15] >> I love what you said there, because we
+[5:17] have a lot of people who say like just
+[5:18] give us the CTR, but the CTR leads
+[5:21] people like the click-through rate leads
+[5:22] people to optimizing for the click,
+[5:24] which can then like the video can fail
+[5:26] to deliver on, and then retention tanks,
+[5:28] and the video performs worse. And now
+[5:30] you have like, why did you tell me to
+[5:31] use the video like the thumbnail that
+[5:33] that performed the worst? When we
+[5:35] provide watch time, they have to click
+[5:37] to watch, and they have to keep watching
+[5:39] to build up the time. And I love that
+[5:41] sort of dynamic, because it promotes
+[5:42] what's ultimately the best for the
+[5:43] viewer, which is like this really good
+[5:45] experience. And I want to push slightly
+[5:47] on what you said about attention spans
+[5:49] cuz I wonder how much is lower attention
+[5:51] span and how much is increased
+[5:53] competition for attention. Cuz like back
+[5:56] in the day maybe like it cost you five
+[5:57] bucks to buy a magazine, you had that
+[5:59] one magazine, it was all you could read.
+[6:01] But now you have those videos in the
+[6:02] sidebar or underneath and you're sort of
+[6:05] thinking about not just am I holding
+[6:07] their attention, but am I holding their
+[6:08] attention against the other options that
+[6:10] are a click away.
+[6:11] >> Yeah, you know, when you look at it,
+[6:13] it's like one thing that you do wrong in
+[6:16] your video could get them to look at the
+[6:17] sidebar if you're on desktop and all of
+[6:20] a sudden get bored. Or a notification
+[6:21] comes in and the video's boring, so they
+[6:23] decide to click on the notification,
+[6:25] they're no longer on YouTube on their
+[6:26] phone.
+[6:27] There is this, you know, moment where
+[6:30] you have to kind of decide like are you
+[6:31] making a video that someone wants to
+[6:33] watch into the end? Like why is there a
+[6:35] reason that they're going to watch into
+[6:36] the end? If you deliver on what your
+[6:37] title and thumbnail is in the second
+[6:39] minute of the video, they're probably
+[6:41] not going to watch as long. And so you
+[6:43] really do need to like think about your
+[6:44] video and just make the experience the
+[6:46] best for the viewer every second. That's
+[6:48] where I like try to focus the most of my
+[6:50] attention is like pacing, the flow,
+[6:52] really making sure that this viewer is
+[6:54] going to want to continue to stick into
+[6:55] the end.
+[6:56] >> Which brings us nicely to video AB
+[6:58] testing. Starting with shorts where now
+[7:01] you'll be able to pick up to three
+[7:03] shorts, you can do two or three shorts,
+[7:05] and YouTube will do the same thing that
+[7:06] they've done with uh title and thumbnail
+[7:09] AB. They will show them each to a
+[7:10] different segment of the audience and
+[7:12] you will get retention data, like
+[7:14] basically watch time, but also retention
+[7:16] graphs for all of those. So you could
+[7:18] test that hook or maybe test the story
+[7:20] structure or maybe test if like you're
+[7:23] more conversion based, the call to
+[7:24] action afterwards. How do you start
+[7:26] thinking about that?
+[7:27] >> Oh, I mean, this is one of the most
+[7:28] wonderful announcements I've ever heard.
+[7:30] Right? Like if you think about it, we
+[7:32] make so many pieces of content and every
+[7:34] creator has been in the situation where
+[7:36] you're so obsessed with the video, but
+[7:39] you don't always know what is the best
+[7:41] intro, what is the best like story? What
+[7:43] is the best hook? Like all those things
+[7:44] really matter when it comes down to
+[7:46] short form and we're all just playing a
+[7:48] guessing game at this point, right? Like
+[7:50] we don't really know what our audience
+[7:52] wants. We think we have a good
+[7:53] understanding, but like we're not like
+[7:54] sending 10 different versions of our
+[7:56] videos out to focus groups, right?
+[7:58] That's a little bit extreme. That just
+[7:59] isn't something every creator can do. So
+[8:02] the option is like the simple version of
+[8:03] it is like look, let's try different
+[8:05] hooks. Let's do three different hooks.
+[8:06] Takes us a few seconds to film a few
+[8:08] extra hooks. And then all of a sudden we
+[8:10] can just AB test that initially. That's
+[8:12] like the very basic level of AB testing.
+[8:14] All of a sudden I realize that people
+[8:16] actually watch the video longer with
+[8:17] this hook instead of this hook. But then
+[8:19] maybe like you know, you go one layer
+[8:21] deeper and it's like hey, should I have
+[8:23] done a VO intro or should it just been
+[8:24] me myself um talking about it on on like
+[8:28] you know, in the intro. And then there's
+[8:29] also like other areas too where you
+[8:31] could test which is just like does it
+[8:32] need to be a 30-second video or a
+[8:34] 40-second video? Like was it necessary
+[8:37] for me to add all of this extra context
+[8:39] or is that really irrelevant to the
+[8:41] viewer? And so those are kind of things
+[8:42] that you can just min-max and really
+[8:44] have a better understanding of like
+[8:46] okay, this is what the audience wants.
+[8:48] And the cool part is is there's not
+[8:49] always rules, right? Like a lot of
+[8:51] people want to create rules. Every piece
+[8:53] of content is unique. There's a reason
+[8:54] for everything. You got to ask what the
+[8:56] reason is behind it. So like we're you
+[8:58] know, we're obviously big fans of
+[9:00] testing things and I think there's a lot
+[9:01] of other products out there that do a
+[9:03] lot of like you know, AB testing on
+[9:04] videos and you're able to learn a lot.
+[9:06] So I'm really excited for YouTube to
+[9:08] finally introduce this product. I think
+[9:10] that we're going to have a better
+[9:11] understanding of what our audience wants
+[9:13] once we actually see what they say.
+[9:15] >> What What would you say to a creator who
+[9:17] here is listening to all this and maybe
+[9:19] just like overwhelmed and saying hey,
+[9:22] I came to YouTube. I wanted to just make
+[9:24] great videos and then you know, there's
+[9:28] this thumbnail thing that I got to like
+[9:29] make and now you want me to make
+[9:31] multiple versions of that and now you're
+[9:33] telling you want to make multiple hooks
+[9:36] for each video and different titles and
+[9:38] it's like this sounds like so much. Is
+[9:40] this actually helping?
+[9:43] Where do I focus? What what would you
+[9:44] say to a creator who
+[9:47] you know, makes great videos but feels
+[9:51] maybe reluctant or frustrated by having
+[9:53] to do all this packaging work?
+[9:55] >> Yeah, I mean this is a great question. I
+[9:57] work with so many small creators and
+[9:58] they always ask me. They're like, you do
+[10:00] multi-language audio, you do AB testing,
+[10:03] you do title testing, you do so many
+[10:04] thumbnails, you have thumbnails by
+[10:06] language, right? There's so much
+[10:08] confusion. Do I have to do all that to
+[10:09] be successful? The answer is no. You
+[10:11] don't have to do it. This is the over
+[10:13] indexing part where we obviously obsess
+[10:15] over it because we're spending a lot of
+[10:17] money on, you know, videos and we have a
+[10:18] lot of great talented people that help
+[10:20] us, you know, produce these videos. But
+[10:23] at the end of the day, you don't have to
+[10:24] do any of that.
+[10:25] >> What do you What do you tell them to
+[10:26] focus on?
+[10:27] >> I tell them to focus on making the best
+[10:29] video possible for your audience. You
+[10:31] know your audience best. That, you know,
+[10:32] at at least I'd hope so, right? Like you
+[10:34] should understand why they're clicking,
+[10:36] why they're watching to the end. If you
+[10:38] get the opportunity where you're like,
+[10:39] hey, it takes me an extra minute to
+[10:41] record this, you know, separate hook and
+[10:43] now I can test it because I'm just a
+[10:44] little unsure, awesome. You use it, but
+[10:47] you don't have to do that every video.
+[10:49] And I think that's a mistake that a lot
+[10:51] of people fall into is like I got to do
+[10:52] this, this, this, this, this and then
+[10:54] you just go into paralysis where you
+[10:56] can't even make the video to begin with.
+[10:57] Just make videos and build from there.
+[11:00] >> Yeah, it's interesting to see there are
+[11:01] some creators I I've seen that seem to
+[11:04] put like zero effort.
+[11:05] >> Yeah.
+[11:06] >> They just take a still from their video
+[11:08] and their audience knows them very well
+[11:10] and it works.
+[11:11] >> Yeah.
+[11:12] >> Um
+[11:12] >> There are some natural athletes too or
+[11:14] like people who are just naturally
+[11:15] entertaining and talented. I like to
+[11:17] think because I'm not naturally talented
+[11:19] at anything that like you put the work
+[11:21] in in the beginning and then when it
+[11:22] gets hard like you're used to putting
+[11:24] the work in where sometimes if
+[11:26] everything comes easily at a certain
+[11:27] point it gets hard and then maybe you're
+[11:28] not as used to putting the work in. So I
+[11:30] like to like sort of develop that that
+[11:33] muscle memory of pushing through all the
+[11:35] time. I am curious cuz one of the
+[11:37] questions we get is how does the
+[11:39] discovery system handle like there used
+[11:41] to be one thumbnail, one title, one
+[11:43] video, and you just made a choice based
+[11:46] on that like unified packet. But, people
+[11:48] do worry now that like what if I pick
+[11:50] like what if I AB test a thumbnail
+[11:51] that's worse or a title that's worse or
+[11:54] now like a video that's worse? Like,
+[11:56] will you punish them, Todd? Will you get
+[11:58] angry at them?
+[11:59] >> No.
+[12:00] Um well,
+[12:02] it would be wrong to say that there
+[12:04] isn't any risk at all in trying, you
+[12:07] know, exploring things. And in the
+[12:09] recommendation systems, we deal with
+[12:11] this as well as we're trying to
+[12:13] understand a viewer's interest or trying
+[12:15] to learn about a new video, we need to
+[12:17] like test something that we're not sure
+[12:19] is going to work or not. You have
+[12:21] something that is working a certain
+[12:22] amount, and you have to take a little
+[12:25] bit of a risk to see if there's
+[12:26] something even better. It could be
+[12:28] worse.
+[12:29] Um so,
+[12:31] when you introduce something different,
+[12:33] there's going to be some risk involved.
+[12:35] Um
+[12:36] I think what I would encourage the
+[12:38] creators think about is that
+[12:41] our uh incentives and interests are well
+[12:43] aligned with the creators and the
+[12:45] audience. We don't want to be showing a
+[12:48] worse thumbnail to people who aren't
+[12:49] going to be engaged by that thumbnail.
+[12:52] And so, we're designing our systems to
+[12:54] do the right trade-off of testing that
+[12:58] that newer option versus maybe the the
+[13:01] better option, and so we'll be
+[13:03] dynamically adjusting. Whereas, in the
+[13:05] current thumbnail AB, it's pretty much
+[13:08] an even split randomly
+[13:10] who sees it. The new uh algorithms we're
+[13:13] developing for for dynamic thumbnails,
+[13:17] not only is it not random, um there is
+[13:20] some randomness introduced to make sure
+[13:22] that we learn new things, but ultimately
+[13:25] we're going to start shifting the
+[13:26] traffic in the direction that is
+[13:28] working. So, if we find that this
+[13:31] particular thumbnail works well for this
+[13:32] audience,
+[13:34] um
+[13:34] you know, we'll put more impressions on
+[13:36] that. So, in some ways, dynamic
+[13:39] thumbnails will kind of reduce that risk
+[13:41] because we'll be smarter and faster at
+[13:44] at, you know, learning from the failures
+[13:46] and reducing those impressions and
+[13:48] leaning into what's working.
+[13:50] >> Yeah, let's shift to dynamic thumbnails.
+[13:52] I'm really excited about this. Partially
+[13:54] because I love how YouTube sort of
+[13:56] people like you figure out how to hack
+[13:58] the system. Like you use either end
+[13:59] cards to AB test or some people use like
+[14:02] like promotion to AB test videos. Then
+[14:04] YouTube was like, "Oh, people are doing
+[14:05] this anyway. We'll do AB testing for for
+[14:08] videos." And then some people are like,
+[14:10] "Well, I'm going to AB test in the
+[14:11] beginning because my my uh regular
+[14:14] audience likes my face. But later on,
+[14:16] I'm going to switch to like a device
+[14:17] picture cuz my cold out like my new
+[14:19] audience doesn't know me. Or like um I
+[14:22] have like a romance and adventure and a
+[14:24] comedy plot. I'm going to AB test these
+[14:26] different things to see which of those
+[14:27] audiences is bigger. Now you have the
+[14:29] opportunity to actually
+[14:31] create four different audiences three
+[14:34] thumbnails. It'll run the test. And you
+[14:36] can you can sort of target different
+[14:37] audiences with them.
+[14:39] >> Yeah, I mean that's extremely exciting.
+[14:41] Sometimes like for example, when we
+[14:43] released the 100 cops video, we noticed
+[14:45] that there was huge amount of, you know,
+[14:47] search traffic for the video because it
+[14:49] was been it was clipped across multiple
+[14:51] places. And people were really
+[14:52] interested in this explosion. We didn't
+[14:54] have the explosion in the thumbnail, but
+[14:56] there's viewers out there that would
+[14:58] have enjoyed the explosions.
+[14:59] >> Yeah.
+[14:59] >> There's viewers out there that wouldn't
+[15:00] have
+[15:01] enjoyed the explosions. So, we just do
+[15:03] two different thumbnails and, you know,
+[15:05] it finds the viewers. I have so many
+[15:07] questions on dynamic thumbnails. So,
+[15:09] >> Let's bring it.
+[15:09] >> to ask you a bunch. Like how do you
+[15:11] determine, you know, what thumbnail is
+[15:13] shown to what person?
+[15:16] >> Right. So, like I said, there's some
+[15:18] randomness involved when we get started
+[15:19] because we don't really know what works
+[15:21] for for which segment, but then we have
+[15:24] a lot of different what we might call
+[15:27] segment features. They could be like
+[15:29] what is the location of this person? It
+[15:32] could be something, you know, one of the
+[15:33] ones I'm most excited about us testing
+[15:36] is
+[15:37] how much
+[15:39] has this viewer watched this channel
+[15:41] before? Are they new to the channel or
+[15:43] are they
+[15:45] you know, a core core fan?
+[15:48] And you know, we're going to be
+[15:50] iterating on this with creators. So I'm
+[15:52] eager I'm going to ask you as well, you
+[15:55] know, what do you think the different
+[15:56] segments should be? Like who are if if
+[15:59] you were given this canvas to reach
+[16:01] different audiences, I mean I just
+[16:03] heard, you know, explosion lovers versus
+[16:06] not. We're going to have to think about
+[16:08] how how to make that one work.
+[16:11] But you know, I'm excited about it
+[16:13] because it's no longer going to be just
+[16:15] like a winner take all where that you
+[16:16] have to choose one thumbnail. It's kind
+[16:18] of like the lowest common denominator.
+[16:21] Um now we'll be able to give more
+[16:23] viewers what they're interested in. Do
+[16:25] you have any other ideas for like the
+[16:27] ways that you think it should work?
+[16:28] >> You just got my brain going on like a
+[16:30] bunch of stuff. So for the audience who
+[16:31] doesn't know, me and Todd have not
+[16:32] talked about this yet. Me and Renee have
+[16:34] not talked about this yet. So I'm so
+[16:36] excited, but when you know, one thing
+[16:38] I'm thinking of right now is like how
+[16:40] many times is has this person seen my
+[16:41] thumbnail and not clicked for example?
+[16:43] Like how many times do they, you know,
+[16:45] see it but they're not interested in
+[16:46] clicking? How can we try to find out,
+[16:49] you know, that versus our core audience
+[16:50] that's always clicking? You know, is it
+[16:52] better to not have someone's face in the
+[16:54] thumbnail, like the creator's face in
+[16:55] the thumbnail for the people who haven't
+[16:57] clicked before?
+[16:58] >> Right.
+[16:58] >> But the people who have been clicking on
+[17:00] the video, having their face so like
+[17:02] your core audience versus, you know,
+[17:04] you know, not. So like that's a great
+[17:06] like example cuz like that just they're
+[17:08] two different pieces of audience there.
+[17:10] >> Has there been a Mr. Beast video without
+[17:12] Mr. Beast in the thumbnail?
+[17:13] >> Yeah, we have We'll pop it up on screen
+[17:15] right now, but we have a few of them.
+[17:17] They're We call them the first-person
+[17:18] view thumbnails, where it would be like
+[17:20] someone with their hand giving money or
+[17:22] a credit card or something like that.
+[17:24] We've also done the overhead one, which
+[17:26] they'll also pop up on screen right now.
+[17:28] That one's a fun one because his face is
+[17:30] in it. Jimmy's in the thumbnail, but
+[17:32] he's like so zoomed out. Like if you
+[17:34] look at it, it's like crazy. So, you
+[17:36] know, there is a few, but it's not
+[17:38] always, you know, likely. What I will
+[17:40] tell you is there's some cool data that
+[17:41] we found out, which is like in the
+[17:43] beginning, Jimmy's face typically wins
+[17:45] in the AB thumbnail test. But then later
+[17:47] on, you know, when we test the back
+[17:49] catalog, cuz we're big on always
+[17:50] testing, we notice that the ones without
+[17:52] his face sometimes win. But it always
+[17:54] flip-flops based off the audiences. So,
+[17:56] there's just so much to test here and so
+[17:57] much to learn. So, I'm really excited
+[17:59] about this feature.
+[18:00] >> I'm hopeful we can get to the point, you
+[18:01] know, to the to the point where,
+[18:04] you know, a lot of creators don't
+[18:05] necessarily want to be spending a lot of
+[18:07] time like manually changing thumbnails
+[18:10] to different different things, like
+[18:12] where we can
+[18:13] make this more set it and forget it,
+[18:15] where they could just upload a bunch of
+[18:16] options, and hopefully we can figure out
+[18:19] the right audiences for them, and you
+[18:21] don't have to be like, "Okay, well, it's
+[18:23] been a month. Let's swap Jimmy's face
+[18:25] out." Um hopefully we can make it easier
+[18:28] for creators.
+[18:28] >> Semi-related, but we are doing something
+[18:30] called like back catalog optimization,
+[18:33] where for people who don't have the
+[18:34] resources of like a B size channel, it
+[18:36] will go back and say like this video's
+[18:37] performing well. Like you want to try
+[18:39] another thumbnail with it. Do you want
+[18:40] to just replace the thumbnail? Do you
+[18:42] want to AB test the thumbnail? So that
+[18:44] people who could like can start to play
+[18:45] around in that same kind of ballpark
+[18:47] that you are.
+[18:48] >> It's incredible. I think that's just
+[18:49] going to really make it such a better
+[18:51] experience for creators. At the end of
+[18:52] the day, like it's so much effort to
+[18:54] build a video, put it out there. You
+[18:57] know, once you put it out there, you
+[18:58] typically kind of forget about it.
+[18:59] Obviously, we have a much larger team
+[19:01] and resources, where we have, you know,
+[19:02] some wonderful designers that are
+[19:04] constantly in Photoshop every single day
+[19:06] making some amazing, you know,
+[19:08] thumbnails. Not everyone gets that
+[19:10] opportunity. So, I'm that, I mean, is
+[19:12] amazing. If they could just upload five
+[19:13] thumbnails and then forget about it and
+[19:15] then it's constantly rotating over time
+[19:17] and finding the right audience and
+[19:18] bringing new viewership in and people
+[19:20] who are going to engage with the next
+[19:22] video and then the next one you post. I
+[19:23] mean, that's amazing.
+[19:24] >> Yeah, and what I also love is like this
+[19:25] idea of segments like one day getting
+[19:27] the point to like you did the dating uh
+[19:29] video in the world's largest shopping
+[19:31] mall. There might be people out there
+[19:32] who just love dating stuff who's never
+[19:34] who's never thought about a Mr. Beast
+[19:35] video and it's unclear that they would
+[19:37] know that that was like a big plot of
+[19:38] that video. But, you could have a
+[19:40] thumbnail that was like really romance
+[19:42] heavy and would pull in and maybe that's
+[19:44] not as big as your normal audience, but
+[19:46] who doesn't want an extra like 80% views
+[19:48] or something and that could be true for
+[19:50] like all different sorts of of um
+[19:52] subplots in in your different videos.
+[19:55] >> Yeah, I think it's so cool because, you
+[19:56] know, you can appeal to different types
+[19:58] of genders for what they might
+[19:59] specifically click on. You can appeal to
+[20:01] all different ages and and ranges there.
+[20:03] I mean, you know, my grandma could click
+[20:05] on a video for something different than,
+[20:07] you know, I would click on a video or my
+[20:08] mom would click on the video. So, I
+[20:10] can't I can't get We're going to
+[20:12] obviously talk after this and start
+[20:13] figuring out what the 90-year-old
+[20:14] winning versus 18-year-old winning in
+[20:16] the thumbnail. Yeah, exactly. Like we
+[20:17] had that, you know, video where they
+[20:18] were chained together and one of them
+[20:20] was a grandma, one of them was a biker,
+[20:22] one of the options was someone that was
+[20:24] just uh you know, a new mom. You can
+[20:26] just target all three of those different
+[20:27] audience clusters and I'd be really
+[20:29] interested to see, you know, the results
+[20:31] and and how much that drives new traffic
+[20:33] and also just seeing what like kind of
+[20:35] data we get back to understand what the
+[20:37] audience likes and what audience
+[20:38] clusters like.
+[20:39] >> What do you think is going to be the
+[20:40] most important data to understand from
+[20:44] dynamic thumbnails?
+[20:45] >> I think, you know, I would like to
+[20:47] cluster the audience and then I would
+[20:49] say here was the main thumbnail that we,
+[20:51] you know, showed to this, you know,
+[20:53] audience and then after a few thumbnails
+[20:56] we showed this thumbnail and this was
+[20:58] the one that converted them because, you
+[20:59] know, for example, let's say it's the
+[21:01] grandma and we're showing them the
+[21:03] biker. The grandma's not going to click
+[21:04] on the biker, for example, but then all
+[21:06] of a sudden we show the grandma and she
+[21:07] relates to that all of a sudden and it's
+[21:08] like, "Hey, you know, we showed it to
+[21:10] this thumbnail to her and after the
+[21:11] third click she was willing to click on
+[21:13] it." Now, I know that's not apples to
+[21:14] apples because sometimes you show
+[21:16] thumbnails six to 10 times and viewers
+[21:19] don't click until the 10th time. So, I
+[21:21] know that there's so many so many
+[21:23] different things. So, I'd really have to
+[21:24] actually like sit down with you and look
+[21:26] at the product and really better
+[21:27] understand it.
+[21:28] >> Yeah, I think we're going to have to
+[21:30] iterate together
+[21:31] and see how it changes your process and
+[21:34] maybe you're going to make different
+[21:35] thumbnails now that you hadn't made
+[21:37] before.
+[21:37] >> Yeah, I mean it re- it reintroduces this
+[21:40] entire theory of how people click on a
+[21:42] video. So, I'm really excited for that.
+[21:44] >> One of the things that you said earlier
+[21:45] what we were talking about was
+[21:47] the different size of audiences and one
+[21:49] of the things I love that Jimmy said
+[21:51] recently, someone was saying, "Hey, your
+[21:53] philanthropy videos don't get as many
+[21:54] views as your other videos." And he
+[21:56] said, "Yeah, that's not the point of the
+[21:58] philanthropy videos." And it reminds me
+[21:59] of something Todd and I have talked
+[22:00] about where like in mainstream
+[22:02] entertainment you will have really big
+[22:04] actors do the blockbusters sometimes
+[22:07] just to fund their passion project. And
+[22:09] their passion project is a small art
+[22:11] house movie that's not going to get like
+[22:14] superhero box office, won't be a
+[22:15] blockbuster, but it's so meaningful to
+[22:17] them. And I think sometimes creators
+[22:19] don't think that way. They're like, "If
+[22:20] every video I make doesn't get a million
+[22:22] views, then either like I should never
+[22:24] make that video or it's the algorithm's
+[22:26] fault or something." But I love that
+[22:28] like again, the biggest creator on the
+[22:29] platform is willing to do videos that
+[22:31] your team thinks are really good even if
+[22:33] they may not like
+[22:35] like zero diff all the views on the
+[22:37] channel.
+[22:38] >> You know, I'll say something.
+[22:40] It's probably in like 2019, 2020, Jimmy
+[22:42] said something to me like, "Our best
+[22:44] series was called last to leave." And
+[22:47] you know, in 2020 Jimmy's like, "We're
+[22:48] not doing any more last to leaves." And
+[22:50] I said, "Jimmy, why? This is our best
+[22:51] performing series. Why would we not
+[22:53] double down on something like this?"
+[22:54] He's like, "Dude, we've uploaded so
+[22:55] many. I don't want to be known as the
+[22:57] channel that is only last to leave."
+[23:00] And it really hit me that day. And
+[23:01] again, we've done a few last to leaves,
+[23:03] so someone's going to try to take this
+[23:03] out of context. I promise you, like we
+[23:05] stopped doing it for a while, and then
+[23:07] obviously we can reintroduce it. But
+[23:09] having good content rotation is
+[23:10] important, and you know, for the
+[23:12] philanthropy stuff, I mean, this is from
+[23:13] Jimmy's heart. Like he loves doing this
+[23:15] stuff. And so, sometimes I'll have like
+[23:17] struggles trying to find how to make it
+[23:19] clickable or how to make it interesting
+[23:21] to people. And no matter what, we're
+[23:23] going to do it because of the impact it
+[23:24] has, and ultimately, it is something
+[23:26] that like you create content because you
+[23:28] like to create content. We're not always
+[23:30] chasing numbers. I know there's a
+[23:31] misconception that it's all about
+[23:32] getting more and more views. Sometimes
+[23:34] it's just about making really great
+[23:36] videos that have an impact, not just on
+[23:37] the platform itself, but has an impact
+[23:39] on the world.
+[23:40] >> Some creators
+[23:42] are concerned with experimenting on
+[23:45] their channel because they're afraid
+[23:48] that they'll get penalized or something.
+[23:52] Um how how how do you think about that?
+[23:55] I know from like the algorithm
+[23:56] standpoint, we want to get your video to
+[23:59] the interested audience, regardless of
+[24:01] whether it had the same topic or same
+[24:04] style as your previous video. Of course,
+[24:06] it's not always going to resonate with
+[24:08] the audience, but how do you think about
+[24:09] kind of risk-taking um
+[24:13] and trying different things
+[24:15] um for versus like doubling down on
+[24:18] something that works? How how
+[24:20] How do you get comfortable with with
+[24:22] exploring and expanding a channel?
+[24:25] >> Look, you know, a lot of people ask me
+[24:27] and they're like, "Hey, my video's
+[24:28] shadow banned from the algorithm." The
+[24:30] algorithm doesn't decide if your content
+[24:32] is good or not. You know, the only way
+[24:34] the algorithm decides it if it's not
+[24:36] right for a certain audience. And the
+[24:38] only reason why it's not right for a
+[24:39] certain audience is because it's made,
+[24:41] you know, directly for a different type
+[24:43] of audience based on what audience liked
+[24:45] it or what audience didn't. The
+[24:46] algorithm is still trying to serve it to
+[24:48] those people, but if they can't click,
+[24:50] that's not the algorithm's fault. That
+[24:51] is, you know, the creator who did it.
+[24:53] But that's also not the creator's fault
+[24:55] as well. It's okay to experiment. Some
+[24:56] things you're going to do are not going
+[24:58] to succeed. We have had many bombs on
+[25:00] our channel, which they're still they
+[25:02] perform really well, but they didn't do
+[25:04] as well as we expected. And we've like,
+[25:06] you know, said, "Okay, that's okay.
+[25:08] That's fine. Just let's go back to the
+[25:10] things that work. Let's still
+[25:11] experiment." I think that like, you
+[25:13] know, creators what I've seen time and
+[25:15] time again in the last, you know, 20
+[25:17] years on this platform.
+[25:19] Creators get obsessed with one thing. It
+[25:21] works really well for them. But then in
+[25:23] time, interest changes, you know?
+[25:25] Everybody was doing Tik Tok dances, you
+[25:27] know, in 2020, you know, and nowadays
+[25:29] that just doesn't it's not a thing
+[25:31] anymore. It's like very like, you know,
+[25:33] it's it's not like uh
+[25:36] it's not something that people really
+[25:37] care about these days. Interests overall
+[25:39] on YouTube are going to change all the
+[25:40] time. And I would say like
+[25:43] always innovate, learn what worked,
+[25:46] learn what didn't work. Talk to your
+[25:47] audience. You have the comment section.
+[25:49] I know people think that comment section
+[25:50] is just like this thing that you don't
+[25:52] interact with. I mean, I read almost all
+[25:53] of our comments, you know, I have a I do
+[25:56] a sentiment report to try to better
+[25:57] understand it. And so
+[25:59] it's really, really important that you
+[26:00] understand your audience and what worked
+[26:02] and what didn't work. Maybe you tried a
+[26:03] new format. Maybe you tried a new
+[26:05] thumbnail. Well, ask yourself, why do
+[26:08] you think it worked or versus it didn't
+[26:09] work? Talk to an audience of, you know,
+[26:12] other creators and say, "Hey, you know,
+[26:14] find a small group." Like this is how me
+[26:15] and Jimmy met was like we were just a
+[26:16] small group asking each other, "What do
+[26:18] you like about this title? What do you
+[26:19] like about this thumbnail? What do you
+[26:20] like about this video?" Find out what
+[26:22] worked and what didn't work. Like if you
+[26:24] changed a variable that obviously, you
+[26:26] know, you were experimenting with either
+[26:28] it's successful or it's not. And then
+[26:29] ask yourself why.
+[26:30] >> Yeah, one of the things we also hear a
+[26:31] lot is like this this video didn't do
+[26:34] well, but it's exactly the same as my
+[26:35] last video, which might be the point. Or
+[26:38] it's exactly the same as this video on
+[26:39] this other channel that did really well,
+[26:41] but like there is some difference. And
+[26:42] those differences can be incredibly
+[26:44] instructive. Like if they're like was
+[26:46] that person do they just have a better
+[26:47] camera presence?
+[26:48] Were they was there a setting different?
+[26:50] Was their pacing different? Like there's
+[26:51] something that you can identify that
+[26:53] will be helpful to you.
+[26:54] >> Oh, absolutely. I mean, you know, I I'm
+[26:57] studying everything. When I watch a
+[26:58] piece of content, it's kind of like, you
+[27:00] know, one of those things that is just
+[27:01] like built in me now and it ruins every
+[27:03] piece of content for me, but I'm asking
+[27:05] every question like, what about the
+[27:07] narrator's voice? Like how was their
+[27:08] pacing? Do they, you know, really make
+[27:10] it easy to understand or are they making
+[27:12] things complex where I get lost and I
+[27:14] don't understand what's going on? I
+[27:15] mean, that's the fastest way to get
+[27:16] someone to click off the video is making
+[27:18] them like not have a clue what's going
+[27:19] on. So, there's so many variables and
+[27:21] every variable changes the way that
+[27:23] someone watches the content. Um but you
+[27:25] know, not to complex things, just make
+[27:27] content. Just try things. Just do new
+[27:29] things and then ask yourself what you
+[27:31] changed and how you can make it better
+[27:32] in the future.
+[27:33] >> I kept a journal and like every time I'd
+[27:35] make a video I would write down things
+[27:36] that I thought I could do better and I
+[27:38] would try to make those things better
+[27:39] for the next few videos and then write
+[27:41] the same thing down and do the next
+[27:42] video. Like try to get that 1% better
+[27:44] every time. I thought that was hugely
+[27:45] helpful.
+[27:46] >> What's your take on kind of the
+[27:48] packaging meta? You know, a couple of
+[27:50] years ago, I think it was, people were
+[27:53] talking about the beastification of
+[27:54] YouTube and
+[27:56] some people were claiming that the only
+[27:58] way to be successful is to copy the
+[27:59] style of like a Mr. Beast thumbnail.
+[28:02] >> Or editing, yeah.
+[28:04] >> What do you think of that and do you
+[28:05] think that like, um
+[28:07] dynamic thumbnails could could maybe
+[28:10] uproot that perception that there's only
+[28:13] one style that will work?
+[28:15] >> Yeah, you know, it's funny. The
+[28:17] beastification thing was this huge thing
+[28:19] that everyone said and they're like,
+[28:20] it's ruining YouTube, right? At the end
+[28:22] of the day, there is certain styles that
+[28:25] we did that other people thought, if I
+[28:27] just copy it's successful. Right?
+[28:29] There's some general principles like,
+[28:31] you know, visual clarity, making it easy
+[28:33] to understand. That's going to help
+[28:34] almost every creator, right? Like if you
+[28:36] make something complex, not easy to
+[28:38] understand and someone doesn't
+[28:39] understand what's going on, they're less
+[28:40] likely to click, right? Those are the
+[28:42] general principles that are it. But then
+[28:44] you can go into colors and you can go
+[28:46] into the way like the open mouth versus
+[28:48] closed mouth etc.
+[28:50] I think that personalized thumbnails
+[28:51] give people the opportunity to try new
+[28:53] things. One of the big things we always
+[28:54] test, you know, everyone talks about it
+[28:56] is like
+[28:57] we have these like super optimized
+[28:58] thumbnails and then we have these like
+[29:00] more realistic ones and it's just
+[29:02] different types of audiences. So
+[29:03] personalized thumbnails
+[29:05] dynamic thumbnails really allow us to
+[29:07] kind of find those audience like some
+[29:09] people are going to like, you know, the
+[29:10] more realistic stuff. Some people are
+[29:12] going to like the hyper optimized stuff.
+[29:13] >> Yeah, I think that's really interesting.
+[29:15] And I want the idea that different
+[29:17] people has we've talked about recently
+[29:19] that YouTube is hyper personalized. Like
+[29:21] different people care about different
+[29:22] things. Different people different
+[29:24] things are weighted differently. One of
+[29:25] the really interesting features that
+[29:27] we're announcing now is custom feeds
+[29:30] where if like you can have up to three
+[29:32] custom feeds. I believe there'll be more
+[29:34] if you have premium. But like I have one
+[29:36] that's just coffee. Like I I just
+[29:39] sometimes you've said this many times.
+[29:41] Sometimes people want to dive deeper and
+[29:43] see more of what they're interested in.
+[29:44] And sometimes they want to change the
+[29:45] channel. Right now the home page is
+[29:47] really good at changing the channel. But
+[29:49] this sort of lets you dive deeper if you
+[29:51] want to.
+[29:52] >> Yeah, some some viewers have recently
+[29:56] said that they can't uh go down a rabbit
+[29:58] hole anymore on
+[30:00] on YouTube because they feel like their
+[30:02] personalization is always kind of like
+[30:05] giving them familiar content. And so
+[30:07] this new feature is one way that people
+[30:10] can, you know, just kind of say, "No, I
+[30:12] want I want this particular type of
+[30:14] content. It could be a topic. It could
+[30:16] be a a vibe or something."
+[30:19] Um I personally have one that's all
+[30:21] about like data visualizations cuz I'm a
+[30:24] geek about that. Um but I'm really
+[30:26] excited to see how different people use
+[30:29] the feature.
+[30:31] >> Do you think this is going to be helpful
+[30:32] cuz I
+[30:33] as I was learning YouTube I used YouTube
+[30:34] to learn YouTube and I was watching
+[30:36] countless videos on how lighting works
+[30:39] or like how audio works, how cameras
+[30:41] work. Like just this seems like open up
+[30:44] a lot of potential for people who want
+[30:45] to study YouTube.
+[30:46] >> Yeah, I mean, I think search is feels a
+[30:49] little outdated, which I don't really I
+[30:50] don't know if that's in your scope. So,
+[30:52] maybe that's someone else, but it just
+[30:54] like, you know, how much filtering can
+[30:56] you do? How much, you know, videos you
+[30:57] want to serve? I really like the idea of
+[31:00] like, you know, customizing the home
+[31:01] page. For example, you know, last week I
+[31:03] got a little bit obsessed with storage
+[31:06] containers, like people buying storage
+[31:08] containers, the unboxing of it all,
+[31:10] opening all the things, saying, "I
+[31:11] bought this for $5,000. Here's how much
+[31:14] money I have by the end of the video." I
+[31:15] think that's an interesting reason. I
+[31:17] click on the video because I'm
+[31:18] interested to see what they got. They'll
+[31:19] say maybe it was a jeweler, you know,
+[31:21] like someone who has a bunch of jewelry
+[31:23] and art, and I paid $7,000 for it. And
+[31:26] they start off with negative $7,000, and
+[31:28] then they, you know, you want to watch
+[31:29] until the end to see them at $15,000. I
+[31:32] watched one video, and then I went into
+[31:33] this rabbit hole. So, being like, "Okay,
+[31:35] well,
+[31:36] I actually do want to get into this
+[31:37] rabbit hole of all this content." Now, I
+[31:39] could just go start looking at the
+[31:40] titles and thumbnails, and rather than
+[31:42] looking at them in this like, you know,
+[31:43] search version of it, I can just start
+[31:46] seeing all these videos like, you know,
+[31:47] in the home feed, and be able to
+[31:49] actually better understand, you know,
+[31:51] which one I'm interested in. Am I
+[31:52] interested in the the hype beast
+[31:54] version, where the guy has all these
+[31:55] like clothes and rare clothes, or am I
+[31:57] interested in this, you know, jewelry
+[31:59] person, like, you know, there's so many
+[32:01] different pieces of content, and I would
+[32:03] like nerd out about that stuff. But, I
+[32:05] was also the same kid that listened to
+[32:06] the same song 200 times on repeat, and
+[32:09] would just like burn myself out on that.
+[32:11] So, I was just used to that kind of like
+[32:13] style. But, also if like you're
+[32:15] interested in the style of content maybe
+[32:16] we make, it gives you an opportunity to
+[32:18] say, "I want to see more videos similar
+[32:19] to this." Maybe there's other creators
+[32:21] that get discovered because of that. Um
+[32:23] again, the storage, you know, unit thing
+[32:25] was a fun thing cuz I found like five
+[32:26] different creators, you know, just like
+[32:29] really spending the time on it. So, I
+[32:30] think with custom feeds, there's so much
+[32:32] opportunity for you to find and discover
+[32:34] new creators because you watched one
+[32:35] similar video.
+[32:36] >> Yeah.
+[32:37] >> We've talked before about like what
+[32:38] YouTube does to help new creators and
+[32:40] you've talked about like there's the
+[32:41] recommendation slots and there's the we
+[32:44] keep track of creators making it. What I
+[32:46] found out when I started doing this sort
+[32:48] of like custom feeds is it wasn't just
+[32:50] like the most popular creators, it was
+[32:52] creators who I'd never heard of who were
+[32:54] doing really interesting subsets of the
+[32:56] stuff that I was interested in. How do
+[32:58] you sort of define the parameters of a
+[33:00] custom feed?
+[33:01] >> Yeah, so custom feeds
+[33:03] they use some of the similar technology
+[33:05] that we use in the regular home page but
+[33:09] it's a lot more language-based.
+[33:11] So when you set up a custom feed, you
+[33:14] just type out or use your voice to to
+[33:17] say what what you're looking for and it
+[33:19] can be
+[33:21] much more kind of abstract. It's it's
+[33:23] not necessarily limited to
+[33:25] you know, keyword searching where we all
+[33:27] kind of like had to
+[33:29] robotize our queries to
+[33:31] you know, to to try to find the right
+[33:33] keyword matching. I encourage people to
+[33:36] just you know, say it
+[33:39] say it like they they think about it and
+[33:42] and
+[33:44] in terms of how it matches, you know,
+[33:46] we're using a lot of the same like
+[33:48] language modeling that doesn't rely on
+[33:52] just strict keyword matching.
+[33:55] These models can generalize more around
+[33:58] a vibe and and aren't looking for like
+[34:00] literal text in the titles based on how
+[34:05] they work and so that's makes it easy to
+[34:08] to match to less popular stuff. And we
+[34:11] know that you know, people going into
+[34:13] these feeds are looking for
+[34:16] you know
+[34:17] a variety of
+[34:19] of of content and you know, if we get it
+[34:21] wrong and they want to focus only on
+[34:24] popular content, they can ask for that.
+[34:26] >> Yeah. One of the questions that we've
+[34:27] got following our our last discussion
+[34:29] and I'd love of take on this too is for
+[34:31] people starting out. There's this
+[34:33] feeling that it's like more competitive
+[34:35] than ever, and some people say like new
+[34:37] creators aren't given enough
+[34:38] impressions. It's hard to manufacture
+[34:40] more people like to just throw things in
+[34:43] front of, but I'm going to start with
+[34:45] you and then give give Chucky the the
+[34:47] mic on this.
+[34:48] For a new creator starting out,
+[34:51] how should they think about like
+[34:53] discovery and recommendations and the
+[34:55] opportunities afforded to YouTube? If
+[34:57] you were starting a channel, a new
+[34:59] channel,
+[34:59] >> Yeah.
+[35:00] >> uh how would you think about it?
+[35:01] >> Yeah. Um
+[35:03] I think the first thing is to to not
+[35:06] focus on metrics, but to focus on
+[35:09] purpose.
+[35:10] And figure out um just like if you were
+[35:14] starting any business. It's like what
+[35:16] what Let's just say you're starting a
+[35:18] restaurant.
+[35:19] What what restaurants do people need? Do
+[35:22] I have a new novel concept of a new way
+[35:25] of like wrapping food or something that
+[35:28] that will be
+[35:30] you know, novel and and capture the
+[35:32] attention because nobody else is doing
+[35:33] it and it's original.
+[35:35] That might work the best if if it's
+[35:37] good, but other people might say maybe I
+[35:40] don't I don't like that style.
+[35:42] >> Yeah.
+[35:42] >> But
+[35:44] you have to at least think about like
+[35:46] what's the what's the market want?
+[35:49] And
+[35:50] you also need to think about what's the
+[35:52] market already getting.
+[35:54] Because if there's already 15 Italian
+[35:57] restaurants on your street,
+[36:00] you know, you're going to have to be
+[36:01] pretty good if you want to be the number
+[36:03] one. So, I think like
+[36:06] I would be thinking about what unique
+[36:08] value can I offer to YouTube um and its
+[36:14] viewers that um I feel excited to make
+[36:18] content about.
+[36:19] Um that's the first thing I would start
+[36:21] with. Um in terms of discoverability,
+[36:25] we have parts of the recommendation
+[36:27] system that are looking for videos that
+[36:30] we don't know much about because maybe
+[36:33] the the channels that they're uploaded
+[36:35] on have zero subscribers. And so there's
+[36:37] not really anyone who's watched the
+[36:39] channel before that's going to get it
+[36:41] ranked at the top of their feed. We know
+[36:43] that in order to you know have an
+[36:47] on-ramp to success at YouTube that we
+[36:50] need to give things a chance. And so we
+[36:53] have um
+[36:55] we call it exploration. When Chucky
+[36:57] shows up as a viewer on the homepage
+[37:00] every once in a while we're going to
+[37:01] show him a video from uh that we don't
+[37:04] know much about and give it a chance.
+[37:06] And and if Chucky likes it, then we'll
+[37:08] we'll um you know, when other viewers
+[37:10] like like Chucky show up, they'll get
+[37:13] it, too. These These on-ramps exist. Um
+[37:17] we're always trying to tune the balance
+[37:19] between
+[37:20] um
+[37:21] you know, exploring new stuff that we
+[37:23] don't know about um and stuff that's
+[37:26] already been successful for years.
+[37:28] >> I love that. What advice would you give
+[37:30] someone who wants to start on YouTube
+[37:32] today?
+[37:32] >> mean,
+[37:33] you know, my my background, I obviously
+[37:35] love a lot of data. So, I get to see all
+[37:38] these new channels starting every single
+[37:39] day. And so, hearing you talk about that
+[37:41] was amazing because for me, you know, I
+[37:43] always get served a video occasionally
+[37:45] with 23 views, 11 views, you know,
+[37:47] right? And they're YouTube's giving
+[37:49] these creators a chance. Now, if no
+[37:50] one's clicking and they cannot find the
+[37:52] viewer that actually clicks and watches
+[37:54] to the end, then it's probably not going
+[37:56] to get suggested a lot of traffic. But
+[37:58] if I was to go start a new channel
+[37:59] tomorrow, I very much believe I can make
+[38:01] that successful cuz I have the
+[38:03] experience to know what do the audience
+[38:05] want, what can I make that's unique and
+[38:06] original, how can I tell a story from
+[38:08] start to finish when they click on the
+[38:10] video to the watch to the end, were they
+[38:11] really satisfied by the end of the time
+[38:13] watching that video, right? It's the
+[38:15] simple like
+[38:16] thing we always talk about. Get someone
+[38:17] to click, get someone to watch to the
+[38:19] end, get someone satisfied. Like make
+[38:21] sure that they're happy and that they'll
+[38:22] come back for another video. And if you
+[38:24] just do that, like, you will make good
+[38:26] pieces of content and it will get
+[38:27] served. Like, there's no like, "Oh,
+[38:29] well, you only have zero views, so the
+[38:30] algorithm's not going to serve it cuz no
+[38:31] one's watched it." No, there is
+[38:32] obviously what you just talked about
+[38:34] here. There's this cold start thing that
+[38:35] they have, which allows you to get your
+[38:37] viewer or your video in front of
+[38:38] viewers. And so, you they're just trying
+[38:40] to do their best to find the right
+[38:41] audience. So, let's say, for example,
+[38:43] I'm the viewer and someone creates a new
+[38:45] piece of content. I click on their video
+[38:46] and I watch it until the end. And it
+[38:48] only has 12 views, and that's just not
+[38:50] relevant to me, but it has 12 views, but
+[38:51] it's a good piece of content. Well,
+[38:53] YouTube's going to say, "Hey, you know,
+[38:54] Chucky's audience, like, the other
+[38:56] people in my cluster, is also might be
+[38:58] interested in it, so we'll serve it to
+[39:00] them." And if that continues to be the
+[39:01] case, it's just going to be the
+[39:02] trickle-down effect until eventually
+[39:04] people stop clicking on it. And then,
+[39:06] you know,
+[39:07] that is why I like YouTube so much cuz
+[39:08] it always finds videos for the viewers
+[39:11] that they like. And so, it's just not
+[39:13] going to serve it to a bunch of people,
+[39:15] you know, if you if you find one person
+[39:16] that doesn't like it and then the next
+[39:17] person that audience cluster doesn't
+[39:19] like it. It's just not going to continue
+[39:20] serving it. It's going to try to find
+[39:21] another cluster that potentially would
+[39:22] like it. That's how I've always viewed
+[39:24] YouTube. And so, my advice to new
+[39:26] creators is just start making videos.
+[39:28] Find something new. Interests are
+[39:30] changing every single day. Find out what
+[39:32] your next the next interest is, and if
+[39:34] you're also interested in it, you could
+[39:36] be great. Like, right now, there could
+[39:38] be a plant creator that is just focused
+[39:40] on making videos about how to grow
+[39:42] plants and how to keep them healthy, and
+[39:45] that might not be too popular, but in a
+[39:47] year from now, all of a sudden, their
+[39:49] niche where they're getting only 1,000
+[39:50] views per video blows up, and now
+[39:52] everyone's talking about it. Yeah,
+[39:53] exactly.
+[39:54] And everyone's talking about it, and
+[39:56] then all of a sudden, you were early on
+[39:57] it, and now the audience builds up. The
+[39:59] audience doesn't come overnight. It just
+[40:01] comes by making good videos over and
+[40:03] over time. And the cool thing is is
+[40:04] like, you're also part of that push of
+[40:06] interest changing, right? Because maybe,
+[40:08] you know, I had clicked on a video and I
+[40:10] was like, "Ooh, this is a little
+[40:11] interesting." Like, for me, the example
+[40:13] was like grass. Like, you know, I
+[40:15] started watching some shorts about
+[40:16] people who are like obsessing over their
+[40:18] grass and getting the perfect grass and
+[40:21] I started just like really developing
+[40:22] this like interest. I'm like, "Dude, if
+[40:24] I had more time, this is what I would be
+[40:25] doing." Like when I'm a dad, I'm going
+[40:26] to be obsessing over my grass. So like
+[40:29] finding that content and finding a niche
+[40:30] of like people and then I go read the
+[40:32] comments and all these guys are also
+[40:33] like sharing the similar interest and
+[40:34] I'm like, "Wow, dude, this is like my
+[40:36] people right here."
+[40:36] >> I love that. Who knew that like watching
+[40:38] the grass grow would be the
+[40:40] most exciting thing that in your uh
+[40:42] >> There's two things you said.
+[40:44] >> There's two things you said that
+[40:45] >> Both of you said that I really want to
+[40:46] focus in on. One was like the market
+[40:48] demand for something. There There's in
+[40:50] the restaurant example, there are famous
+[40:52] like books about this. What did the
+[40:55] restaurant do well, but also what did
+[40:56] the restaurant not do well that I could
+[40:57] maybe fill and do better and that is a
+[41:00] way of attracting audiences. And you
+[41:02] also said like what's original and
+[41:03] what's unique. Um like what voice What
+[41:05] are you giving that's a value? Uh and I
+[41:07] think sometimes if you're the 300th
+[41:09] creator doing the same video, it is
+[41:11] going to be harder to grow an audience
+[41:12] than if you're thinking about some
+[41:14] unique value that you're giving to the
+[41:16] audience. And one of the things I think
+[41:18] people sleep on is I don't know if you
+[41:20] remember the exact numbers, but it took
+[41:22] Mr. Beast
+[41:23] a hundred videos or something to get a
+[41:25] thousand subs.
+[41:27] Uh and other big creators now like Some
+[41:29] people upload three videos and say like
+[41:31] YouTube is not like serving my videos.
+[41:33] Other big creators it took like a
+[41:34] hundred videos, three hundred videos to
+[41:36] get even like a beginning of a success.
+[41:38] And that whole like what can I do that's
+[41:40] original and also don't give up if it
+[41:42] doesn't work immediately, I think are
+[41:44] are undervalued.
+[41:45] >> YouTube gives every creator an
+[41:46] opportunity to find the audience, right?
+[41:49] Every time you make a video, they're
+[41:50] always trying to find out who might be
+[41:52] interested in it. If no one's
+[41:53] interested, keep making videos. Keep
+[41:55] trying new things. Keep adapting. Keep,
+[41:58] you know, you don't have to just copy
+[41:59] what works. Like do your thing. Make the
+[42:02] best video possible. Over time, you will
+[42:04] find the right audience. You also just
+[42:06] learn from failures. You know, one of my
+[42:08] biggest things in and you know, we're
+[42:10] we're developing so much content these
+[42:11] days is I've like I've learned what
+[42:13] works and what doesn't work sometimes.
+[42:15] And sometimes you just got to be doing
+[42:16] it. This is the only job I've had. I've
+[42:19] only made YouTube videos my entire life
+[42:21] and I've been pretty good at it I think,
+[42:23] you know? But like my first like five,
+[42:25] six years on YouTube I was horrible at
+[42:27] it. So like you just haven't spent
+[42:29] enough time obsessing over it and
+[42:30] understanding what works and what
+[42:31] doesn't work and failing to find the
+[42:33] next viral video.
+[42:34] >> Yeah.
+[42:35] >> All it takes is one viral video from you
+[42:36] to learn and you know, start making a
+[42:38] bunch of new videos and then all of a
+[42:39] sudden they start doing well and your
+[42:41] career takes off. It's it's incredible.
+[42:43] >> Oh, I love that so much and I appreciate
+[42:44] both of your time so much. Todd, thank
+[42:47] you for building all these incredible
+[42:48] discovery systems for creators to get
+[42:51] out in front of the world, for viewers
+[42:52] to be satisfied.
+[42:53] >> It takes a big team and it takes
+[42:55] creators to uh make the videos. So
+[42:58] really appreciate you and your team as
+[43:00] well.
+[43:01] >> Yeah, I've always been very thankful for
+[43:02] you guys. You guys we always get to have
+[43:04] these awesome conversations and
+[43:05] dialogues about what can make the
+[43:07] platform better and I think that we've
+[43:09] just had such a great like really
+[43:11] understanding of what audiences want at
+[43:13] the end of the day and that's been a
+[43:14] great partnership.
+[43:15] >> I also appreciate how much you and Jimmy
+[43:16] and your entire team want to give back
+[43:18] to the next generation of creators
+[43:19] coming up. I think sometimes people take
+[43:21] that for granted but I really appreciate
+[43:22] that you put that time in.
+[43:23] >> We're an open book, you know, the the
+[43:25] more creators get the opportunity to
+[43:27] experiment the the better the platform
+[43:29] becomes as a whole.
+[43:30] >> Yeah, I love that. And creators, you
+[43:32] know what to do. Insiders, jump into the
+[43:34] comments, let us know your thoughts, let
+[43:35] us know your questions and keep it real.

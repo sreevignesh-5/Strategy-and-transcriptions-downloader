@@ -9,6 +9,8 @@ Paste these into the Claude app's **Code** tab. Each one works on its own; you d
 
 ## Prompt 1: Connect me to my GitHub work (use this first on any new computer or account)
 
+If the repo is ever renamed or moved to a new owner, put its new address in both places below. The old address also keeps redirecting.
+
 ```
 Download my private GitHub repo straight into this folder by running exactly:
 git clone -c core.longpaths=true https://github.com/sreevignesh5/Strategy-and-transcriptions-downloader .

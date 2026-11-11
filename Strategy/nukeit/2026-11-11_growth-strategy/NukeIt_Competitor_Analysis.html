@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NukeIt Competitor Map</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+Tamil:wght@500;700&display=swap">
+<style>
+/* Layout: a field manual. One reading column; point rows; data in mono; channel cards in a 2-up grid. */
+:root{
+  --bg:#f5f6f8; --surface:#ffffff; --surface-2:#eef0f4; --line:#d9dde5;
+  --ink:#141826; --ink-2:#4a5163; --ink-3:#6b7286;
+  --accent:#c56a00; --accent-soft:#fdf0dc; --accent-ink:#8a4a00;
+  --you:#c56a00; --you-soft:#fdf0dc;
+  --dlg:#0f7c74; --dlg-soft:#dcf3f0;
+  --tool:#4b5bd6; --tool-soft:#e6e9fb;
+  --good:#1d7a3e; --good-soft:#e1f3e7; --bad:#b3261e; --bad-soft:#fbe4e2; --warn:#8a5a00; --warn-soft:#fff1d1;
+  --f-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --f-body:"Inter","Segoe UI",system-ui,-apple-system,sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,"Cascadia Mono",Consolas,monospace;
+  --f-tamil:"Noto Sans Tamil","Latha","Nirmala UI",sans-serif;
+  --r:10px;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f121a; --surface:#161a25; --surface-2:#1d2230; --line:#2b3243;
+    --ink:#eceef4; --ink-2:#b4bacb; --ink-3:#8e95a8;
+    --accent:#f0a33a; --accent-soft:#3a2a12; --accent-ink:#f6c17a;
+    --you:#f0a33a; --you-soft:#3a2a12; --dlg:#4fd1c5; --dlg-soft:#11302d; --tool:#9aa6ff; --tool-soft:#232a4d;
+    --good:#5fd38a; --good-soft:#123222; --bad:#ff8a80; --bad-soft:#3a1716; --warn:#f6c46a; --warn-soft:#3a2c10;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+    --bg:#0f121a; --surface:#161a25; --surface-2:#1d2230; --line:#2b3243;
+    --ink:#eceef4; --ink-2:#b4bacb; --ink-3:#8e95a8;
+    --accent:#f0a33a; --accent-soft:#3a2a12; --accent-ink:#f6c17a;
+    --you:#f0a33a; --you-soft:#3a2a12; --dlg:#4fd1c5; --dlg-soft:#11302d; --tool:#9aa6ff; --tool-soft:#232a4d;
+    --good:#5fd38a; --good-soft:#123222; --bad:#ff8a80; --bad-soft:#3a1716; --warn:#f6c46a; --warn-soft:#3a2c10;
+    color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 var(--f-body);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 64px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.wrap{max-width:960px;margin:0 auto}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;line-height:1.15;margin:0}
+h1{font-size:clamp(30px,5.4vw,48px);letter-spacing:-.02em;font-weight:700}
+h2{font-size:clamp(21px,3vw,27px);letter-spacing:-.01em;font-weight:700}
+h3{font-size:17px;font-weight:650}
+p{margin:0}
+a{color:var(--accent-ink)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+.num,.mono{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+.eyebrow{font:600 11.5px/1 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3)}
+.ta{font-family:var(--f-tamil)}
+.mast{padding-block:40px 24px;display:grid;gap:14px}
+.mast .lede{font-size:17px;color:var(--ink-2);max-width:64ch}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:6px;font:500 12px/1 var(--f-mono);padding:6px 9px;border-radius:999px;background:var(--surface);color:var(--ink-2);border:1px solid var(--line)}
+.toc{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-block:1px solid var(--line);margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px)));padding:10px max(16px,env(safe-area-inset-left,0px))}
+.toc-in{max-width:960px;margin:0 auto;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.toc a{flex:none;text-decoration:none;font:500 12.5px/1 var(--f-body);color:var(--ink-2);padding:7px 10px;border-radius:999px;border:1px solid var(--line);background:var(--surface)}
+.toc a:hover{color:var(--ink);border-color:var(--ink-3)}
+section{padding-block:36px 4px;display:grid;gap:16px;scroll-margin-top:64px}
+.sec-head{display:grid;gap:6px}
+.sec-head p{color:var(--ink-2);max-width:66ch}
+.verdict{counter-reset:v;list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.verdict li{counter-increment:v;display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:start;font-size:15.5px}
+.verdict li::before{content:counter(v);font:700 13px/26px var(--f-mono);text-align:center;width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--bg)}
+.verdict li>div{min-width:0}
+.points{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.points>li{display:grid;grid-template-columns:1fr;gap:4px;padding:11px 0;border-bottom:1px solid var(--line)}
+.points .why{font-size:13.5px;color:var(--ink-2)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font:600 11px/1 var(--f-mono);letter-spacing:.03em;padding:4px 7px;border-radius:5px;white-space:nowrap}
+.t-ev{background:var(--surface-2);color:var(--ink-2);font-weight:500}
+.t-good{background:var(--good-soft);color:var(--good)}
+.t-bad{background:var(--bad-soft);color:var(--bad)}
+.t-warn{background:var(--warn-soft);color:var(--warn)}
+.t-acc{background:var(--accent-soft);color:var(--accent-ink)}
+.t-dlg{background:var(--dlg-soft);color:var(--dlg)}
+.analogy{display:grid;grid-template-columns:auto 1fr;gap:10px;background:var(--accent-soft);border-radius:var(--r);padding:12px 14px;font-size:14.5px}
+.analogy .lbl{font:700 11px/1.75 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--accent-ink)}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{text-align:left;padding:9px 11px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 11px/1.3 var(--f-mono);letter-spacing:.05em;text-transform:uppercase;color:var(--ink-3);background:var(--surface-2);white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td.n,th.n{text-align:right}
+td.n{font-family:var(--f-mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.me td{background:var(--accent-soft);font-weight:600}
+tr.grp td{background:var(--surface-2);font:600 11px/1.3 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+.barwrap{display:flex;align-items:center;gap:8px;min-width:150px}
+.bar{height:8px;border-radius:4px;background:var(--accent);flex:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px}
+.card{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:16px;display:grid;gap:10px;align-content:start;min-width:0}
+.card-top{display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap}
+.card .sub{font-size:13px;color:var(--ink-3)}
+.card ul{margin:0;padding-left:18px;display:grid;gap:5px;font-size:14px}
+.card .kv{display:flex;flex-wrap:wrap;gap:6px}
+.ss{display:grid;gap:4px;border-top:1px dashed var(--line);padding-top:9px;font-size:14px}
+.ss .s b{color:var(--good)}
+.ss .k b{color:var(--bad)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.box{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:16px;display:grid;gap:10px;align-content:start;min-width:0}
+.box h3{display:flex;gap:8px;align-items:center}
+.foot{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--ink-3);display:grid;gap:8px}
+.foot ul{margin:0;padding-left:18px;display:grid;gap:4px}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+@media (max-width:520px){body{font-size:14.5px}.card,.box{padding:14px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="mast">
+  <span class="eyebrow">NukeIt · Competitor analysis · Tamil + English</span>
+  <h1>Who NukeIt is up against, and what to steal</h1>
+  <p class="lede">17 Tamil channels and 10 English benchmarks, measured from live YouTube data. Each point says what the data shows, what to copy and what to avoid.</p>
+  <div class="meta-row">
+    <span class="chip">Data pulled 11 Nov 2026</span>
+    <span class="chip">607 Tamil channels screened → 17 picked</span>
+    <span class="chip">10 English channels</span>
+    <span class="chip">~200 thumbnails & openings checked</span>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections"><div class="toc-in">
+  <a href="#verdict">Verdict</a>
+  <a href="#board">Scoreboard</a>
+  <a href="#faceless">The faceless wave</a>
+  <a href="#tamil">Tamil channels</a>
+  <a href="#english">English channels</a>
+  <a href="#patterns">What wins</a>
+  <a href="#space">White space</a>
+  <a href="#dont">Don't copy</a>
+  <a href="#method">Method</a>
+</div></nav>
+
+<section id="verdict">
+  <div class="sec-head">
+    <span class="eyebrow">The short version</span>
+    <h2>8 things the data says</h2>
+  </div>
+  <ol class="verdict">
+    <li><div><b>The prize is big.</b> Tamil explainer channels reach 0.5-9M subscribers (Madan Gowri 9.09M, A2D 2.70M, Mr.GK 1.70M). In-niche, Epaphra gets 266K median per video on 908K subs.</div></li>
+    <li><div><b>Frequency is the biggest gap.</b> Winners post 2-7 long videos a week. NukeIt posted 4 long-form videos in 90 days, and 87% of its output was Shorts.</div></li>
+    <li><div><b>A faceless AI-thumbnail wave has entered your exact niche.</b> Biznez Stories is 2 months old and gets about 230-300K median views. Their like rates are 5-10x lower than yours, so many of those views are passers-by, not fans.</div></li>
+    <li><div><b>Nobody in Tamil owns marketing and consumer psychology.</b> Five searches on it returned course sellers and English creators. Your best-ever Shorts (Whisper ad 1.4M, shrinkflation 1.1M) sit in exactly this gap.</div></li>
+    <li><div><b>Everyday brands in decline or with a paradox beat founder success stories.</b> Decline titles beat rise titles on all 5 English channels with enough data (1.15-2.94x vs 0.72-1.06x). FMCG and retail stories run 1.91x in Tamil case-study channels.</div></li>
+    <li><div><b>Standalone Shorts work; teaser clips don't.</b> Your Shorts tied to a long-form get an 11K median, standalone ones 31K. Clip-heavy channels sit at 4.8-6.6K.</div></li>
+    <li><div><b>Big channels run series. Your niche has none.</b> Madan's "Day N" Shorts reach 4.0M, and Tamil Pokkisham's Part 1 and 2 got 864K and 773K. No Tamil business channel has a named series.</div></li>
+    <li><div><b>English giants now speak Tamil.</b> Think School, Aevy TV, How Money Works and others carry Tamil audio tracks. You win on Tamil Nadu context, real faces and local proof, not on language alone.</div></li>
+  </ol>
+</section>
+
+<section id="board">
+  <div class="sec-head">
+    <span class="eyebrow">Scoreboard</span>
+    <h2>NukeIt vs the field</h2>
+    <p>Long-form median is the typical views of the last 20 long videos. Bars show long-form uploads in the last 90 days, to scale.</p>
+  </div>
+  <div class="tbl">
+  <table>
+    <thead><tr><th>Channel</th><th class="n">Subs</th><th>Long videos in 90 days</th><th class="n">Long-form median</th><th class="n">Length (min)</th><th class="n">Shorts share</th><th>Style</th></tr></thead>
+    <tbody>
+      <tr class="me"><td>NukeIt (you)</td><td class="n">89.3K</td><td><div class="barwrap"><span class="bar" style="width:4px"></span><span class="num">4</span></div></td><td class="n">14.9K</td><td class="n">6.9</td><td class="n">87%</td><td>2 hosts</td></tr>
+      <tr class="grp"><td colspan="7">In your niche: business, money, case studies</td></tr>
+      <tr><td>Epaphra</td><td class="n">908K</td><td><div class="barwrap"><span class="bar" style="width:24px"></span><span class="num">24</span></div></td><td class="n">266K</td><td class="n">18.9</td><td class="n">44%</td><td>Host face</td></tr>
+      <tr><td>Money Pechu</td><td class="n">1.66M</td><td><div class="barwrap"><span class="bar" style="width:92px"></span><span class="num">92</span></div></td><td class="n">260K</td><td class="n">14.1</td><td class="n">68%</td><td>Host face</td></tr>
+      <tr><td>Boss Wallah Tamil</td><td class="n">4.06M</td><td><div class="barwrap"><span class="bar" style="width:85px"></span><span class="num">85</span></div></td><td class="n">66K</td><td class="n">13.4</td><td class="n">45%</td><td>Presenter</td></tr>
+      <tr><td>Almost Everything</td><td class="n">1.83M</td><td><div class="barwrap"><span class="bar" style="width:14px"></span><span class="num">14</span></div></td><td class="n">119K</td><td class="n">15.8</td><td class="n">12%</td><td>Host face</td></tr>
+      <tr><td>Karka Kasadara</td><td class="n">430K</td><td><div class="barwrap"><span class="bar" style="width:26px"></span><span class="num">26</span></div></td><td class="n">131K</td><td class="n">48.4</td><td class="n">0%</td><td>Narration</td></tr>
+      <tr><td>Madurai Veeran Money Coach</td><td class="n">425K</td><td><div class="barwrap"><span class="bar" style="width:21px"></span><span class="num">21</span></div></td><td class="n">116K</td><td class="n">17.0</td><td class="n">9%</td><td>Persona host</td></tr>
+      <tr><td>Mr.Tamilan Case Study</td><td class="n">68.3K</td><td><div class="barwrap"><span class="bar" style="width:28px"></span><span class="num">28</span></div></td><td class="n">120K</td><td class="n">16.2</td><td class="n">0%</td><td>Faceless AI</td></tr>
+      <tr><td>Biznez Stories</td><td class="n">41.2K</td><td><div class="barwrap"><span class="bar" style="width:20px"></span><span class="num">20</span></div></td><td class="n">~230-300K</td><td class="n">12.0</td><td class="n">0%</td><td>Faceless AI</td></tr>
+      <tr><td>Paisa Stories</td><td class="n">21.9K</td><td><div class="barwrap"><span class="bar" style="width:22px"></span><span class="num">22</span></div></td><td class="n">262K</td><td class="n">11.3</td><td class="n">0%</td><td>Faceless AI</td></tr>
+      <tr class="grp"><td colspan="7">Adjacent: big Tamil explainers and storytellers</td></tr>
+      <tr><td>Madan Gowri</td><td class="n">9.09M</td><td><div class="barwrap"><span class="bar" style="width:92px"></span><span class="num">92</span></div></td><td class="n">1.10M</td><td class="n">14.0</td><td class="n">55%</td><td>Host face</td></tr>
+      <tr><td>A2D Channel</td><td class="n">2.70M</td><td><div class="barwrap"><span class="bar" style="width:38px"></span><span class="num">38</span></div></td><td class="n">944K</td><td class="n">14.7</td><td class="n">51%</td><td>Host face</td></tr>
+      <tr><td>Gobinath</td><td class="n">1.75M</td><td><div class="barwrap"><span class="bar" style="width:17px"></span><span class="num">17</span></div></td><td class="n">574K</td><td class="n">49.7</td><td class="n">92%</td><td>Host face</td></tr>
+      <tr><td>Mr. GK</td><td class="n">1.70M</td><td><div class="barwrap"><span class="bar" style="width:27px"></span><span class="num">27</span></div></td><td class="n">524K</td><td class="n">18.1</td><td class="n">46%</td><td>Host face</td></tr>
+      <tr><td>Tamil Pokkisham</td><td class="n">2.37M</td><td><div class="barwrap"><span class="bar" style="width:75px"></span><span class="num">75</span></div></td><td class="n">219K</td><td class="n">12.6</td><td class="n">54%</td><td>Host face</td></tr>
+      <tr><td>Big Bang Bogan</td><td class="n">821K</td><td><div class="barwrap"><span class="bar" style="width:40px"></span><span class="num">40</span></div></td><td class="n">210K</td><td class="n">21.1</td><td class="n">69%</td><td>Host face</td></tr>
+      <tr><td>Sharanya Turadi</td><td class="n">533K</td><td><div class="barwrap"><span class="bar" style="width:16px"></span><span class="num">16</span></div></td><td class="n">232K</td><td class="n">40.0</td><td class="n">30%</td><td>Host face</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <ul class="points">
+    <li><b>Big subscriber counts don't mean strength now.</b> Business Tamizha (1.14M) gets an 8K median and posted nothing for 61 days. LMES (2.03M) posted no long video for 123 days. Nanayam Vikatan gets 3.9K.<span class="why">Lesson: channels that stop or post noise fade, whatever their size.</span></li>
+    <li><b>Volume alone doesn't work either.</b> ET Tamil posted 400+ long videos in 90 days at a 7.4K median.<span class="why">Lesson: a steady rhythm plus quality wins, not a flood.</span></li>
+  </ul>
+</section>
+
+<section id="faceless">
+  <div class="sec-head">
+    <span class="eyebrow">The new threat</span>
+    <h2>The faceless case-study wave</h2>
+    <p>Biznez Stories, Paisa Stories, Mr.Tamilan and copycats. AI-photoreal thumbnails, voiceover, no host.</p>
+  </div>
+  <ul class="points">
+    <li><b>Very fast reach.</b> Biznez is about 2 months old: 41.2K subs, 1 pavun jewellery video 2.2M, petrol bunk 1.1M. Paisa started in Aug 2026: Hero Honda breakup 2.74M. Mr.Tamilan: Nirma 4.8M.</li>
+    <li><b>Long-form only.</b> 0 Shorts, 2-3 videos a week, 11-16 minutes.</li>
+    <li><b>Weak bond with viewers.</b> Like rate on their hits is 0.09-0.52% (median 0.28%). NukeIt is 1.25-5.63% (median 3.5%). Their flops have higher like rates than their hits.<span class="why">Low like rates on the biggest videos fit passive or paid views, not fans (inference: we can't see ad spend).</span></li>
+    <li><b>Their topic list is crowded.</b> Tata Nano, Dabbawala, Maruti, Bajaj and TVS each appear on 3 channels. The same topic swings wildly: Dabbawala got 2.18M on one channel and 13K on another.</li>
+    <li><b>Where they win (views ÷ channel median, 120 videos):</b> FMCG, food and retail 1.91x · rise and fall 1.52x · autos 1.39x · "how much does this local business earn" 1.24x. Weak: tech and startups 0.66x · "X vs Y" 0.65x.</li>
+    <li><b>How they hook (8 openings read):</b> a rupee shock in the second person by 10s → a paradox and 2-3 questions by 45s → a fictional local owner ("Murugesan, Trichy") or a founding-year flashback.</li>
+  </ul>
+  <div class="analogy"><span class="lbl">Analogy</span><p>They are a busy bus stand: lots of people pass through, few stay. NukeIt should be the theatre people book tickets for. Take the same story types, add real faces and real proof, and turn passers-by into regulars.</p></div>
+</section>
+
+<section id="tamil">
+  <div class="sec-head">
+    <span class="eyebrow">Tamil channels, one by one</span>
+    <h2>How each one sells its content</h2>
+    <p>In-niche first, then adjacent. <b class="tag t-good">Steal</b> is what to copy. <b class="tag t-bad">Skip</b> is what not to copy.</p>
+  </div>
+  <div class="grid">
+
+    <article class="card">
+      <div class="card-top"><h3>Epaphra</h3><span class="sub num">908K · in-niche</span></div>
+      <div class="kv"><span class="tag t-ev">24 long / 90d</span><span class="tag t-ev">266K median</span><span class="tag t-ev">18.9 min</span><span class="tag t-ev">Shorts 135K median</span></div>
+      <ul>
+        <li>"The world is a system and you are inside it" explainers, with a personal stake (gold, UPI, North vs South).</li>
+        <li>Fixed slot: Tue and Fri around 15:30 (repo decode).</li>
+        <li>Thumbnails: calm face on a light background, 2-4 English words ("GENZ'S GOLD TRAP").</li>
+        <li>Shorts are standalone ideas, never cut-downs.</li>
+        <li>Collabs and podcasts now drive his top videos (Kisthenics 1.3M; Madurai Veeran episodes 889K and 804K).</li>
+      </ul>
+      <div class="ss"><p class="s"><b>Steal:</b> a fixed weekly slot, standalone Shorts, a guest circuit.</p><p class="k"><b>Skip:</b> plain company explainers with no viewer stake. 8 of his 10 misses are those (repo).</p></div>
+    </article>
+
+    <article class="card">
+      <div class="card-top"><h3>Money Pechu</h3><span class="sub num">1.66M · in-niche</span></div>
+      <div class="kv"><span class="tag t-ev">~1 long / day</span><span class="tag t-ev">260K median</span><span class="tag t-ev">14.1 min</span></div>
+      <ul>
+        <li>Daily appointment viewing on money fear: gold videos hit 1.1M twice (6.1x his median).</li>
+        <li>Title formula: Tamil question + "| Gold Price | Tamil2026 |" (every title uses pipes).</li>
+        <li>Shorts are clips, about 5 a day, median 6.6K.</li>
+      </ul>
+      <div class="ss"><p class="s"><b>Steal:</b> money-fear pegs (gold, EMI, savings) on the day the news moves.</p><p class="k"><b>Skip:</b> daily volume and clip Shorts.</p></div>
+    </article>
+
+    <article class="card">
+      <div class="card-top"><h3>Boss Wallah Tamil</h3><span class="sub num">4.06M · in-niche</span></div>
+      <div class="kv"><span class="tag t-ev">85 long / 90d</span><span class="tag t-ev">66K median</span><span class="tag t-ev">0.016 views/sub</span></div>
+      <ul>
+        <li>"What changed for your wallet": schemes, tax rules, Magalir Urimai Thogai (1M).</li>
+        <li>Best Short: "LPG Cylinder Price Shock!" 2.3M, 72x its median.</li>
+        <li>An app's lead-generation engine. Huge subs, weakest views per sub in the set.</li>
+      </ul>
+      <div class="ss"><p class="s"><b>Steal:</b> one-line "this hits your pocket" Shorts on price-change days.</p><p class="k"><b>Skip:</b> scheme news and volume.</p></div>
+    </article>
+
+    <article class="card">
+      <div class="card-top"><h3>Madurai Veeran Money Coach</h3><span class="sub num">425K · in-niche</span></div>
+      <div class="kv"><span class="tag t-ev">21 long / 90d</span><span class="tag t-ev">116K median</span><span class="tag t-ev">Shorts 620K median</span></div>
+      <ul>
+        <li>Persona: ex-mechanic earning ₹10 a day who built a ₹10 crore portfolio.</li>
+        <li>Shorts are "case files" of a named, relatable person: "Thambi's layoff fear, father's dialysis, home EMI" 2.6M.</li>
+        <li>Grows through guest spots on Epaphra and Mr.GK.</li>
+      </ul>
+      <div class="ss"><p class="s"><b>Steal:</b> a named everyday person as the doorway to a business idea.</p><p class="k"><b>Skip:</b> investment advice. You are not certified (your own rule from the ChatGPT plan).</p></div>
+    </article>
+
+    <article class="card">
+      <div class="card-top"><h3>Biznez · Paisa · Mr.Tamilan</h3><span class="sub num">22-68K · faceless</span></div>
+      <div class="kv"><span class="tag t-ev">2-3 long / week</span><span class="tag t-ev">120-300K median</span><span class="tag t-ev">11-16 min</span><span class="tag t-warn">like rate ~0.3%</span></div>
+      <ul>
+        <li>Biznez: "How much does a [local business] really earn?" (jewellery, petrol bunk, supermarket, Omni bus).</li>
+        <li>Paisa: Indian brand rise, fall and breakup, heavy on autos (Hero Honda 2.74M, Qualis 904K).</li>
+        <li>Mr.Tamilan: rise and fall with "CLOSED" signs and crying faces (Nirma 4.8M).</li>
+        <li>Long Tamil-script question titles with a channel suffix.</li>
+      </ul>
+      <div class="ss"><p class="s"><b>Steal:</b> the topic veins (local business earnings, FMCG decline) and the 10-second rupee shock.</p><p class="k"><b>Skip:</b> AI art and voiceover. Your hosts are your only moat.</p></div>
+    </article>
+
+    <article class="card">
+      <div class="card-top"><h3>Karka Kasadara · Almost Everything</h3><span class="sub num">430K · 1.83M</span></div>
+      <div class="kv"><span class="tag t-ev">131K at 48 min</span><span class="tag t-ev">119K at 16 min</span></div>
+      <ul>
+        <li>Book summaries. Karka runs calm 40-55 minute narrations with "ரகசியம்" (secret) in 10 of 30 titles. Stoicism got 1.5M (13x).</li>
+        <li>Almost Everything uses command titles and a "(Tamil)" tag.</li>
+        <li>Proof that Tamil viewers will sit through long videos when the promise is clear.</li>
+      </ul>
+      <div class="ss"><p class="s"><b>Steal:</b> confidence to go 12-15+ minutes when the story needs it.</p><p class="k"><b>Skip:</b> self-help and book topics. A different viewer need.</p></div>
+    </article>
+
+    <article class="card">
+      <div class="card-top"><h3>Madan Gowri</h3><span class="sub num">9.09M · adjacent</span></div>
+      <div class="kv"><span class="tag t-ev">92 long / 90d</span><span class="tag t-ev">1.10M median</span><span class="tag t-ev">Shorts 899K median</span></div>
+      <ul>
+        <li>Daily serials: "Day 26" Short 4.0M, "Day 27" 3.0M. People come back for the next part.</li>
+        <li>Thumbnail: host face on the right, subject on the left, red circle, black band with 2-3 huge yellow Tamil words.</li>
+        <li>Adds "2M VIEWS" badges to old hits (social proof).</li>
+      </ul>
+      <div class="ss"><p class="s"><b>Steal:</b> serials, and huge Tamil words that stay readable on a phone.</p><p class="k"><b>Skip:</b> crime and political scandal.</p></div>
+    </article>
+
+    <article class="card">
+      <div class="card-top"><h3>A2D Channel</h3><span class="sub num">2.70M · adjacent</span></div>
+      <div class="kv"><span class="tag t-ev">38 long / 90d</span><span class="tag t-ev">944K median</span><span class="tag t-ev">Shorts 815K median</span></div>
+      <ul>
+        <li>A clear voice: sarcasm that cuts through hype in tech, finance and business.</li>
+        <li>Thumbnails: exaggerated face, a logo or product, 1-2 Tamil meme-slang words ("உருட்டு").</li>
+        <li>Product-demo Shorts reach 5-6M.</li>
+        <li class="tag t-warn" style="display:inline-block">Owns a "NukePC" brand: possible name confusion with NukeIt</li>
+      </ul>
+      <div class="ss"><p class="s"><b>Steal:</b> a recognisable tone, and Tamil slang words in thumbnails.</p><p class="k"><b>Skip:</b> pure gadget content.</p></div>
+    </article>
+
+    <article class="card">
+      <div class="card-top"><h3>Gobinath</h3><span class="sub num">1.75M · adjacent</span></div>
+      <div class="kv"><span class="tag t-ev">574K median</span><span class="tag t-ev">49.7 min</span><span class="tag t-bad">clip Shorts 4.8K</span></div>
+      <ul>
+        <li>Factory access: "How Mahindra Builds a Car in 1 Day" 1.8M, Titan watches 1.8M, soap 1.3M. About 4x his median.</li>
+        <li>Celebrity interviews pull too (Arvind Swamy 2.2M).</li>
+      </ul>
+      <div class="ss"><p class="s"><b>Steal:</b> going inside real Tamil Nadu businesses. Nobody in business content does this.</p><p class="k"><b>Skip:</b> 4 clip Shorts a day.</p></div>
+    </article>
+
+    <article class="card">
+      <div class="card-top"><h3>Mr. GK · Tamil Pokkisham</h3><span class="sub num">1.70M · 2.37M</span></div>
+      <div class="kv"><span class="tag t-ev">524K · 18 min</span><span class="tag t-ev">219K · 12.6 min</span></div>
+      <ul>
+        <li>Mr.GK ties science to a film or news moment ("Sardar 2 science" 1M, Starlink 903K) and crosses over with money guests.</li>
+        <li>Tamil Pokkisham runs parts: Sarkaria Part 1 864K, Part 2 773K.</li>
+      </ul>
+      <div class="ss"><p class="s"><b>Steal:</b> hang an evergreen explanation on a fresh moment, and make Part 2s of hits.</p><p class="k"><b>Skip:</b> topics with no money angle.</p></div>
+    </article>
+
+    <article class="card">
+      <div class="card-top"><h3>Big Bang Bogan · Sharanya Turadi</h3><span class="sub num">821K · 533K</span></div>
+      <div class="kv"><span class="tag t-ev">210K · 21 min</span><span class="tag t-ev">232K · 40 min</span></div>
+      <ul>
+        <li>Bogan uses "dark/hidden truth" framing (9 of 30 titles) and local scams (Pallikaranai ₹2,000 crore 497K).</li>
+        <li>Sharanya puts a Tamil Nadu angle on national and global stories (History of Madras 735K, Mekedatu 535K).</li>
+      </ul>
+      <div class="ss"><p class="s"><b>Steal:</b> always find the Tamil Nadu angle.</p><p class="k"><b>Skip:</b> scam-chasing that drifts into allegations (legal risk).</p></div>
+    </article>
+
+  </div>
+</section>
+
+<section id="english">
+  <div class="sec-head">
+    <span class="eyebrow">English benchmarks (10)</span>
+    <h2>The best in business storytelling</h2>
+    <p>Momentum compares median views of the last 6 months with months 6-12.</p>
+  </div>
+  <div class="tbl">
+  <table>
+    <thead><tr><th>Channel</th><th class="n">Subs</th><th class="n">Long / 90d</th><th class="n">Long-form median</th><th class="n">Length now (before)</th><th class="n">Shorts share</th><th class="n">Momentum</th></tr></thead>
+    <tbody>
+      <tr><td>Think School</td><td class="n">6.62M</td><td class="n">28</td><td class="n">1.50M</td><td class="n">19.0 (18.6)</td><td class="n">57%</td><td class="n">+33%</td></tr>
+      <tr><td>Aevy TV</td><td class="n">1.63M</td><td class="n">3</td><td class="n">864K</td><td class="n">24.5 (20.2)</td><td class="n">94%</td><td class="n">+41%</td></tr>
+      <tr><td>Full Disclosure</td><td class="n">476K</td><td class="n">1</td><td class="n">194K</td><td class="n">21.8</td><td class="n">89%</td><td class="n">-59%</td></tr>
+      <tr><td>Backstage with Millionaires</td><td class="n">1.08M</td><td class="n">17</td><td class="n">99K</td><td class="n">12.1 (11.6)</td><td class="n">13%</td><td class="n">+29%</td></tr>
+      <tr><td>Anurag Bansal</td><td class="n">309K</td><td class="n">11</td><td class="n">80K</td><td class="n">15.7 (11.2)</td><td class="n">72%</td><td class="n">-26%</td></tr>
+      <tr><td>Off Angle</td><td class="n">58K</td><td class="n">12</td><td class="n">20K</td><td class="n">11.9 (11.6)</td><td class="n">0%</td><td class="n">+19%</td></tr>
+      <tr><td>How Money Works</td><td class="n">1.76M</td><td class="n">11</td><td class="n">839K</td><td class="n">19.5 (14.7)</td><td class="n">0%</td><td class="n">-13%</td></tr>
+      <tr><td>Modern MBA</td><td class="n">846K</td><td class="n">3</td><td class="n">292K</td><td class="n">45.3 (35.0)</td><td class="n">0%</td><td class="n">+88%</td></tr>
+      <tr><td>Company Man</td><td class="n">1.80M</td><td class="n">13</td><td class="n">180K</td><td class="n">11.5 (11.7)</td><td class="n">0%</td><td class="n">+34%</td></tr>
+      <tr><td>Johnny Harris</td><td class="n">8.01M</td><td class="n">6</td><td class="n">3.55M</td><td class="n">43.7 (24.3)</td><td class="n">62%</td><td class="n">+19%</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="grid">
+    <article class="card">
+      <div class="card-top"><h3>Think School</h3><span class="sub">The template king</span></div>
+      <ul>
+        <li>One fixed skeleton: a news paradox → "the question is…" (178 of 199 videos) → 3 numbered reasons → 3 lessons.</li>
+        <li>About 1.75 case studies a week at about 17 minutes. Momentum +33%.</li>
+        <li>Podcasts now sit in the main feed and earn 0.66x, against 1.30x for case studies of 30 minutes or less.</li>
+        <li>Sponsor read right after the question, matched to the topic.</li>
+      </ul>
+      <div class="ss"><p class="s"><b>Steal:</b> one repeatable skeleton, so a small team can ship weekly.</p><p class="k"><b>Skip:</b> long podcasts in the main feed.</p></div>
+    </article>
+    <article class="card">
+      <div class="card-top"><h3>Aevy TV</h3><span class="sub">Monthly flagship + Shorts engine</span></div>
+      <ul>
+        <li>About 1 long video a month (24.5 min) plus about 4 Shorts a week (258K median). Highest views per sub (0.53).</li>
+        <li>Two hosts act out the topic with a prop in the thumbnail (gas mask, mushroom).</li>
+        <li>A data shock at 10s ("94 of the 100 most polluted cities are in India").</li>
+        <li>Owns an editing school, so it doesn't depend on ad money.</li>
+      </ul>
+      <div class="ss"><p class="s"><b>Steal:</b> two hosts acting out the idea in the thumbnail, which suits Swetha and Prasanna.</p><p class="k"><b>Skip:</b> monthly cadence before your Shorts engine recovers.</p></div>
+    </article>
+    <article class="card">
+      <div class="card-top"><h3>Full Disclosure</h3><span class="sub">A warning</span></div>
+      <ul>
+        <li>Indian economics and careers, host Lavina Kamath, Zerodha media network.</li>
+        <li>Best videos are about the viewer's own life ("Why Living In India Is Impossible Now" 899K; taxes 535K).</li>
+        <li>Monthly long-form with weak Shorts: momentum -59%, the steepest drop in the set.</li>
+      </ul>
+      <div class="ss"><p class="s"><b>Steal:</b> "your life, your money" topics.</p><p class="k"><b>Skip:</b> slow cadence with no engine.</p></div>
+    </article>
+    <article class="card">
+      <div class="card-top"><h3>Backstage · Off Angle</h3><span class="sub">Decline sells</span></div>
+      <ul>
+        <li>Backstage: "Why is X failing?" 1.63x vs rise 0.82x. boAt failing 1.0M (14.9x).</li>
+        <li>Off Angle (58K, your size): "The End of Bewakoof" 659K (38.8x). Decline titles 2.94x.</li>
+        <li>Then-vs-now thumbnails, a CLOSED storefront, one giant word.</li>
+      </ul>
+      <div class="ss"><p class="s"><b>Steal:</b> "What went wrong with [brand you use]?" as a repeatable format.</p><p class="k"><b>Skip:</b> drifting into provocation (marriage and society topics).</p></div>
+    </article>
+    <article class="card">
+      <div class="card-top"><h3>Anurag Bansal</h3><span class="sub">Closest to NukeIt</span></div>
+      <ul>
+        <li>"How brands are built" with an Indian paradox: Milky Mist (a Tamil Nadu dairy) "₹11,000 Cr dairy without selling milk" 1.0M (12x); Toyota sells Maruti cars 543K.</li>
+        <li>India-anchored titles 1.39x vs 0.96x.</li>
+        <li>Shorts are ad breakdowns (Vaseline 635K, MRF Kohli ad 607K).</li>
+      </ul>
+      <div class="ss"><p class="s"><b>Steal:</b> Tamil Nadu brand paradoxes, and ad-breakdown Shorts (your old 749K-median lane).</p><p class="k"><b>Skip:</b> global tech topics; his momentum fell to -26% on them.</p></div>
+    </article>
+    <article class="card">
+      <div class="card-top"><h3>Company Man · Modern MBA</h3><span class="sub">Formats, not one-offs</span></div>
+      <ul>
+        <li>Company Man: 5 fixed title templates ("The Decline of X…What Happened?", "X vs Y"). 98% of titles name a brand. Viewers vote on topics.</li>
+        <li>Modern MBA: "The Economics of X" (buffets 836K). Momentum +88%.</li>
+      </ul>
+      <div class="ss"><p class="s"><b>Steal:</b> a named format the audience can predict and ask for.</p><p class="k"><b>Skip:</b> 45-minute videos for now.</p></div>
+    </article>
+    <article class="card">
+      <div class="card-top"><h3>How Money Works · Johnny Harris</h3><span class="sub">Trust signals</span></div>
+      <ul>
+        <li>Both publish source lists. Johnny Harris shares a sources document for every video.</li>
+        <li>Lengths are rising (HMW 14.7 → 19.5 min; JH 24 → 44 min).</li>
+        <li>Fragile model: Magnates Media (1.86M) went silent for 14 months on costly mini-movies.</li>
+      </ul>
+      <div class="ss"><p class="s"><b>Steal:</b> sources in every description, plus a "not sponsored" line.</p><p class="k"><b>Skip:</b> movie-budget production a small team can't sustain.</p></div>
+    </article>
+  </div>
+</section>
+
+<section id="patterns">
+  <div class="sec-head">
+    <span class="eyebrow">Across all 27 channels</span>
+    <h2>What wins, with the numbers</h2>
+  </div>
+  <ul class="points">
+    <li><b>Topic: everyday brands people buy, framed as a paradox or a decline.</b><span class="tags"><span class="tag t-ev">FMCG/retail 1.91x</span><span class="tag t-ev">decline 1.15-2.94x</span><span class="tag t-ev">Milky Mist 12x</span></span></li>
+    <li><b>Topic: money people fear losing.</b> Gold is the most reliable money peg in Tamil.<span class="tags"><span class="tag t-ev">Money Pechu gold 1.1M ×2</span><span class="tag t-ev">Biznez jewellery 2.2M</span><span class="tag t-ev">Madurai Veeran gold Short 2.1M</span></span></li>
+    <li><b>Length: 11-19 minutes is the in-niche sweet spot.</b> Mid-size English channels are getting longer, not shorter.<span class="tags"><span class="tag t-ev">Paisa 11.3 · Biznez 12 · Money Pechu 14 · Epaphra 18.9</span><span class="tag t-acc">NukeIt 6.9</span></span></li>
+    <li><b>Cadence: two models work.</b> Weekly 11-20 minute videos, or a monthly flagship carried by a strong Shorts engine. The middle (monthly, weak Shorts) fails.<span class="tags"><span class="tag t-ev">Full Disclosure -59%</span><span class="tag t-ev">Think School +33%</span></span></li>
+    <li><b>Shorts: standalone franchises beat clips.</b><span class="tags"><span class="tag t-ev">Madan "Day N" 4.0M</span><span class="tag t-ev">clip channels 4.8-6.6K</span><span class="tag t-ev">your teasers 11K vs standalone 31K</span></span></li>
+    <li><b>Hooks: a rupee or data shock in the first 10 seconds; the question by 45-60 seconds.</b> Every winner does this. No channel opens with a greeting.</li>
+    <li><b>Thumbnails: one face, one real object or brand, 2-4 huge words.</b> Two systems win in Tamil: AI drama (faceless) or face + subject + huge Tamil words (Madan, A2D). Indian English channels show a face; US ones mostly don't.</li>
+    <li><b>Titles: no single trick works across channels.</b> Pooled over 640 Tamil videos, Tamil script, "?" and numbers each change views by less than 1.5x, which is within noise. Inside NukeIt, statements beat questions (21.1K vs 8.9K) and "#tamil" in a long-form title hurts (11.4K vs 21.1K).<span class="why">So test titles per video with YouTube's Test &amp; Compare instead of copying formulas.</span></li>
+    <li><b>Series and recurring formats create return viewers.</b> Company Man's templates, Madan's serials, Pokkisham's Part 2s. Your own series effect: Credit cards got 3.9x the Banks video before it.</li>
+    <li><b>Owned products keep channels alive.</b> Aevy (school), Backstage (app), Think School (podcast and courses), Company Man (Patreon). Channels that rely only on ad money stall.</li>
+  </ul>
+</section>
+
+<section id="space">
+  <div class="sec-head">
+    <span class="eyebrow">Where NukeIt can win</span>
+    <h2>The white space</h2>
+  </div>
+  <div class="two">
+    <div class="box"><h3>1 · Own marketing &amp; consumer psychology</h3><p>Nobody in Tamil owns it. Your top Shorts prove demand: Whisper ad 1.4M, shrinkflation 1.1M, "raised prices, nobody left" 962K, Apple stores 789K.</p></div>
+    <div class="box"><h3>2 · Real faces in a faceless genre</h3><p>Two hosts, skits (reels: 33.5K skit vs 14.7K solo), 3.5% like rate. Trust is the one thing AI channels can't fake.</p></div>
+    <div class="box"><h3>3 · "Where your ₹100 goes," with real proof</h3><p>Biznez proved the demand with fictional owners (2.2M, 1.1M). You can show real bills, real shop owners and real margins.</p></div>
+    <div class="box"><h3>4 · Inside Tamil Nadu businesses</h3><p>Gobinath's factory videos run about 4x his median. No business channel goes inside Tiruppur, Sivakasi, Aavin or Saravana-style stores.</p></div>
+    <div class="box"><h3>5 · One named weekly series</h3><p>No Tamil business channel has one. Your money series (Banks → Credit cards → IRCTC) already gave you the fastest starts in channel history.</p></div>
+    <div class="box"><h3>6 · Standalone "Why [brand]…" Shorts</h3><p>"Why…" Shorts since April: 80.9K median. Ad breakdowns once had a 749K median. Both stopped; the lane is still open.</p></div>
+  </div>
+</section>
+
+<section id="dont">
+  <div class="sec-head">
+    <span class="eyebrow">Avoid</span>
+    <h2>Don't copy these</h2>
+  </div>
+  <ul class="points">
+    <li><span class="tags"><span class="tag t-bad">Skip</span></span><b>AI art + voiceover.</b> It throws away your hosts, your only moat, and YouTube's 2025 "inauthentic content" policy targets templated, mass-produced videos.</li>
+    <li><span class="tags"><span class="tag t-bad">Skip</span></span><b>Clip-spam Shorts and long-form teasers.</b> Clips get 4.8-6.6K; your teasers 6.5K median since September.</li>
+    <li><span class="tags"><span class="tag t-bad">Skip</span></span><b>Policy debates, politics, true crime.</b> Your NEET video got 6.2K and RTE 4.4K. Tamil Nadu police arrested political YouTubers in 2025 and 2026.</li>
+    <li><span class="tags"><span class="tag t-bad">Skip</span></span><b>The crowded brand list without a new angle.</b> Tata Nano, Dabbawala, Maruti, Bajaj, TVS are already on 3 channels each.</li>
+    <li><span class="tags"><span class="tag t-bad">Skip</span></span><b>Foreign or unknown subjects.</b> Paisa's AI-bettor video got 938 views; tech and startups 0.66x.</li>
+    <li><span class="tags"><span class="tag t-bad">Skip</span></span><b>Film clips and posters in thumbnails.</b> Producers' bodies have issued strikes over posters; ANI allegedly demanded ₹18-50 lakh for 10-11 second clips.</li>
+    <li><span class="tags"><span class="tag t-bad">Skip</span></span><b>Long podcasts in the main feed (for now).</b> Think School's earn 0.66x.</li>
+  </ul>
+</section>
+
+<section id="method">
+  <div class="sec-head">
+    <span class="eyebrow">How this was measured</span>
+    <h2>Method and limits</h2>
+  </div>
+  <ul class="points">
+    <li>Live YouTube data pulled with yt-dlp on 11 Nov 2026: 47 searches in English and Tamil script, 607 channels screened, 33 checked, 17 Tamil and 10 English channels measured.</li>
+    <li>Channel-list view counts are YouTube's rounded figures and dates are approximate. Exact numbers were pulled for about 100 videos. NukeIt's numbers are exact.</li>
+    <li>Thumbnails of the top 3 recent hits per key channel were viewed. Openings were read from captions where available (8 Tamil, 13 English).</li>
+    <li>Not measurable from outside: CTR, retention, traffic sources, ad spend, subscriber history. "Paid or passive views" is an inference from like rates, not a proven fact.</li>
+    <li>"Steal / Skip" is our judgement from the numbers above. Raw data, scripts and full notes are in the research folders.</li>
+  </ul>
+  <div class="foot">
+    <p>Prepared for the NukeIt strategy team. Companion file: <b>NukeIt_Growth_Action_Plan.html</b>.</p>
+  </div>
+</section>
+
+</div>
+</body>
+</html>

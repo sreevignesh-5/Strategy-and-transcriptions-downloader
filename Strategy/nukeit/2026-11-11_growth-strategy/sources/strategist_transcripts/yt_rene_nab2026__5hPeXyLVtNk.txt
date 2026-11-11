@@ -1,0 +1,1050 @@
+[0:00] Good morning everybody and welcome to
+[0:02] Creator Lab Classroom. I'm Robin Raskin.
+[0:06] We founded the Creator Lab in
+[0:08] partnership with NAB. For those of you
+[0:11] who haven't been here before, we have
+[0:13] grown a lot in the past couple of years,
+[0:15] which says something about the appetite
+[0:19] for people who are creating content to
+[0:21] want to know more and more. So,
+[0:23] throughout the next 3 days,
+[0:25] this space was built for hands-on
+[0:28] learning. If you want to go to hear
+[0:30] people and their ideas and and some
+[0:33] wonderful speakers, you'll go over to
+[0:34] our stage. If you want more news you can
+[0:37] use and take home with you, spend time
+[0:39] with us here in the classroom. And I
+[0:42] think what we've seen more and more,
+[0:44] especially since that AI has crept into
+[0:46] our lives, there's a hunger across the
+[0:49] spectrum for people to understand what's
+[0:52] going on. So, who thinks they're an
+[0:54] expert in algorithms, especially YouTube
+[0:57] algorithms?
+[0:59] Probably nobody is I don't see a big
+[1:01] show of hands, but we got one for you.
+[1:04] And our next session is really going to
+[1:07] look at um
+[1:10] understanding YouTube's algorithms. I am
+[1:12] so delighted that Rene Ritchie is here.
+[1:14] Rene is the editorial director and
+[1:16] creator liaison at YouTube, and he'll be
+[1:20] in conversation with dear friend Jim
+[1:23] Louderback, publisher and editor of
+[1:25] Inside the Creator Economy. I urge you
+[1:28] to follow it. I urge you to make this
+[1:30] your sort of home to learn for the next
+[1:32] 3 days. And with that, I'll bring Rene
+[1:35] and Jim onto the stage. Thank you.
+[1:39] Thank you very much.
+[1:41] So, I don't know if you know Rene, he's
+[1:43] amazing. He's the creator liaison. Come
+[1:45] over here, I'm just going to strike
+[1:46] these over here at the bell.
+[1:46] >> All right. Um and I I do want to say as
+[1:49] we get into this, it's an AMA. I will be
+[1:51] out
+[1:52] like this going out and asking you guys,
+[1:53] you got a question, I'll come over
+[1:54] there. And then if you start going on
+[1:56] and on, I'll take the mic away. And the
+[1:59] other thing I'll say is don't ask
+[2:00] questions about your individual channel.
+[2:02] Don't say, "Oh, my shorts suck. What do
+[2:05] I do?" Be more like, "How do I make
+[2:07] better How What What's your
+[2:08] recommendation for the top three ways to
+[2:10] be successful on shorts?" is a much
+[2:12] better question than how do I fix my own
+[2:14] shorts, right, Rene? Yeah, tech support
+[2:16] is hard, but but giving people strategy
+[2:18] is good. So, I I have a ton of questions
+[2:21] that I could ask him,
+[2:23] but he would rather hear from you guys.
+[2:25] So, who wants to ask the first question?
+[2:28] All right, right over here, sir. Go
+[2:29] right ahead. questions.
+[2:31] Hey, Rene. Hey. Uh I asked you this
+[2:32] question actually at uh
+[2:34] at uh VidSummit. But I'm going to see if
+[2:37] there's been any progress on it. And it
+[2:39] has to do with the AB testing on um
+[2:41] thumbnails.
+[2:42] >> Yeah. Uh right now, if you upload a
+[2:44] video and you you put different
+[2:46] thumbnails in for AB testing, that AB
+[2:49] test starts immediately when you upload
+[2:51] it, but I had that stuff privated, and
+[2:54] it's it's shown early to my uh to my
+[2:56] channel members. So, that starts ticking
+[3:00] right away. So, if it's a couple of
+[3:01] weeks before it goes public, all of
+[3:03] those have expired already, and I have
+[3:05] to I have to restart the entire AB test.
+[3:07] Is there a way Are they thinking of
+[3:09] maybe a way that uh you can designate a
+[3:11] date to where that AB test might start?
+[3:14] So, nothing in the plans right now. It's
+[3:16] a good question, I can bring it to them.
+[3:17] My only recommendation for now is to
+[3:19] start the test when you go public.
+[3:21] That'll be the fastest way to get the
+[3:22] results. And also for AB testing in
+[3:24] general,
+[3:25] the amount of difference matters. Like
+[3:27] some people will try shirt color, and
+[3:29] they won't see a big result, and it's
+[3:30] just because the bigger the difference,
+[3:33] or sorry, the smaller the difference,
+[3:34] the higher the view velocity you need.
+[3:36] So, for small differences, you need
+[3:37] millions and millions of views. For big
+[3:39] differences, thousands and thousands of
+[3:41] views. So, aim for big differences at
+[3:42] first. Great advice. How about anybody
+[3:45] back over here who's got a question? All
+[3:47] right, right here. Yes, sir.
+[3:49] Have you found that live videos, like
+[3:52] that were live and are now just videos
+[3:54] on the channel, perform better as a
+[3:56] single video than videos that get
+[3:57] uploaded?
+[3:59] You mean like whether it's better to
+[4:00] archive a live or whether it's better to
+[4:02] edit and upload it as its own video?
+[4:03] >> No, not a premiere. Just like if someone
+[4:05] goes live on a channel, and then, you
+[4:07] know, they end it, and it becomes its
+[4:08] own video.
+[4:09] >> Yeah. Uh is Do those videos perform
+[4:11] better overall just because of the
+[4:13] nature of the algorithm? I guess we're
+[4:14] talking about algorithm. I'm curious if
+[4:16] those get a little bit more juice or
+[4:18] something. So, the way that YouTube
+[4:19] algorithm works is there's no like idea
+[4:21] of juice. Everything is based on
+[4:22] audience reaction. So, the answer is it
+[4:24] will depend on your live stream. There
+[4:26] might be some channels where the lives
+[4:28] are really compelling. People love to
+[4:30] watch them. They have a very long shelf
+[4:32] life, and people come back to watch the
+[4:34] replays maybe over and over again, and
+[4:36] then those will overperform. But it
+[4:38] could also be that the lives are like
+[4:40] slow-paced or have or like are
+[4:42] news-based, and they have a very short
+[4:44] shelf life, and like nobody cares what
+[4:46] the stock performance was 2 weeks ago.
+[4:48] So, those get very little replay value.
+[4:50] In general, we've seen putting those
+[4:52] lives up does help the channel, but it
+[4:54] would really depend on what the content
+[4:55] of those lives are. And it's probably
+[4:57] also good to do clips and to do shorts
+[4:59] based on those to feed people into it.
+[5:02] Uh questions up here. Anybody else?
+[5:04] Okay, right. I'm running over to you.
+[5:05] Thank you, sir. Here you go.
+[5:08] So, I do streams on OBS and Streamlabs.
+[5:11] Is it better for me to use a third-party
+[5:13] application or better to go through the
+[5:15] YouTube's platform to do a stream? So,
+[5:18] YouTube wants to be really principled.
+[5:20] We don't want the tools that you use,
+[5:21] like if you use our editor or not, our
+[5:23] live room or not, we don't want that to
+[5:25] affect any terms of reach or
+[5:28] juice of the thing. You We should make
+[5:29] it amazing experience regardless of what
+[5:32] you use. That said, sometimes features
+[5:34] will roll out first-party first. Like
+[5:36] for example, we just launched
+[5:38] multi-aspect streaming, dual-aspect
+[5:40] streaming. So, you can go live in both
+[5:42] horizontal and vertical at the same
+[5:43] time. And vertical is appealing because
+[5:46] you go in the short feed. So, there's a
+[5:47] huge potential for discovery. We rolled
+[5:49] that out a few months ago. Now we're
+[5:52] rolling out the third-party tools for
+[5:53] that. So, you'll be able to use OBS or
+[5:55] vMix or eCam or something, make unique
+[5:59] custom canvases and go live in both
+[6:01] ratios. It just takes a little longer to
+[6:02] build out the more advanced versions of
+[6:04] those tools. Uh any questions back here
+[6:06] since I'm in the back, and you guys
+[6:08] standing is good. Anybody want to raise
+[6:10] their hand on a question? I've got one
+[6:12] right over here.
+[6:13] Go ahead.
+[6:15] We often see for YouTube shorts that we
+[6:17] have strong performance on an individual
+[6:19] piece for a few months, then it falls
+[6:21] off the cliff, then there's nothing for
+[6:23] a month, and then all of a sudden,
+[6:25] performance picks up again. So, our
+[6:27] stakeholders usually want to know what
+[6:29] happened, but we can't find it in in the
+[6:31] analytics. Yeah, so that's true of both
+[6:33] long-form and short-form. And the simple
+[6:35] answer is YouTube never gives up on a
+[6:37] video. So, the way discovery works is if
+[6:39] you and I have watched similar videos,
+[6:41] and I haven't watched the video you
+[6:43] have, that's a good candidate. If people
+[6:45] typically enjoy this video after this
+[6:47] other video, and I haven't watched it
+[6:49] yet, that's a good candidate. So, it
+[6:51] goes through all these different
+[6:52] recommender models. But what sometimes
+[6:54] happens is it runs out of audience. Like
+[6:56] let's say you YouTube algorithm is
+[6:59] automated word of mouth. I tell a few
+[7:01] friends, they tell a few friends, they
+[7:03] tell a few friends. They run out of
+[7:04] friends. Everybody who has seen the
+[7:06] video has either watched it or skipped
+[7:08] it. But a few months later, something
+[7:09] pops up in the news. Someone searches.
+[7:12] Someone comes across it. And YouTube's
+[7:14] like, "Oh, this person is interested.
+[7:16] Who else like them might be interested?"
+[7:18] And then, "Oh, these people we we didn't
+[7:20] think about before, they're interested
+[7:22] in it." And again, it could be someone
+[7:24] something happens in the news. Another
+[7:26] creator does a video similar to yours,
+[7:27] and it creates more interest, and it
+[7:29] comes up in suggested,
+[7:30] or someone searches for it, and they
+[7:32] watch it, and then we try to find the
+[7:34] other people like them who might enjoy
+[7:35] it. So, it's quite often there's like a
+[7:37] triggering event, and that causes like a
+[7:39] new audience pocket. And then you find a
+[7:41] new audience that explodes like a
+[7:43] firework, and then it dies down again,
+[7:44] and then it tries to find more.
+[7:46] Rene, we have a question over here.
+[7:48] We're going to try not Step back for a
+[7:49] minute. We're going to try with
+[7:51] because we don't want to get a lot of
+[7:52] feedback cuz we're right in front of the
+[7:54] speaker. So, go ahead. Talk about viral
+[7:57] Talk about vi- viral videos. How does it
+[7:59] differ 5, 10 years ago than what makes
+[8:02] something quote viral today? We all want
+[8:04] to know how to make our videos go viral.
+[8:06] What's changed in that landscape to make
+[8:07] something that that we go viral? Yeah,
+[8:09] so the core concept of virality hasn't
+[8:12] changed. I think there's just a lot more
+[8:14] people on YouTube now. So, the basic
+[8:16] idea YouTube focuses The North Star for
+[8:18] YouTube is satisfaction. It's not based
+[8:20] on raw engagement. Back in around 2015,
+[8:23] YouTube decided that all engagement
+[8:25] wasn't created equal. People could watch
+[8:27] something they didn't like. They could
+[8:28] doom watch. They could rub or neck.
+[8:30] They'd have a bad experience. And sure,
+[8:32] they watched it, but afterwards they
+[8:33] didn't feel great. We call it regretted
+[8:35] watch time. And we want to avoid that.
+[8:37] What we want is valued watch time. So,
+[8:39] YouTube began focusing on satisfaction
+[8:41] as the North Star. So, do people like
+[8:43] watch the video, enjoy it?
+[8:45] We ask surveys. We look at it. Did they
+[8:47] come back to the channel? We look at how
+[8:48] they interacted with that. When a video
+[8:51] goes viral, it just means that there's
+[8:52] an exponential growth. So, that same
+[8:55] formula like uh
+[8:56] automated word of mouth. I told three
+[8:58] friends, they loved it. They all told 10
+[9:01] friends. They all told 100 friends. They
+[9:03] all told 1,000 friends. And it was it
+[9:05] resonated so well with those people that
+[9:07] it was easy for the algorithm to find
+[9:09] more and more people like them who would
+[9:10] enjoy that content. So, it's often
+[9:12] something that's broadly appealing or
+[9:14] something that's very like satisfying
+[9:15] for that niche. But it's all based on
+[9:17] satisfaction principle. Another question
+[9:19] in the same general area. Go right
+[9:20] ahead. I'm I'm talking general area
+[9:22] physically, perhaps not for the
+[9:24] algorithm.
+[9:26] Uh couple of questions, Rene. Thanks for
+[9:28] being here, by the way. Really
+[9:29] appreciate it.
+[9:30] >> Um uh two questions. One, uh what are
+[9:33] the early signals {slash} indicators
+[9:35] that YouTube identifies in a video that
+[9:38] says this needs to be scaled up
+[9:40] aggressively and exposed to a larger
+[9:42] audience to get exposed to more
+[9:44] homepages. And then secondly, there's a
+[9:46] lot of confusion right now, I think,
+[9:47] with shorts and duration of video. What
+[9:50] is too long? What is too short? What
+[9:52] doesn't need to be a short? So on and so
+[9:54] forth. So, thank you.
+[9:55] >> Yeah, so for the first question, the way
+[9:56] to think about it is YouTube doesn't
+[9:58] push videos for creators. I think a lot
+[10:00] of creators think like I make a video, I
+[10:02] put it up there, YouTube's going to push
+[10:03] it out. What actually happens is YouTube
+[10:05] pulls videos for viewers. So, you open
+[10:07] YouTube and in a split second the
+[10:10] ranking system goes out and said, "Which
+[10:11] videos do I think this person is going
+[10:13] to enjoy?" And that's based on basically
+[10:15] pre-watching the video. Like are they
+[10:17] likely to click on it, watch it for a
+[10:19] good amount of time, maybe like it,
+[10:21] maybe comment on it. Doesn't matter if
+[10:23] you actually comment or not. People
+[10:24] worry that comments matter. If you turn
+[10:26] off comments, if you moderate or delete
+[10:28] comments, does not matter in the
+[10:29] slightest.
+[10:30] Uh there's there's no like necessity to
+[10:32] have a ton of comments on a video. But
+[10:34] we'll try to see if like it appeals to
+[10:35] those people. And then we'll rank the
+[10:37] videos for them based on the performance
+[10:39] of the video, which is the metrics
+[10:40] you're talking about, but also
+[10:41] increasingly personalization. So, like
+[10:44] you and I could watch the same viral
+[10:46] video and I could give it a thumbs down
+[10:48] and you could give it a thumbs up. And
+[10:50] it doesn't affect that video much, but
+[10:51] it'll affect the way our recommendations
+[10:53] are going forward. So,
+[10:55] uh I try not to get people to focus too
+[10:57] much on metrics initially. There's also
+[10:59] a paradox of data. So, as a video goes
+[11:01] viral, click-through rate will go down,
+[11:04] average view duration will go down
+[11:05] because the quality of matches are
+[11:07] getting like we're showing it to more
+[11:08] and more people, fewer and fewer of them
+[11:10] are engaging, but 3% of a million is so
+[11:13] much more than 10% of a thousand that
+[11:15] the views keep going up. So, I think the
+[11:17] important thing is to find your own
+[11:18] videos. Like find a low performer, find
+[11:21] a like an average performer, find a high
+[11:23] performer, benchmark those. And then as
+[11:25] your other videos come out, measure them
+[11:27] against what's happening on your
+[11:28] channel. And then you'll see like, "Oh,
+[11:30] this is what's normal for a video
+[11:32] getting a million views for my channel.
+[11:33] This is what's normal for a video
+[11:34] getting 10 million views." And you'll
+[11:36] build out your own index and that'll
+[11:37] change over time.
+[11:39] Oh, and the second with short duration,
+[11:40] we try not to have an opinion. We don't
+[11:42] measure watch time for shorts. We want
+[11:43] you to be able to do short shorts. We
+[11:45] want you to be able to do long shorts.
+[11:47] Uh some people like short shorts, so
+[11:48] we'll give them more. Some people like
+[11:49] longer ones, we'll give them more of
+[11:51] those. We try to be principled and
+[11:52] neutral about it. So, another question
+[11:54] back over here that's more around
+[11:55] subscribers and views and all that, but
+[11:58] I'm paraphrasing. Go ahead.
+[12:00] So, my question is even though we might
+[12:02] have a a certain subscriber count, but
+[12:05] it seems like a lot of times the
+[12:07] subscribers, not all of the subscribers
+[12:09] are seeing the new content that's coming
+[12:11] out. It's not put into their view and
+[12:15] they might even have notifications on.
+[12:17] So, can you explain? Is there an
+[12:19] algorithm that keeps them from seeing
+[12:21] our You know, I mean, if I have like 100
+[12:24] 100k
+[12:25] I expect at least 100k eyes on it. Yeah,
+[12:27] how many channels do you subscribe to?
+[12:30] Uh
+[12:31] Okay, based on whatever profile, there
+[12:33] might be maybe 10 to 20. Okay. Yeah, and
+[12:36] do you watch every video they put out?
+[12:38] No, but also I find out that some of the
+[12:41] stuff that I missed is because it's
+[12:42] somehow disappeared from my
+[12:44] >> Yeah, so the challenge that YouTube has,
+[12:45] that everybody has, is there is almost
+[12:47] effectively infinite content and there
+[12:49] is very finite attention. And there's
+[12:51] this idealization that goes like we've
+[12:54] had that before. We had someone come to
+[12:55] us and they said we could talk about
+[12:56] this. And said, "Hey, my boyfriend says
+[12:59] he hasn't seen my video. What is going
+[13:01] on?" And we said, "Can we go and look?"
+[13:03] And we said, "Yes." We said, "We gave
+[13:04] him the thumbnail 18 times and he didn't
+[13:06] click."
+[13:07] He never He doesn't recall seeing it.
+[13:09] Maybe he clicked on Mr. Beast, maybe he
+[13:12] clicked on Call Her Daddy, maybe he
+[13:14] clicked on something else. The thumbnail
+[13:15] was there, he didn't see it. So, we have
+[13:17] the subscription tab where anybody can
+[13:19] go at any time. A lot of people don't
+[13:21] use it anymore. I still use it every
+[13:22] day. People can go there every time. The
+[13:25] issue is that they subscribe to so many
+[13:27] channels that they don't have an ability
+[13:28] to watch the stuff. And also
+[13:31] like if someone subscribed last week,
+[13:34] they will get way more from the channel
+[13:36] they subscribed to. If they subscribed
+[13:37] 10 years ago and they haven't watched
+[13:39] ever since, they will probably get very
+[13:41] little because it's such a decayed
+[13:42] signal. It's just they're like they were
+[13:44] 16, they loved this this glow with me
+[13:46] tutorial. Now they're 26 and they're
+[13:48] watching like how to how to start a
+[13:50] business stuff. And it's just in the
+[13:52] they come to YouTube, they have time to
+[13:53] watch three videos. They pick three
+[13:55] videos they're going to watch. If you
+[13:56] asked them, they'd say, "Oh, sure, I'd
+[13:57] love to watch your video." But when they
+[13:59] actually their behavior showed that
+[14:01] they're busy watching like business
+[14:02] videos now. So, it's just like supply
+[14:04] and demand. Rene over here on stage
+[14:06] left. Uh no, over here. Yes, sir.
+[14:08] >> go.
+[14:09] Hey, Rene. Uh let's talk about
+[14:11] collaborators because that's the big
+[14:12] thing that I've been really trying to
+[14:14] get into and trying to give the people
+[14:16] that I'm I'm doing collaborations with
+[14:18] to understand that this is something
+[14:20] that goes on my channel and then goes on
+[14:21] their channel, but I control it. Uh
+[14:25] What what's the best way to get them to
+[14:28] basically understand that this is a way
+[14:30] for all of us to win
+[14:31] uh by doing collaborations?
+[14:33] >> Yeah, so the way collaborations work on
+[14:35] YouTube are a little bit different than
+[14:36] other platforms. So, when you have a
+[14:38] collaboration on YouTube, the host of
+[14:39] that channel has the video, has the
+[14:42] analytics, earns the income, and it's on
+[14:44] their channel page. You can have up to
+[14:46] five collaborators on a video. That does
+[14:49] not go on their channel page. They can
+[14:51] put up a shelf that will show their
+[14:52] collabs if they want to, but it's
+[14:54] optional. You can choose to share
+[14:55] analytics with them if you want to,
+[14:57] that's optional. The income still goes
+[14:59] to the channel that's hosting it. But
+[15:01] what it does do is put that video It
+[15:03] will not send notifications. We don't
+[15:05] want to spam anybody's notifications. Um
+[15:07] but what it will do is go into
+[15:08] subscription feed for all the channels.
+[15:10] Uh and it will be recommended. It'll
+[15:12] uh won't guarantee it. It'll be a
+[15:14] candidate for recommendations for
+[15:16] everybody who we think would be
+[15:17] interested in those videos. We never
+[15:19] want to put a video in front of somebody
+[15:20] who isn't interested because it's bad
+[15:22] for your click-through rate, it's bad
+[15:23] for their recommendations, it's bad for
+[15:25] everybody. But if there is like a an
+[15:27] intersection of interest, we will
+[15:28] recommend that video as well. So, it's
+[15:30] just a way to uplift. We find that it
+[15:32] helps uplift smaller channels a lot. Uh
+[15:34] but it's also a great way to build
+[15:35] community, build uh connections, and
+[15:37] just grow your your channel. Okay, right
+[15:39] up front. Go ahead, Miles.
+[15:41] So, you um you mentioned that
+[15:44] you know, just because somebody watches
+[15:45] through the entire video doesn't mean
+[15:47] they liked it or you know, you're not
+[15:49] measuring the watch time, but more so
+[15:50] the viewer satisfaction part. So, how is
+[15:53] it on our end uh when we're looking
+[15:55] through our analytics, how can we
+[15:56] realistically measure what that viewer
+[15:58] satisfaction was with our videos, if
+[16:00] that makes sense?
+[16:01] >> So, there are ways like you can look at
+[16:02] the like count, which is an indicator.
+[16:04] You can look at average views per
+[16:05] viewer. It's also great like average
+[16:07] views per viewer, if you're not sure how
+[16:08] many videos to publish, you can do like
+[16:11] two video like one video a week for a
+[16:13] few weeks, two videos a week for a few
+[16:15] weeks, and then go to videos published
+[16:17] per week and average views per viewer,
+[16:19] and you'll see like am I saturating them
+[16:21] and they're picking between my videos or
+[16:23] is there demand and thirst and they're
+[16:24] watching more of my videos. So, like
+[16:26] those are good metrics to look at. Also
+[16:28] sentiment in the comments.
+[16:30] So, I feel like I'm neglecting this part
+[16:32] of the room. Does anybody over here have
+[16:33] anything? I got two people over here who
+[16:35] have questions. All right, I'm coming
+[16:36] over here. Wait, you've got one. Go
+[16:38] ahead. Uh yes, sir. Um okay, so I
+[16:40] recently had a long-form video that I
+[16:43] worked on for a very long time. I was
+[16:45] very happy with and ended up taking a
+[16:49] uh making a YouTube short out of the
+[16:50] first 20 seconds of that video. The
+[16:53] long-form video performed better than
+[16:55] anything had on my channel before uh
+[16:58] getting about 20,000 views, 100,000
+[17:00] impressions. Whereas the short hit 10
+[17:02] million views within about a time frame
+[17:05] of 2 weeks.
+[17:06] Is it a good strategy to create shorts
+[17:10] that accompany long-form videos even if
+[17:12] it doesn't actually drive much traffic
+[17:14] to that long-form video?
+[17:16] Yes and yes and. So, uh the thing with
+[17:20] shorts, some people only watch shorts.
+[17:22] So, if you don't make a short, they will
+[17:23] never see you. Some people only watch
+[17:25] certain topics in shorts. Like I will
+[17:26] watch 15 seconds of dancing, I won't
+[17:28] watch 15 minutes of dancing. Like no
+[17:30] offense to dancers, it's just like some
+[17:31] people feel that way about cooking. Some
+[17:32] people feel that way about pranks. So,
+[17:34] there there is an audience you will not
+[17:36] reach unless you make shorts. And that
+[17:37] may not be an important audience to you,
+[17:39] but it might be a really important
+[17:40] audience for brand building or for a
+[17:41] variety of reasons. Also like if you
+[17:44] just do an extract as a short, people
+[17:46] will watch the short and enjoy it. But
+[17:48] if you want them to go to the long-form,
+[17:50] it's not enough. You have to make them
+[17:51] want to go to it. So, if you look at a
+[17:53] creator like Allen Chicken Chow or even
+[17:55] like Real Engineering, they're very good
+[17:57] at like doing the short and then saying,
+[17:59] "Hey, if you want to see what happens
+[18:00] next?" Or if you want like this is a
+[18:02] solar sail on a satellite. If you want
+[18:03] to see how the whole satellite works,
+[18:04] click here and they they point it where
+[18:06] the link is. They put the thumbnail up.
+[18:08] And I'm like, "Yes, I do want to know
+[18:09] that." And then I click through and then
+[18:11] they get huge like related video link
+[18:13] traffic. Cool, there's another one at
+[18:15] this table. And that's over here. Okay.
+[18:18] Here you go.
+[18:19] I'm going to just slide over here,
+[18:20] everybody. Hey, Rene. I work for a local
+[18:22] news station and one of the things that
+[18:25] I've noticed with local news stations, a
+[18:26] lot of them go for a like a quantity
+[18:29] versus quality approach. And I feel like
+[18:31] I've been screaming at our management,
+[18:32] "Hey, we need to do thumbnails. We need
+[18:34] to do titling for the algorithm."
+[18:37] Uh and just nobody's listening. So, I
+[18:40] I'm I'm My question is what would be
+[18:42] your elevator pitch to news management
+[18:45] to get them to focus on building stuff
+[18:47] for the algorithm? So, I would do a yes
+[18:49] and as well because at the end of the
+[18:50] day like those that's a high volume
+[18:52] channel. Like you might publish 10
+[18:53] videos, 20 videos a day. Most people
+[18:55] will pick and choose what they're going
+[18:56] to watch. So, and some of it also will
+[18:58] again have a shelf life. So, if you
+[19:00] don't watch it today, there's like
+[19:01] someone else do something ridiculous in
+[19:02] the world and they're going to watch
+[19:03] that instead. But if there are videos
+[19:05] that you think have a shelf life, that
+[19:07] you think are like evergreen, longer
+[19:09] term, higher quality, I would single
+[19:11] those out and say, "Hey, let's run an
+[19:13] experiment. See if we can provide higher
+[19:14] value by doing a good thumbnail, doing
+[19:17] this." And then use that as a proof of
+[19:18] concept. And those videos perform
+[19:19] better, they'll let you do more of them.
+[19:21] It's a really good question like how do
+[19:23] you actually get people who don't
+[19:24] understand the YouTube world to invest
+[19:26] in packaging YouTube, right?
+[19:28] >> Yeah. It's wild. And it's amazing like
+[19:30] 20 years in, we still are having those
+[19:31] arguments. Was there a question over
+[19:33] here somewhere? Yeah, you.
+[19:35] Go ahead. Go ahead. Real quick. So, so
+[19:38] Google owns YouTube or they're in
+[19:39] partnership with YouTube and Gemini
+[19:41] Okay, yeah, that's what I thought. Yeah,
+[19:42] so YouTube is the second biggest search
+[19:44] engine in the world and Gemini trains on
+[19:46] all the Google data that they have
+[19:47] access to. So, is it beneficial to use
+[19:49] Gemini to help writing descriptions for
+[19:52] evergreen like search engine
+[19:53] optimization. Like if you're doing if
+[19:55] you're doing 20 videos a day for a news
+[19:57] channel and you need a little paragraph,
+[19:58] you know,
+[19:59] for search engine optimization, would
+[20:01] you suggest to use Gemini to help
+[20:03] brainstorm some of that stuff? Yeah, so
+[20:05] like I'm sure Google would love me to
+[20:06] say use Gemini. Um
+[20:08] honestly like everyone's brain works
+[20:10] differently and for you like one might
+[20:11] work better than the other. I encourage
+[20:13] you to try all the tools, um but I would
+[20:15] also encourage you to like think think
+[20:17] like a human. Um So they're great.
+[20:19] They're I use them to find like
+[20:21] interesting quotes in my podcast to pull
+[20:23] out descriptions. You can also like like
+[20:25] give me 10 titles in the style of Mr.
+[20:27] Beast. Give me 10 descriptions in the
+[20:29] style of Diary of a CEO. Like it's a
+[20:31] great thing it's a great way to iterate
+[20:33] really fast. One of the big design
+[20:35] principles is 100 prototypes, 10
+[20:37] candidates, one winner. And 100
+[20:39] prototypes for most people previously
+[20:41] was impossible. But with these tools you
+[20:43] can run through prototypes really really
+[20:44] fast and can help you hone in, but you
+[20:46] should still be in control of what you
+[20:48] think the human human message is. Yeah,
+[20:49] keep the human in the loop. Exactly.
+[20:51] We're right over here. Go ahead.
+[20:53] Hey, so uh from the office hours YouTube
+[20:56] page that someone's watching on For you.
+[20:59] They're asking uh so Chad LaFarge from
+[21:01] Columbia, Missouri asks, "I'd love to
+[21:03] know how we can get our purpose-built
+[21:04] vMix live vertical stream to appear in
+[21:07] the short showcase, not a crop of our
+[21:09] horizontal cut, but our one that's
+[21:11] designed to be vertical." Yeah, it's
+[21:12] it's stay tuned. It's coming. We're
+[21:14] working on it.
+[21:15] There was another question right here in
+[21:17] the row up front. Did you have one, sir?
+[21:18] Yeah.
+[21:19] Oh, we have same question. All right,
+[21:20] who else? Who's got a question?
+[21:22] Anybody? All right, I'm going all the
+[21:24] way back over here. Excuse me and we'll
+[21:27] go Jim's going long.
+[21:28] Hi. Hey, I have two question. Sure. For
+[21:31] a kid music channel, what matter more
+[21:34] more in 2026? Repeat views from the same
+[21:37] user or reaching new audiences? And the
+[21:41] other one is does YouTube recommend
+[21:43] content different when it's bilingual or
+[21:46] is or it is better to separate language
+[21:49] into different videos or channel? Okay,
+[21:51] I'll I'll answer the second one first.
+[21:53] So previously there's two answers. One
+[21:55] is if it's just the language, you can
+[21:57] keep it on the same channel and do
+[21:59] multi-track audio. So you can do audio
+[22:01] you can have an English track, uh
+[22:03] Brazilian Portuguese track, French
+[22:05] track, as many tracks as you want. Some
+[22:07] people have done Klingon and Elvish
+[22:09] tracks. So you you can keep that on the
+[22:10] same channel and that way you build
+[22:12] equity on the same channel and YouTube
+[22:14] will try to match with the right viewer.
+[22:16] And if you do it later, like if you do
+[22:17] the Spanish dub 2 weeks later, YouTube
+[22:19] will try to treat that as a new video
+[22:21] for recommendation to people who watch
+[22:23] in that language. So there's no penalty
+[22:24] for doing it. If the content is
+[22:26] culturally different, like if there's
+[22:28] video that you want to show to people in
+[22:30] one language that wouldn't make sense in
+[22:32] the other, then two channels is still a
+[22:34] better approach. Just because like there
+[22:36] might be a whole scene you don't want to
+[22:37] include you would need another channel
+[22:39] for that. Um and the first question is
+[22:42] The answer to the first question is you
+[22:44] want a bit a bit of both. You want to
+[22:46] attract new viewers and then make them
+[22:48] into regulars. So you have to have some
+[22:50] videos that serve your core audience.
+[22:52] It's okay if they do less. Like
+[22:54] sometimes someone will say, "I did this
+[22:55] video and it got fewer views." And that
+[22:58] video was like so much more niche than
+[22:59] the video that got a lot of views. Try
+[23:01] to find like have a reasonable
+[23:03] expectation for views. Just because one
+[23:05] super broad topic got a million views,
+[23:07] it doesn't mean like the super niche
+[23:08] topic is going to get a million views.
+[23:10] Like I did a lot of phone reviews. They
+[23:12] were fantastic. I did a lot of
+[23:13] accessibility videos. They were
+[23:15] incredibly important to me, but they
+[23:16] didn't get as many views as phone
+[23:18] reviews and I knew that going in. I just
+[23:20] wanted to use It's almost like an actor
+[23:22] does like a giant blockbuster and in
+[23:24] order to fund that art house piece.
+[23:26] There's no expectation like Knives Out
+[23:28] will get Avengers money, but they really
+[23:30] want to make Knives Out. So like allow
+[23:32] yourself to make videos that service you
+[23:34] and service your audience. Just set your
+[23:35] expectations accordingly and then give
+[23:37] people a reason to come back. And that
+[23:39] way you're still pulling in the new
+[23:40] viewers and you're converting them to
+[23:42] fans. Over here on the right side. Right
+[23:44] here. Renee, over here. There we go. All
+[23:46] right. Squirrel. Hi.
+[23:49] All right. So we're from a country of
+[23:52] 55,000
+[23:54] people or so. Um
+[23:56] locally viral content is maybe like
+[23:58] 10,000 views on a a video, you know, one
+[24:01] in Yeah. five people. But as far as the
+[24:04] global context, is publishing content
+[24:06] from a really really small place
+[24:08] prioritized equally to the stuff from
+[24:11] larger countries? Um
+[24:12] it Does that make sense?
+[24:14] >> Yeah, so there's there's two answers to
+[24:15] that. One is again YouTube tries not to
+[24:17] have an opinion. So it tries not to care
+[24:19] about where you publish it like all
+[24:20] those things because it could be broadly
+[24:22] appealing. If it is something like
+[24:24] you're reporting on a weather storm or
+[24:27] like traffic in an area, then it will
+[24:29] try to localize because it's important
+[24:30] for the people in that area to get that
+[24:32] information. So if it's things like
+[24:33] breaking breaking local news, that is
+[24:36] good for people locally to know. Might
+[24:38] not be as important to somebody who
+[24:39] lives half a world away. But if it's
+[24:41] broadly appealing content, we would love
+[24:43] to make it available to YouTube wants
+[24:44] every video to have the full potential
+[24:46] possible because it's a win for
+[24:47] everybody. Okay, I have to ask the
+[24:49] question. What country? Oh, Bermuda.
+[24:51] Bermuda. All right, cool. Um let's all
+[24:53] go and we'll just boost the population
+[24:55] up and then it'll be easier to get
+[24:56] views. We have another question right
+[24:58] here.
+[24:59] Hi, I'm wondering if you have a good
+[25:01] advice for strategy around audio tracks
+[25:04] on shorts cuz we've gotten mixed
+[25:06] messaging talking to others that it's
+[25:08] potentially better to do all of your
+[25:09] audio tracks up front with shorts cuz
+[25:11] the algorithm doesn't seem to reward
+[25:13] audio tracks coming on a short later in
+[25:15] time. I'm curious if that's true or if
+[25:18] it's changing or your thoughts on that.
+[25:20] >> multi-language audio? Yes. Yeah, so we
+[25:22] we've built out the pipeline fully for
+[25:24] long-form video. We're still building it
+[25:26] out for short-form, but it will get to a
+[25:27] point where again it's like as you do
+[25:30] the new tracks they will be recommended
+[25:31] as new videos to people who would enjoy
+[25:33] the tracks in that language.
+[25:34] So I would build for the future.
+[25:36] All right, straight back here. Straight
+[25:37] back.
+[25:39] I'm so bad at this.
+[25:41] Hi, thank you. Um I have a question for
+[25:44] podcast. Uh when we have a
+[25:47] we publish every week episodes, Right.
+[25:50] but we have shorts and also segments. We
+[25:53] don't know if we are just like
+[25:55] oversaturating, you know, just to grow
+[25:58] the community or grow, you know, the
+[26:00] audience for the podcast or what do you
+[26:02] recommend in that case for podcast
+[26:05] because it's different
+[26:06] on other content.
+[26:08] >> Yeah, I would try it all on the same
+[26:09] channel. Like for example, most views
+[26:12] for long-form and podcast come from the
+[26:13] home screen or the music app, but most
+[26:16] views for shorts come from the shorts
+[26:18] feed. So it's unlikely that they would
+[26:19] be put in front of the same person at
+[26:21] the same time. So it just means you're
+[26:22] increasing the surface area of discovery
+[26:25] for your content. Some people do
+[26:27] separate channels for shorts. Some
+[26:28] people do separate channels for clips.
+[26:30] You can always test that to see if it
+[26:32] works better for you, but if you can
+[26:33] keep it on the same channel and it's
+[26:35] performing well,
+[26:36] uh YouTube is pretty good about making
+[26:38] sure that people get what they want from
+[26:39] you. Okay, right over here, Megan. Go
+[26:41] ahead.
+[26:42] When it comes to the algorithm uh and
+[26:44] going viral, is it different for shorts
+[26:47] versus long-form? Like how does it test
+[26:49] audiences and decide if it passes that
+[26:53] audience and like how big is that
+[26:54] initial audience or does it depend on
+[26:55] your channel size? Like how does it
+[26:57] work? Yeah, so again it's it's well the
+[26:59] other way around. So like YouTube is not
+[27:00] actively testing the video. YouTube is
+[27:02] trying to see which people would be
+[27:04] interested in it and if they are or if
+[27:06] they aren't that gives us more
+[27:07] information about other people that
+[27:09] might be interested. Uh and um
+[27:12] We find the right way. So there are
+[27:14] differences in shorts. So for example,
+[27:16] watch time for long-form video is
+[27:18] weighed more heavily because we don't
+[27:20] want to discourage people making longer
+[27:21] or shorter shorts. So like if if we
+[27:23] said, "Oh, someone only watched a
+[27:24] 15-second short, that's not great." If
+[27:26] the short was 16 seconds, doesn't make
+[27:28] any sense. So we don't weigh watch time
+[27:30] as heavily for shorts, so there's a
+[27:31] difference there. Also, we found that
+[27:33] people value recency in shorts more than
+[27:35] they do in long-form. If they're
+[27:36] recommended a long-form video from a
+[27:38] year ago about the logistics of FedEx,
+[27:40] they're as equally interested as if that
+[27:41] video went up today, but for shorts they
+[27:44] seem to want like more trendy,
+[27:45] culturally relevant, of the now content,
+[27:48] so recency weighs more for short-form
+[27:50] video. Uh likes probably weigh more just
+[27:52] because watch time weighs less. Uh but
+[27:54] all of it is like what what the like
+[27:57] who liked the video and what other
+[27:59] people can we find similar to them who
+[28:00] we think would also like the video. Hey
+[28:02] Renee, over here. Look for the pink
+[28:03] card.
+[28:04] Here we go. Go ahead. Pro tip. Hey, hi.
+[28:06] Hi. Uh I have a question. You said
+[28:08] YouTube doesn't push out the videos to
+[28:10] the audience.
+[28:11] >> My feed picks basically the video.
+[28:14] >> So if I have a channel that has a niche
+[28:16] and I do a completely different video on
+[28:18] that channel from a different theme, it
+[28:20] just doesn't work. Does it still hurt my
+[28:22] channel? Yeah, so a few things. We get
+[28:25] this from both sides. We get, "I made a
+[28:27] niche video and it got no views. YouTube
+[28:28] hates me." Or "I made a niche video and
+[28:30] it blew up and now you're giving me the
+[28:31] wrong audience." So like but the truth
+[28:34] is that YouTube actually doesn't really
+[28:35] measure much channel sub-wise. YouTube
+[28:37] cares more about the less about creators
+[28:40] and channels and more about videos and
+[28:41] topics. So if there's no like if you
+[28:44] have a bad video, it doesn't affect your
+[28:45] channel cuz your next video could be the
+[28:47] biggest video in the history of YouTube
+[28:49] and we wouldn't want to lose out on that
+[28:50] just because we thought you had a bad
+[28:51] video.
+[28:52] >> So I don't hurt my channel if I don't
+[28:53] serve the niche. No. But audiences do
+[28:56] have expectations. So if you We'd like
+[28:59] to say like same channel same audience,
+[29:01] same channel. Different audience,
+[29:03] different channel. So there like if
+[29:04] someone goes to your restaurant and they
+[29:06] get the best pasta of their lives every
+[29:07] day and they really want that pasta and
+[29:09] they go back and you're giving them
+[29:11] green beans. They'll be like, "Oh, this
+[29:13] is not what I expected." and they may
+[29:14] not eat it. So the expectation is like
+[29:16] don't expect off-topic videos to perform
+[29:18] as well as on-topic videos. If all you
+[29:21] want to do is grow your channel as fast
+[29:22] as possible, if use the Simpsons
+[29:24] principle, the same but different. Give
+[29:25] people who love you more of the same
+[29:27] stuff to love. If that's not your
+[29:28] primary motivator, then just know
+[29:30] off-topic videos may take a while to
+[29:32] find a different audience. So the
+[29:34] algorithm does the algorithm doesn't
+[29:35] really hate me then, right?
+[29:37] >> No. Well, I mean you specific I don't
+[29:38] know. Me, I don't know. Yeah. I'm sorry.
+[29:40] No, it does not punish people. It does
+[29:41] not hate people. It's it wants to make
+[29:43] people happy. Sometimes it doesn't know
+[29:45] how to do that. Sometimes it doesn't
+[29:46] know why you're unhappy. It will just
+[29:48] keep trying until it makes you happy.
+[29:49] So, I we have time for maybe one, maybe
+[29:51] two questions. So, who's got one?
+[29:53] Burning question they want to ask.
+[29:55] Anybody? I don't see any hands up.
+[29:58] Wait a minute. Anybody over here? Is
+[29:59] there someone over there? Yes, wait, I
+[30:01] got one.
+[30:02] Sorry. Oh, wait, you guys have both
+[30:03] asked. Okay, you get a short one and
+[30:04] then Jeffrey gets a short one and we're
+[30:05] done.
+[30:07] Is there a place where we can regularly
+[30:09] find information like this as we are
+[30:11] starting our YouTube journey? Yeah, so
+[30:13] we have a channel called Creator Insider
+[30:15] on YouTube and we are publishing news on
+[30:17] that, creator advice on that. We're
+[30:19] doing podcasts where we put creators and
+[30:21] executives together. We've done them on
+[30:23] how the shorts algorithm works, how the
+[30:24] long-form algorithm works, how podcasts
+[30:26] work, so we put everything up there. All
+[30:28] right, and then Jeffrey take us home.
+[30:29] All right, so let's talk a little bit
+[30:30] about shopping and let's talk about
+[30:32] shorts because last time I remember
+[30:34] shorts if you did a shopping if you
+[30:37] tried to put shopping stuff into the
+[30:38] short and your short had music, it would
+[30:41] not it would not display that ribbon,
+[30:43] but now the ribbon's going to get ready
+[30:44] to go away. So, what's the plan for
+[30:47] shorts and shopping? I think we'll have
+[30:48] more to talk about that later this year.
+[30:50] The what we've been rolling out now is
+[30:51] like AI tagging, AI timestamping, short
+[30:54] shopping stickers,
+[30:56] um, but we have a a lot more to talk
+[30:58] about for shopping this year.
+[30:59] Leave it on a tease. Cliffhanger.
+[31:02] All right, great. I still have one more
+[31:03] minute if anybody wants to ask a
+[31:05] question. Burning question, you're going
+[31:06] to make me run way over there, but I'll
+[31:08] do it. I will do it. By the way, Renee
+[31:11] will be back here speaking tomorrow on a
+[31:13] panel. I can't even No, later today.
+[31:16] Later today on a panel. Beyond Views. I
+[31:18] think like two or three or four
+[31:19] something like that. Anyway, this just
+[31:21] At a time at a time later. Here's the
+[31:23] thing, just stay at the Creator Lab all
+[31:25] day and you'll see him again and we have
+[31:26] lots of great booths and other
+[31:27] exhibitors you need to see and we have a
+[31:29] party tomorrow night from 5:00 to 6:00
+[31:31] and we have one last question from The
+[31:34] Divine Chef.
+[31:36] Let's do it. Okay, so when it comes to a
+[31:39] new video going out and we're looking
+[31:40] for the algorithm to pick up new views,
+[31:43] new highs, what is the percentage maybe
+[31:46] that the algorithm works in when it
+[31:48] comes to is it based on the topic of the
+[31:51] video? Is it based on the the title of
+[31:53] the video that it's going out to to
+[31:55] search for new It
+[31:57] it really is like like automated word of
+[32:00] mouth. So, it's just like who who do we
+[32:02] think would be interested in that video
+[32:03] based on what they've already watched,
+[32:04] based on what people similar to them
+[32:05] have watched, based on videos that have
+[32:07] been watched before this video. There's
+[32:09] a new we've broken out the stats in
+[32:10] studio so you can see new viewers,
+[32:13] casual viewers, and regular viewers.
+[32:15] Regular viewers are people who have come
+[32:16] back more than six times, over six like
+[32:18] more than once a month for more than six
+[32:19] months. Casual is
+[32:21] once a month for less than six months.
+[32:23] So, you can see exactly how many new,
+[32:25] casual, and regular viewers you have and
+[32:27] you can make videos targeting your
+[32:28] hardcore fans and make videos targeting
+[32:30] your new viewers and you can start
+[32:32] getting those numbers both to go up. All
+[32:34] right, y'all. I want you to give a big
+[32:35] round of applause for Renee for being
+[32:36] I'm taking a photo. so generous in his
+[32:39] time. Yeah, keep going. Keep going while
+[32:40] I take a photo. Keep clapping. Keep
+[32:42] clapping. Keep clapping. Uh, he's back
+[32:44] 3:50 today 3:50. on this day on the
+[32:47] stage over there and I will say if you
+[32:49] like this, we're going to be doing the
+[32:51] same thing in an event called Open Sauce
+[32:53] in San Mateo mid-July. So, there will be
+[32:56] uh, Renee and I doing an AMA again. So,
+[32:58] get ready for that. We'll have Todd with
+[32:59] us. And we'll have Todd, too. Yeah, we
+[33:01] have the guy who actually develops the
+[33:03] what is product manager for the for for
+[33:05] growth and discovery at YouTube. So, it
+[33:07] it's kind of like you get two hits for
+[33:08] one. So, anyway, one more round of
+[33:10] applause for Renee. Thank you all so
+[33:11] much.
+[33:12] >> of you. Thanks to NAB Show. It's lunch
+[33:14] break. We're back with content around
+[33:16] 1:00.

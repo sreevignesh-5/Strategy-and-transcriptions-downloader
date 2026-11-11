@@ -14,6 +14,9 @@ This is everything from our content-strategy work, saved in one place:
 | Folder / file | What it holds |
 |---|---|
 | [`CLAUDE.md`](CLAUDE.md) | Rules that Claude Code follows automatically in this repo (how to act, do's and don'ts) |
+| [`Strategy/`](Strategy) | **All strategy work**, one dated folder per strategy, with an index. First: the NukeIt growth plan and competitor map (11 Nov 2026) |
+| [`Operations/`](Operations) | Execution and operational plans that carry out a strategy (empty until needed; rules and template inside) |
+| [`Automations/`](Automations) | Content automations, run from here (empty until needed; rules, template and the repo-finding helper inside) |
 | [`docs/`](docs) | [Master guide](docs/MASTER_GUIDE.md), [starter prompts](docs/STARTER_PROMPTS.md), [project history](docs/PROJECT_HISTORY.md), [stats](docs/STATS.md), [file inventory](docs/DATA_INVENTORY.md), Claude's memory notes |
 | [`channels/nukeit/briefs/`](channels/nukeit/briefs) | Long-form topic brief (6 picks) and reels topic brief (6 picks), as HTML pages. Older versions are in `archive/` |
 | [`channels/nukeit/playbook/`](channels/nukeit/playbook) | The decoded NukeIt scripting playbook: hooks, curiosity, payoff, CTA, a 24-point checklist |
@@ -22,7 +25,7 @@ This is everything from our content-strategy work, saved in one place:
 | [`channels/nukeit/data/`](channels/nukeit/data) | Views, likes, comments and dates for long-form videos, Shorts and reels |
 | [`channels/nukeit/research/`](channels/nukeit/research) | Fact-check logs behind the reels AND long-form briefs (with a DO NOT SAY list), the topic backlog, the reels decode, the original source documents (`source_documents/`) and the small scripts that worked out the numbers (`analysis_scripts/`) |
 | [`channels/nukeit/source_files/`](channels/nukeit/source_files) | The original PDFs and HTML copies from the Downloads folder |
-| [`channels/thinkschool/`](thinkschool) | Think School analysis, 199 transcripts, per-batch notes, and the "Case Study Machine" page (`research_engine/`) |
+| [`channels/thinkschool/`](channels/thinkschool) | Think School analysis, 199 transcripts, per-batch notes, and the "Case Study Machine" page (`research_engine/`) |
 | [`other/`](other) | One-off items, such as the Instagram reel `DeLw2M6mx8n` transcript |
 | [`tools/`](tools) | `youtube_captions` (YouTube caption downloader + runbook), `tanglish_whisper` (Demucs + Whisper Tamil pipeline), `transcribe_skill` (any single video or reel), `make_script_pdf.py` (script to PDF, Reel 1 style), setup and cleanup scripts. See [`tools/README.md`](tools/README.md) |
 | [`archive/`](archive) | All 3 chats: readable copies (`archive/chats/`) and raw exports (zips), plus chat 1's working files |

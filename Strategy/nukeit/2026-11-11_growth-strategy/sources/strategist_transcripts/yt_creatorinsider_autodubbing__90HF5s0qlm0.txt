@@ -1,0 +1,386 @@
+[0:00] I'm Rene Ritchie, your creator insider,
+[0:01] and I'm here with Budika. Budika, what
+[0:03] do you do at YouTube? I'm the product
+[0:05] lead for YouTube auto dubbing.
+[0:06] >> Are you auto dubbed right now?
+[0:08] I will be. You will be. You probably
+[0:10] will be. You can watch that. So, what is
+[0:12] auto dubbing?
+[0:14] Uh who has access to it and what are the
+[0:16] features?
+[0:17] Yeah, so auto dubbing is where YouTube
+[0:19] translates your videos so that you don't
+[0:22] have to do it yourself as a creator.
+[0:24] Uh
+[0:26] it's available for all YouTube channels
+[0:28] and so anyone can actually go and enable
+[0:30] it on their channel today.
+[0:31] Uh and we support dubbing across 27
+[0:34] different languages. This is primarily
+[0:36] for new uploads, but we also started
+[0:39] dubbing previously published videos and
+[0:40] we're expanding that as well.
+[0:42] Now, in addition to that, uh we also
+[0:44] have a feature called expressive speech
+[0:46] that we developed together with Google
+[0:48] DeepMind and that's something where it
+[0:51] takes characteristics or elements like
+[0:54] uh the pitch, the intonation, and the
+[0:55] energy in the original video and brings
+[0:58] it into the auto dub. Uh and and this
+[1:01] makes the dubs seem very natural and and
+[1:04] uh authentic.
+[1:05] Uh and so that feature also has now been
+[1:08] launched completely in eight different
+[1:10] languages.
+[1:11] Uh those languages being English,
+[1:12] Spanish, Portuguese, French, German,
+[1:14] Italian, Hindi, and Indonesian. Uh and
+[1:17] we are working to bring it to all the
+[1:19] languages that we support.
+[1:20] Uh in addition to that, we have also
+[1:23] been adding viewer controls. Yeah. So so
+[1:26] our intent with auto dubbing uh is for
+[1:30] viewers to be defaulted into the
+[1:32] original content when they understand
+[1:34] it, but give them a translated version
+[1:36] uh when they don't understand the
+[1:37] original and we have a translation that
+[1:39] they do understand. And this works most
+[1:41] of the time, but occasionally we might
+[1:43] get it wrong. And so to uh address
+[1:46] feedback we've seen from viewers who
+[1:48] have experienced it when we didn't get
+[1:50] it quite right, we've uh now added a new
+[1:53] feature, a setting that lets you tell us
+[1:55] what your preferred languages are. So
+[1:58] you can go into on mobile you can go
+[2:00] into settings languages or on the web
+[2:02] you can go to settings uh playback
+[2:04] preferences and languages. And you can
+[2:07] tell us what your preferred languages
+[2:09] are. And when you tell us what your
+[2:10] preferred languages are, what happens is
+[2:12] those languages we will always show you
+[2:14] the original content if that's
+[2:16] available. And that means that you won't
+[2:18] be exposed to an auto dub in those
+[2:19] languages that you understand. Yeah, I I
+[2:21] love that so much. I'm from Montreal and
+[2:23] I would maybe like my interface in
+[2:24] French, but my videos in English. And
+[2:27] maybe I'm trying to learn Mandarin, so I
+[2:28] don't want those dubbed. I want to just
+[2:30] immerse myself in it. So I love that
+[2:32] you're providing this level of control
+[2:33] both for creators and for viewers.
+[2:35] Absolutely, because like you said,
+[2:37] most of the world is now multilingual,
+[2:39] right? And so they have different needs
+[2:41] from the interfaces and the content that
+[2:43] they interact with. And we want to give
+[2:44] the viewers the ability to curate their
+[2:46] experiences to match their needs. And
+[2:48] what are you looking at in terms of the
+[2:50] impact? What are you seeing in the
+[2:51] metrics? There are millions of channels
+[2:53] that are actively auto dubbing today.
+[2:55] And that has also translated into viewer
+[2:57] benefit where
+[2:59] uh just in December we were averaging
+[3:01] more than 6 million viewers who were
+[3:03] viewing more than 10 minutes of auto
+[3:04] dubbed content every day. Amazing.
+[3:08] And what about like when creators look
+[3:09] at their watch time or their average
+[3:12] view duration?
+[3:13] Yeah, that's a great question, right? So
+[3:15] so uh average view duration is a great
+[3:17] metric to think about how uh viewers are
+[3:20] engaging with the content. And what we
+[3:21] see is that uh on average the average
+[3:26] view duration of an auto dub is about
+[3:28] 75% of the average view duration of the
+[3:31] corresponding originals, right? So uh
+[3:33] that means that, you know, for example,
+[3:35] if you had a video that was getting an
+[3:36] average view duration of 10 minutes,
+[3:38] then uh your auto dubs would on average
+[3:41] see about 7 and 1/2 minutes of
+[3:42] engagement. And and that's pretty
+[3:45] amazing because that means that people
+[3:47] who couldn't understand your original
+[3:48] content are now engaging with it pretty
+[3:51] deeply.
+[3:52] Uh and you're bringing in new viewers.
+[3:54] But you know, creators care a lot about
+[3:55] AVD and so
+[3:57] uh uh one thing I would point out is
+[3:59] that, uh you know, because the AVD of
+[4:01] the auto dubs is lower than the original
+[4:04] uh currently, what you will see is that
+[4:06] uh your channel overall AVD might
+[4:09] initially go down a little bit, right?
+[4:11] And
+[4:12] uh and and so what's important there is
+[4:13] to pay attention to the language level
+[4:16] performance characteristics. Cuz what's
+[4:17] happened now is that you no longer have
+[4:19] just a single channel, you actually have
+[4:21] multiple channels that are language
+[4:23] specific. And each of these will behave
+[4:25] differently depending on how that
+[4:26] content resonates in the audience. So so
+[4:30] uh what you want to go and do is look at
+[4:31] this at the language level and YouTube
+[4:33] Studio makes it easy for you. You can
+[4:35] actually filter out uh performance uh
+[4:38] metrics by language by using the audio
+[4:41] track filter that you can find in
+[4:42] YouTube Studio. Yeah, I love that. I
+[4:44] think I always encourage creators to not
+[4:46] look at these like math is hard,
+[4:48] statistics are terrible, averages lie to
+[4:50] us all the time. So I always encourage
+[4:51] creators like not to just look at the
+[4:53] top level, but to to go into it because
+[4:55] like the original language AVD you'll
+[4:57] see it once you click in, it's still the
+[4:59] same as it always was, but now you're
+[5:01] getting additional watch time,
+[5:03] additional views on top of that. And I
+[5:05] think that's also just as important for
+[5:07] revenue because we'll sometimes see
+[5:09] creators say, "Oh, my average CPM or my
+[5:11] average RPM went down. I was at like to
+[5:14] make it simple,
+[5:16] I was at a 10 and now I'm at a seven
+[5:19] because the new one is at a four and
+[5:20] like the average is seven." But when you
+[5:21] dig into it, it's like, "No, I'm at 14
+[5:24] because it's not like the average of 10
+[5:26] and four, it's the total." So I really I
+[5:28] really love that. Like go into analytics
+[5:29] and look don't concentrate on the
+[5:30] average, concentrate on the new total.
+[5:32] Right. Right.
+[5:33] >> Because Overall you increase the reach,
+[5:34] right? And that means there's more
+[5:35] people engaging with your content. That
+[5:37] means that the total should be going up.
+[5:39] Yeah, I think some people also worry
+[5:40] about like the algorithm or discovery.
+[5:43] Like if if they turn on auto dubbing to
+[5:46] a video, like
+[5:47] are we going to give it a chance with
+[5:49] that new language? And I think like the
+[5:51] the teams have worked really hard to
+[5:53] make sure that videos I think they're
+[5:55] still working really hard to make sure
+[5:57] that videos when they are available to a
+[5:59] new audience are like get every
+[6:01] opportunity with that new audience.
+[6:03] Absolutely, this is an area that we've
+[6:04] been investing heavily in because, you
+[6:07] know, for the longest time YouTube
+[6:08] videos had only a single language.
+[6:10] Single thumbnail, single title. It's a
+[6:12] brave new world. Exactly, exactly,
+[6:14] right? So so we've been now adding these
+[6:16] new languages, every video has multiple
+[6:17] languages, and and so we've been making
+[6:20] the investments to make sure that those
+[6:22] new languages are also able to reach
+[6:24] their audiences.
+[6:25] >> Yeah, I love that. What are some tips
+[6:27] that you might have for creators like
+[6:29] just to get the best possible results
+[6:30] from auto dubbing?
+[6:31] That's a great question. Uh
+[6:33] because, you know,
+[6:36] one of the things I heard a creator say
+[6:37] after talking about dubbing their
+[6:39] content and seeing how the dubs are
+[6:40] generated is that, "Oh, I need to think
+[6:41] about creating my content to make them
+[6:43] easier to dub." Right? And so I think
+[6:46] the the a good way to think about it is
+[6:49] what would make it easier for a human to
+[6:51] dub the video.
+[6:52] >> Mhm. Right? So the first question that
+[6:53] comes up is that is this video even
+[6:56] something that should be dubbed. And
+[6:57] we've just launched a bunch of filters
+[6:59] that try to identify when a video should
+[7:01] not be dubbed. Like for example, it's
+[7:02] music or it's a silent vlog and so
+[7:04] forth. But you know, if you have content
+[7:06] that varies a lot and this is a question
+[7:08] for the content in your channel, it's
+[7:09] something you might want to pay
+[7:10] attention to. Uh and then once you've
+[7:12] determined that this video needs to be
+[7:14] dubbed, then the next thing that is most
+[7:16] important for us is that we understand
+[7:18] what was said in that video. Right? And
+[7:20] so so then the first thing to do is to
+[7:23] set the video language correctly so that
+[7:25] you tell us
+[7:26] accurately what that video uh which
+[7:28] language it's in versus us having to
+[7:30] guess and determine what it is. That
+[7:32] will help us a lot. And then the next
+[7:34] thing is to speak clearly, right? Like
+[7:37] uh you know, if you are very expressive
+[7:40] and you have a distinct way of speaking,
+[7:42] uh we might not pick up all the words
+[7:43] that you're saying there. And so so uh
+[7:46] helping our systems understand what's
+[7:47] said will help a lot there. Uh and if
+[7:50] your videos have multiple speakers,
+[7:51] then, you know, if you have overlapping
+[7:53] speech that can be really challenging,
+[7:54] too, because to identify who said what
+[7:56] when can be tricky. So so, you know,
+[7:59] preferably avoid it or be careful about
+[8:01] how you use it. And then uh um
+[8:04] the the use of things like slang or
+[8:08] made-up words can be challenging because
+[8:10] while YouTube is in the bleeding edge of
+[8:12] culture, our models are usually playing
+[8:14] catch-up. And so we might not handle
+[8:16] them as well. And, you know, if your
+[8:18] content has these characteristics,
+[8:20] that's fine. That's great, right? Like
+[8:23] just maybe uh use the preview feature to
+[8:26] check the videos if it's really
+[8:27] important to you that the translations
+[8:29] are completely accurate. Uh
+[8:32] and and that will help, you know, make
+[8:33] sure that the dubs that go out are at
+[8:35] the best quality possible.
+[8:38] The other thing I would say is that you
+[8:40] need to help your potential audience in
+[8:43] other languages actually discover your
+[8:45] videos, right? And and learn about them
+[8:47] before they click into them. And the way
+[8:49] you usually sort of filter the videos is
+[8:51] by title and description and so forth.
+[8:52] So having translated titles and
+[8:53] descriptions is really important. Uh and
+[8:56] and we know that it's really hard for
+[8:58] creators to go and translate the titles
+[8:59] and descriptions for all the videos just
+[9:00] like the audio. So we make it easy and
+[9:02] we'll translate it automatically for you
+[9:05] uh if you don't provide a translated
+[9:06] title or description for us. But again,
+[9:08] if these are uh you know, content that
+[9:11] you think might be hard to translate,
+[9:13] then it doesn't hurt to get a friend who
+[9:14] speaks those languages to take a look at
+[9:16] it and see if it can be tuned further.
+[9:18] Yeah, yeah. Also, I would encourage
+[9:19] people if immediately like like you are
+[9:22] using slang or jargon, like these
+[9:23] systems keep learning. So if you look
+[9:25] genuinely think you sound like your
+[9:26] doppelganger, like just come back a
+[9:28] little while later and see see how it
+[9:29] works. Absolutely, yeah. Yeah. And you
+[9:31] know, sometimes the the creators and
+[9:33] even the audience might find it funny.
+[9:34] Yes.
+[9:35] >> And that might alone be actually a good
+[9:38] thing.
+[9:38] >> Worth a bunch more AVD. Yeah.
+[9:41] So I know we can't always get into
+[9:43] spoilers, but I always like try my best
+[9:45] for the audience to to dig into them.
+[9:47] What are you what are you thinking about
+[9:49] next for uh auto dubbing? What is your
+[9:51] vision for the future?
+[9:53] Sure. So
+[9:54] uh Uh, our work is primarily motivated
+[9:57] by overcoming the language barrier in
+[9:58] videos. Right? And so, that's about
+[10:00] trying to get every video to be able to
+[10:02] reach everybody in the world. And so, we
+[10:04] are constantly working on adding new
+[10:06] language support so that, you know,
+[10:07] those videos that are on YouTube have
+[10:09] the potential to reach everybody in the
+[10:11] world. So, we'll continue to expand the
+[10:13] languages that we support. And then,
+[10:15] next we want these, uh,
+[10:17] dubs to be, you know, authentic and
+[10:21] relatable. And so, we're really excited
+[10:23] about the expressive speech technology
+[10:24] that we launched. And that's currently
+[10:26] only in eight of the languages that we
+[10:27] support. And so, we're working really
+[10:28] hard to bring that to all of the
+[10:30] languages that we support so that all of
+[10:31] our dubs sound relatable.
+[10:34] And and then, the the third thing I
+[10:37] would say is around giving creators more
+[10:39] agency. Uh, because, uh, you know,
+[10:42] sometimes, you know, there might be the
+[10:44] the slang that you talked
+[10:45] [clears throat] about, right? That that
+[10:46] needs a tweak here and there. And so,
+[10:48] we're working on building tools for
+[10:50] creators to help them, uh, review and
+[10:53] tune the dubs to be more along the lines
+[10:56] of what they want versus, you know, what
+[10:58] they get out of the box.
+[10:59] Uh, uh, uh, and and so, you know, they
+[11:03] they can get the dubs that of the kind
+[11:05] that they like, right? And and then, the
+[11:07] last one I would call out is, uh,
+[11:10] we're actually working on going beyond
+[11:12] the audio domain, right? And into the
+[11:13] visual domain as well. So, uh, we
+[11:16] announced this in May on last year, and
+[11:19] we have a pilot running right now of
+[11:20] this feature called lip sync where we
+[11:22] take the subject of the video and
+[11:24] reanimate their lips to match the
+[11:25] translated audio.
+[11:27] Uh, but it doesn't end there, right?
+[11:28] Like, there's so much else in the visual
+[11:30] domain that can be translated. For
+[11:32] example, there's text that's burnt into
+[11:33] the screen and so forth. So, we're
+[11:36] working on actually even translating
+[11:37] those elements in the visual domain so
+[11:39] that as a viewer, you get a completely
+[11:41] immersive translated experience when
+[11:43] you're watching a dubbed video. Por que
+[11:45] no los dos? Why not both? I just I love
+[11:47] that whole idea. Um That sounds good.
+[11:50] Can you dub me to sound smarter?
+[11:52] Uh, that's something that I've been
+[11:53] asking the team to help me with as well.
+[11:55] So, They told me the technology is like
+[11:57] nowhere nearly good enough yet. Yeah.
+[11:59] This is what I was told as well.
+[12:02] >> [laughter]
+[12:02] >> Okay, thank you so much for your time. I
+[12:03] really appreciate it. This is like one
+[12:05] of the most empowering technologies.
+[12:06] It's like the dream of the universal
+[12:08] translator just getting like closer and
+[12:10] closer every time. Absolutely. It's
+[12:12] about making the world a smaller place,
+[12:13] right?
+[12:14] >> Yeah, and accessible. Yes. Yeah.
+[12:15] >> And it ties so well to YouTube's
+[12:16] mission, too. And it gives us the
+[12:18] opportunity to get so much more
+[12:19] audience, which I personally am very,
+[12:20] very grateful for.
+[12:22] Uh Thank you so much. Creators,
+[12:24] Insiders, thank you so much. You know
+[12:26] what to do. Jump in the comments, leave
+[12:28] a question, and keep it real.

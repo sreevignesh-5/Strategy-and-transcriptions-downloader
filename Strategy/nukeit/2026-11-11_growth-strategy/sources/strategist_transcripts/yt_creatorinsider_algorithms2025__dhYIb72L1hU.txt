@@ -1,0 +1,381 @@
+[0:00] I'm Renee. I am the YouTube creator liaison.
+[0:02] And I'm Todd. I lead the product team for Growth and discovery at YouTube.
+[0:05] So how does discovery, how does a recommendation system actually work?
+[0:10] So the first thing that creators should understand is that the recommendation
+[0:13] systems are really centered around each individual viewer.
+[0:17] So oftentimes creators will say, hey,
+[0:19] the recommendation system is pushing out my video to people.
+[0:22] Or why isn't it pushing out my video to people?
+[0:24] They may ask that. And the way that it works is it isn't
+[0:28] so much about pushing it out as much as it's pulling.
+[0:32] For each viewer. So when you open the homepage, YouTube is going to say, hey,
+[0:38] Renee's here. We need to give Renee the best content that is going
+[0:42] to make Renee happy today.
+[0:43] It's very much centered around each individual person
+[0:46] and ranking the videos for them,
+[0:48] as opposed to looking at each individual video
+[0:51] and trying to figure out who might like it.
+[0:54] So there could be videos,
+[0:55] like a video could have these absolute metrics like its click through rate,
+[0:58] its view duration, all of that.
+[1:01] But you might like it and I might not.
+[1:03] And you would consider that when you recommend it.
+[1:04] Yeah. So a lot of creators, they look at their analytics and they're very
+[1:07] focused on their aggregate performance, because that's the easiest
+[1:10] thing that we can kind of present. But the way
+[1:13] the system is working is actually it's not just using that average
+[1:17] view duration or the average click through rate,
+[1:20] it's using the performance data as input.
+[1:23] But ultimately, trying to understand
+[1:25] and predict for each viewer is kind of similar
+[1:28] to how recommendations work outside of recommendation systems.
+[1:33] When you want to figure out a movie to watch.
+[1:35] One thing that that I do is I talk to my friends and I say, hey,
+[1:39] what have you seen lately?
+[1:40] What do you want to see? And the recommendation system.
+[1:43] Sometimes we describe it as automating word of mouth.
+[1:47] I love that, and by that we mean the system is able
+[1:50] to understand what other viewers like you have watched.
+[1:55] And then based on understanding what they enjoyed and what they didn't,
+[1:59] it can help When it's time to give recommendations to you to pull in,
+[2:06] sort of like those recommendations from other people.
+[2:09] The nice thing about it is that can come in multiple waves.
+[2:13] So maybe like right now there's a video that that reaches a certain audience,
+[2:18] but then like in six months,
+[2:20] there's something else that's related that pops up that makes
+[2:23] this video relevant again.
+[2:25] Fortunately, you know, our system is enabled to be able to recommend that.
+[2:29] Again, if it's if it's relevant and maybe to a different audience than,
+[2:33] than enjoyed it the first time.
+[2:35] You've given me examples of that in the past,
+[2:36] where somebody will search for like a certain kind of video and find one
+[2:40] and you'll be able to identify more audience,
+[2:41] or something will pop up in the news
+[2:43] and suddenly people are more interested in it,
+[2:45] or a big creator will make a video on it,
+[2:47] and then people will see that and say,
+[2:48] like all these new ways where videos can find new audiences.
+[2:51] Yeah, sometimes it's just a matter of like nostalgia as well,
+[2:54] where there's just been enough time since people have thought about something
+[2:59] and then somebody kind of rediscovers some some trend or concept
+[3:04] and they want to go back and kind of relive it through watching
+[3:06] videos about that thing.
+[3:08] And you see a resurgence of, of something that hasn't been popular for a while.
+[3:13] How much do you think about factors like time of day or device type?
+[3:17] Like if I'm on my phone in the morning versus whether I'm
+[3:19] on the television at night?
+[3:20] The recommendation system uses time of day
+[3:24] and device as some of the signals that we learn from,
+[3:29] to understand if there's different content that is appealing
+[3:33] in those different contexts.
+[3:35] And so as a viewer, you can see different results at the same time
+[3:40] on your television versus on your mobile phone,
+[3:44] as well as different results in the morning versus the day.
+[3:46] We try to identify if you tend to have a preference for,
+[3:50] like watching news in the morning and comedy at night,
+[3:53] we'll try to lean into that. We'll try to learn from other
+[3:56] viewers like you if they have that pattern,
+[3:59] so that that we could see if that works well for you.
+[4:02] And all of it comes together to really just give the right content
+[4:06] to the right viewer at the right time.
+[4:07] We often hear from creators like, what's the one number like?
+[4:10] Is it click through rate? Is it watch time?
+[4:13] How do creators like optimize for all of these factors?
+[4:16] One thing to understand is that there's no single answer to that question.
+[4:19] As much as creators would love to have one.
+[4:22] The reality is, is that we've enabled the system
+[4:25] to learn that different factors can be have different importance
+[4:30] in different contexts.
+[4:31] Watch time may be more important in television versus mobile,
+[4:34] or it may be more important in certain types of content,
+[4:37] like podcasts as opposed to music.
+[4:41] Like does it really matter whether a music video is four minutes
+[4:44] and 30s versus four minutes in terms of a viewer satisfaction?
+[4:49] Maybe watch time isn't really as important as something like a a like.
+[4:54] Yeah, in that context.
+[4:56] Sometimes when people hear about algorithms, they conflate
+[4:59] that with just like engagement at all costs.
+[5:02] But one of the things I love about YouTube is that it doesn't
+[5:05] seem laser focused on just getting the maximum amount of engagement possible.
+[5:09] Yeah. So, you know, for quite a few years now,
+[5:12] we've learned that not all time spent
+[5:16] with video is equally valued by our viewers.
+[5:20] We get feedback that viewers want some videos to be a lot more efficient
+[5:24] in getting to the point and the value that they, they get from them.
+[5:28] And so while we do look at how long people watch videos,
+[5:33] it's only one of the factors that we consider
+[5:36] when understanding the value people are getting.
+[5:38] We introduced this concept of satisfaction quite a few years ago,
+[5:43] where we're trying to understand not just about the viewers behavior
+[5:47] and what they do, but how do they feel about the time they're spending.
+[5:52] What would they say about their experience watching a video?
+[5:57] We we ask them directly.
+[5:58] With surveys built into the product,
+[6:01] we collect millions of responses
+[6:02] and feed that directly into the recommendation system,
+[6:05] so that we can recognize when creators are delivering more value per minute
+[6:11] or more total value than maybe the the time spent would indicate otherwise.
+[6:17] And so we look at things like likes dislikes, these survey responses.
+[6:23] People can tell us they're not interested in certain
+[6:25] recommendations. We have a variety of of different signals to to get
+[6:29] at this satisfaction.
+[6:30] And we've seen that when we add those signals into the ranking,
+[6:35] that it actually leads to people coming back to YouTube more in the long run.
+[6:39] And that's really what our goal is, is not just to get stuck a lot
+[6:43] of time from you today.
+[6:45] That's not that's not the point.
+[6:46] The point is like we want to build a relationship with our audience,
+[6:49] just as creators want to do with their fans, so that, you know,
+[6:54] we can have viewers keep coming back
+[6:57] because we're delivering a lot of value to them in the long run.
+[7:00] So for creators, do you think it's less important to look
+[7:03] at absolute like what's your CTR, what's your watch time,
+[7:06] and more like how they're currently performing
+[7:09] and how they can improve based on their metrics and not like
+[7:12] a universal sense of metrics?
+[7:13] Yeah, I think creators seek out benchmarks because they want to know, like,
+[7:18] is this good? Am I, am I?
+[7:20] I totally understand that.
+[7:22] Unfortunately, like the reality with the way the metrics work and, you know,
+[7:28] the fact that that they're kind of dependent on who saw the video
+[7:32] and how broadly it was distributed, it's really, you know,
+[7:37] the ultimate CTR you get or the ultimate absolute watch time you get.
+[7:44] It's not really comparable like across channels.
+[7:47] And it's even, you know, sometimes challenging to interpret
+[7:50] when you're comparing across videos within the same channel.
+[7:53] You know, increasingly, while we do provide those metrics,
+[7:57] I would take a step back
+[7:59] and also think about your higher level goal as a creator.
+[8:02] Yeah. And oftentimes creators talk to us about views.
+[8:06] They talk to us about building up subscribers.
+[8:09] Or maybe they have goals that are about, you know,
+[8:12] selling merchandise or or something else.
+[8:15] And, you know, maybe for those goals,
+[8:18] the number of views you're getting is ultimately what you care about or.
+[8:23] The quality of the views or the conversion rate of the views or.
+[8:27] Yeah. Right. And so if you are struggling a bit with the depths of, you know,
+[8:32] all the different types of data, maybe just take a step back and say, okay,
+[8:36] well, you know, just as one example, would you, as a creator,
+[8:42] rather have a video that has a 20% CTR and 10,000 views?
+[8:48] Yeah. Or a 5% CTR and 100,000 views?
+[8:53] Yeah, absolutely. The second.
+[8:55] Right. Which video do you think was better?
+[8:58] The video with 5%. And.
+[9:00] Well, I'd have to look at a lot more metrics to give you a real answer to that.
+[9:03] Yeah. I mean, as as a creator,
+[9:05] I would be satisfied with the video that that reached a larger
+[9:09] audience I might be looking at, you know,
+[9:11] is there an opportunity to reach an even larger audience by
+[9:15] making the thumbnail, you know, more appealing?
+[9:18] But given that it's achieved my goal,
+[9:22] that's probably the most important part in in terms
+[9:25] of like comparing those two videos.
+[9:28] And so, you know, don't forget to take a step back and look at the big picture,
+[9:33] because those view numbers and those impression numbers, they encapsulate,
+[9:37] you know, all the factors that go into the recommendation system.
+[9:40] So if you're if it's performing relatively well in terms
+[9:44] of CTR versus other videos that your audience
+[9:48] or the new audience might be interested in,
+[9:51] it's going to end up getting more impressions because it's going
+[9:54] to rank higher in the feed.
+[9:55] Yeah. What about multi-language audio?
+[9:58] We have creators now who, for example, are uploading the main
+[10:00] language, the first language, and then a week later uploading a dub track.
+[10:04] How are you thinking about recommendations in a multi-language,
+[10:08] sometimes asynchronous world?
+[10:09] When we first started enabling creators to upload different audio tracks
+[10:14] or dubs, as some people call them,
+[10:17] we needed to add some new capabilities to our system
+[10:21] in the recommendation side,
+[10:22] to make them aware that this video actually is available in multiple languages.
+[10:28] So that was one thing that we did to to to start enabling those
+[10:32] to reach different audiences.
+[10:34] And then the next thing that we did for multitrack audio was
+[10:37] to set up a feedback loop
+[10:39] so that we could learn different signals for each track independently,
+[10:44] rather than just understanding the video across languages.
+[10:47] We want to know, oh well,
+[10:49] this is working especially well in this particular language,
+[10:52] but not so well in this other language.
+[10:55] And so we set up those feedback loops to learn from that performance.
+[10:58] So if you're a creator who's interested in extending your reach through dubs.
+[11:05] What I'd recommend you do is a couple things. First,
+[11:07] make sure that your titles
+[11:09] and descriptions that you're also uploading translated titles and descriptions
+[11:14] so that when we recommend
+[11:16] or return in search these videos in different languages,
+[11:20] users can can see those and know what they would be clicking on.
+[11:24] The second thing is to recognize that there's benefits from having more
+[11:30] of your catalog available in a particular language.
+[11:33] So when a viewer does discover your channel,
+[11:37] they can watch more than just like one video.
+[11:39] The more catalog that they have to choose from,
+[11:42] the more likely it is that they'll find another video that they'll
+[11:45] enjoy watching, which is a great signal back to us that you
+[11:49] provided great value.
+[11:50] So we've seen in particular creators
+[11:53] who dub at least 80% of the viewership of their channel.
+[12:00] I think it's watch time.
+[12:01] Yeah, tend to have more success than those who dub less.
+[12:06] Recognize that there's kind of a critical mass in terms of offering
+[12:10] a catalog in a language.
+[12:11] So you might want to focus on, you know,
+[12:14] getting to that like 80% of your catalog within a few languages,
+[12:19] rather than doing like 20% with more languages.
+[12:23] Yeah. And that's like current catalog based on watch time
+[12:25] doesn't really matter.
+[12:26] You have to go back eight years.
+[12:27] But like the things people are currently watching.
+[12:29] That's right. I think that's great
+[12:30] because you've talked before about the power of series
+[12:33] and giving viewers a journey
+[12:34] and the ability to have things that they're gonna they love this video.
+[12:37] What's the next thing they're going to want to watch for you?
+[12:39] And that just seems to translate into the multi-language as well.
+[12:42] We talked previously about like the recommendation system
+[12:44] and sometimes views can go down for videos.
+[12:47] We oftentimes hear creators talk about views going down channel wide as well.
+[12:51] What are some of the things you look to when creators are talking about ebbs
+[12:54] and flows in in views?
+[12:56] Yeah, I mean, the first thing is that that it's natural.
+[13:00] And just because your views on your channel are going down
+[13:04] in a particular period,
+[13:05] doesn't mean that your channel is going to die and go to zero.
+[13:09] We see many waves of interest in channels where, you know, audiences might,
+[13:15] you know, kind of binge for a while on a particular channel
+[13:18] and then move on to other channels for a while. And many channels
+[13:21] that that go down quite a bit will then come back up quite a bit.
+[13:25] Unfortunately we don't we don't hear as much from creators
+[13:27] when their, their, their channel is like anomalously blowing up.
+[13:31] No one complains. But then when it goes back to another, you know,
+[13:36] goes back down, you know, creators get concerned.
+[13:39] But so the first thing is to just recognize this is natural.
+[13:43] It's not particularly reasonable to expect that you're going to always be
+[13:48] at your highest level of views from all time.
+[13:50] That doesn't mean that it's the end of the career.
+[13:54] It could just mean that that wasn't as good as as your as your all time best.
+[14:00] So it's normal. I would encourage you not to worry about it too much
+[14:05] and just focus on what can you do to, you know, continue to evolve,
+[14:11] respond to the feedback you're getting from your audience
+[14:15] and from the analytics.
+[14:17] Sometimes you may need to move on from a particular format
+[14:21] or topic that that has worked well for you in the past.
+[14:24] Because the the audience has been saturated on that particular area.
+[14:30] A couple of the things you've told me have been very helpful.
+[14:32] One is don't just look at the current month in analytics, but go out
+[14:35] to the year to see if maybe there are spikes in returns to normal
+[14:38] or a couple of years to look at seasonality.
+[14:40] Yes, we do see seasonality can can play a role, encourage you to look beyond,
+[14:47] you know, 90 days or or more to kind of see the full context.
+[14:51] Oftentimes, you know, we saw some some creators that, you know,
+[14:56] saw a nice boost in demand around the election in the US earlier this year.
+[15:01] And then, you know, people moved on to watch other things
+[15:05] after the election happened.
+[15:07] And so think about some of those external dynamics.
+[15:10] I encourage folks to use Google Trends to look at, you know,
+[15:14] you can see trends in how often people are searching on YouTube
+[15:17] for particular topics.
+[15:19] And while that isn't all, doesn't always tell the whole story.
+[15:23] It can give you one interesting signal about just like how much demand there is
+[15:28] in a particular area.
+[15:30] The other thing to keep in mind is the other side of the ecosystem is supply.
+[15:35] Supply and demand. On the supply side we do see, you know,
+[15:38] dynamics that happen where a particular trend might or topic that that has,
+[15:45] you know, increased interest in the early parts of the trend.
+[15:48] There may be only a few channels or a few videos about something.
+[15:52] And so there's there might be high demand and low supply.
+[15:56] So a lot of views per video.
+[15:58] And then later there might be a lot more creators that are producing
+[16:01] content in that area.
+[16:03] And
+[16:04] you might see more supply than demand.
+[16:07] And so those those things are going to interact
+[16:10] and ultimately influence how much views there will be per video.
+[16:14] Another bit of advice that I really loved, you said look at the subscription
+[16:18] tab, because that's a way
+[16:19] to see what your how your core audience is reacting without
+[16:22] any involvement from the algorithm.
+[16:24] Right. So the way that works,
+[16:25] the subscription tab is just a chronological feed
+[16:28] of that viewers channels that they've subscribed to.
+[16:32] So it's a pretty consistent,
+[16:35] you know, audience that's going into that tab to catch up
+[16:39] on their subscriptions,
+[16:40] that doesn't have any sort of like dynamics of the recommendation system in it.
+[16:46] And so I, I encourage creators to look at that is
+[16:49] because it's kind of a controlled little area.
+[16:53] And then you can look
+[16:55] at like well what is the click through rate and what is the average
+[16:57] view duration of subscribers
+[17:00] who are looking for for those videos in their feed.
+[17:05] And it can give you a little bit more of a benchmark to kind of on the content
+[17:10] in an apples to apples.
+[17:12] Is it me or is it the algorithm?
+[17:14] Yeah, I would just look at it, compare your videos.
+[17:17] It can help you understand.
+[17:19] Oh well, people aren't clicking on this in the subscriptions
+[17:21] feed as much as they did my last video.
+[17:24] What can I learn from that?
+[17:26] Maybe it's maybe it's the thumbnail or the intro to the.
+[17:30] Video, or the topic's not as broadly appealing,
+[17:31] because I think sometimes people forget that.
+[17:34] Like, you can only like you'll recommend a video to an audience,
+[17:36] but some videos naturally have a smaller audience than other videos,
+[17:39] or they have a much more narrow focus.
+[17:41] Or just the broadness of appeal is different. That's right.
+[17:44] Earlier this year, some of the talks that we did at like
+[17:46] Vidsummit and VidCon,
+[17:47] you mentioned bringing more large language models into recommendations.
+[17:51] How is that working? Yeah.
+[17:53] So for those of you who have played around with Gemini or ChatGPT
+[17:57] or some of these other chatbots,
+[17:59] the technology behind them is a large language model.
+[18:03] We've applied the large language model technology to recommendations at YouTube
+[18:07] to attempt to make them more relevant to viewers.
+[18:11] How does this work? In a couple of different ways.
+[18:14] One, because the the models are larger,
+[18:18] and what that enables them to do is develop a deeper,
+[18:22] more nuanced understanding of content
+[18:27] of, of the and of each viewer.
+[18:29] And so rather than just kind of like understanding like, oh,
+[18:32] this video is about, you know,
+[18:37] Indian cooking, it might actually be able to understand the ingredients
+[18:42] of the dish better, and maybe some
+[18:47] more elements of the video style and how it's presented,
+[18:51] or the emotions that the creator might be conveying.
+[18:57] These are all things that a larger model could enable.
+[19:00] Smaller models tend to rely a lot on what we call memorization.
+[19:06] Okay. So it might memorize that that this video tends to be.
+[19:14] Good with this type of viewer for example.
+[19:19] Whereas a larger language model
+[19:23] can learn a more generalized pattern of rather than,
+[19:30] just like this single video with this audience, it's like,
+[19:32] oh, this type of video and this and the patterns could be much more nuanced.
+[19:37] So to use an analogy here, taking the cooking example,
+[19:42] a small model that's memorizing is kind of like
+[19:46] a cook that is reading from a recipe.
+[19:49] It's like a fixed set of instructions.
+[19:52] And I'm going to make this, this dish.
+[19:56] And, you know, the fact that I can execute those instructions
+[19:59] doesn't necessarily mean I'm an expert chef.
+[20:02] So the more generalized,
+[20:05] you know, larger model would be more like an expert chef that can not
+[20:10] only follow recipes but understands the fundamentals behind cooking,
+[20:16] and they can more dynamically respond to different conditions.
+[20:19] So like rather than just following the recipe,
+[20:22] well, what happens if somebody comes in and they say, oh,
+[20:24] I'm, I'm allergic to that ingredient, or I don't eat meat,
+[20:28] and now you still have to serve them up a dish.
+[20:31] The chef who has more nuanced understanding will know what ingredients
+[20:36] to substitute that are still going to make a delicious dish.
+[20:39] So that's that's how I kind
+[20:41] of think about this new technology enabling our better recommendations.
+[20:45] We want to be more like the expert chef and less like the, you know,
+[20:48] just following the memorized recipe.
+[20:50] Thank you so much for your time.
+[20:52] I really enjoyed talking with you.
+[20:53] It's great to be here and keep the feedback coming.
+[20:56] So if you have feedback for me or the team,
+[20:58] please put it in the comments and I'll be.
+[21:00] I promise I'll read them.
+[21:02] And keep it real. Keep it, keep it real.
