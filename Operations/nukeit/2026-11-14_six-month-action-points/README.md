@@ -9,7 +9,7 @@
 
 - **Goal:** carry out the growth strategy from 14 Nov 2026 to mid May 2027, with every action owned by one person.
 - **Done when:** the month 6 review is held with fresh numbers.
-- **Day-90 targets** (ours, not promises; from the strategy page):
+- **Day-90 targets** (from the strategy page):
   - 15 to 18 long videos, no missed week (5 to 6 a month);
   - typical long video 30K views or more;
   - typical standalone Short 50K views or more;
@@ -26,11 +26,11 @@
 
 | When | What | Owner | Done when |
 |---|---|---|---|
-| 14 to 21 Nov 2026 | Lock the weekly slot and the series name. Package the next 4 topics. Cap teaser Shorts. Fix the channel page | Sree, Prabha, posting team | Slot and name agreed; 4 packages approved; channel page fixed |
-| Every week | 1 long video (10 to 15 minutes) on the slot, 4 standalone Shorts, Monday review | Sree (script), hosts, editors, designer, posting team | Upload on the slot; upload checklist ticked |
-| To mid Dec 2026 | 4 long videos. Idea bank. Shorts drop note. Thumbnail photo session | Sree, Shorts editor, hosts | No missed week; one-page Shorts note |
+| 14 to 21 Nov 2026 | Fix the Instagram link and set a channel trailer. Tag every video Tamil; new playlists; end screens and links | Prabha, posting team | Channel page fixed |
+| Every week | Long videos at 5 to 6 a month (10 to 15 minutes, at least 1 a week), 4 standalone Shorts, Friday review | Sree (scripts), hosts, editors, designer, posting team | Uploads on our fixed days; upload checklist ticked |
+| To mid Dec 2026 | 5 to 6 long videos. Idea bank. Shorts hooks fixed. Thumbnail photo session | Sree, hosts | No missed week |
 | To mid Feb 2027 | 2 sequels. 3 format tests. 1 collab. 5 old videos repackaged. Day-90 review | Sree, Prabha, thumbnail designer | Top 2 formats chosen |
-| To mid May 2027 | 2-video buffer. One 20 to 25 minute test a month. Second editor. First sponsor. Month 6 review | Sree, Prabha, long-form editor | The next 6 months are set |
+| To mid May 2027 | 2 scripts ahead. One 20 to 25 minute test a month (one of the 5 to 6). Second series chosen. Month 6 review | Sree | The next 6 months are set |
 | By 31 Jan 2027 | Accept YouTube's new Partner Program terms | Prabha | Accepted in Studio |
 
 ## Roles
@@ -38,12 +38,12 @@
 | Role | Person | Owns |
 |---|---|---|
 | Strategist | Sree | Strategy, story, flow, scripts, title and thumbnail ideas, weekly review |
-| Channel owner | Prabha | Approvals, tasks that need the Studio login, collabs, access to shops and factories, hiring, sponsors |
+| Channel owner | Prabha | Approvals, tasks that need the Studio login, collabs, access to shops and factories |
 | Hosts | Prabha, Swetha | On camera; the hook said as written |
 | Research assistant | Claude (run by Sree) | Research notes, fact-check logs, proof for ideas, trend and competitor checks, results notes |
-| Long-form editor | To be named | Rough cut 5 days before the slot; clear visuals; no film clips |
+| Long-form editor | To be named | Rough cut 5 days before the upload day |
 | Thumbnail designer | To be named | 3 thumbnails per long video; phone-size check; old videos repackaged |
-| Shorts editor | To be named | 4 standalone Shorts a week; the Shorts drop note |
+| Shorts editor | To be named | 4 standalone Shorts a week; Instagram Reels |
 | Posting team | To be named | Upload checklist; playlists; language tags; Posts |
 
 ## Checklists and SOPs
@@ -53,7 +53,7 @@
 
 ## Review
 
-- **When:** every Monday, 30 minutes (Sree). Day 90 and month 6 with Prabha.
+- **When:** every Friday, 30 minutes (Sree). Day 90 and month 6 with Prabha.
 - **What we look at:** each video's 7-day numbers against our last 10 videos, and the day-90 targets above.
 
 ## How these pages are written
@@ -78,4 +78,5 @@
 |---|---|---|
 | 2026-11-14 | Created the two action-point pages | User request: three simple documents for Prabha (strategy, Sree's actions, delegated actions) |
 | 2026-11-14 | Day-90 targets updated: 15 to 18 long videos (5 to 6 a month) and a typical standalone Short of 50K | The user's call. The two action pages and the timeline above still say 1 long video a week; they change only if the user asks |
+| 2026-11-14 | The user's cuts and rewrites applied; all three pages aligned to 5 to 6 long videos a month and a Friday review; this README aligned | The user's call: remove the items they marked, rewrite 3 lines, and explain 2 of Prabha's items. Details in PROJECT_HISTORY item 33 |
 | 2026-11-14 | Published the three pages as private links | So Prabha can read them on a phone; the user shares each from its Share menu |

@@ -66,6 +66,7 @@ How do we grow NukeIt into a very big Tamil channel, from start to end? Who are 
   - the founder page `NukeIt_6_Month_Strategy.html` carries the new numbers: 15 to 18 long videos by day 90, and 30 to 36 by month 6;
   - the 11 Nov page `NukeIt_Growth_Action_Plan.html` still shows the old numbers.
 - **14 Nov 2026:** in the founder page, each of the 9 strategy points now lists the exact things we do (numbered steps where order matters), a one-line plain explanation where needed, and the why. The other sections were not changed.
+- **14 Nov 2026:** removed the line "These are our targets, not promises." from the founder page (the user's call).
 
 ## Next
 

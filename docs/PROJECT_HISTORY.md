@@ -326,6 +326,27 @@ The readable copies leave out tool calls and tool output. The raw zips have ever
     - Numbers changed outside that section, only 3: long videos by day 90 are 15 to 18 (was 12 to 13); by month 6 they are 30 to 36 (was about 26); typical standalone Short target is 50K (was 30K).
     - Checked at phone width; no long dashes or emojis. Republished to the same link. The repo copy, the strategy folder README ("Changes"), the plan README targets and the memory notes are updated.
     - Open: the other two pages (Sree's and the team's action points) still say 1 long video a week and 4 in month 1. The user said to leave them; we asked whether to align them.
+33. **Founder pages: the user's cuts and rewrites, then all three aligned (14 Nov 2026).**
+    - User request: remove the marked items, apply 3 rewrites, explain 2 of Prabha's items, and align all three pages so nothing stands alone or contradicts another page.
+    - **Strategy page:** removed "These are our targets, not promises."
+    - **Sree's page:**
+      - removed the whole "This week" section (lock the slot, lock the series name, pick 4 topics, stop teaser Shorts, share the team list) and "hand over each script in two columns";
+      - the user's rewrites: "Write the 4 standalone Shorts.", "Write the title and thumbnail idea for the video ahead.", and "Friday review" (was Monday).
+    - **Team page:**
+      - removed from Prabha: lock the slot, pick the series name, approve the banner, hire a second editor, first sponsor, decide the next 6 months;
+      - removed from the editor: two-column script, clear not fancy, no film clips, keep 2 finished videos;
+      - removed from the Shorts editor: find why Shorts dropped.
+    - **Explanations added on the team page:**
+      - why Prabha says yes or no to the title and thumbnail first (the thought process);
+      - the two "real proof" formats: a shop video "Where your ₹100 goes" and a factory video "Inside a Tamil Nadu business", what Prabha needs to arrange, and why. Gobinath's Mahindra factory video re-checked at 1.8M.
+    - **Aligned so the pages agree:**
+      - Sree's weekly script line is now "1 to 2 long scripts (5 to 6 a month)", and month 1 is "5 to 6 long videos out";
+      - "Fix our Shorts hooks" no longer points to the removed Shorts editor note;
+      - "slot" wording replaced by "upload days" / "upload day";
+      - the TV test video is "one of our 5 to 6 that month";
+      - hosts shoot on "our fixed shoot days".
+    - The plan README is aligned (timeline, roles, Friday review). The same 3 links are updated (strategy v3, Sree v2, team v2).
+    - Kept on purpose: the series working name stays in the strategy page; the safety rule (no film clips) stays in the strategy page and in Claude's checks.
 
 ## Decisions to keep
 
