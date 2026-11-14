@@ -18,6 +18,7 @@ metadata:
 - **Founder documents (14 Nov 2026).** Prabha (the user also says Prabhakar) is NukeIt's founder and channel owner.
   - Documents for Prabha are separate short pages: the strategy only (data points, no action points), Sree's action points by time, and the delegated action points by person.
   - They read like a conversation ("I" is Sree, "we" is the channel), in very simple English. Claude is named as the research assistant.
+  - Each strategy point lists the exact things we do (steps where order matters), a one-line plain explanation where needed, and the why. Fix only the section the user names, plus the numbers that depend on it, and keep the wording.
   - First set: `Strategy/nukeit/2026-11-11_growth-strategy/NukeIt_6_Month_Strategy.html` and `Operations/nukeit/2026-11-14_six-month-action-points/`.
 
 **Why:** the user wants their duties planned by frequency and effort. They want routine work automated later, cheaply, without losing the human parts (strategy and scripts).

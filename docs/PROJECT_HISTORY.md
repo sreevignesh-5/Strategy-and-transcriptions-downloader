@@ -315,6 +315,17 @@ The readable copies leave out tool calls and tool output. The raw zips have ever
     - The published pages have the same text as the HTML files in the repo.
     - Recorded in README "Live pages for Prabha", CLAUDE.md section 5 (Published pages), the plan's README and the memory note `nukeit-project-context.md`.
     - Open: the user shares each page with Prabha from its Share menu. Prabha cannot open the links before that.
+32. **Founder strategy page: the 9 strategy points rewritten as clear points and steps (14 Nov 2026, Claude Fable 5.2).**
+    - User request: in the 6-month strategy page, fix only the section "Our strategy for the next 6 months":
+      - each point must say exactly what we do, with steps where needed (for example "We sell the video before we make it") and a clear explanation a 10-year-old follows;
+      - keep the wording;
+      - long videos are 5 to 6 a month;
+      - a typical standalone Short should be 50K or more;
+      - change other numbers only where they depend on this.
+    - Made: each of the 9 points now has a title, a one-line plain explanation where needed, a "what we do" list (numbered steps for point 6; yes and no lists for the topic filter; a "never use" list for safety) and the same "why" line.
+    - Numbers changed outside that section, only 3: long videos by day 90 are 15 to 18 (was 12 to 13); by month 6 they are 30 to 36 (was about 26); typical standalone Short target is 50K (was 30K).
+    - Checked at phone width; no long dashes or emojis. Republished to the same link. The repo copy, the strategy folder README ("Changes"), the plan README targets and the memory notes are updated.
+    - Open: the other two pages (Sree's and the team's action points) still say 1 long video a week and 4 in month 1. The user said to leave them; we asked whether to align them.
 
 ## Decisions to keep
 

@@ -13,7 +13,7 @@ How do we grow NukeIt into a very big Tamil channel, from start to end? Who are 
 - **Niche (kept from the earlier ChatGPT chat):** Business & Marketing Explained Through Storytelling, for ordinary Tamil viewers.
 - **Promise:** we show Tamil people who really profits from the things they buy, use and love, and how brands play with their minds.
 - **Engine:**
-  - 1 long video a week (10 to 15 minutes) on a fixed slot;
+  - 1 long video a week (10 to 15 minutes) on a fixed slot (changed to 5 to 6 a month on 14 Nov 2026, see Changes);
   - 4 standalone Shorts a week;
   - at most 1 teaser Short per long video.
 - **Four pillars, as a starting mix:**
@@ -57,6 +57,15 @@ How do we grow NukeIt into a very big Tamil channel, from start to end? Who are 
 - CTR, retention, traffic sources and competitors' ad spend can't be seen from outside.
 - "Their views are passive or paid" is our reading of like rates, not a proven fact.
 - The 90-day targets and the Friday 6 PM slot in the plan are proposals to test.
+
+## Changes
+
+- **14 Nov 2026, the user's call:**
+  - long videos are now **5 to 6 a month** (the 11 Nov plan said 1 a week);
+  - the day-90 target for a typical standalone Short is now **50K or more** (was 30K);
+  - the founder page `NukeIt_6_Month_Strategy.html` carries the new numbers: 15 to 18 long videos by day 90, and 30 to 36 by month 6;
+  - the 11 Nov page `NukeIt_Growth_Action_Plan.html` still shows the old numbers.
+- **14 Nov 2026:** in the founder page, each of the 9 strategy points now lists the exact things we do (numbered steps where order matters), a one-line plain explanation where needed, and the why. The other sections were not changed.
 
 ## Next
 

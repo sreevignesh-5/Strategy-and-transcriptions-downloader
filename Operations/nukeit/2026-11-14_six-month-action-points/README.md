@@ -10,9 +10,9 @@
 - **Goal:** carry out the growth strategy from 14 Nov 2026 to mid May 2027, with every action owned by one person.
 - **Done when:** the month 6 review is held with fresh numbers.
 - **Day-90 targets** (ours, not promises; from the strategy page):
-  - 12 to 13 long videos, no missed week;
+  - 15 to 18 long videos, no missed week (5 to 6 a month);
   - typical long video 30K views or more;
-  - typical standalone Short 30K views or more;
+  - typical standalone Short 50K views or more;
   - old videos 400 or more views a day.
 
 ## Files
@@ -77,4 +77,5 @@
 | Date | What changed | Why |
 |---|---|---|
 | 2026-11-14 | Created the two action-point pages | User request: three simple documents for Prabha (strategy, Sree's actions, delegated actions) |
+| 2026-11-14 | Day-90 targets updated: 15 to 18 long videos (5 to 6 a month) and a typical standalone Short of 50K | The user's call. The two action pages and the timeline above still say 1 long video a week; they change only if the user asks |
 | 2026-11-14 | Published the three pages as private links | So Prabha can read them on a phone; the user shares each from its Share menu |

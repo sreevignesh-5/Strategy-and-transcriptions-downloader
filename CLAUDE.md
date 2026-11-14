@@ -120,6 +120,8 @@ These import lines load the notes into every session, even when auto-memory is o
   - Sree's action points by time;
   - the delegated action points by person (name Prabha; name Claude as the research assistant).
   - Write them like a conversation ("I" is Sree, "we" is the channel), in very simple English, point by point.
+  - In the strategy page, each strategy point lists the exact things we do (numbered steps where order matters), a one-line plain explanation where a 10-year-old would need it, and the why.
+  - When the user asks to fix one section, change only that section and the numbers that depend on it. Keep the wording.
   - Model: `NukeIt_6_Month_Strategy.html` in the strategy folder and `Operations/nukeit/2026-11-14_six-month-action-points/`.
 - **Owner-proof repo (11 Nov 2026):** everything must keep working if the repo is renamed or moves to another owner. Use relative links, no typed owner or repo names in code or workflows, and `Automations/_shared/repo_context.py` for paths.
 
