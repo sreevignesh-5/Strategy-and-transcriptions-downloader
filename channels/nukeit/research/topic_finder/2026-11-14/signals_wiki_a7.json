@@ -1,0 +1,429 @@
+{
+ "run_date": "2026-11-15",
+ "made_by": "collect_signals.py",
+ "contact_set": false,
+ "trends": {},
+ "news": {},
+ "reddit": {},
+ "wiki": {
+  "en:Adyar_Ananda_Bhavan": {
+   "stats": {
+    "peak_date": "2026-11-13",
+    "peak_views": 2266,
+    "days_since_peak": 0,
+    "share_of_peak_today": 1.0,
+    "last_date": "2026-11-13",
+    "day2_share": null,
+    "rise_days": 1,
+    "baseline": 84.0,
+    "peak_over_baseline": 26.98,
+    "status": "rising",
+    "note": "Wikipedia user views; use status, days_since_peak, share_of_peak_today, day2_share, rise_days, peak_over_baseline and peak_views (as wiki_peak_views) in candidates.json timing"
+   },
+   "days": [
+    [
+     "2026-10-24",
+     84
+    ],
+    [
+     "2026-10-25",
+     114
+    ],
+    [
+     "2026-10-26",
+     99
+    ],
+    [
+     "2026-10-27",
+     73
+    ],
+    [
+     "2026-10-28",
+     71
+    ],
+    [
+     "2026-10-29",
+     75
+    ],
+    [
+     "2026-10-30",
+     95
+    ],
+    [
+     "2026-10-31",
+     82
+    ],
+    [
+     "2026-11-01",
+     79
+    ],
+    [
+     "2026-11-02",
+     228
+    ],
+    [
+     "2026-11-03",
+     165
+    ],
+    [
+     "2026-11-04",
+     99
+    ],
+    [
+     "2026-11-05",
+     74
+    ],
+    [
+     "2026-11-06",
+     105
+    ],
+    [
+     "2026-11-07",
+     110
+    ],
+    [
+     "2026-11-08",
+     111
+    ],
+    [
+     "2026-11-09",
+     95
+    ],
+    [
+     "2026-11-10",
+     102
+    ],
+    [
+     "2026-11-11",
+     71
+    ],
+    [
+     "2026-11-12",
+     440
+    ],
+    [
+     "2026-11-13",
+     2266
+    ]
+   ]
+  },
+  "en:Tata_Sons": {
+   "stats": {
+    "peak_date": "2026-10-29",
+    "peak_views": 1275,
+    "days_since_peak": 15,
+    "share_of_peak_today": 0.5051,
+    "last_date": "2026-11-13",
+    "day2_share": 0.5427,
+    "rise_days": 1,
+    "baseline": 680.0,
+    "peak_over_baseline": 1.88,
+    "status": "past_peak",
+    "note": "Wikipedia user views; use status, days_since_peak, share_of_peak_today, day2_share, rise_days, peak_over_baseline and peak_views (as wiki_peak_views) in candidates.json timing"
+   },
+   "days": [
+    [
+     "2026-10-24",
+     532
+    ],
+    [
+     "2026-10-25",
+     563
+    ],
+    [
+     "2026-10-26",
+     588
+    ],
+    [
+     "2026-10-27",
+     720
+    ],
+    [
+     "2026-10-28",
+     1258
+    ],
+    [
+     "2026-10-29",
+     1275
+    ],
+    [
+     "2026-10-30",
+     953
+    ],
+    [
+     "2026-10-31",
+     692
+    ],
+    [
+     "2026-11-01",
+     760
+    ],
+    [
+     "2026-11-02",
+     728
+    ],
+    [
+     "2026-11-03",
+     691
+    ],
+    [
+     "2026-11-04",
+     562
+    ],
+    [
+     "2026-11-05",
+     581
+    ],
+    [
+     "2026-11-06",
+     635
+    ],
+    [
+     "2026-11-07",
+     500
+    ],
+    [
+     "2026-11-08",
+     504
+    ],
+    [
+     "2026-11-09",
+     578
+    ],
+    [
+     "2026-11-10",
+     516
+    ],
+    [
+     "2026-11-11",
+     539
+    ],
+    [
+     "2026-11-12",
+     645
+    ],
+    [
+     "2026-11-13",
+     644
+    ]
+   ]
+  },
+  "en:Grand_Theft_Auto_VI": {
+   "stats": {
+    "peak_date": "2026-11-13",
+    "peak_views": 74974,
+    "days_since_peak": 0,
+    "share_of_peak_today": 1.0,
+    "last_date": "2026-11-13",
+    "day2_share": null,
+    "rise_days": 2,
+    "baseline": 18934.0,
+    "peak_over_baseline": 3.96,
+    "status": "rising",
+    "note": "Wikipedia user views; use status, days_since_peak, share_of_peak_today, day2_share, rise_days, peak_over_baseline and peak_views (as wiki_peak_views) in candidates.json timing"
+   },
+   "days": [
+    [
+     "2026-10-24",
+     15460
+    ],
+    [
+     "2026-10-25",
+     16864
+    ],
+    [
+     "2026-10-26",
+     17068
+    ],
+    [
+     "2026-10-27",
+     18261
+    ],
+    [
+     "2026-10-28",
+     17894
+    ],
+    [
+     "2026-10-29",
+     21871
+    ],
+    [
+     "2026-10-30",
+     19387
+    ],
+    [
+     "2026-10-31",
+     17007
+    ],
+    [
+     "2026-11-01",
+     21786
+    ],
+    [
+     "2026-11-02",
+     25348
+    ],
+    [
+     "2026-11-03",
+     26490
+    ],
+    [
+     "2026-11-04",
+     25664
+    ],
+    [
+     "2026-11-05",
+     28655
+    ],
+    [
+     "2026-11-06",
+     29530
+    ],
+    [
+     "2026-11-07",
+     28079
+    ],
+    [
+     "2026-11-08",
+     31048
+    ],
+    [
+     "2026-11-09",
+     43270
+    ],
+    [
+     "2026-11-10",
+     64375
+    ],
+    [
+     "2026-11-11",
+     62961
+    ],
+    [
+     "2026-11-12",
+     73739
+    ],
+    [
+     "2026-11-13",
+     74974
+    ]
+   ]
+  },
+  "en:Tata_Trusts": {
+   "stats": {
+    "peak_date": "2026-10-29",
+    "peak_views": 609,
+    "days_since_peak": 15,
+    "share_of_peak_today": 0.4319,
+    "last_date": "2026-11-13",
+    "day2_share": 0.5172,
+    "rise_days": 1,
+    "baseline": 244.0,
+    "peak_over_baseline": 2.5,
+    "status": "past_peak",
+    "note": "Wikipedia user views; use status, days_since_peak, share_of_peak_today, day2_share, rise_days, peak_over_baseline and peak_views (as wiki_peak_views) in candidates.json timing"
+   },
+   "days": [
+    [
+     "2026-10-24",
+     206
+    ],
+    [
+     "2026-10-25",
+     196
+    ],
+    [
+     "2026-10-26",
+     218
+    ],
+    [
+     "2026-10-27",
+     240
+    ],
+    [
+     "2026-10-28",
+     542
+    ],
+    [
+     "2026-10-29",
+     609
+    ],
+    [
+     "2026-10-30",
+     419
+    ],
+    [
+     "2026-10-31",
+     315
+    ],
+    [
+     "2026-11-01",
+     299
+    ],
+    [
+     "2026-11-02",
+     294
+    ],
+    [
+     "2026-11-03",
+     262
+    ],
+    [
+     "2026-11-04",
+     228
+    ],
+    [
+     "2026-11-05",
+     229
+    ],
+    [
+     "2026-11-06",
+     265
+    ],
+    [
+     "2026-11-07",
+     238
+    ],
+    [
+     "2026-11-08",
+     160
+    ],
+    [
+     "2026-11-09",
+     224
+    ],
+    [
+     "2026-11-10",
+     194
+    ],
+    [
+     "2026-11-11",
+     248
+    ],
+    [
+     "2026-11-12",
+     261
+    ],
+    [
+     "2026-11-13",
+     263
+    ]
+   ]
+  }
+ },
+ "status": {
+  "wiki_en:Adyar_Ananda_Bhavan": "ok",
+  "wiki_en:Tata_Sons": "ok",
+  "wiki_en:Grand_Theft_Auto_VI": "ok",
+  "wiki_en:Tata_Trusts": "ok"
+ },
+ "calls": {
+  "wikimedia.org": 4
+ },
+ "log": [
+  "GET wikimedia.org -> 200",
+  "GET wikimedia.org -> 200",
+  "GET wikimedia.org -> 200",
+  "GET wikimedia.org -> 200"
+ ]
+}

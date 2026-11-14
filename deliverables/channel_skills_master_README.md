@@ -1,4 +1,4 @@
-# Channel skills, master version (5 Nov 2026, with the hard research rules; Kallaway added 10 Nov 2026)
+# Channel skills, master version (5 Nov 2026, with the hard research rules; Kallaway added 10 Nov 2026; NukeIt Topic Finder added 14 Nov 2026)
 
 One download with every skill for **NukeIt**, **Epaphra**, **Think School** and **Kallaway Marketing**, plus the **strategist brain**.
 
@@ -6,17 +6,18 @@ One download with every skill for **NukeIt**, **Epaphra**, **Think School** and 
 
 | Folder | What it is |
 |---|---|
-| `skills/` | The 9 skill folders, ready to copy. |
-| `claude_ai_upload/` | The same 9 skills, one zip each, for uploading in the Claude app. |
+| `skills/` | The 10 skill folders, ready to copy. |
+| `claude_ai_upload/` | The same 10 skills, one zip each, for uploading in the Claude app. |
 | `mission_pages/` | The NukeIt, Epaphra and Kallaway mission pages (open in a browser). |
 | `sample_outputs/` | 4 research briefs (HTML and PDF) and 8 scripts made with these skills. |
 | `NEW_CHANNEL_PIPELINE.md` | The rulebook for adding any new channel, from transcripts to finished skills (in the GitHub repo it runs from one prompt). |
 
-## The 9 skills
+## The 10 skills
 
 | Skill | Use it for |
 |---|---|
-| `nukeit-research` | NukeIt topics (Topic Finder) and 60 to 120 minute deep research (hard rules). Ends with `brief.html` / `brief.pdf`. |
+| `nukeit-research` | NukeIt topics (Topic Finder) and 60 to 120 minute deep research (hard rules). Ends with `brief.html` / `brief.pdf`. Topic picking now lives in `nukeit-topic-finder`; this skill's Topic Finder is the fallback when that skill is not installed. |
+| `nukeit-topic-finder` | Finds NukeIt topics on 3 routes (Tamil Nadu, India to Tamil, World to Tamil), ranks every idea in 7 steps, predicts if a trend is still wanted on publish day, and ends with a very short page of GO and MAYBE topics or "No topic for today". Logs every prediction and learns from our YouTube Studio exports. Works in Claude Code (live signals) and Claude chat (web search plus an offline scorer). |
 | `nukeit-script` | NukeIt reels and long-form scripts from the brief (Prabha and Swetha). |
 | `epaphra-research` | Epaphra-style topics and 60 to 120 minute deep research (hard rules). Ends with the brief. |
 | `epaphra-script` | Epaphra-style long scripts (in our own NukeIt identity by default). |
@@ -50,6 +51,12 @@ The brief shows a "Ready" box only when all three rules are met. The NukeIt, Epa
 **Claude app (web or desktop)**
 1. Open Settings and find the Skills section (under Capabilities; the exact menu name can change).
 2. Upload each zip from `claude_ai_upload/`, one at a time. Code execution must be turned on, because the skills run small Python scripts.
+
+**NukeIt Topic Finder: extra notes**
+- **Claude Code:** it reads live trends, news, Reddit and Wikipedia, and (with yt-dlp installed) YouTube comments and Tamil YouTube supply. Optional: set `TF_CONTACT` to a team contact so Wikipedia knows who is calling, and `YT_API_KEY` for the free YouTube Data API. Never put a key inside the skill.
+- **Claude app:** upload `claude_ai_upload/nukeit-topic-finder.zip` and keep **web search** on. The chat sandbox usually has no outside internet, so it uses web search plus its built-in offline scorer and marks timing and saturation "rough". If your plan lets you allow web domains for code, you can allow `trends.google.com`, `news.google.com`, `wikimedia.org` and `www.reddit.com` (never YouTube).
+- **Instagram comments** need Apify, which is paid: the skill states the cost and asks before any run (cap 0.50 USD).
+- **Keep both installs on the same version.** Skills do not sync between Claude Code and the Claude app. After a retrain in Claude Code (`model/weights.json` changes), rebuild this zip and upload the new `nukeit-topic-finder.zip` again.
 
 **Needs on the computer:** Python 3. For the PDF of a brief: Playwright (Python or Node); without it, open `brief.html` in a browser and print to PDF. For a script PDF (NukeIt): `pip install reportlab`.
 

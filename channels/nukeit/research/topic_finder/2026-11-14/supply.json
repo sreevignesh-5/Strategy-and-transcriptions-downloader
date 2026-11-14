@@ -1,0 +1,395 @@
+{
+ "checks": [
+  {
+   "id": "T1",
+   "query": "adyar ananda bhavan business tamil",
+   "entities": [
+    "adyar",
+    "a2b",
+    "ananda bhavan",
+    "அடையார்",
+    "ஆனந்த பவன்",
+    "ஆனந்தபவன்"
+   ],
+   "verdict": "HOT",
+   "method": "youtube_supply",
+   "notes": [],
+   "numbers": {
+    "relevance": {
+     "n_longform_on_topic": 26,
+     "n_tamil": 19,
+     "tamil_channels": 16,
+     "median_views_tamil": 94409,
+     "max_views_tamil": 431544,
+     "n_tamil_100k": 9
+    },
+    "this_year": {
+     "n_longform_on_topic": 20,
+     "n_tamil": 16,
+     "tamil_channels": 13,
+     "median_views_tamil": 31996,
+     "max_views_tamil": 159295,
+     "n_tamil_100k": 4
+    }
+   },
+   "angle_overlap_max": 0.57,
+   "angle_same_as_others": false,
+   "top_tamil": [
+    {
+     "channel": "Pasumai Vikatan and Vikatan TV",
+     "views": 431544,
+     "title": "Hi-Tech விவசாயம்தான் Future Plan |தெறிக்கவிடும் Adyar Ananda bhavan Owner🔥| OG First Ever ",
+     "url": "https://www.youtube.com/watch?v=TRjerhmWK2k"
+    },
+    {
+     "channel": "Behindwoods O2",
+     "views": 338497,
+     "title": "அன்று கேலி! அவமானம்! இன்று Sweet உலகின் Super கிங்!  A2B Owner ஜெயித்த கதை",
+     "url": "https://www.youtube.com/watch?v=Z7xzN0vvkDg"
+    },
+    {
+     "channel": "Behindwoods Air ",
+     "views": 281206,
+     "title": "சின்ன Sweet கடை ஆலமரமானது இப்படித்தான்! - அடையார் ஆனந்தபவன் Owner பேட்டி",
+     "url": "https://www.youtube.com/watch?v=FWWFqE8qys4"
+    },
+    {
+     "channel": "Avatar Live",
+     "views": 164845,
+     "title": "Adyar Ananda Bhavan-ன் ஆனந்த பயணம் - A2B MD K.T. Srinivasa Raja Exclusive Interview",
+     "url": "https://www.youtube.com/watch?v=9CvgZSCftN4"
+    },
+    {
+     "channel": "KING 24x7",
+     "views": 159295,
+     "title": "ஆபத்தில் A2B கைமாறிய ரூ.1600 கோடி? Adyar Ananda Bhavan's Journey- A2B Business | Biggest F",
+     "url": "https://www.youtube.com/watch?v=yXayADtkFMs"
+    }
+   ],
+   "checked_on": "2026-11-15",
+   "source": "YouTube search via youtube_supply, 2026-11-15 (cache, cache)"
+  },
+  {
+   "id": "T2",
+   "query": "tea shop business tamil",
+   "entities": [
+    "tea",
+    "டீ",
+    "chai",
+    "தேநீர்"
+   ],
+   "verdict": "SATURATED",
+   "method": "youtube_supply",
+   "notes": [],
+   "numbers": {
+    "relevance": {
+     "n_longform_on_topic": 38,
+     "n_tamil": 32,
+     "tamil_channels": 27,
+     "median_views_tamil": 16473,
+     "max_views_tamil": 759682,
+     "n_tamil_100k": 9
+    },
+    "this_year": {
+     "n_longform_on_topic": 30,
+     "n_tamil": 26,
+     "tamil_channels": 21,
+     "median_views_tamil": 4355,
+     "max_views_tamil": 637222,
+     "n_tamil_100k": 6
+    }
+   },
+   "angle_overlap_max": 0.11,
+   "angle_same_as_others": false,
+   "top_tamil": [
+    {
+     "channel": "Tea Kadai Kitchen",
+     "views": 759682,
+     "title": "டீக்கடை தேயிலை ரகசியம் 😋| How to make perfect tea | How to start tea business | Tea kadai ",
+     "url": "https://www.youtube.com/watch?v=PaInrJIn7Lg"
+    },
+    {
+     "channel": "Theneer Idaivelai",
+     "views": 623978,
+     "title": "Tea Shop Franchise: நல்ல வருமானம் தரும் சூப்பர் தொழில் |  Business Model | Akkam Pakkam Vl",
+     "url": "https://www.youtube.com/watch?v=Gk2rmQiNEUs"
+    },
+    {
+     "channel": "Theneer Idaivelai",
+     "views": 382013,
+     "title": "குறைந்த முதலீட்டில் சூப்பரான வருமானத்துக்கு நல்ல தொழில்💥 | We Chai Franchise | Positivitea",
+     "url": "https://www.youtube.com/watch?v=twRuogs8Rxg"
+    },
+    {
+     "channel": "Mohaninfo",
+     "views": 222153,
+     "title": "டீ கடை மற்றும் பேக்கரிக்கு பின்னால் இவ்வளவு பெரிய சூழ்ச்சியா? | Tea Shop Hidden Truths & S",
+     "url": "https://www.youtube.com/watch?v=SiZ4dTuEw9I"
+    },
+    {
+     "channel": "Engineer malikai kadai",
+     "views": 186372,
+     "title": "Tea kadai tea | Tea business profit | tea kadai tips | hotel business profit | டீ கடை ஆரம்",
+     "url": "https://www.youtube.com/watch?v=VY1EwdaT8CI"
+    }
+   ],
+   "checked_on": "2026-11-15",
+   "source": "YouTube search via youtube_supply, 2026-11-15 (cache, cache)"
+  },
+  {
+   "id": "T3",
+   "query": "TVS family history tamil",
+   "entities": [
+    "tvs",
+    "டிவிஎஸ்",
+    "டி.வி.எஸ்"
+   ],
+   "verdict": "HOT",
+   "method": "youtube_supply",
+   "notes": [
+    "left out as English or Hindi channels shown in Tamil: CNBC-TV18, NDTV Profit"
+   ],
+   "numbers": {
+    "relevance": {
+     "n_longform_on_topic": 36,
+     "n_tamil": 26,
+     "tamil_channels": 25,
+     "median_views_tamil": 12423,
+     "max_views_tamil": 2466037,
+     "n_tamil_100k": 10
+    },
+    "this_year": {
+     "n_longform_on_topic": 31,
+     "n_tamil": 21,
+     "tamil_channels": 20,
+     "median_views_tamil": 40857,
+     "max_views_tamil": 900150,
+     "n_tamil_100k": 9
+    }
+   },
+   "angle_overlap_max": 0.33,
+   "angle_same_as_others": false,
+   "top_tamil": [
+    {
+     "channel": "News7 Tamil",
+     "views": 2466037,
+     "title": "டி.வி.சுந்தரம் ஐயங்காரின் கதை | TVS Success Story | TVS Motor Company",
+     "url": "https://www.youtube.com/watch?v=XiR3Hq0WrOQ"
+    },
+    {
+     "channel": "Polimer News",
+     "views": 900150,
+     "title": "வெடித்த TVS குடும்ப சர்ச்சை.. தந்தை-மகன் vs தாய்-மகள்.. வீதிக்கு வந்த பஞ்சாயத்து!",
+     "url": "https://www.youtube.com/watch?v=yawuSxIaiXY"
+    },
+    {
+     "channel": "Bisbo",
+     "views": 772676,
+     "title": "TVS மோதல்: தந்தை vs மகள் | 1911-ன் பேருந்து சேவையிலிருந்து ₹1.8 லட்சம் கோடி குடும்பப் போர்",
+     "url": "https://www.youtube.com/watch?v=Jap8Qkuoy3c"
+    },
+    {
+     "channel": "The Leader mindset",
+     "views": 391618,
+     "title": "😳 TVS Motor Success Story | How TVS Built a Global Two-Wheeler Empire | Business Case Stud",
+     "url": "https://www.youtube.com/watch?v=bBauMt1Tpcs"
+    },
+    {
+     "channel": "Sathiyam News",
+     "views": 342835,
+     "title": "100 வருட 'TVS' சாம்ராஜ்யம் உடைகிறதா..? குடும்பத்தில் வெடித்த 'பூகம்பம்'! முழு பின்னணி!",
+     "url": "https://www.youtube.com/watch?v=i9s2lAojV_E"
+    }
+   ],
+   "checked_on": "2026-11-15",
+   "source": "YouTube search via youtube_supply, 2026-11-15 (cache, cache)"
+  },
+  {
+   "id": "T4",
+   "query": "bank insurance mis selling tamil",
+   "entities": [
+    "insurance",
+    "இன்சூரன்ஸ்",
+    "காப்பீடு",
+    "bancassurance"
+   ],
+   "verdict": "CROWDED",
+   "method": "youtube_supply",
+   "notes": [
+    "left out as English or Hindi channels shown in Tamil: Mint"
+   ],
+   "numbers": {
+    "relevance": {
+     "n_longform_on_topic": 17,
+     "n_tamil": 4,
+     "tamil_channels": 4,
+     "median_views_tamil": 9135,
+     "max_views_tamil": 33838,
+     "n_tamil_100k": 0
+    },
+    "this_year": {
+     "n_longform_on_topic": 13,
+     "n_tamil": 5,
+     "tamil_channels": 5,
+     "median_views_tamil": 3069,
+     "max_views_tamil": 15202,
+     "n_tamil_100k": 0
+    }
+   },
+   "angle_overlap_max": 0.4,
+   "angle_same_as_others": false,
+   "top_tamil": [
+    {
+     "channel": "Smart And Foolish",
+     "views": 33838,
+     "title": "ICICI Prudential Life Insurance in Tamil",
+     "url": "https://www.youtube.com/watch?v=BJXLnqNjhh0"
+    },
+    {
+     "channel": "Chennai Trading Academy ",
+     "views": 15202,
+     "title": "Insurance Commission-ல் IRDAI அதிரடி! Banks & Policy Bazaar-க்கு Big Shock? | R Narayanan",
+     "url": "https://www.youtube.com/watch?v=Izd7uXj6qv4"
+    },
+    {
+     "channel": "Smart Investing Tamil",
+     "views": 3069,
+     "title": "IRDAI புதிய Insurance Distribution Rules வந்தால் என்ன நடக்கும்? PB Fintech ஏன் கடுமையாக fa",
+     "url": "https://www.youtube.com/watch?v=KiWHbBpDOjw"
+    },
+    {
+     "channel": "DV Tamil",
+     "views": 131,
+     "title": "🚨⚖️ RBI கடும் கட்டுப்பாடு: இனி தவறான இன்சூரன்ஸ் திட்டத்துடன் அவஸ்தை வேண்டாம்!  Mr.Krishnad",
+     "url": "https://www.youtube.com/watch?v=tNta3Yp7P08"
+    }
+   ],
+   "checked_on": "2026-11-15",
+   "source": "YouTube search via youtube_supply, 2026-11-15 (cache, cache)"
+  },
+  {
+   "id": "T5",
+   "query": "cinema theatre business tamil",
+   "entities": [
+    "theatre",
+    "theater",
+    "தியேட்டர்",
+    "cinema",
+    "ticket",
+    "popcorn"
+   ],
+   "verdict": "HOT",
+   "method": "youtube_supply",
+   "notes": [],
+   "numbers": {
+    "relevance": {
+     "n_longform_on_topic": 25,
+     "n_tamil": 16,
+     "tamil_channels": 16,
+     "median_views_tamil": 43394,
+     "max_views_tamil": 1055130,
+     "n_tamil_100k": 5
+    },
+    "this_year": {
+     "n_longform_on_topic": 8,
+     "n_tamil": 6,
+     "tamil_channels": 6,
+     "median_views_tamil": 2837,
+     "max_views_tamil": 1055130,
+     "n_tamil_100k": 2
+    }
+   },
+   "angle_overlap_max": 0.33,
+   "angle_same_as_others": false,
+   "top_tamil": [
+    {
+     "channel": "Business Ragasiyam",
+     "views": 1055130,
+     "title": "ஒரு Theatre ஓனர் மாதம் எவ்வளவு சம்பாதிக்கிறார்? 😱 | Theatre Business Profit Tamil",
+     "url": "https://www.youtube.com/watch?v=P5wla0iZk4I"
+    },
+    {
+     "channel": "Mano's Try",
+     "views": 731978,
+     "title": "😮Can we have a theater in our home too! Home Cinema Theatre Setup Cost | Mano's Try Tamil ",
+     "url": "https://www.youtube.com/watch?v=aZtqnuJqca0"
+    },
+    {
+     "channel": "Birlas Parvai",
+     "views": 410189,
+     "title": "Theatre Tour |Screen-ku Pinnadi Enna Irukkum? | Thamizh-la Mudhal Muraiyaga | Birlas parva",
+     "url": "https://www.youtube.com/watch?v=qU4DBGiurBE"
+    },
+    {
+     "channel": "IndiaGlitz Tamil",
+     "views": 255179,
+     "title": "தியேட்டருக்கு பின்னால் உள்ள ரகசியங்கள்: Kamala Theatre Owner Interview | Thalapathy Vijay",
+     "url": "https://www.youtube.com/watch?v=sl6w2XH9hC4"
+    },
+    {
+     "channel": "Boss Wallah (Tamil)",
+     "views": 118803,
+     "title": "How Movies Make a Profit | Cinema Finance in Tamil | GOAT Movie Collection in Tamil",
+     "url": "https://www.youtube.com/watch?v=csXCE9wAARo"
+    }
+   ],
+   "checked_on": "2026-11-15",
+   "source": "YouTube search via youtube_supply, 2026-11-15 (cache, cache)"
+  },
+  {
+   "id": "T6",
+   "query": "tata trust ownership tamil",
+   "entities": [
+    "tata",
+    "டாடா"
+   ],
+   "verdict": "HOT",
+   "method": "youtube_supply",
+   "notes": [
+    "left out as English or Hindi channels shown in Tamil: Business Casual, Business Today, NDTV Profit, Think School"
+   ],
+   "numbers": {
+    "relevance": {
+     "n_longform_on_topic": 31,
+     "n_tamil": 3,
+     "tamil_channels": 3,
+     "median_views_tamil": 8051,
+     "max_views_tamil": 27162,
+     "n_tamil_100k": 0
+    },
+    "this_year": {
+     "n_longform_on_topic": 26,
+     "n_tamil": 5,
+     "tamil_channels": 5,
+     "median_views_tamil": 27162,
+     "max_views_tamil": 226615,
+     "n_tamil_100k": 2
+    }
+   },
+   "angle_overlap_max": 0.5,
+   "angle_same_as_others": false,
+   "top_tamil": [
+    {
+     "channel": "Vikatan TV",
+     "views": 27162,
+     "title": "TATA Sons: விதி 118: டாடா தலைவரை தீர்மானிக்கும் `அந்த' சட்டம்? Decode",
+     "url": "https://www.youtube.com/watch?v=wi1lIITk8qY"
+    },
+    {
+     "channel": "ABP Nadu",
+     "views": 8051,
+     "title": "Nano Car History | சவால் விட்ட MARUTI..அடித்து துவைத்த TATA! NANO காரின் கதை | Ratan Tata",
+     "url": "https://www.youtube.com/watch?v=lcX8uPUh-oM"
+    },
+    {
+     "channel": "Nithikkarai",
+     "views": 332,
+     "title": "மீண்டும் தமிழ் மண்ணில் வளர்ந்த ஒருவருக்கு வாய்ப்பா? #tatasons #tatatrusts #tatagroups #rat",
+     "url": "https://www.youtube.com/watch?v=Ax5vJV93phU"
+    }
+   ],
+   "checked_on": "2026-11-15",
+   "source": "YouTube search via youtube_supply, 2026-11-15 (cache, cache)"
+  }
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "verdict": "fix",
+ "asks": [
+  {
+   "ask": "One skill that works in both Claude Code and Claude chat",
+   "met": "yes",
+   "where": "SKILL.md section 1 (5 modes), scripts/env_check.py; deliverables/channel_skills_master_2026-11-05.zip -> claude_ai_upload/nukeit-topic-finder.zip (36 files, one top folder, byte-identical to disk). I extracted the upload zip, blocked the network with a proxy and ran env_check, score_topics and make_page outside the repo: all exit 0"
+  },
+  {
+   "ask": "Topics based on our niche and content pillars (from the strategy HTMLs and chats)",
+   "met": "yes",
+   "where": "references/channel_card.md (niche, 4 pillars, 5-question filter, auto-reject), built from Strategy/nukeit/2026-11-11_growth-strategy and the founder page"
+  },
+  {
+   "ask": "All 3 routes: Tamil Nadu direct, India to Tamil, World to Tamil",
+   "met": "yes",
+   "where": "SKILL.md rule 3 and A5; tf_model.route_counts; the page's routes line (World to Tamil: nothing today, with the reason)"
+  },
+  {
+   "ask": "An ML prediction, in Code and in Chat, of whether a topic will trend and get views",
+   "met": "partly",
+   "where": "model/weights.json (v1.2), scripts/tf_model.py, references/model_card.md. Built, and it runs offline in Chat. The evidence says it is weak, and the page says so. But model_card.md shows only P's favourable tests (issue 1)"
+  },
+  {
+   "ask": "Learn from our own audience data later (retrain)",
+   "met": "yes",
+   "where": "scripts/retrain.py (follows audit 2's retrain block: same target, 38 features, standardised pull, lambda grid, 12-row guard, 30% cap, anchors, model/history/, Engaged views), scripts/log_tool.py, references/retrain_guide.md"
+  },
+  {
+   "ask": "For trending topics, predict whether they will still be hot after our 1 to 2 week production time",
+   "met": "partly",
+   "where": "references/timing_rules.md, tf_model.timing_call, the card's 'Still hot on publish day?' line. The Tata card's line uses a curve that is not a spike and was taken before the news (issue 2). Chat is always 'rough'"
+  },
+  {
+   "ask": "For timeless topics, judge with human and audience psychology",
+   "met": "yes",
+   "where": "references/scoring_rubric.md (12 drivers, P, 12 viewer values), references/audience_themes.md"
+  },
+  {
+   "ask": "Reply with the topic name, why it will work, the curiosity point, and how it lands with viewers",
+   "met": "yes",
+   "where": "scripts/make_page.py; R/channels/nukeit/briefs/topic_finder/2026-11-14_topics.html (each card has title, Why it will work, Curiosity point, What viewers get)"
+  },
+  {
+   "ask": "Go through NukeIt's transcripts and find what is missing",
+   "met": "yes",
+   "where": "Strategy/nukeit/2026-11-14_topic-finder-research/research/01_our_videos.md; channel_card.md section 9 (white space)"
+  },
+  {
+   "ask": "Check there is enough scope to tell the full story and keep the viewer watching",
+   "met": "yes",
+   "where": "scoring_rubric.md section 6 (sit test 14 of 21 or more, else the idea becomes a Short); the card's 'Enough for a long video?' line"
+  },
+  {
+   "ask": "Something in it for the viewer, and will they spend time on it",
+   "met": "yes",
+   "where": "scoring_rubric.md section 6 (values V1 to V12, a long video needs 3 or more including V1 or V2); the card's 'What viewers get' line"
+  },
+  {
+   "ask": "Deep research on audience psychology, the YouTube algorithm and practical production",
+   "met": "yes",
+   "where": "Strategy/nukeit/2026-11-14_topic-finder-research/research/02, 03, 04, 05"
+  },
+  {
+   "ask": "A multi-step ranking with a reason for each step",
+   "met": "yes",
+   "where": "tf_model.py (7 steps, verdict, order), scoring_rubric.md sections 1 and 2, the Details box on each card, 'Also checked'"
+  },
+  {
+   "ask": "Listen to the audience: YouTube (Tamil and international), Instagram Tamil comments, Reddit",
+   "met": "partly",
+   "where": "scripts/collect_comments.py (Tamil channels only), collect_signals.py (Reddit RSS) with a web search fallback, the Instagram cost plan with an ask first. International YouTube comments are not covered"
+  },
+  {
+   "ask": "Look at views, likes, shares and comments",
+   "met": "partly",
+   "where": "youtube_supply.py (views, outliers), collect_comments.py (comment likes). Public share counts do not exist, and the skill never says so"
+  },
+  {
+   "ask": "Check whether the topic is already saturated",
+   "met": "yes",
+   "where": "scripts/youtube_supply.py, references/saturation_check.md (the verdict order has a quirk, issue 9)"
+  },
+  {
+   "ask": "Be unbiased: check that the planned angle really has script scope",
+   "met": "yes",
+   "where": "angle_fresh and angle_clearly_new in saturation_check.md section 2; the sit test; the G3 data gate"
+  },
+  {
+   "ask": "A very short, simple page a 5 to 10 year old understands, in Indian English",
+   "met": "partly",
+   "where": "Today's page: about 2.9 screens at 390x844 but 3.10 at 375x812 (issue 5). Some jargon is still on the card face (issue 11)"
+  },
+  {
+   "ask": "All sources at the end",
+   "met": "yes",
+   "where": "One numbered sources list at the end of the page; every in-page #src anchor resolves. Two 'File in our repo' paths are wrong (issue 6)"
+  },
+  {
+   "ask": "HTML or PDF output",
+   "met": "yes",
+   "where": "make_page.py (HTML; --pdf through Playwright, not tested)"
+  },
+  {
+   "ask": "Test the skill",
+   "met": "partly",
+   "where": "selftest.py 106 of 106; a real run on 14 Nov 2026 that reproduces byte for byte. Not done: a real claude.ai upload, a real Python 3.11, and blind driver scores on the sample page (issue 3)"
+  }
+ ],
+ "issues": [
+  {
+   "severity": "medium",
+   "issue": "The ML write-up for the psychology score P (the score that sorts every page) reports only its favourable tests. It leaves out the newer-video results, where P did worse than S2.",
+   "evidence": "m5_v12.md section 4 has three facts the skill never mentions. On the newest 173 videos, P picks the better of two 46 times in 100 (time split pairs 0.462, below a coin), and its 2x AUC within channel is 0.464. On newer business videos, LCO-time P pairs are 0.452. Also from m5_v12.md section 5: on newer videos S2's top-fifth lifts were 1.98 and 1.83, against P's 1.25 and 1.25. model_card.md line 14 says only 'Its top fifth beat chance'. Line 30 gives only the LCO whole-range number (52 in 100). Line 3 says 'The psychology score helps most at the top'. scoring_rubric.md section 8 says P's top fifth was 'the only top group that beat chance in testing'. The dossier README says the same.",
+   "fix": "Add one EVIDENCE bullet to model_card.md section 3: 'On the newest videos, P ranked ideas worse than a coin (46 in 100 pairs; 45 in 100 on newer business videos). S2's top fifth did better than P's there (lift 1.98 and 1.83 against 1.25 and 1.25), but none of these is significant.' In model_card.md section 1, scoring_rubric.md section 8 and the dossier README, change 'beat chance in testing' to 'passed our pre-set upside rule on business channels (leave-channel-out); on newer videos the evidence is mixed'. No logic change is needed: lead decision 3 still stands."
+  },
+  {
+   "severity": "medium",
+   "issue": "The Tata card's 'Still hot on publish day?' line quotes the past-trend table for a curve that is not a trend. The curve also stops before the news peg.",
+   "evidence": "candidates.json T4 timing has peak_over_baseline 1.88 and wiki_peak_views 1275, with the peak on 29 Oct. Its own signal note says 'the 14 Nov remark is not in the curve yet', but measured is true. At 1.88x baseline, the article's normal traffic (about 680 a day) is already above a tenth of the peak, so 'still wanted' is true by default. The 03 tables were learned only on spikes of 5,000 or more views a day. Yet the card says 'Nearly all trends like this still had a tenth of their peak interest 2 weeks later'. tf_model.timing_call (around lines 766 to 790) checks only the floor before reusing the table sentence. The HOOK ONLY decision is right; the sentence is not.",
+   "fix": "In tf_model.timing_call, when floor_ok is False or peak_over_baseline is under 3, do not quote the table. Use: 'Too small to read as a trend: Wikipedia views are near normal (peak 1,275 a day, about 2x usual), so we treat it as timeless and use the news only as the hook.' Add to SKILL.md A7: if the curve's peak date is before peg_date, set measured false, or measure again 2 days later (Job E). Add a selftest case. Rerun today's score_topics and make_page."
+  },
+  {
+   "severity": "medium",
+   "issue": "Today's sample page breaks the skill's own rule A10. P was not scored blind, so the GO verdicts, the card order and the 'P 55 or more' gate rest on inflated scores. The calibration has never been run.",
+   "evidence": "The fix report admits that today's drivers were not re-scored blind and that calibrate_scorer.py was never run. prediction_log.csv for Tata shows p_score 79.67, p_centred 29.2 and p_top_fifth True. The top-fifth line sits at +10.1 above our typical 50.5, and the blind scores of our own 15 videos top out at 71.7. All 7 passing ideas score P 70 to 80, so the 55 gate decides nothing. model_card.md section 3 says that until a calibration is run, 'P sorts today's ideas against each other and nothing more'. But verdict_from_steps still uses P 55 or more (pass) and under 40 (drop).",
+   "fix": "(a) Have a fresh agent that has not seen the research or model/anchor_calibration.csv score D1 to D12 for T1 to T10 from the title and one-line angle only. Write those scores into candidates.json and keep the research facts in each driver's 'why'. Rerun score_topics.py and make_page.py, then rebuild the zip. (b) Have a second fresh agent run calibrate_scorer.py --titles and --scores, and save scorer_offsets.json. (c) Until (b) exists, make the Step 7 bands report-only, or state in scoring_rubric.md section 8 that the 55 and 40 bands are uncalibrated for Claude's scores."
+  },
+  {
+   "severity": "medium",
+   "issue": "The research dossier's example page is stale. It still shows the unsupported 'Top fifth for us' claim that fix round 1 removed, and the README links it as 'What the user gets'.",
+   "evidence": "Strategy/nukeit/2026-11-14_topic-finder-research/example_topics_page_2026-11-14.html (built 23:41, before the fix) line 98 reads: 'Top fifth for us: yes. This score sorts the passing topics, because its top ideas beat chance in testing...'. It also still has 'Sit test', 'agent 3' and an old routes line. Its text differs from the page the current make_page.py builds from assets/candidates_example.json (I compared them). The dossier README lines 13 and 27 point to it.",
+   "fix": "Run make_page.py on assets/candidates_example.json into a temp --out-dir, using --run-date 2026-11-14, and copy the output over example_topics_page_2026-11-14.html. Optionally, add a README row linking the real run page channels/nukeit/briefs/topic_finder/2026-11-14_topics.html."
+  },
+  {
+   "severity": "low",
+   "issue": "By the skill's own 375 px test, the page runs longer than 3 phone screens before the sources. The fixer's 2.98 figure came from a mixed measurement.",
+   "evidence": "Headless Chrome (my measure.py): at true 390x844 content, 2.92 screens; at 375x812, 3.10; at 360x800, 3.27. The fixer's frame was 390 px wide, but the scrollbar left 375 px of content, and they divided by 844. SKILL.md A13 says 'phone width (375 px)... must fit in 3 phone screens'.",
+   "fix": "Name the test phone in SKILL.md A13 and the validator (for example 390x844, or 360x800 for common Indian Android phones), and measure without a scrollbar. If 375x812 must pass, trim the card face: shorten the 'Still hot' tail ('Rough: day 15...' goes to Details) and the scope lines."
+  },
+  {
+   "severity": "low",
+   "issue": "Two source entries on the page point to a repo file that does not exist. The timing source also advertises a test result that does not belong to the tables used today.",
+   "evidence": "Sources [3] and [4] say 'File in our repo: model/weights.json', but there is no such path at the repo root; the file is .claude/skills/nukeit-topic-finder/model/weights.json. Source [3] says the day-2 share was right 84 times in 100. But today's calls used lookup_spot_day (Tata) and rising_by_type (A2B). In 03_trend_timing.md lines 96 to 97, only the type-only table (AUC 0.75) and the day-2 table (AUC 0.84) were tested out of time.",
+   "fix": "In make_page.py, print skill files with the .claude/skills/nukeit-topic-finder/ prefix. Make the timing source text name the table used and its own test result, for example: 'lookup table, not tested on later months' or 'type table, AUC 0.75 on later months'."
+  },
+  {
+   "severity": "low",
+   "issue": "Today's run did not consider any Shorts, even though Shorts are the default, and the page says nothing about them.",
+   "evidence": "All 10 candidates in 2026-11-14/candidates.json are long. SKILL.md section 2 says 'Long or Shorts (default both)', and lane (c) in A5 includes Shorts. The page has no Shorts section and no 'no Shorts today' line. There is also no P2 (marketing psychology) idea, which channel_card.md calls our main Shorts lane.",
+   "fix": "In make_page.py, print 'Shorts: none today (<reason>)' when Job A asked for both formats and no Short passed. Add Short ideas to A5's minimum, for example at least 3 Short or P2 ideas."
+  },
+  {
+   "severity": "low",
+   "issue": "Rule A12 (3 independent checks, at least one primary source) was not met for 2 of the 3 GO headline numbers on the sample page.",
+   "evidence": "Tata's 66%: The Federal, Business Today and Upstox were read; Tata Trusts is listed as 'to read during research'. Theatre's \u20b9298 and \u20b9153 (Q2): only secondary sources; the Q2 primary transcript says 'the fetch timed out on 15 Nov, read it during research'.",
+   "fix": "Read the Tata Sons annual report shareholding (or a Tata Trusts filing) and the PVR INOX Q2 FY27 presentation or transcript. Add them as sources and rerun A11 and A13."
+  },
+  {
+   "severity": "low",
+   "issue": "The saturation verdict checks OPEN GAP on the relevance search alone. A topic with 2 Tamil videos over 1 lakh this year is then shown as an 'open gap'.",
+   "evidence": "In supply.json, T6 (Tata) has relevance n_tamil 3, so the verdict is OPEN GAP, while this_year has n_tamil 5, n_tamil_100k 2 and a best of 2,26,615. The page shows 'OPEN GAP' right next to '2 over 1 lakh'.",
+   "fix": "In tf_model.saturation_verdict, require 3 or fewer Tamil videos in both searches for OPEN GAP; otherwise fall through to HOT or CROWDED. Note the change in saturation_check.md section 1 as JUDGMENT and add a selftest case."
+  },
+  {
+   "severity": "low",
+   "issue": "Two small data problems: one network call has no cache, and the prediction log loses the scorer offsets.",
+   "evidence": "youtube_supply.outlier_check (lines 257 to 317) never reads a cache, while the house rule asks for a cache on every network call. score_topics.py writes raw D1 to D12 and only 'yes' in scorer_offsets. retrain.py line 466 rebuilds features with tm.build_features(cand, weights) and no offsets, so after a calibration the retrain would mix scales.",
+   "fix": "Cache outlier results for 24 hours by video id. Write the offset values (JSON) to the log, and in retrain.py pass them to build_features for each row."
+  },
+  {
+   "severity": "low",
+   "issue": "Some jargon on the card face would lose a 10-year-old.",
+   "evidence": "From today's page: 'Rough: day 15 is outside our tables', 'Wikipedia peak 1,275 a day, under 5,000', '10+ filed numbers', 'TN's slice of Titan', 'revenue needs MCA filings', 'TIDCO's 27.88%'.",
+   "fix": "Move table and floor details into Details. Add plain swaps to plain_words.md ('company filings' for 'MCA filings', 'Tamil Nadu' for 'TN', 'Tamil Nadu government's company' for 'TIDCO') and have make_page.py or the validator flag the jargon list."
+  },
+  {
+   "severity": "low",
+   "issue": "Two of the user's listening asks are not covered or explained: international YouTube comments and share counts.",
+   "evidence": "The user asked to read 'international YouTube or Tamil YouTubes' and to analyse 'shares, likes, and views'. collect_comments.py reads only NukeIt and 7 Tamil channels. Searching references and SKILL.md for 'shares' finds nothing that explains share counts are not public (they exist only in YouTube Studio).",
+   "fix": "For R3 World to Tamil ideas, add an optional --video-ids recipe in signal_recipes.md to read comments on 1 or 2 English explainer videos of the same story. Add one line to audience_themes.md: public share counts do not exist; we use views, likes and comment requests, and our own shares come from the Studio export at retrain."
+  },
+  {
+   "severity": "low",
+   "issue": "scored.json saves the absolute local path of the run, which includes the Windows user name, into the repo.",
+   "evidence": "channels/nukeit/research/topic_finder/2026-11-14/scored.json has 'candidates_file': '<home>\\\\AppData\\\\Local\\\\Temp\\\\...'",
+   "fix": "In score_topics.py, store the path relative to the repo or output folder (or just the file name), then rescore."
+  },
+  {
+   "severity": "low",
+   "issue": "The upload checker passes even when other skills would fail upload, and 6 other skills still fail the upload rules.",
+   "evidence": "validate_skills.py with no arguments printed 'validate_skills: 10 skill(s), 7 error(s)' and exited 0. epaphra-script, kallaway-research, kallaway-script, nukeit-script, thinkschool-research and thinkschool-script fail (bad YAML, or description over 1,024 characters). This is not nukeit-topic-finder's fault, but the master zip ships them.",
+   "fix": "Lead's call: either fix those 6 frontmatters, or have build_zip.py run validate_skills.py --strict and refuse to zip a failing skill."
+  }
+ ],
+ "summary": "Review round 2, 15 Nov 2026. I ran no git command that changes anything, and I added no history entries, memory notes or chat copies.\n\n**Verdict: fix.** No high issues are left, but 4 medium issues remain.\n\n**What I checked, with results:**\n- **selftest.py:** 106 of 106 passed, exit 0.\n- **validate_skills.py nukeit-topic-finder:** OK, one warning (the description is 1,006 characters, under the 1,024 limit). The full run reports 7 errors in 6 other skills and still exits 0.\n- **Frontmatter:** parses with PyYAML. Keys are name, description, compatibility and metadata, all allowed. compatibility is 306 characters. The description has no angle brackets.\n- **Upload zip:** the inner zip claude_ai_upload/nukeit-topic-finder.zip has 36 files under one top folder, byte-identical to disk. SKILL.md is 190 lines.\n- **Python 3.11:** all 12 scripts pass ast.parse with feature_version (3, 11). fstring311_check exits 0. Only standard library imports at top level; playwright is imported only inside a try block. No 3.12-only functions are used. Every urlopen and yt-dlp subprocess has a timeout.\n- **Chat with no network:** I extracted the upload zip, blocked the network with a dead proxy and ran from outside the repo. env_check, score_topics on the example and make_page all exit 0.\n- **Today's run:** rescored in a temp copy, exit 0. The page came out byte-identical; scored.json differs only by its absolute path.\n- **Links and style:** every #src anchor resolves. Two 'File in our repo' paths do not exist. Markdown links in the skill are all fine. No dashes, emojis or certainty words in the skill or on the page.\n- **Page length (headless Chrome):** 2.92 screens before the sources at 390x844, 3.10 at 375x812, 3.27 at 360x800.\n- **Instagram plan:** prints the 0.46 USD question and starts nothing. Reddit is capped at 4 calls 20 s apart; YouTube at 12 requests a day; comments at 12 videos with pauses, a cache and a stop at the first block.\n- **Repo registration:** the registry, CLAUDE.md, MASTER_GUIDE, Strategy README, BACKLOG and .gitignore entries are present, and the dossier exists.\n\n**Medium issues:**\n1. **One-sided P evidence.** model_card.md, scoring_rubric.md and the dossier README report only P's favourable tests. On the newest videos P ranked worse than a coin (pairs 0.46), and S2's top fifth beat P's (1.98 and 1.83 against 1.25 and 1.25). Source: m5_v12.md.\n2. **Tata 'still hot' line.** It quotes the past-trend table ('nearly all trends like this') for a Wikipedia curve that is only 1.88x its normal level. The curve also stops before the 14 Nov news, yet it is marked measured.\n3. **Sample page not blind-scored.** Rule A10 was skipped and the calibration was never run. So the GO verdicts, the card order and the P 55 gate rest on inflated scores (all 7 passing ideas sit at P 70 to 80).\n4. **Stale dossier example page.** It still says 'Top fifth for us: yes... beat chance', the claim fix round 1 removed, and the README links it as 'What the user gets'.\n\n**Verified fixes from round 1:**\n- The routes line, the same-day signals merge, the reworded still-hot lines, the film rule, the Instagram cost cap, the English-channel filter, --run-date, the route swap, the theatre and Tata wording, Chat's 'rough' hold, the plain-word labels and the run-to-run page reproducibility all work.\n- The retrain follows audit 2's block.\n- The theatre requests do exist in comments.json.\n\n**Still open, not tested by me:** a real claude.ai upload, a real Python 3.11, --pdf, dark mode, and any live YouTube, Reddit or Wikipedia calls.\n\n**Files:** I changed nothing in the skill or the repo. My review files are in <work folder>/tests/review2/:\n- progress.txt\n- selftest_out.txt, validate_out.txt, validate_all_out.txt\n- page_text.txt, example_page_text.txt\n- zipcheck.py, codecheck.py, measure.py\n- measure/phone_2600.png\n- chat_sim/ (the offline Chat run)\n- rerun/ (the rescore of today's run)"
+}

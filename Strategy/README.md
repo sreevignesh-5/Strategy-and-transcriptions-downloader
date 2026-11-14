@@ -50,6 +50,7 @@ All our strategy work lives here. When we do strategy work, **only this folder g
 | Date | Scope | Strategy | Status | Folder |
 |---|---|---|---|---|
 | 2026-11-11 | nukeit | Growth plan from start to end (YOU vs DELEGATE actions) and competitor map (17 Tamil + 10 English channels). Short founder version added on 14 Nov 2026 (`NukeIt_6_Month_Strategy.html`) | Current | [`nukeit/2026-11-11_growth-strategy/`](nukeit/2026-11-11_growth-strategy/) |
+| 2026-11-14 | nukeit | Topic finder research: our videos decoded, viewer psychology, trend timing, audience listening, the prediction model (v1.2, two audits) and the build plan behind the `nukeit-topic-finder` skill | Current | [`nukeit/2026-11-14_topic-finder-research/`](nukeit/2026-11-14_topic-finder-research/) |
 
 ## Earlier strategy work (made before this folder existed)
 

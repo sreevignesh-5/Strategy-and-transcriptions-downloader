@@ -18,12 +18,12 @@ This is everything from our content-strategy work, saved in one place:
 | [`Operations/`](Operations) | Execution and operational plans that carry out a strategy (empty until needed; rules and template inside) |
 | [`Automations/`](Automations) | Content automations, run from here (empty until needed; rules, template and the repo-finding helper inside) |
 | [`docs/`](docs) | [Master guide](docs/MASTER_GUIDE.md), [starter prompts](docs/STARTER_PROMPTS.md), [project history](docs/PROJECT_HISTORY.md), [stats](docs/STATS.md), [file inventory](docs/DATA_INVENTORY.md), Claude's memory notes |
-| [`channels/nukeit/briefs/`](channels/nukeit/briefs) | Long-form topic brief (6 picks) and reels topic brief (6 picks), as HTML pages. Older versions are in `archive/` |
+| [`channels/nukeit/briefs/`](channels/nukeit/briefs) | Long-form topic brief (6 picks) and reels topic brief (6 picks), as HTML pages. Older versions are in `archive/`. The topic finder skill's pages are in `topic_finder/` (first run: 14 Nov 2026) |
 | [`channels/nukeit/playbook/`](channels/nukeit/playbook) | The decoded NukeIt scripting playbook: hooks, curiosity, payoff, CTA, a 24-point checklist |
 | [`channels/nukeit/scripts/reels/`](channels/nukeit/scripts/reels) | Reel scripts: Reel 1 Anirudh/Hukum (final, plus PDF) and Reel 2 Zoho (draft) |
 | [`channels/nukeit/transcripts/`](channels/nukeit/transcripts) | 12 long-form transcripts (Tanglish and raw Tamil-script Whisper; the 13th video is a quiz with no speech to transcribe) plus all 68 reel transcripts |
 | [`channels/nukeit/data/`](channels/nukeit/data) | Views, likes, comments and dates for long-form videos, Shorts and reels |
-| [`channels/nukeit/research/`](channels/nukeit/research) | Fact-check logs behind the reels AND long-form briefs (with a DO NOT SAY list), the topic backlog, the reels decode, the original source documents (`source_documents/`) and the small scripts that worked out the numbers (`analysis_scripts/`) |
+| [`channels/nukeit/research/`](channels/nukeit/research) | Fact-check logs behind the reels AND long-form briefs (with a DO NOT SAY list), the topic backlog, the reels decode, the original source documents (`source_documents/`) and the small scripts that worked out the numbers (`analysis_scripts/`). The topic finder's runs and prediction log are in `topic_finder/` |
 | [`channels/nukeit/source_files/`](channels/nukeit/source_files) | The original PDFs and HTML copies from the Downloads folder |
 | [`channels/thinkschool/`](channels/thinkschool) | Think School analysis, 199 transcripts, per-batch notes, and the "Case Study Machine" page (`research_engine/`) |
 | [`other/`](other) | One-off items, such as the Instagram reel `DeLw2M6mx8n` transcript |

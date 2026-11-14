@@ -1,15 +1,17 @@
 #!/usr/bin/env python3
 """Build the one-download zip of all channel skills (master round 5).
 
-usage: python3 docs/skill_build_log/master_v2/build_zip.py
+usage: python3 docs/skill_build_log/master_v2/build_zip.py [--strict]
 Writes deliverables/<zip_name>.zip (name fixed in channels/skills_registry.json). Run build_snapshots.py first.
+Before writing, it runs validate_skills.py on every skill and prints every problem; --strict stops the build on an error.
 """
-import os, io, json, zipfile
+import os, io, json, sys, zipfile
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..'))
 S = os.path.join(ROOT, '.claude', 'skills')
 REG = json.load(open(os.path.join(ROOT, 'channels', 'skills_registry.json'), encoding='utf-8'))
-# Registry-driven (9 Nov 2026): the brain, then every registered channel's research and script skill.
-SKILLS = [REG['brain']] + [x for ch in REG['channels'] for x in (ch['research'], ch['script'])]
+# Registry-driven (9 Nov 2026): the brain, then every registered channel's research, script and extra skills
+# (extra_skills added 14 Nov 2026 for nukeit-topic-finder).
+SKILLS = [REG['brain']] + [x for ch in REG['channels'] for x in (ch['research'], ch['script'], *ch.get('extra_skills', []))]
 TOP = REG['zip_name']          # fixed name: the user wants the same zip name every time
 SKIP = ('__pycache__', '.DS_Store')
 
@@ -36,6 +38,14 @@ def skill_zip(name):
             add(z, f, os.path.join(name, os.path.relpath(f, os.path.join(S, name))))
     return buf.getvalue()
 
+
+# Check every skill before zipping (14 Nov 2026): claude.ai upload rules, Python 3.11 syntax, standard library only.
+# It warns by default, so today's skills still build; --strict stops on any error.
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import validate_skills  # noqa: E402
+n_err = validate_skills.report(S, SKILLS)
+if n_err and '--strict' in sys.argv:
+    raise SystemExit(f'validate_skills: {n_err} error(s); not writing the zip (--strict)')
 
 out_dir = os.path.join(ROOT, 'deliverables')
 os.makedirs(out_dir, exist_ok=True)

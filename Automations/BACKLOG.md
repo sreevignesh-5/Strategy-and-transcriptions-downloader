@@ -26,7 +26,7 @@
 | 4 | Posting checks | 15 | Full | The morning robot checks every new upload: language set to Tamil, chapters, a link to the previous episode, sources in the description. If anything is missing, your phone buzzes. | Free |
 | 5 | Weekly slot check | 24 | Full | The robot checks whether the week's long video went live by the fixed slot (proposed: Friday 6 PM IST). If not, an alert goes out. | Free |
 | 6 | File organiser | 23 | Full | Claude Code in this repo: say "save this", and CLAUDE.md's folder rules decide where it goes, update the index and push. Already works today; nothing to build. | Free |
-| 7 | **Trend scan, pillar-only** | 4 | Half | A scheduled Claude task every morning. Strict rules below. | Free with the Claude plan |
+| 7 | **Trend scan, pillar-only** | 4 | Half | A scheduled Claude task every morning. Strict rules below. Engine: the `nukeit-topic-finder` skill (built 14 Nov 2026, `.claude/skills/nukeit-topic-finder/`); the scheduled task itself is still not built. | Free with the Claude plan |
 | 8 | Platform changes note | 6 | Half | A Claude task once a month reads YouTube's official blog and Help pages and writes "what changed, what we should do". | Free with the Claude plan |
 | 9 | Monthly results note | 18 | Half | Once a month, Claude reads the robot's data files and writes "what worked, what didn't, 3 suggestions". The strategist decides. | Free with the Claude plan |
 | 10 | Calendar helper | 2 | Half | Claude turns approved topics into the content calendar and reminds people of deadlines. Topics are approved by the strategist. | Free with the Claude plan |

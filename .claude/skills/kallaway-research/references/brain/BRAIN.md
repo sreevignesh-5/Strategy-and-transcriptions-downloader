@@ -1,4 +1,4 @@
-<!-- Copy of .claude/skills/channel-strategy-brain/SKILL.md (2026-11-10), bundled so this skill carries the brain. Paths like references/... and scripts/... are relative to this brain folder. The live brain skill wins when present. -->
+<!-- Copy of .claude/skills/channel-strategy-brain/SKILL.md (2026-11-15), bundled so this skill carries the brain. Paths like references/... and scripts/... are relative to this brain folder. The live brain skill wins when present. -->
 # Channel strategy brain
 
 **In one line:** give it a channel; it reads every video, proves with numbers what worked and what people are willing to watch, explains it simply, and then builds three things for that channel: a mission page, a research skill and a script skill.

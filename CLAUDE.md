@@ -42,7 +42,7 @@ This is the cloud home of one person's content-strategy work, so the work surviv
    - **YouTube captions** (`tools/youtube_captions/`): fast and cloud-friendly, for channels that have captions.
    - **Tanglish Whisper pipeline** (`tools/tanglish_whisper/`): accurate speech-to-text for Tamil/Tanglish videos.
    - **Single video or reel transcriber** (`tools/transcribe_skill/`): one URL at a time, any language (YouTube, Instagram and more). To use it as a Claude skill on a new computer, copy the folder to `~/.claude/skills/transcribe/`.
-4. **Channel skills** (`.claude/skills/`, built 5 Nov 2026; they load automatically when this folder is opened in Claude Code): `nukeit-research` + `nukeit-script`, `epaphra-research` + `epaphra-script`, `thinkschool-research` + `thinkschool-script` (v3), `kallaway-research` + `kallaway-script` (added 10 Nov 2026; Kallaway Marketing's English method, scripts written in Tanglish for the user's own channel), and `channel-strategy-brain` (decodes any new channel and builds its skills and mission page). Use them for every topic, research and script job for these channels.
+4. **Channel skills** (`.claude/skills/`, built 5 Nov 2026; they load automatically when this folder is opened in Claude Code): `nukeit-research` + `nukeit-script`, `epaphra-research` + `epaphra-script`, `thinkschool-research` + `thinkschool-script` (v3), `kallaway-research` + `kallaway-script` (added 10 Nov 2026; Kallaway Marketing's English method, scripts written in Tanglish for the user's own channel), and `channel-strategy-brain` (decodes any new channel and builds its skills and mission page). `nukeit-topic-finder` (added 14 Nov 2026) finds and ranks NukeIt topics on 3 routes, predicts if a trend lasts to publish day, logs every prediction and retrains on our YouTube Studio exports; runs are saved in `channels/nukeit/research/topic_finder/` and pages in `channels/nukeit/briefs/topic_finder/`. Use them for every topic, research and script job for these channels.
 
 The user is not technical and does not use Git. **You (Claude) handle all Git and setup work for them**, explain things in very simple words, and guide them step by step.
 
@@ -97,6 +97,7 @@ These import lines load the notes into every session, even when auto-memory is o
 @docs/claude_memory/thinkschool-research.md
 @docs/claude_memory/repo-folders.md
 @docs/claude_memory/strategist-role.md
+@docs/claude_memory/nukeit-topic-finder.md
 
 ## 3. How the user wants work delivered (learned from their corrections)
 

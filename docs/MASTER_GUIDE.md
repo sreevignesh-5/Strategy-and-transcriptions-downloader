@@ -103,6 +103,7 @@ Strategy-and-transcriptions-downloader/
 ├── deliverables/          channel_skills_master_2026-11-05.zip: all 7 skills in one download (with install README)
 ├── docs/NEW_CHANNEL_PIPELINE.md   new channel: transcripts to finished skills (one prompt: STARTER_PROMPTS Prompt 15)
 ├── channels/skills_registry.json  every channel and its skills (the build tools read it)
+├── .claude/skills/nukeit-topic-finder/  topic finder skill: ranked topics page, prediction log, retrain (research: Strategy/nukeit/2026-11-14_topic-finder-research/)
 ├── tools/new_channel_skills.py    starts a new channel's skills; tools/skill_kit/ holds the shared skill tools
 ├── channels/              one folder per channel (transcripts, briefs, scripts, data, decodes)
 │   ├── nukeit/

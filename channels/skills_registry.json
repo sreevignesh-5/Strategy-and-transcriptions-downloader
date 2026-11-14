@@ -20,6 +20,9 @@
    "folder": "channels/nukeit",
    "research": "nukeit-research",
    "script": "nukeit-script",
+   "extra_skills": [
+    "nukeit-topic-finder"
+   ],
    "mission_page": "channels/nukeit/playbook/nukeit_mission_page.html",
    "example_dossier": "channels/nukeit/research/dossiers/2026-11-05_csk-without-dhoni",
    "example_tag": "nukeit_csk",
@@ -28,7 +31,8 @@
     "channels/nukeit/scripts/reels/drafts/Reel_CSK_Dhoni_TEST_DRAFT.md"
    ],
    "snapshot_recipes": [
-    "nukeit_memory"
+    "nukeit_memory",
+    "nukeit_topic_memory"
    ],
    "copy_files": [
     {

@@ -5,3 +5,4 @@
 - [Think School research](thinkschool-research.md) - 199 Think School transcripts + analysis, which file to start with, the research-engine goal, missing #164
 - [Repo folders](repo-folders.md) - Strategy/ (all strategy, only it grows), Operations/ (execution plans), Automations/ (content automations, repo_context.py); repo must work under any owner or name
 - [Strategist role](strategist-role.md) - user's Clause 4 duties + time split (Operations/general/...); automations planned only in Automations/BACKLOG.md, build when asked; trend scan pillar-only or "No topic for today"; documents for Prabha = 3 short conversational pages (strategy, Sree's actions, team actions)
+- [NukeIt topic finder](nukeit-topic-finder.md) - the nukeit-topic-finder skill (14 to 15 Nov 2026): 3 routes, 7 ranking steps, where runs and pages are saved, honest model result, retrain after 12 logged videos, open gaps

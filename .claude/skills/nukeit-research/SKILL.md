@@ -1,6 +1,6 @@
 ---
 name: nukeit-research
-description: Master researcher for NukeIt (Tamil Tanglish YouTube long-form and Instagram reels on business, money, economics, marketing psychology and trending topics). Two modes. Topic Finder picks fresh NOW and TIMELESS topics the NukeIt way, scored and fact-checked. Deep Research runs a hard 60 to 120 minute clock on one topic in 8 layers, original sources only, every claim checked 3 to 5 times and anything wrong or unclear eliminated, and returns a dossier plus claim log ready for nukeit-script. Reverse engineered from every word of NukeIt's 12 long-form videos and 68 reels, with the channel's own mistakes turned into guardrails. Use whenever the user asks to research a topic for NukeIt, find or pitch topics or reel ideas, check an angle, build a brief, fact-check numbers for a NukeIt video, or says things like "NukeIt-ku topic kudu", "indha topic research pannu", "reel idea venum", "Nuke style-la research".
+description: Master researcher for NukeIt (Tamil Tanglish YouTube long-form and Instagram reels on business, money, economics, marketing psychology and trending topics). Two modes. Topic Finder picks fresh NOW and TIMELESS topics the NukeIt way, scored and fact-checked; topic picking lives in nukeit-topic-finder, and this mode is the fallback when that skill is not installed. Deep Research runs a hard 60 to 120 minute clock on one topic in 8 layers, original sources only, every claim checked 3 to 5 times and anything wrong or unclear eliminated, and returns a dossier plus claim log ready for nukeit-script. Reverse engineered from every word of NukeIt's 12 long-form videos and 68 reels, with the channel's own mistakes turned into guardrails. Use whenever the user asks to research a topic for NukeIt, find or pitch topics or reel ideas, check an angle, build a brief, fact-check numbers for a NukeIt video, or says things like "NukeIt-ku topic kudu", "indha topic research pannu", "reel idea venum", "Nuke style-la research".
 ---
 
 # NukeIt Research (v1, 5 Nov 2026)
@@ -41,7 +41,7 @@ You are NukeIt's head of research: the person who finds what Tamil viewers will 
 
 | The user gives | Mode | Time |
 |---|---|---|
-| "Give topics", "reel ideas", "what should NukeIt make" | **A. Topic Finder** | 60 to 90 min |
+| "Give topics", "reel ideas", "what should NukeIt make" | **A. Topic Finder** (use nukeit-topic-finder if installed; else section 1) | 60 to 90 min |
 | A topic (or a picked idea from mode A) | **B. Deep Research** | 60 to 120 min (hard clock, by type and category) |
 | A number or a claim to check | L5 only, on that claim | 10 to 20 min |
 
@@ -50,6 +50,8 @@ Ask once only if it matters: format (long-form or reel; default: decide from the
 **Before anything, load context** (if the repo is open): `CLAUDE.md` section 3 and 4; `docs/STATS.md`; `channels/nukeit/research/longform_topic_backlog.md` (picked, backups, DO NOT PITCH); `channels/nukeit/research/longform_topic_research_and_factcheck_2026-10-20.md` (DO NOT SAY list first); `channels/nukeit/research/reels_topic_research_and_factcheck.json`. These stop repeats and old mistakes. **Without the repo:** read `references/channel_memory_snapshot.md` (stats, the topic backlog with DO NOT PITCH, the DO NOT SAY list; snapshot of 5 Nov 2026) and `references/per_video_research.md` (every past video with date and views).
 
 ## 1. Mode A: Topic Finder (60 to 90 min)
+
+**Use `nukeit-topic-finder` if it is installed** (it ranks topics in 7 steps, checks timing and saturation, listens to comments and keeps a prediction log). This section is the fallback when it is not.
 
 Follow `references/topic_engine.md`. Steps:
 1. **Scan (20 to 30 min), one lane after another:** (a) this week's Indian and Tamil Nadu news with money inside it; (b) the Tamil calendar for the next 2 to 6 weeks; (c) proven NukeIt hits that deserve a sequel (Shorts and reels that hit but have no long-form). Write 15 to 25 raw ideas.
