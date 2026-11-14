@@ -45,6 +45,18 @@ This is everything from our content-strategy work, saved in one place:
 4. **Memory:** if it changes how we work, update the note in [`docs/claude_memory/`](docs/claude_memory) (`repo-folders.md`, `strategist-role.md` or a new one) and the local memory copy.
 5. **Save:** refresh the chat copy (`python tools/export_chat.py`), then commit and push.
 
+## Live pages for Prabha (published 14 Nov 2026)
+
+| Page | Link | Source file |
+|---|---|---|
+| 6-month strategy | https://claude.ai/artifact/1oqyuy9eyTapvXTGTRKh5B | [`NukeIt_6_Month_Strategy.html`](Strategy/nukeit/2026-11-11_growth-strategy/NukeIt_6_Month_Strategy.html) |
+| Sree's action points | https://claude.ai/artifact/JabmQMN39RhK29UstXYbej | [`NukeIt_Sree_Action_Points.html`](Operations/nukeit/2026-11-14_six-month-action-points/NukeIt_Sree_Action_Points.html) |
+| Team action points | https://claude.ai/artifact/BRuNVNx4ZK2Fe9YEYjJRei | [`NukeIt_Team_Action_Points.html`](Operations/nukeit/2026-11-14_six-month-action-points/NukeIt_Team_Action_Points.html) |
+
+- The links are private. Prabha can open a page only after it is shared from that page's Share menu.
+- They belong to the Claude account that published them on 14 Nov 2026. Another account cannot update them: it edits the HTML in the repo and publishes new links.
+- The HTML in the repo is the source of truth.
+
 ## Live pages (links from the old Claude account)
 
 - Long-form brief: https://claude.ai/artifact/3SnHc6sWvrtTCShXUDquBR

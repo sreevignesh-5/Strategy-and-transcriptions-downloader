@@ -220,6 +220,7 @@ These import lines load the notes into every session, even when auto-memory is o
 
 ### Published pages (claude.ai artifacts)
 - The links in README "Live pages" belong to the ORIGINAL Claude account: long-form `https://claude.ai/artifact/3SnHc6sWvrtTCShXUDquBR` and reels `https://claude.ai/artifact/SDTHyRgXJN3i74oycje1iA`. Other accounts cannot update them.
+- The three founder pages of 14 Nov 2026 (6-month strategy, Sree's action points, team action points) are listed in README "Live pages for Prabha". They belong to the account that published them that day. The same rules apply: the repo HTML is the source of truth, and a change from another account means new links.
 - The HTML in `channels/nukeit/briefs/` is the source of truth. To change a brief from another account:
   1. edit the HTML in `channels/nukeit/briefs/` and push;
   2. publish it as a NEW artifact;

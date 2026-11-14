@@ -63,8 +63,18 @@
 - Numbers are as of 11 Nov 2026 (subscribers 14 Nov 2026). The research behind them is in the strategy folder.
 - Before sending, we re-checked the live channel page on 14 Nov 2026: the header still linked to the Instagram handle `nuke_it__`.
 
+## Live pages
+
+- 6-month strategy: https://claude.ai/artifact/1oqyuy9eyTapvXTGTRKh5B
+- Sree's action points: https://claude.ai/artifact/JabmQMN39RhK29UstXYbej
+- Team action points: https://claude.ai/artifact/BRuNVNx4ZK2Fe9YEYjJRei
+- The links are private. Prabha can open a page only after it is shared from that page's Share menu.
+- They belong to the Claude account that published them on 14 Nov 2026. Another account cannot update them: it edits the HTML in the repo and publishes new links.
+- The HTML in the repo is the source of truth.
+
 ## Log
 
 | Date | What changed | Why |
 |---|---|---|
 | 2026-11-14 | Created the two action-point pages | User request: three simple documents for Prabha (strategy, Sree's actions, delegated actions) |
+| 2026-11-14 | Published the three pages as private links | So Prabha can read them on a phone; the user shares each from its Share menu |

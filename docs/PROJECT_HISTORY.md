@@ -306,6 +306,15 @@ The readable copies leave out tool calls and tool output. The raw zips have ever
     - Open:
       - Prabha's answers on the weekly slot and the series name;
       - names for the editor, designer, Shorts editor and posting team in the plan's Roles table.
+31. **The three founder pages published as private links (14 Nov 2026, Claude Fable 5.2).**
+    - After the pages were delivered, the user said "continue" to the open question about publishing them.
+    - Published, private by default:
+      - 6-month strategy: https://claude.ai/artifact/1oqyuy9eyTapvXTGTRKh5B
+      - Sree's action points: https://claude.ai/artifact/JabmQMN39RhK29UstXYbej
+      - Team action points: https://claude.ai/artifact/BRuNVNx4ZK2Fe9YEYjJRei
+    - The published pages have the same text as the HTML files in the repo.
+    - Recorded in README "Live pages for Prabha", CLAUDE.md section 5 (Published pages), the plan's README and the memory note `nukeit-project-context.md`.
+    - Open: the user shares each page with Prabha from its Share menu. Prabha cannot open the links before that.
 
 ## Decisions to keep
 
