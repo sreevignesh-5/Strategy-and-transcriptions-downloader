@@ -49,7 +49,7 @@ All our strategy work lives here. When we do strategy work, **only this folder g
 
 | Date | Scope | Strategy | Status | Folder |
 |---|---|---|---|---|
-| 2026-11-11 | nukeit | Growth plan from start to end (YOU vs DELEGATE actions) and competitor map (17 Tamil + 10 English channels) | Current | [`nukeit/2026-11-11_growth-strategy/`](nukeit/2026-11-11_growth-strategy/) |
+| 2026-11-11 | nukeit | Growth plan from start to end (YOU vs DELEGATE actions) and competitor map (17 Tamil + 10 English channels). Short founder version added on 14 Nov 2026 (`NukeIt_6_Month_Strategy.html`) | Current | [`nukeit/2026-11-11_growth-strategy/`](nukeit/2026-11-11_growth-strategy/) |
 
 ## Earlier strategy work (made before this folder existed)
 

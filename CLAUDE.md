@@ -47,8 +47,8 @@ This is the cloud home of one person's content-strategy work, so the work surviv
 The user is not technical and does not use Git. **You (Claude) handle all Git and setup work for them**, explain things in very simple words, and guide them step by step.
 
 **Where things are** (the full map is in `docs/MASTER_GUIDE.md` Part 2):
-- `Strategy/`: all strategy work, one dated folder per strategy, with an index in `Strategy/README.md`. The first one is `Strategy/nukeit/2026-11-11_growth-strategy/`: the NukeIt growth plan and the competitor map (HTML), the research reports, data and sources.
-- `Operations/`: execution and operational plans. First one: `Operations/general/2026-11-11_strategist-role-time-split/` (the user's Clause 4 duties, how often each is done, and the share of time).
+- `Strategy/`: all strategy work, one dated folder per strategy, with an index in `Strategy/README.md`. The first one is `Strategy/nukeit/2026-11-11_growth-strategy/`: the NukeIt growth plan and the competitor map (HTML), the research reports, data and sources. The short founder version is `NukeIt_6_Month_Strategy.html` in the same folder.
+- `Operations/`: execution and operational plans. First one: `Operations/general/2026-11-11_strategist-role-time-split/` (the user's Clause 4 duties, how often each is done, and the share of time). The NukeIt six-month action points (Sree's actions and the delegated actions, 14 Nov 2026) are in `Operations/nukeit/2026-11-14_six-month-action-points/`.
 - `Automations/`: content automations. Nothing is built yet. The planned ones (12, with a free stack and the trend-scan rules) are in `Automations/BACKLOG.md`. Build one only when the user asks.
 - `channels/nukeit/briefs/`: the long-form and reels briefs (HTML). Older versions are in `channels/nukeit/briefs/archive/`.
 - `channels/nukeit/playbook/`: the scripting playbook, the long-form decode notes and the mission page (`nukeit_mission_page.html`). Epaphra's mission page: `channels/epaphraa/playbook/epaphra_mission_page.html`. Kallaway's: `channels/kallaway/playbook/kallaway_mission_page.html`.
@@ -115,6 +115,12 @@ These import lines load the notes into every session, even when auto-memory is o
 - **Automations are planned, not built (11 Nov 2026):** keep ideas in `Automations/BACKLOG.md` and build only when the user asks. Use the free stack only: the Claude plan, GitHub Actions, a free YouTube Data API key, Apify's free credit and Looker Studio.
 - **Trend scans (11 Nov 2026):** keep only topics that fit our 4 pillars and pass the topic filter. If none fit, say "No topic for today" and never pad the list. Full rules: `Automations/BACKLOG.md`, #7.
 - **Chat tables (11 Nov 2026):** when the user asks for a table in chat, give just the simple table, without extra sections.
+- **Founder documents (14 Nov 2026):** when the user needs documents for Prabha (NukeIt's founder and channel owner), make separate short pages:
+  - the strategy only, with the data points and no action points;
+  - Sree's action points by time;
+  - the delegated action points by person (name Prabha; name Claude as the research assistant).
+  - Write them like a conversation ("I" is Sree, "we" is the channel), in very simple English, point by point.
+  - Model: `NukeIt_6_Month_Strategy.html` in the strategy folder and `Operations/nukeit/2026-11-14_six-month-action-points/`.
 - **Owner-proof repo (11 Nov 2026):** everything must keep working if the repo is renamed or moves to another owner. Use relative links, no typed owner or repo names in code or workflows, and `Automations/_shared/repo_context.py` for paths.
 
 ### Working style

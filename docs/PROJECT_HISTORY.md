@@ -289,6 +289,23 @@ The readable copies leave out tool calls and tool output. The raw zips have ever
       - each folder README got the same checklist ("Keep it complete");
       - the rule was added to `docs/claude_memory/repo-folders.md`.
     - Full check of a fresh clone from GitHub (35 checks: files, indexes, checklists, rules, memory imports, links, dashes, owner-proof code, helper runs, pages and memory match local copies, no secrets). Fixed: an old code comment in `channels/nukeit/research/analysis_scripts/reel_timing.py` that named the owner. Chat copy refreshed.
+30. **Three founder pages for Prabha: strategy, Sree's actions, team actions (14 Nov 2026, Claude Fable 5.2).**
+    - User request: three very simple documents to give Prabha (NukeIt's founder and channel owner), reading like a conversation:
+      - the 6-month strategy, with the data points and no action points;
+      - Sree's action points by time frame;
+      - the delegated action points, naming Prabha, Claude as the research assistant, the editors, the thumbnail designer and the rest.
+    - Made:
+      - `Strategy/nukeit/2026-11-11_growth-strategy/NukeIt_6_Month_Strategy.html`: what NukeIt is, where we are, what our videos teach us, the field, 4 pillars, 9 strategies, day-90 targets, sources;
+      - `Operations/nukeit/2026-11-14_six-month-action-points/`: `NukeIt_Sree_Action_Points.html` (this week, every week, month 1, months 2 and 3, months 4 to 6) and `NukeIt_Team_Action_Points.html` (Prabha, hosts, Claude, long-form editor, thumbnail designer, Shorts editor, posting team), with a filled README.
+    - Checked:
+      - no long dashes or emojis; all 8 source links live;
+      - each page viewed at phone and desktop width;
+      - the live channel page re-read on 14 Nov 2026: 89.5K subscribers, and the header still links to the Instagram handle `nuke_it__`.
+    - Softened two lines that the 11 Nov data did not fully support: "0 of 15 descriptions link" became "almost none", and "weakest videos first" became "no trailer, the 3 biggest hits are not on the home page".
+    - One agent only, no subagents. Copies of the three pages are also in the user's `Desktop\Content` folder.
+    - Open:
+      - Prabha's answers on the weekly slot and the series name;
+      - names for the editor, designer, Shorts editor and posting team in the plan's Roles table.
 
 ## Decisions to keep
 

@@ -33,6 +33,7 @@ How do we grow NukeIt into a very big Tamil channel, from start to end? Who are 
 |---|---|
 | [`NukeIt_Growth_Action_Plan.html`](NukeIt_Growth_Action_Plan.html) | The plan, start to end. Every action is tagged YOU or DELEGATE, with a "done when" and checkboxes. Includes the expert rules with links to the exact minute in each source video |
 | [`NukeIt_Competitor_Analysis.html`](NukeIt_Competitor_Analysis.html) | 17 Tamil and 10 English channels: scoreboard, how each sells its content, what to steal, what to skip, the white space |
+| [`NukeIt_6_Month_Strategy.html`](NukeIt_6_Month_Strategy.html) | The short version for the founder (14 Nov 2026): what NukeIt is, where we are, the 4 pillars, 9 strategies for Nov 2026 to May 2027, and day-90 targets. Strategy only, no action points |
 | [`research/00_synthesis_notes.md`](research/00_synthesis_notes.md) | The working notes that joined all the research into the strategy |
 | [`research/01_nukeit_diagnosis.md`](research/01_nukeit_diagnosis.md) | NukeIt's exact numbers on 11 Nov 2026: long-form, Shorts trend, thumbnails, channel page, top 10 problems |
 | [`research/02_tamil_competitors.md`](research/02_tamil_competitors.md) | 47 searches, 607 channels screened, 17 selected: metrics, packaging, hooks, white space |
@@ -59,5 +60,5 @@ How do we grow NukeIt into a very big Tamil channel, from start to end? Who are 
 
 ## Next
 
-- Turn the plan's phases into an execution plan in [`../../../Operations/`](../../../Operations/) when the team is ready.
+- The execution plan is in [`../../../Operations/nukeit/2026-11-14_six-month-action-points/`](../../../Operations/nukeit/2026-11-14_six-month-action-points/).
 - Refresh this strategy with new data after the 90-day review (new dated folder).

@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sree's Action Points</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+Tamil:wght@600&display=swap">
+<style>
+/* Layout: one narrow reading column. Short points, numbers in mono, no icons. */
+:root{
+  --bg:#f5f6f8; --surface:#ffffff; --surface-2:#eef0f4; --line:#d9dde5;
+  --ink:#141826; --ink-2:#4a5163; --ink-3:#6b7286;
+  --accent:#c56a00; --accent-soft:#fdf0dc; --accent-ink:#8a4a00;
+  --good:#1d7a3e; --good-soft:#e1f3e7; --bad:#b3261e; --bad-soft:#fbe4e2;
+  --f-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --f-body:"Inter","Segoe UI",system-ui,-apple-system,sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,"Cascadia Mono",Consolas,monospace;
+  --f-tamil:"Noto Sans Tamil","Nirmala UI","Latha",sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f121a; --surface:#161a25; --surface-2:#1d2230; --line:#2b3243;
+    --ink:#eceef4; --ink-2:#b4bacb; --ink-3:#8e95a8;
+    --accent:#f0a33a; --accent-soft:#3a2a12; --accent-ink:#f6c17a;
+    --good:#5fd38a; --good-soft:#123222; --bad:#ff8a80; --bad-soft:#3a1716;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+    --bg:#0f121a; --surface:#161a25; --surface-2:#1d2230; --line:#2b3243;
+    --ink:#eceef4; --ink-2:#b4bacb; --ink-3:#8e95a8;
+    --accent:#f0a33a; --accent-soft:#3a2a12; --accent-ink:#f6c17a;
+    --good:#5fd38a; --good-soft:#123222; --bad:#ff8a80; --bad-soft:#3a1716;
+    color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--f-body);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 56px}
+.wrap{max-width:780px;margin:0 auto}
+h1,h2,h3{font-family:var(--f-display);line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:clamp(28px,5vw,42px);letter-spacing:-.02em;font-weight:700}
+h2{font-size:clamp(20px,3vw,25px);font-weight:700}
+h3{font-size:16.5px;font-weight:650}
+p{margin:0}
+a{color:var(--accent-ink)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+b{font-weight:600}
+.ta{font-family:var(--f-tamil);font-weight:600}
+.n{font-family:var(--f-mono);font-variant-numeric:tabular-nums;font-weight:600;font-size:.93em;white-space:nowrap}
+.eyebrow{font:600 11.5px/1.4 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3)}
+.mast{padding-block:36px 22px;display:grid;gap:12px;border-bottom:1px solid var(--line)}
+.lede{font-size:17px;color:var(--ink-2);max-width:60ch}
+.note{font-size:13.5px;color:var(--ink-3);max-width:68ch}
+section{padding-block:28px 4px;display:grid;gap:12px}
+.sec-top{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;justify-content:space-between}
+.sec-top .when{white-space:nowrap}
+.promise{border-left:4px solid var(--accent);padding:4px 0 4px 14px;font:600 clamp(18px,2.6vw,22px)/1.35 var(--f-display)}
+.pts{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.pts>li{padding:10px 0;border-bottom:1px solid var(--line)}
+.why{display:block;margin-top:3px;font-size:14px;color:var(--ink-2)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:12px}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:grid;gap:10px;align-content:start;min-width:0}
+.box ul{margin:0;padding-left:18px;display:grid;gap:7px}
+.lbl{font:600 11px/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;padding:5px 8px;border-radius:5px;justify-self:start}
+.lbl.good{background:var(--good-soft);color:var(--good)}
+.lbl.bad{background:var(--bad-soft);color:var(--bad)}
+.pct{font:700 24px/1 var(--f-mono);color:var(--accent-ink)}
+.steps{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;gap:10px}
+.steps>li{counter-increment:s;display:grid;grid-template-columns:30px 1fr;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:13px 16px}
+.steps>li::before{content:counter(s);font:700 13px/26px var(--f-mono);width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--bg);text-align:center}
+.steps>li>div{min-width:0}
+.when{font:600 11.5px/1.5 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--accent-ink)}
+.rows{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.rows>li{display:grid;grid-template-columns:128px 1fr;gap:4px 14px;padding:10px 0;border-bottom:1px solid var(--line)}
+.rows>li>div{min-width:0}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 11px/1.3 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);background:var(--surface-2)}
+tr:last-child td{border-bottom:0}
+.foot{margin-top:32px;padding-top:14px;border-top:1px solid var(--line);font-size:13.5px;color:var(--ink-3);display:grid;gap:6px}
+.foot ul{margin:0;padding-left:18px;display:grid;gap:3px}
+@media (max-width:560px){body{font-size:15.5px}.rows>li{grid-template-columns:1fr}.steps>li{padding:12px 14px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="mast">
+  <span class="eyebrow">NukeIt · My action points · Nov 2026 to May 2027</span>
+  <h1>What I will do in the next 6 months</h1>
+  <p class="lede">My part of the plan, by time. Strategy, story, flow and scripts stay with me.</p>
+</header>
+
+<section>
+  <div class="sec-top"><h2>This week</h2><span class="when">14 to 21 Nov 2026</span></div>
+  <ol class="steps">
+    <li><div><b>Lock one weekly slot with Prabha.</b> My pick to test: Friday, 6 PM.<span class="why">More than half the days since Jan 2025 had no upload.</span></div></li>
+    <li><div><b>Lock the series name.</b> My pick: <span class="ta">யாருக்கு லாபம்?</span> (Who profits?)</div></li>
+    <li><div><b>Pick the next 4 topics</b> from our backlog. For each: 3 titles and 1 thumbnail idea, before any script.</div></li>
+    <li><div><b>Stop teaser Shorts.</b> At most 1 per long video.<span class="why">Teasers get 6.5K typical views. Standalone Shorts get 35K.</span></div></li>
+    <li><div><b>Share the team list:</b> who owns what, and the upload checklist.</div></li>
+  </ol>
+</section>
+
+<section>
+  <div class="sec-top"><h2>Every week</h2><span class="when">The fixed rhythm</span></div>
+  <ol class="steps">
+    <li><div><b>Write 1 long script,</b> 10 to 15 minutes.<span class="why">A shock in the first 10 seconds. The question by 45 seconds. Who profits. "You pay for it." Then a tease for the next episode.</span></div></li>
+    <li><div><b>Write the hooks for 4 standalone Shorts.</b></div></li>
+    <li><div><b>Write the title and thumbnail idea</b> for the video 3 weeks ahead.</div></li>
+    <li><div><b>Hand over each script in two columns:</b> voice on the left, visuals on the right. Then review the rough cut.</div></li>
+    <li><div><b>Monday review, 30 minutes.</b> Each video's 7-day numbers against our last 10 videos.<span class="why">Before each release I write my guess: a score out of 10.</span></div></li>
+    <li><div><b>Add ideas to the idea bank.</b> Each idea needs proof: the topic did 3 times or more for another channel.</div></li>
+    <li><div><b>Run research and fact checks with Claude</b> on every script. No number goes in without a source.</div></li>
+  </ol>
+</section>
+
+<section>
+  <div class="sec-top"><h2>Month 1</h2><span class="when">To mid Dec 2026</span></div>
+  <ol class="steps">
+    <li><div><b>4 long videos out.</b> No missed week.</div></li>
+    <li><div><b>Start the idea bank.</b></div></li>
+    <li><div><b>Fix our Shorts hooks,</b> using the Shorts editor's note on where viewers swipe away.<span class="why">Newest 13 Shorts: about 11K typical. May and June: about 148K.</span></div></li>
+  </ol>
+</section>
+
+<section>
+  <div class="sec-top"><h2>Months 2 and 3</h2><span class="when">To mid Feb 2027</span></div>
+  <ol class="steps">
+    <li><div><b>Write 2 sequels to our hits:</b> a new IPL money story, and a new "hidden owner" story like the Pepsi and KFC family.<span class="why">IPL 324K. Pepsi and KFC family 198K. No sequel made yet.</span></div></li>
+    <li><div><b>Test "Where your ₹100 goes",</b> with a real shop owner and a real bill on camera.</div></li>
+    <li><div><b>Test one video shot inside a Tamil Nadu business.</b></div></li>
+    <li><div><b>Test one "What went wrong with a brand we all used?" video.</b></div></li>
+    <li><div><b>Plan one collab video</b> with a Tamil creator.</div></li>
+    <li><div><b>Day 90 review with Prabha.</b> Keep the 2 best formats. Drop any format that stays below 0.75 times our typical views after 3 tries.</div></li>
+  </ol>
+</section>
+
+<section>
+  <div class="sec-top"><h2>Months 4 to 6</h2><span class="when">To mid May 2027</span></div>
+  <ol class="steps">
+    <li><div><b>Keep 2 finished scripts ahead,</b> so a bad week never breaks the slot.</div></li>
+    <li><div><b>Test one longer video a month,</b> 20 to 25 minutes, made for TV viewing. The weekly slot stays the same.</div></li>
+    <li><div><b>Choose the second series</b> from the format that worked best.</div></li>
+    <li><div><b>Month 6 review.</b> Fresh numbers, then we set the next 6 months together.</div></li>
+  </ol>
+</section>
+
+<div class="foot">
+  <p>Numbers: our count from the public numbers on <a href="https://www.youtube.com/@NukeIt_Official">our YouTube channel</a>, 11 Nov 2026. The reasons behind each step are in the strategy page.</p>
+</div>
+</div>
+</body>
+</html>

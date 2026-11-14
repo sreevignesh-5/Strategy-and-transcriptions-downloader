@@ -46,3 +46,4 @@ Execution plans and operational plans live here. It grows when we turn a strateg
 | Date | Scope | Plan | Carries out strategy | Status | Folder |
 |---|---|---|---|---|---|
 | 2026-11-11 | general | Strategist role: Clause 4 duties, how often, and share of time | [`nukeit/2026-11-11_growth-strategy`](../Strategy/nukeit/2026-11-11_growth-strategy/) | Draft (until JD and KPIs arrive) | [`general/2026-11-11_strategist-role-time-split/`](general/2026-11-11_strategist-role-time-split/) |
+| 2026-11-14 | nukeit | Six-month action points: Sree's actions by time, and delegated actions by person (Prabha, hosts, Claude, editors, designer, posting team) | [`nukeit/2026-11-11_growth-strategy`](../Strategy/nukeit/2026-11-11_growth-strategy/) | Running | [`nukeit/2026-11-14_six-month-action-points/`](nukeit/2026-11-14_six-month-action-points/) |

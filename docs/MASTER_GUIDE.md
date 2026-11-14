@@ -87,7 +87,8 @@ Strategy-and-transcriptions-downloader/
 │   ├── _template/         copy this for a new strategy
 │   └── nukeit/2026-11-11_growth-strategy/  growth plan + competitor map (HTML), research, data, sources
 ├── Operations/            execution and operational plans (README + _template)
-│   └── general/2026-11-11_strategist-role-time-split/  your duties: how often + share of time
+│   ├── general/2026-11-11_strategist-role-time-split/  your duties: how often + share of time
+│   └── nukeit/2026-11-14_six-month-action-points/      your action points + the team's (HTML pages for Prabha)
 ├── Automations/           content automations, run from here (nothing built yet)
 │   ├── BACKLOG.md         12 planned automations, the free stack, trend-scan rules
 │   ├── _template/         copy this for a new automation (README + run.py)
