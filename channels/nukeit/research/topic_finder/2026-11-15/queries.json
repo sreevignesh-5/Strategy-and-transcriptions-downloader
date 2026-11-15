@@ -1,0 +1,8 @@
+[
+ {"id": "T1", "query": "water can business tamil", "angle": "who earns from your 20 litre water can tanker plant delivery chennai", "entity": "water can,water,tanker,தண்ணீர்,குடிநீர்,கேன்"},
+ {"id": "T2", "query": "rice price business tamil", "angle": "who earns from your rice price farmer miller trader stock limits", "entity": "rice,அரிசி,paddy,நெல்"},
+ {"id": "T3", "query": "petrol price tax tamil", "angle": "who takes your 100 rupees of petrol oil company tax dealer", "entity": "petrol,diesel,பெட்ரோல்,டீசல்"},
+ {"id": "T4", "query": "tasmac business tamil", "angle": "who earns from 100 rupees spent at tasmac brewery tax state", "entity": "tasmac,டாஸ்மாக்,liquor,மது,சாராய"},
+ {"id": "T5", "query": "sabarimala business tamil", "angle": "who earns from your sabarimala trip season money bus irumudi temple", "entity": "sabarimala,சபரிமலை,ayyappa,ஐயப்ப"},
+ {"id": "T6", "query": "repo rate emi fd tamil", "angle": "why emi rises fast but fd rate rises slow bank profit gap", "entity": "emi,repo,fd,இஎம்ஐ,ரெப்போ,வட்டி"}
+]

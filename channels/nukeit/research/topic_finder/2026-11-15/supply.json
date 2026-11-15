@@ -1,0 +1,411 @@
+{
+ "checks": [
+  {
+   "id": "T1",
+   "query": "water can business tamil",
+   "entities": [
+    "water can",
+    "water",
+    "tanker",
+    "தண்ணீர்",
+    "குடிநீர்",
+    "கேன்"
+   ],
+   "verdict": "SATURATED",
+   "method": "youtube_supply",
+   "notes": [],
+   "numbers": {
+    "relevance": {
+     "n_longform_on_topic": 32,
+     "n_tamil": 25,
+     "tamil_channels": 21,
+     "median_views_tamil": 6557,
+     "max_views_tamil": 283276,
+     "n_tamil_100k": 2
+    },
+    "this_year": {
+     "n_longform_on_topic": 20,
+     "n_tamil": 13,
+     "tamil_channels": 13,
+     "median_views_tamil": 812,
+     "max_views_tamil": 125162,
+     "n_tamil_100k": 1
+    }
+   },
+   "angle_overlap_max": 0.25,
+   "angle_same_as_others": false,
+   "top_tamil": [
+    {
+     "channel": "Iragu - இறகு",
+     "views": 283276,
+     "title": "மாதம் 3 லட்சம்  பெறலாம் - Packaged Drinking Water Plant Kovai Aqua Tech",
+     "url": "https://www.youtube.com/watch?v=HhMbGnfndAk"
+    },
+    {
+     "channel": "RAJESH INNOVATIONS",
+     "views": 125162,
+     "title": "MINERAL WATER PLANT எப்படி இயங்குகிறது? நேரடியாக பாருங்கள்!! ",
+     "url": "https://www.youtube.com/watch?v=meFbDQzqJt4"
+    },
+    {
+     "channel": "Business Tamizha",
+     "views": 69917,
+     "title": "Packaged Drinking Water Business ஆரம்பிக்கும் வழிமுறைகள் | Industry Expert | BusinessSecre",
+     "url": "https://www.youtube.com/watch?v=2VG3b36WHo4"
+    },
+    {
+     "channel": "Nan Than Bala  | Tamil Business Ideas | ",
+     "views": 68209,
+     "title": "Mineral Water தொழில் செய்வது எப்படி ?? How to start the mineral water business in tamilnad",
+     "url": "https://www.youtube.com/watch?v=WwnLGGm3pxQ"
+    },
+    {
+     "channel": "View With Moosa",
+     "views": 43586,
+     "title": "Water Can Supply Business Plan in Tamil | water can business ideas | Small business ideas",
+     "url": "https://www.youtube.com/watch?v=AjpGuOpb11s"
+    }
+   ],
+   "checked_on": "2026-11-15",
+   "source": "YouTube search via youtube_supply, 2026-11-15 (live, live)"
+  },
+  {
+   "id": "T2",
+   "query": "rice price business tamil",
+   "entities": [
+    "rice",
+    "அரிசி",
+    "paddy",
+    "நெல்"
+   ],
+   "verdict": "HOT",
+   "method": "youtube_supply",
+   "notes": [],
+   "numbers": {
+    "relevance": {
+     "n_longform_on_topic": 31,
+     "n_tamil": 22,
+     "tamil_channels": 1,
+     "median_views_tamil": 0,
+     "max_views_tamil": 0,
+     "n_tamil_100k": 0
+    },
+    "this_year": {
+     "n_longform_on_topic": 27,
+     "n_tamil": 15,
+     "tamil_channels": 11,
+     "median_views_tamil": 25434,
+     "max_views_tamil": 436409,
+     "n_tamil_100k": 3
+    }
+   },
+   "angle_overlap_max": 0.25,
+   "angle_same_as_others": false,
+   "top_tamil": [
+    {
+     "channel": null,
+     "views": null,
+     "title": "மாதம் மாதம் 1,10,000 லாபம் | அரிசி கடை தொழில் ரகசியங்கள் | Rice Shop Business in Tamil",
+     "url": "https://www.youtube.com/watch?v=VaLocaJBigA"
+    },
+    {
+     "channel": null,
+     "views": null,
+     "title": "rice shop business | rice wholesale business | அரசி மொத்த வியாபரம்|அரசி மண்டி தொழி | rice ",
+     "url": "https://www.youtube.com/watch?v=45DimhK9sfs"
+    },
+    {
+     "channel": null,
+     "views": null,
+     "title": "Business ideas#rice business ideas# குறைந்த முதலீட்டில் அரிசி வியாபாரம் செய்வது எப்படி#  அ",
+     "url": "https://www.youtube.com/watch?v=HZDzuP-_bbE"
+    },
+    {
+     "channel": null,
+     "views": null,
+     "title": "💥 Premium Rice Available for 50 Rupees 😲 Wholesale Business Secret | Rice Business Tamil",
+     "url": "https://www.youtube.com/watch?v=kxxWOCstcBg"
+    },
+    {
+     "channel": null,
+     "views": null,
+     "title": "Variety Rice shop||business ideas in tamil|| small business ideas in tamil||tamil business",
+     "url": "https://www.youtube.com/watch?v=-EJXjWVBnvQ"
+    }
+   ],
+   "checked_on": "2026-11-15",
+   "source": "YouTube search via youtube_supply, 2026-11-15 (live, live)"
+  },
+  {
+   "id": "T3",
+   "query": "petrol price tax tamil",
+   "entities": [
+    "petrol",
+    "diesel",
+    "பெட்ரோல்",
+    "டீசல்"
+   ],
+   "verdict": "CROWDED",
+   "method": "youtube_supply",
+   "notes": [],
+   "numbers": {
+    "relevance": {
+     "n_longform_on_topic": 28,
+     "n_tamil": 27,
+     "tamil_channels": 27,
+     "median_views_tamil": 413,
+     "max_views_tamil": 259961,
+     "n_tamil_100k": 1
+    },
+    "this_year": {
+     "n_longform_on_topic": 7,
+     "n_tamil": 6,
+     "tamil_channels": 6,
+     "median_views_tamil": 80,
+     "max_views_tamil": 14148,
+     "n_tamil_100k": 0
+    }
+   },
+   "angle_overlap_max": 0.29,
+   "angle_same_as_others": false,
+   "top_tamil": [
+    {
+     "channel": "Theneer Idaivelai",
+     "views": 259961,
+     "title": "What is the price of 1 litre Petrol under GST?விலை இவ்வளவு குறையுமா😱What is the Income in ",
+     "url": "https://www.youtube.com/watch?v=xNs40L-yXxw"
+    },
+    {
+     "channel": "Naattu Nadappu",
+     "views": 59012,
+     "title": "Petrol Tax List levied by both Governments | உண்மையிலே பெட்ரோல் விலை உயர்வுக்கு யார் காரணம",
+     "url": "https://www.youtube.com/watch?v=g13jteJxUlA"
+    },
+    {
+     "channel": "NewsGlitz Tamil",
+     "views": 20423,
+     "title": "பெட்ரோல் விலை ஏற்றமும் - பின்னணியும் | GST impact on Petrol Price | Latest Tamil News",
+     "url": "https://www.youtube.com/watch?v=55654vYDXJw"
+    },
+    {
+     "channel": "Alert Aarumugam - Tamil Automobile Channel",
+     "views": 20406,
+     "title": "தினமும் பெட்ரோல் போட்றோம் ஆனால் இது உங்களுக்கு தெரியுமா | Petrol Tax | Petrol Price",
+     "url": "https://www.youtube.com/watch?v=BqxRRCsVbZc"
+    },
+    {
+     "channel": "Neerthirai",
+     "views": 17017,
+     "title": "பெட்ரோலில் லாபம் பார்ப்பது மத்திய அரசா? மாநில அரசா? Economist Venkat explained petrol pric",
+     "url": "https://www.youtube.com/watch?v=3LrnOwEoHl8"
+    }
+   ],
+   "checked_on": "2026-11-15",
+   "source": "YouTube search via youtube_supply, 2026-11-15 (live, live)"
+  },
+  {
+   "id": "T4",
+   "query": "tasmac business tamil",
+   "entities": [
+    "tasmac",
+    "டாஸ்மாக்",
+    "liquor",
+    "மது",
+    "சாராய"
+   ],
+   "verdict": "CROWDED",
+   "method": "youtube_supply",
+   "notes": [],
+   "numbers": {
+    "relevance": {
+     "n_longform_on_topic": 13,
+     "n_tamil": 12,
+     "tamil_channels": 10,
+     "median_views_tamil": 53872,
+     "max_views_tamil": 187584,
+     "n_tamil_100k": 1
+    },
+    "this_year": {
+     "n_longform_on_topic": 4,
+     "n_tamil": 2,
+     "tamil_channels": 1,
+     "median_views_tamil": 0,
+     "max_views_tamil": 0,
+     "n_tamil_100k": 0
+    }
+   },
+   "angle_overlap_max": 0.14,
+   "angle_same_as_others": false,
+   "top_tamil": [
+    {
+     "channel": "News18 Tamil Nadu",
+     "views": 187584,
+     "title": "TASMAC | Minister Vignesh Press Meet | ரூ.4800 கோடில பாதி தான் வருது மீதி எங்க போச்சி? | N",
+     "url": "https://www.youtube.com/watch?v=9mThHJk5jR4"
+    },
+    {
+     "channel": "AK's Feast & Cheers",
+     "views": 97197,
+     "title": "TASMAC vs ELITE TASMAC Quality | Tamil Nadu Liquor Business | Alcohol Addiction",
+     "url": "https://www.youtube.com/watch?v=otC4pT2F68E"
+    },
+    {
+     "channel": "Thanthi TV",
+     "views": 88667,
+     "title": "Tasmac Closed| தமிழகத்தில் இன்றும் டாஸ்மாக் மூடல்?",
+     "url": "https://www.youtube.com/watch?v=8aLhP3wyphY"
+    },
+    {
+     "channel": "Eden TV - Business",
+     "views": 71007,
+     "title": "TASMAC | BAR PROFIT ? | டாஸ்மாக்",
+     "url": "https://www.youtube.com/watch?v=bR2khv9t8cg"
+    },
+    {
+     "channel": "Aatumanthai",
+     "views": 62044,
+     "title": "how to start tasmac wineshop and bar bussiness | full  details in tamil | ஆட்டுமந்தை",
+     "url": "https://www.youtube.com/watch?v=Ly0zO5nGMT8"
+    }
+   ],
+   "checked_on": "2026-11-15",
+   "source": "YouTube search via youtube_supply, 2026-11-15 (live, live)"
+  },
+  {
+   "id": "T5",
+   "query": "sabarimala business tamil",
+   "entities": [
+    "sabarimala",
+    "சபரிமலை",
+    "ayyappa",
+    "ஐயப்ப"
+   ],
+   "verdict": "CROWDED",
+   "method": "youtube_supply",
+   "notes": [],
+   "numbers": {
+    "relevance": {
+     "n_longform_on_topic": 26,
+     "n_tamil": 21,
+     "tamil_channels": 10,
+     "median_views_tamil": 66825,
+     "max_views_tamil": 1493139,
+     "n_tamil_100k": 8
+    },
+    "this_year": {
+     "n_longform_on_topic": 2,
+     "n_tamil": 2,
+     "tamil_channels": 2,
+     "median_views_tamil": 16437,
+     "max_views_tamil": 32858,
+     "n_tamil_100k": 0
+    }
+   },
+   "angle_overlap_max": 0.25,
+   "angle_same_as_others": false,
+   "top_tamil": [
+    {
+     "channel": "Madan Gowri",
+     "views": 1493139,
+     "title": "Secrets of Ayyappa 🛐🙏🐯 | Sabarimala | Madan Gowri | Tamil | MG",
+     "url": "https://www.youtube.com/watch?v=U_ciCgjQjWA"
+    },
+    {
+     "channel": "PuthiyathalaimuraiTV",
+     "views": 1081897,
+     "title": "சபரிமலையில் நடந்த மகிமை.. மெய்சிலிர்க்கும் காட்சிகள்.. காண கிடைக்காத வீடியோ.. | sabarimala",
+     "url": "https://www.youtube.com/watch?v=Zxp4wkft7SE"
+    },
+    {
+     "channel": "Deep Talks Tamil",
+     "views": 1075428,
+     "title": "சபரிமலை ஐயப்பனுக்கு நடந்த கொடுமை? 😰 வெளியான பகீர் ரிப்போர்ட்! | Sabarimala 1950 History in",
+     "url": "https://www.youtube.com/watch?v=PT73wMvKGBU"
+    },
+    {
+     "channel": "Deep Talks Tamil",
+     "views": 661647,
+     "title": "சபரிமலை ஐயப்பன் சிலைக்கு பின்னால் இருக்கும் மர்மமும் ரகசியம் என்ன? Swami Ayyappan History ",
+     "url": "https://www.youtube.com/watch?v=HIi7nPNUWSU"
+    },
+    {
+     "channel": "WFT Vlog",
+     "views": 556039,
+     "title": "சபரிமலைக்கு இப்படித்தான் போகணும் | தெரியாத பல விஷயங்கள் | WFT Vlog",
+     "url": "https://www.youtube.com/watch?v=fwEDLHG3tvw"
+    }
+   ],
+   "checked_on": "2026-11-15",
+   "source": "YouTube search via youtube_supply, 2026-11-15 (live, live)"
+  },
+  {
+   "id": "T6",
+   "query": "repo rate emi fd tamil",
+   "entities": [
+    "emi",
+    "repo",
+    "fd",
+    "இஎம்ஐ",
+    "ரெப்போ",
+    "வட்டி"
+   ],
+   "verdict": "SATURATED",
+   "method": "youtube_supply",
+   "notes": [],
+   "numbers": {
+    "relevance": {
+     "n_longform_on_topic": 35,
+     "n_tamil": 27,
+     "tamil_channels": 21,
+     "median_views_tamil": 565,
+     "max_views_tamil": 381296,
+     "n_tamil_100k": 2
+    },
+    "this_year": {
+     "n_longform_on_topic": 33,
+     "n_tamil": 25,
+     "tamil_channels": 20,
+     "median_views_tamil": 530,
+     "max_views_tamil": 381296,
+     "n_tamil_100k": 2
+    }
+   },
+   "angle_overlap_max": 0.33,
+   "angle_same_as_others": false,
+   "top_tamil": [
+    {
+     "channel": "Boss Wallah (Tamil)",
+     "views": 381296,
+     "title": "RBI New FD Rules 2026-10 Big Changes From October 1|FD Interest Rates, Bank Rules, Investo",
+     "url": "https://www.youtube.com/watch?v=ll_J6CVJ94Y"
+    },
+    {
+     "channel": "MAAYAM STUDIOS",
+     "views": 123551,
+     "title": "இனி வங்கிக் கடன் வாங்கவே முடியாதா? | REPO Rate: இந்தியர்கள் ஷாக் | Karthick MaayaKumar| Ep",
+     "url": "https://www.youtube.com/watch?v=IB-VOkSFm7E"
+    },
+    {
+     "channel": "Kizhakku News",
+     "views": 96029,
+     "title": "Repo வட்டி விகிதம் உயர்வு என்ன சொல்கிறது? | Badri Seshadri | RBI Hikes Repo Rate | Loan EM",
+     "url": "https://www.youtube.com/watch?v=8kmJnv-Al9o"
+    },
+    {
+     "channel": "Thanthi TV",
+     "views": 65100,
+     "title": "Special Report || ஹோம் லோன், கார் லோன், PL இருக்கா? \"RBI முடிவால் எகிறப்போகும் வட்டி\"",
+     "url": "https://www.youtube.com/watch?v=G6N0peb1Xps"
+    },
+    {
+     "channel": "News18 Tamil Nadu",
+     "views": 49363,
+     "title": "Repo Interest Rate | RBI Action! Repo Rate Hike – Who Will Be Affected? | Reserve Bank",
+     "url": "https://www.youtube.com/watch?v=3Gqo0tXR82Q"
+    }
+   ],
+   "checked_on": "2026-11-15",
+   "source": "YouTube search via youtube_supply, 2026-11-15 (live, live)"
+  }
+ ]
+}

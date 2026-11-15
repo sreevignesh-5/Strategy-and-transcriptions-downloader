@@ -1,0 +1,2289 @@
+{
+ "schema": "nukeit-topic-finder/candidates v1",
+ "run_date": "2026-11-15",
+ "job": "A",
+ "mode": "CODE_LIVE",
+ "lead_days": 14,
+ "formats": "both",
+ "routes_checked": {
+  "R1": {
+   "ideas": 11,
+   "note": ""
+  },
+  "R2": {
+   "ideas": 9,
+   "note": ""
+  },
+  "R3": {
+   "ideas": 5,
+   "note": "only petrol and GTA 6 had a money link; Nvidia, Bitcoin and SpaceX had none for Tamil viewers"
+  }
+ },
+ "listening": {
+  "youtube_comments": "509 viewer comments on 12 recent videos of NukeIt and 7 Tamil channels, read 15 Nov 2026",
+  "reddit": "2 of 4 feeds, then HTTP 429; Reddit via web search for the top 6 ideas found no new threads",
+  "instagram": "skipped: needs Apify, which is paid; the user has not okayed the cost",
+  "trends_news": "Google Trends (India, Tamil Nadu), Google News (8 feeds), Wikipedia (5 articles), 15 Nov 2026"
+ },
+ "next_peg": {
+  "date": "2026-12-04",
+  "name": "RBI policy decision (EMIs), 4 Dec 2026",
+  "source_ids": [
+   "S22"
+  ]
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Google Trends daily trending searches, India and Tamil Nadu (top 10 each; cricket, a cyclone and the Ramayana film's collection)",
+   "publisher": "Google Trends RSS",
+   "date": "2026-11-15",
+   "url": "https://trends.google.com/trending/rss?geo=IN-TN"
+  },
+  {
+   "id": "S2",
+   "title": "Listening study: 4,008 viewer comments on 39 Tamil YouTube videos, about 1,000 Reddit posts, 372 news items; the 25 themes Tamil viewers want explained",
+   "publisher": "NukeIt topic finder research (report 04)",
+   "date": "2026-11-14",
+   "file": "Strategy/nukeit/2026-11-14_topic-finder-research/research/04_listening.md"
+  },
+  {
+   "id": "S3",
+   "title": "Fresh YouTube comments read this run: 509 viewer comments on 12 recent videos of NukeIt and 7 Tamil money and business channels",
+   "publisher": "collect_comments.py (comments.json)",
+   "date": "2026-11-15",
+   "file": "channels/nukeit/research/topic_finder/2026-11-15/comments.json"
+  },
+  {
+   "id": "S4",
+   "title": "Tamil YouTube supply counts for 6 topics (relevance and this-year searches, Tamil long videos only)",
+   "publisher": "youtube_supply.py (supply.json)",
+   "date": "2026-11-15",
+   "file": "channels/nukeit/research/topic_finder/2026-11-15/supply.json"
+  },
+  {
+   "id": "S5",
+   "title": "Google News feeds (8), Reddit feeds and Wikipedia daily views for 5 articles (GTA VI, Hindustan Unilever, Rice, Price of oil, Ramayana: Part 1)",
+   "publisher": "collect_signals.py (signals.json)",
+   "date": "2026-11-15",
+   "file": "channels/nukeit/research/topic_finder/2026-11-15/signals.json"
+  },
+  {
+   "id": "S6",
+   "title": "20-litre water cans to get costlier in Tamil Nadu: ₹30 to ₹35, says the packaged drinking water makers' association",
+   "publisher": "DT Next",
+   "date": "2026-03-21",
+   "url": "https://www.dtnext.in/news/tamilnadu/20-litre-water-cans-to-get-costlier-in-tamil-nadu-check-how-much",
+   "read": true
+  },
+  {
+   "id": "S7",
+   "title": "r/Chennai: a post worried about a weak monsoon and another Day Zero like 2019",
+   "publisher": "Reddit r/Chennai",
+   "date": "2026-11-12",
+   "url": "https://www.reddit.com/r/Chennai/comments/1xu0e1e/chennai_hit_day_zero_in_2019_this_years_monsoon/"
+  },
+  {
+   "id": "S8",
+   "title": "Centre mandates rice, paddy stock declaration; allows five southern states, Tamil Nadu among them, to impose limits till 31 Jan 2027 (PTI)",
+   "publisher": "The Week (PTI)",
+   "date": "2026-11-06",
+   "url": "https://www.theweek.in/wire-updates/business/2026/11/06/centre-mandates-rice-paddy-stock-declaration-allows-five-southern-states-to-impose-limits-as-prices-climb.html"
+  },
+  {
+   "id": "S9",
+   "title": "Government doubles OMSS (D) rice sale target from 25 to 50 lakh tonnes for 2026-27; stock declaration order of 6 Nov 2026 (PIB release; the page refused our reader, HTTP 403)",
+   "publisher": "Press Information Bureau, Ministry of Consumer Affairs, Food and Public Distribution",
+   "date": "2026-11-06",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2333623&reg=48&lang=2",
+   "read": false
+  },
+  {
+   "id": "S10",
+   "title": "TN govt imposes stock limits on paddy, rice and pulses amid price rise (headline in the Google News feed; article not opened)",
+   "publisher": "ET Government",
+   "date": "2026-11-14",
+   "url": "https://government.economictimes.indiatimes.com/",
+   "read": false
+  },
+  {
+   "id": "S11",
+   "title": "Biznez Stories video where a viewer asks: rice mill, rice wholesale, rice retail business model explain pannunga",
+   "publisher": "YouTube, Biznez Stories",
+   "date": "2026-11-13",
+   "url": "https://www.youtube.com/watch?v=C7S29gj7KrQ"
+  },
+  {
+   "id": "S12",
+   "title": "Price build-up of petrol and diesel (official page; not read this run)",
+   "publisher": "Petroleum Planning and Analysis Cell (PPAC)",
+   "date": "2026-11-15",
+   "url": "https://ppac.gov.in/",
+   "read": false
+  },
+  {
+   "id": "S13",
+   "title": "Petrol, diesel prices rise for third time this month (23 May 2026): Delhi diesel ₹92.49, Kolkata petrol ₹110.64, Chennai petrol ₹105.31",
+   "publisher": "Business Today",
+   "date": "2026-05-23",
+   "url": "https://www.businesstoday.in/india/story/petrol-diesel-prices-rise-for-third-time-this-month-fuel-rates-hit-rs-92-49-rs-110-64-532973-2026-05-23",
+   "read": true
+  },
+  {
+   "id": "S14",
+   "title": "Competitor outlier table: Biznez Stories 'How much does a petrol bunk earn in a month?' at 4.86x its channel's 12-month median (13 min, about 21 days old on 11 Nov)",
+   "publisher": "NukeIt growth strategy data (outliers_12m.tsv)",
+   "date": "2026-11-11",
+   "file": "Strategy/nukeit/2026-11-11_growth-strategy/data/tamil_competitors/outliers_12m.tsv"
+  },
+  {
+   "id": "S15",
+   "title": "Tasmac's bumper Deepavali: ₹441.38 crore sales in two days (7 and 8 Nov), expected to cross ₹633 crore",
+   "publisher": "DT Next",
+   "date": "2026-11-09",
+   "url": "https://www.dtnext.in/news/tamilnadu/tasmacs-bumper-deepavali-rs-441-crore-sales-in-two-days-expected-to-cross-rs-633-crore",
+   "read": true
+  },
+  {
+   "id": "S16",
+   "title": "TASMAC earnings cross ₹50,000 crore: ₹50,845 crore in 2025-26 (VAT ₹39,010 crore, excise ₹11,836 crore), per the 2026-27 policy note",
+   "publisher": "DT Next",
+   "date": "2026-09-01",
+   "url": "https://www.dtnext.in/news/tamilnadu/tasmac-earnings-cross-rs-50000-crore",
+   "read": true
+  },
+  {
+   "id": "S17",
+   "title": "Home, Prohibition and Excise Department policy note 2026-27 (official PDF; not read this run)",
+   "publisher": "Government of Tamil Nadu",
+   "date": "2026-09-01",
+   "url": "https://www.tn.gov.in/",
+   "read": false
+  },
+  {
+   "id": "S18",
+   "title": "After 23 years, Tamil Nadu plans to hand urban TASMAC shops to private players (plan; law change still to come)",
+   "publisher": "DT Next",
+   "date": "2026-07-29",
+   "url": "https://www.dtnext.in/amp/story/news/tamilnadu/after-23-years-tn-govt-calls-it-quits-to-privatise-tasmac-stores",
+   "read": true
+  },
+  {
+   "id": "S19",
+   "title": "r/TamilNadu: Deepavali TASMAC sales",
+   "publisher": "Reddit r/TamilNadu",
+   "date": "2026-11-09",
+   "url": "https://www.reddit.com/r/TamilNadu/comments/1xroqr1/deepavali_tasmac_sales/"
+  },
+  {
+   "id": "S20",
+   "title": "Sabarimala records ₹92 crore revenue in first 15 days of the 2025-26 season; aravana ₹47 crore (search summary)",
+   "publisher": "Onmanorama",
+   "date": "2025-12-01",
+   "url": "https://www.onmanorama.com/news/kerala/2025/12/01/sabarimala-pilgrimage-revenue-surge-92-crore-pilgrimage-season-15-days.amp.html",
+   "read": false
+  },
+  {
+   "id": "S21",
+   "title": "Peg calendar 14 Nov 2026 to 16 Feb 2027 (Sabarimala season from 16 Nov, estimated; Black Friday 27 Nov by calendar maths)",
+   "publisher": "nukeit-topic-finder references/peg_calendar.md",
+   "date": "2026-11-14",
+   "file": ".claude/skills/nukeit-topic-finder/references/peg_calendar.md"
+  },
+  {
+   "id": "S22",
+   "title": "Minutes of the Monetary Policy Committee meeting, 5 to 7 Oct 2026: repo rate raised by 25 basis points to 5.50%; next meeting 2 to 4 Dec 2026",
+   "publisher": "Reserve Bank of India",
+   "date": "2026-10-21",
+   "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63839",
+   "read": true
+  },
+  {
+   "id": "S23",
+   "title": "RBI circular RBI/2019-20/53: new floating-rate retail loans linked to an external benchmark such as the repo rate; rate reset at least once in three months",
+   "publisher": "Reserve Bank of India",
+   "date": "2019-09-04",
+   "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11677&Mode=0",
+   "read": true
+  },
+  {
+   "id": "S24",
+   "title": "RBI hikes repo rate by 25 bps to 5.50%; switches stance to calibrated tightening",
+   "publisher": "PSU Connect",
+   "date": "2026-10-24",
+   "url": "https://www.psuconnect.in/bank-news/rbi-hikes-repo-rate-by-25-bps-to-5-50-switches-stance-to-calibrated-tightening",
+   "read": true
+  },
+  {
+   "id": "S25",
+   "title": "RBI hikes policy repo rate by 25 basis points to 5.5%",
+   "publisher": "OneIndia",
+   "date": "2026-10-07",
+   "url": "https://www.oneindia.com/business/rbi-hikes-policy-repo-rate-by-25-basis-point-to-5-5-8227137.html",
+   "read": true
+  },
+  {
+   "id": "S26",
+   "title": "HUL raises prices, Dabur signals increase: Surf Excel Quick Wash 1 kg ₹235 to ₹245; home care MRPs up to 11%",
+   "publisher": "Upstox",
+   "date": "2026-11-11",
+   "url": "https://upstox.com/news/market-news/stocks/hul-raises-prices-dabur-signals-increase-is-india-s-fmcg-sector-entering-a-new-pricing-cycle/article-203257/",
+   "read": true
+  },
+  {
+   "id": "S27",
+   "title": "Hindustan Unilever results and investor pages (official; not read this run)",
+   "publisher": "Hindustan Unilever",
+   "date": "2026-10-28",
+   "url": "https://www.hul.co.in/",
+   "read": false
+  },
+  {
+   "id": "S28",
+   "title": "Guidelines for Prevention and Regulation of Dark Patterns, 2023 (CCPA; official text not read this run)",
+   "publisher": "Department of Consumer Affairs",
+   "date": "2023-11-30",
+   "url": "https://consumeraffairs.nic.in/",
+   "read": false
+  },
+  {
+   "id": "S29",
+   "title": "GTA 6 arrives at midnight on 19 November: India price ₹5,999 Standard, ₹7,499 Ultimate (PlayStation India listing; search summary)",
+   "publisher": "Business Today",
+   "date": "2026-11-04",
+   "url": "https://www.businesstoday.in/latest/trends/photo/gta-6-arrives-at-midnight-on-19-november-india-price-preload-and-editions-565630-2026-11-04",
+   "read": false
+  },
+  {
+   "id": "S30",
+   "title": "Our past videos snapshot: every NukeIt long video and Short with date and views (GTA 6 3.9x; banks 1.0x; Jana Nayagan 0.6x)",
+   "publisher": "nukeit-topic-finder references/past_videos_snapshot.md",
+   "date": "2026-11-15",
+   "file": ".claude/skills/nukeit-topic-finder/references/past_videos_snapshot.md"
+  },
+  {
+   "id": "S31",
+   "title": "Chennai Metrowater lorry water charges (official site; not read this run)",
+   "publisher": "Chennai Metropolitan Water Supply and Sewerage Board",
+   "date": "2026-11-15",
+   "url": "https://chennaimetrowater.tn.gov.in/",
+   "read": false
+  },
+  {
+   "id": "S32",
+   "title": "Travancore Devaswom Board season statements (official site; not read this run)",
+   "publisher": "Travancore Devaswom Board",
+   "date": "2026-11-15",
+   "url": "https://travancoredevaswomboard.org/",
+   "read": false
+  },
+  {
+   "id": "S33",
+   "title": "Ramayana: Part 1, Wikipedia daily views: peak 8.4 lakh on 10 Nov 2026, 25x its usual (from signals.json)",
+   "publisher": "Wikimedia pageviews",
+   "date": "2026-11-15",
+   "file": "channels/nukeit/research/topic_finder/2026-11-15/signals.json"
+  },
+  {
+   "id": "S34",
+   "title": "HUL hikes Wheel, Surf Excel and Rin prices: Surf Excel Quick Wash 1 kg ₹235 to ₹245, Easy Wash 1 kg ₹167 to ₹172 (dealer checks; no date given for the new MRP)",
+   "publisher": "NewsKarnataka",
+   "date": "2026-10-07",
+   "url": "https://www.newskarnataka.com/business/hul-hikes-wheel-surf-excel-and-rin-prices/07102026/",
+   "read": true
+  },
+  {
+   "id": "S35",
+   "title": "Petrol and diesel prices up ₹3 a litre each on 15 May 2026, 'the first increase in fuel prices since 2022'",
+   "publisher": "Angel One",
+   "date": "2026-05-15",
+   "url": "https://www.angelone.in/news/economy/petrol-and-diesel-prices-today-india-increases-fuel-prices-by-3-per-litre-each-may-15-2026",
+   "read": true
+  },
+  {
+   "id": "S36",
+   "title": "TASMAC retail outlets remain State-run as govt revises rules for private bars; the 23 Oct notification does not hand shop operation to private players",
+   "publisher": "DT Next",
+   "date": "2026-11-02",
+   "url": "https://www.dtnext.in/news/tamilnadu/tasmac-retail-outlets-remain-state-run-as-govt-revises-rules-for-private-bars",
+   "read": true
+  },
+  {
+   "id": "S37",
+   "title": "Why banks are not raising FD rates despite RBI's Oct 7 repo rate hike (ample funds, foreign-currency deposit inflows)",
+   "publisher": "The Federal",
+   "date": "2026-10-21",
+   "url": "https://thefederal.com/category/business/why-banks-are-not-raising-fd-rates-despite-rbis-repo-rate-hike-260193",
+   "read": true
+  },
+  {
+   "id": "S38",
+   "title": "Reserve Bank of India (Interest Rates on Loans and Advances) Directions, 2026, draft for comments: floating-rate benchmark reset 'not exceeding three months' (para 12(i)); page last updated 14 Nov 2026",
+   "publisher": "Reserve Bank of India",
+   "date": "2026-11-14",
+   "url": "https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5143",
+   "read": true
+  }
+ ],
+ "candidates": [
+  {
+   "id": "T1",
+   "title": "Your Water Can Is NOT Just Water. Who Earns From Chennai's Thirst? | In Tamil",
+   "angle": "A 20-litre can went from ₹30 to ₹35 this year. Follow it: the borewell, the tanker, the plant, the can maker, the delivery man and the shop.",
+   "route": "R1",
+   "wallet_stake": true,
+   "pillar": "P3",
+   "vein": "local_business_earnings",
+   "format": "long",
+   "timing": {
+    "kind": "TIMELESS",
+    "daily_trigger": "Chennai homes buy cans every week; the monsoon is short this year, so water talk is up"
+   },
+   "drivers": {
+    "D1": {
+     "score": 2,
+     "why": "Clear question people can guess at: rain water is free, so why ₹35 a can?"
+    },
+    "D2": {
+     "score": 2,
+     "why": "Many city homes buy cans or tanker water often, not every home in the state"
+    },
+    "D3": {
+     "score": 3,
+     "why": "A cost they pay without knowing who pockets it: makers say inputs rose about 40% [S6]"
+    },
+    "D4": {
+     "score": 3,
+     "why": "Borewell owner, tanker, plant, can maker, distributor, shop: 6 players with money arrows"
+    },
+    "D5": {
+     "score": 2,
+     "why": "A daily object in Chennai homes and offices"
+    },
+    "D6": {
+     "score": 2,
+     "why": "Clear flip: the water costs little; you pay for the can, power, lorry and the middlemen"
+    },
+    "D7": {
+     "score": 2,
+     "why": "Fair anger in a weak monsoon year so far (r/Chennai worry [S7])"
+    },
+    "D8": {
+     "score": 2,
+     "why": "A good fact to retell about the price of free water"
+    },
+    "D9": {
+     "score": 1,
+     "why": "A Chennai story, little pride angle"
+    },
+    "D10": {
+     "score": 1,
+     "why": "Mostly faceless trades; the association's office bearers can speak"
+    },
+    "D11": {
+     "score": 1,
+     "why": "Awareness, maybe a cheaper choice"
+    },
+    "D12": {
+     "score": 2,
+     "why": "Timeless with a daily trigger"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 0,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0
+   },
+   "fit": {
+    "five_questions": {
+     "buy_use_love_fear": {
+      "yes": true,
+      "why": "Every Chennai family buys or worries about drinking water"
+     },
+     "who_profits_3_players": {
+      "yes": true,
+      "why": "Borewell owner, tanker, plant, can maker, distributor, shop and Metrowater"
+     },
+     "rupee_or_data_shock": {
+      "yes": true,
+      "why": "₹30 to ₹35 a can this year [S6]"
+     },
+     "provable": {
+      "yes": true,
+      "why": "Association statements, Metrowater charges and plant licence counts can be checked"
+     },
+     "new_angle": {
+      "yes": true,
+      "why": "Tamil videos teach how to start a water plant; none follows the buyer's ₹35"
+     }
+    },
+    "foreign_or_unknown": false,
+    "pure_tech": false,
+    "repeat_of": null,
+    "new_angle_on_repeat": null,
+    "why": "A hidden who-profits chain inside a thing Chennai pays for every week"
+   },
+   "safety": {
+    "political_side": false,
+    "stock_tips": false,
+    "fan_war": false,
+    "defamation_risk": false,
+    "faith_or_tragedy_risk": false,
+    "why": "We name no plant or tanker owner as cheating; we follow costs and margins only"
+   },
+   "data": {
+    "core_numbers_checkable": true,
+    "primary_source_ids": [
+     "S31"
+    ],
+    "why": "Metrowater's own lorry charges are the primary; not read yet, so this is MAYBE at most"
+   },
+   "saturation": {
+    "verdict": "SATURATED",
+    "method": "youtube_supply",
+    "angle_fresh": true,
+    "angle_clearly_new": true,
+    "numbers": {
+     "relevance": {
+      "n_tamil": 25,
+      "median_views_tamil": 6557,
+      "max_views_tamil": 283276,
+      "n_tamil_100k": 2
+     },
+     "this_year": {
+      "n_tamil": 13,
+      "median_views_tamil": 812,
+      "max_views_tamil": 125162,
+      "n_tamil_100k": 1
+     }
+    },
+    "angle_overlap_max": 0.25,
+    "why": "Many Tamil videos teach how to start a water plant; none asks who earns from the buyer's can [S4]",
+    "source_ids": [
+     "S4"
+    ]
+   },
+   "demand": {
+    "level": 2,
+    "evidence": [
+     {
+      "kind": "audience_theme",
+      "text": "Price rise (theme 2) and how much a local business earns (theme 4) are top Tamil viewer themes",
+      "source_ids": [
+       "S2"
+      ]
+     },
+     {
+      "kind": "reddit",
+      "text": "r/Chennai, 12 Nov: a post says the monsoon is short and people fear another Day Zero",
+      "source_ids": [
+       "S7"
+      ]
+     }
+    ],
+    "outlier": null,
+    "why": "Two kinds of asks; no outlier with a channel usual"
+   },
+   "value": {
+    "viewer_gets": "They know who takes each part of their can money",
+    "values": [
+     "V1",
+     "V2",
+     "V3",
+     "V7"
+    ],
+    "curiosity_point": "Rain water is free. So why does your 20-litre can cost ₹35?",
+    "why_it_works": [
+     "Can prices went from ₹30 to ₹35 this year [S6]",
+     "Price rise and shop earnings are top viewer themes [S2]"
+    ],
+    "who_profits": "Borewell and land owners sell raw water, tanker lorries move it, plants treat and bottle it, can makers and distributors take a cut, and the shop adds its margin",
+    "careful": "Prices differ by area and brand; ₹35 is the makers' March 2026 figure [S6].",
+    "stage": "not a deal"
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 3,
+     "system_size": 3,
+     "stake_moments": 2,
+     "twist": 2,
+     "characters": 1,
+     "data_density": 2,
+     "personal_payoff": 2
+    },
+    "script_scope": "One ₹35 can, rupee by rupee; plant visit; flip: you pay for the can, not the water; 5 chapters."
+   },
+   "source_ids": [
+    "S2",
+    "S4",
+    "S6",
+    "S7",
+    "S31"
+   ]
+  },
+  {
+   "id": "T2",
+   "title": "Rice Went Up Again. So Who Is Holding Your Rice? | In Tamil",
+   "angle": "Tamil Nadu got the Centre's nod to cap how much rice traders hold. Follow ₹100 of rice from the farmer to the miller, the wholesaler and your shop.",
+   "route": "R1",
+   "wallet_stake": true,
+   "pillar": "P3",
+   "vein": "money_systems",
+   "format": "long",
+   "timing": {
+    "kind": "NOW",
+    "peg": "Centre lets Tamil Nadu cap rice and paddy stocks; weekly stock declarations from 6 Nov",
+    "peg_date": "2026-11-14",
+    "publish_by": "2026-11-29",
+    "peg_type": "policy",
+    "status": "past_peak",
+    "measured": true,
+    "days_since_peak": 32,
+    "share_of_peak_today": 0.7022,
+    "peak_date": "2026-10-13",
+    "day2_share": 0.8843,
+    "rise_days": 0,
+    "peak_over_baseline": 1.22,
+    "wiki_peak_views": 1296,
+    "wiki_article": "en:Rice",
+    "source_ids": [
+     "S5",
+     "S8"
+    ]
+   },
+   "drivers": {
+    "D1": {
+     "score": 2,
+     "why": "Clear question: if harvests are fine, who is holding the rice?"
+    },
+    "D2": {
+     "score": 3,
+     "why": "Almost every Tamil home buys rice every month"
+    },
+    "D3": {
+     "score": 3,
+     "why": "A cost they pay without knowing who pockets it: traders must now declare stocks every Friday [S8]"
+    },
+    "D4": {
+     "score": 3,
+     "why": "Farmer, miller, wholesaler, retailer, FCI and the state: a multi-player machine"
+    },
+    "D5": {
+     "score": 2,
+     "why": "Rice is a daily object"
+    },
+    "D6": {
+     "score": 1,
+     "why": "Mild flip: the price is set in godowns, not only in fields"
+    },
+    "D7": {
+     "score": 2,
+     "why": "Fair anger at hoarding, kept to what the order says"
+    },
+    "D8": {
+     "score": 1,
+     "why": "A specialist fact, not a one-breath line"
+    },
+    "D9": {
+     "score": 0,
+     "why": "No pride angle"
+    },
+    "D10": {
+     "score": 1,
+     "why": "Mostly faceless traders and departments"
+    },
+    "D11": {
+     "score": 1,
+     "why": "Awareness"
+    },
+    "D12": {
+     "score": 2,
+     "why": "Policy news fades; needs a timeless framing"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 1,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0
+   },
+   "fit": {
+    "five_questions": {
+     "buy_use_love_fear": {
+      "yes": true,
+      "why": "Rice is in every Tamil kitchen"
+     },
+     "who_profits_3_players": {
+      "yes": true,
+      "why": "Farmer, miller, wholesaler, retailer, FCI, state"
+     },
+     "rupee_or_data_shock": {
+      "yes": true,
+      "why": "Centre doubled its open-market rice sale target to 50 lakh tonnes [S9]; stock caps till 31 Jan 2027 [S8]"
+     },
+     "provable": {
+      "yes": true,
+      "why": "Government orders and FCI sale data can be checked"
+     },
+     "new_angle": {
+      "yes": true,
+      "why": "Tamil videos teach how to run a rice shop; none follows the buyer's ₹100"
+     }
+    },
+    "foreign_or_unknown": false,
+    "pure_tech": false,
+    "repeat_of": null,
+    "new_angle_on_repeat": null,
+    "why": "A who-profits chain behind the most bought thing in Tamil homes"
+   },
+   "safety": {
+    "political_side": false,
+    "stock_tips": false,
+    "fan_war": false,
+    "defamation_risk": false,
+    "faith_or_tragedy_risk": false,
+    "why": "We never call a named trader a hoarder; we explain the order and the chain"
+   },
+   "data": {
+    "core_numbers_checkable": true,
+    "primary_source_ids": [
+     "S9"
+    ],
+    "why": "The PIB release is the primary; its page refused our reader, so this is MAYBE at most"
+   },
+   "saturation": {
+    "verdict": "HOT",
+    "method": "youtube_supply",
+    "angle_fresh": true,
+    "angle_clearly_new": false,
+    "numbers": {
+     "relevance": {
+      "n_tamil": 22,
+      "median_views_tamil": 0,
+      "max_views_tamil": 0,
+      "n_tamil_100k": 0
+     },
+     "this_year": {
+      "n_tamil": 15,
+      "median_views_tamil": 25434,
+      "max_views_tamil": 436409,
+      "n_tamil_100k": 3
+     }
+    },
+    "angle_overlap_max": 0.25,
+    "why": "3 Tamil rice videos passed 1 lakh this year, all on running a rice shop; ours asks who holds your rice [S4]",
+    "source_ids": [
+     "S4"
+    ]
+   },
+   "demand": {
+    "level": 2,
+    "evidence": [
+     {
+      "kind": "fresh_comments",
+      "text": "A viewer asked Biznez Stories for the rice mill, wholesale and retail business model, 13 Nov",
+      "source_ids": [
+       "S3",
+       "S11"
+      ]
+     },
+     {
+      "kind": "audience_theme",
+      "text": "Price rise, where my money goes (theme 2), names rice first",
+      "source_ids": [
+       "S2"
+      ]
+     }
+    ],
+    "outlier": null,
+    "why": "Two kinds of asks; no outlier measured (YouTube cap used)"
+   },
+   "value": {
+    "viewer_gets": "They see why rice prices jump and who gains on the way from the field to their bag",
+    "values": [
+     "V1",
+     "V2",
+     "V7",
+     "V10"
+    ],
+    "curiosity_point": "Traders must now declare their rice every Friday. Who was holding it?",
+    "why_it_works": [
+     "Traders must declare rice stocks every Friday from 6 Nov [S8]",
+     "A viewer asked for the rice trade's business model on 13 Nov [S11]",
+     "Price rise is a top Tamil viewer theme [S2]"
+    ],
+    "who_profits": "The miller and the wholesaler set the price between the farmer's paddy and your bag; the state and FCI try to cool it with caps and open-market sales",
+    "careful": "The weekly declaration is in force [S8]; we check Tamil Nadu's own rice cap notice before we publish.",
+    "stage": "in force"
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 3,
+     "system_size": 3,
+     "stake_moments": 2,
+     "twist": 2,
+     "characters": 1,
+     "data_density": 3,
+     "personal_payoff": 2
+    },
+    "script_scope": "₹100 of rice from field to bag; the 6 Nov order; flip: price is set in godowns; 5 chapters."
+   },
+   "source_ids": [
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S8",
+    "S9",
+    "S10",
+    "S11"
+   ]
+  },
+  {
+   "id": "T3",
+   "title": "Oil Costs More Because of a War. Who Takes Your ₹100 of Petrol? | In Tamil",
+   "angle": "A war far away pushed crude up, and pump prices rose in May 2026, the first rise since 2022. Follow ₹100 at a Chennai pump: oil, Delhi's tax, the state's tax, the dealer.",
+   "route": "R3",
+   "wallet_stake": true,
+   "pillar": "P3",
+   "vein": "money_systems",
+   "format": "long",
+   "timing": {
+    "kind": "TIMELESS",
+    "daily_trigger": "Every bike and car owner fills up every week; prices rose in May 2026 and inflation is in the news"
+   },
+   "drivers": {
+    "D1": {
+     "score": 2,
+     "why": "Clear question many guess at: how much of my ₹100 is really oil?"
+    },
+    "D2": {
+     "score": 3,
+     "why": "Almost every Tamil family pays for petrol or diesel often"
+    },
+    "D3": {
+     "score": 3,
+     "why": "A cost they pay without knowing the split"
+    },
+    "D4": {
+     "score": 3,
+     "why": "Crude seller, refiner, oil company, central tax, state tax, dealer: a multi-player machine"
+    },
+    "D5": {
+     "score": 2,
+     "why": "A daily object"
+    },
+    "D6": {
+     "score": 1,
+     "why": "Mild flip: the tax share is known to some; the oil companies' losses are not"
+    },
+    "D7": {
+     "score": 2,
+     "why": "Fair anger at the bill"
+    },
+    "D8": {
+     "score": 2,
+     "why": "A good fact to retell: the split of ₹100"
+    },
+    "D9": {
+     "score": 0,
+     "why": "No pride angle"
+    },
+    "D10": {
+     "score": 1,
+     "why": "Faceless companies and governments"
+    },
+    "D11": {
+     "score": 1,
+     "why": "Awareness"
+    },
+    "D12": {
+     "score": 2,
+     "why": "Timeless; price news returns often"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 0,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0
+   },
+   "fit": {
+    "five_questions": {
+     "buy_use_love_fear": {
+      "yes": true,
+      "why": "Every family pays for fuel"
+     },
+     "who_profits_3_players": {
+      "yes": true,
+      "why": "Crude seller, refiner, oil company, Delhi, the state, the dealer"
+     },
+     "rupee_or_data_shock": {
+      "yes": true,
+      "why": "Pump prices up ₹3 a litre on 15 May 2026 [S35]; Chennai petrol ₹105.31 on 23 May [S13]"
+     },
+     "provable": {
+      "yes": true,
+      "why": "PPAC and oil company price build-ups are published"
+     },
+     "new_angle": {
+      "yes": true,
+      "why": "Long sequel to our July petrol Short; older Tamil videos ask centre against state, ours starts from the war"
+     }
+    },
+    "foreign_or_unknown": false,
+    "pure_tech": false,
+    "repeat_of": "The Hidden Truth Behind Petrol Prices #tamil (Short, 1 Jul 2026, 31,454 views)",
+    "new_angle_on_repeat": "a long sequel to our July Short on the ₹100 split: it adds the war, the oil companies' losses before the May 2026 rises, and who absorbed them",
+    "why": "A world story that lands at every Tamil fuel pump"
+   },
+   "safety": {
+    "political_side": false,
+    "stock_tips": false,
+    "fan_war": false,
+    "defamation_risk": false,
+    "faith_or_tragedy_risk": false,
+    "why": "We take no side between Delhi and the state; we show the published split only"
+   },
+   "data": {
+    "core_numbers_checkable": true,
+    "primary_source_ids": [
+     "S12"
+    ],
+    "why": "PPAC's price build-up is the primary; not read yet, so this is MAYBE at most"
+   },
+   "saturation": {
+    "verdict": "CROWDED",
+    "method": "youtube_supply",
+    "angle_fresh": true,
+    "angle_clearly_new": false,
+    "numbers": {
+     "relevance": {
+      "n_tamil": 27,
+      "median_views_tamil": 413,
+      "max_views_tamil": 259961,
+      "n_tamil_100k": 1
+     },
+     "this_year": {
+      "n_tamil": 6,
+      "median_views_tamil": 80,
+      "max_views_tamil": 14148,
+      "n_tamil_100k": 0
+     }
+    },
+    "angle_overlap_max": 0.29,
+    "why": "Petrol tax videos exist but this year's are few and small; the war peg makes old ones feel dated [S4]",
+    "source_ids": [
+     "S4"
+    ]
+   },
+   "demand": {
+    "level": 2,
+    "evidence": [
+     {
+      "kind": "audience_theme",
+      "text": "Price rise, where my money goes (theme 2): cylinder, auto, fuel",
+      "source_ids": [
+       "S2"
+      ]
+     }
+    ],
+    "outlier": {
+     "multiple": 4.86,
+     "title": "How much does a petrol bunk earn in a month? (The Economics of Petrol Bunk)",
+     "channel": "Biznez Stories",
+     "date": "2026-10-21",
+     "source_ids": [
+      "S14"
+     ]
+    },
+    "why": "One ask kind plus a strong Tamil outlier on petrol money"
+   },
+   "value": {
+    "viewer_gets": "Next time they fill up, they know how much of ₹100 is oil and how much is tax and margin",
+    "values": [
+     "V1",
+     "V2",
+     "V7",
+     "V8"
+    ],
+    "curiosity_point": "Of the ₹100 you pay at the pump, how much is really oil?",
+    "why_it_works": [
+     "A Tamil video on a petrol bunk's earnings did 4.86x its channel's usual [S14]",
+     "Our July petrol split Short got 31,454 views [S30]",
+     "Pump prices rose in May 2026, the first rise since 2022 [S35]"
+    ],
+    "who_profits": "Crude sellers and refiners, the oil companies, the central government's excise, the state's VAT and the dealer's commission each take a part of ₹100",
+    "careful": "The split changes with each revision; we take it from the official build-up on the day we script.",
+    "stage": "not a deal"
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 3,
+     "system_size": 3,
+     "stake_moments": 2,
+     "twist": 2,
+     "characters": 1,
+     "data_density": 3,
+     "personal_payoff": 2
+    },
+    "script_scope": "₹100 at a Chennai pump, line by line; the war; flip: who absorbed the losses; 5 chapters."
+   },
+   "source_ids": [
+    "S2",
+    "S4",
+    "S12",
+    "S13",
+    "S14",
+    "S30",
+    "S35"
+   ]
+  },
+  {
+   "id": "T4",
+   "title": "TASMAC Is NOT Just a Liquor Shop. It's a ₹50,845 Crore Tax Machine | In Tamil",
+   "angle": "Tamil Nadu earned ₹50,845 crore from liquor VAT and excise in 2025-26. Follow ₹100 at the counter: the state, the brewery, the bottler, the shop and the bar.",
+   "route": "R1",
+   "wallet_stake": true,
+   "pillar": "P3",
+   "vein": "money_systems",
+   "format": "long",
+   "timing": {
+    "kind": "TIMELESS",
+    "daily_trigger": "TASMAC is in the news every festival; ₹441 crore sold in 2 Deepavali days this month"
+   },
+   "drivers": {
+    "D1": {
+     "score": 2,
+     "why": "Clear question: of ₹100 at TASMAC, how much does the state keep?"
+    },
+    "D2": {
+     "score": 2,
+     "why": "Many homes touch it, not all"
+    },
+    "D3": {
+     "score": 2,
+     "why": "A cost buyers pay knowingly; who gets it is the hidden part"
+    },
+    "D4": {
+     "score": 3,
+     "why": "State, TASMAC, breweries, bottlers, transport, shop staff, bars: a big machine"
+    },
+    "D5": {
+     "score": 3,
+     "why": "TASMAC is a mass Tamil name"
+    },
+    "D6": {
+     "score": 2,
+     "why": "Clear flip: liquor gives nearly 26% of the state's own tax revenue (2025-26) [S16]"
+    },
+    "D7": {
+     "score": 2,
+     "why": "Strong feelings either way; we keep to numbers"
+    },
+    "D8": {
+     "score": 3,
+     "why": "Jaw-drop line: ₹50,845 crore in a year [S16]"
+    },
+    "D9": {
+     "score": 1,
+     "why": "A Tamil Nadu story"
+    },
+    "D10": {
+     "score": 1,
+     "why": "Faceless institution"
+    },
+    "D11": {
+     "score": 0,
+     "why": "No action for viewers; we never promote drinking"
+    },
+    "D12": {
+     "score": 2,
+     "why": "Timeless; festivals bring it back"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 0,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0
+   },
+   "fit": {
+    "five_questions": {
+     "buy_use_love_fear": {
+      "yes": true,
+      "why": "A state-run shop most Tamil families know, buy from or fear"
+     },
+     "who_profits_3_players": {
+      "yes": true,
+      "why": "State, TASMAC, breweries, bottlers, transport, shops, bars"
+     },
+     "rupee_or_data_shock": {
+      "yes": true,
+      "why": "₹50,845 crore of liquor VAT and excise in 2025-26 [S16]"
+     },
+     "provable": {
+      "yes": true,
+      "why": "The policy note and TASMAC's sales releases publish the numbers"
+     },
+     "new_angle": {
+      "yes": true,
+      "why": "Tamil videos show minister press meets or bar profits; none follows ₹100 at the counter"
+     }
+    },
+    "foreign_or_unknown": false,
+    "pure_tech": false,
+    "repeat_of": null,
+    "new_angle_on_repeat": null,
+    "why": "The biggest money machine in Tamil Nadu that viewers see every day"
+   },
+   "safety": {
+    "political_side": false,
+    "stock_tips": false,
+    "fan_war": false,
+    "defamation_risk": false,
+    "faith_or_tragedy_risk": false,
+    "why": "We name no politician, take no side and never promote drinking; numbers only from the state's own notes"
+   },
+   "data": {
+    "core_numbers_checkable": true,
+    "primary_source_ids": [
+     "S17"
+    ],
+    "why": "The 2026-27 policy note is the primary; we read it only through DT Next, so this is MAYBE at most"
+   },
+   "saturation": {
+    "verdict": "CROWDED",
+    "method": "youtube_supply",
+    "angle_fresh": true,
+    "angle_clearly_new": false,
+    "numbers": {
+     "relevance": {
+      "n_tamil": 12,
+      "median_views_tamil": 53872,
+      "max_views_tamil": 187584,
+      "n_tamil_100k": 1
+     },
+     "this_year": {
+      "n_tamil": 2,
+      "median_views_tamil": 0,
+      "max_views_tamil": 0,
+      "n_tamil_100k": 0
+     }
+    },
+    "angle_overlap_max": 0.14,
+    "why": "Older Tamil TASMAC videos are news or bar profits; only 2 this year [S4]",
+    "source_ids": [
+     "S4"
+    ]
+   },
+   "demand": {
+    "level": 2,
+    "evidence": [
+     {
+      "kind": "audience_theme",
+      "text": "TASMAC and liquor money (theme 18): 'TASMAC' was the top answer, 606 likes, on a pricing Short",
+      "source_ids": [
+       "S2"
+      ]
+     },
+     {
+      "kind": "reddit",
+      "text": "r/TamilNadu, 9 Nov: a thread on Deepavali TASMAC sales",
+      "source_ids": [
+       "S19"
+      ]
+     }
+    ],
+    "outlier": null,
+    "why": "Two kinds of asks; no outlier measured (YouTube cap used)"
+   },
+   "value": {
+    "viewer_gets": "They see how much of a TASMAC bill is tax",
+    "values": [
+     "V1",
+     "V2",
+     "V5",
+     "V8"
+    ],
+    "curiosity_point": "Of ₹100 at TASMAC, how much does the state keep?",
+    "why_it_works": [
+     "₹50,845 crore of liquor tax in 2025-26 [S16]",
+     "₹441.38 crore sold in 2 Deepavali days [S15]"
+    ],
+    "who_profits": "The state takes VAT and excise, TASMAC its margin, breweries and bottlers their price, and bars their rent; the buyer pays all of it",
+    "careful": "No drinking promotion. Private city shops are only a plan; a 23 Oct order kept them State-run [S36].",
+    "stage": "not a deal"
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 3,
+     "system_size": 3,
+     "stake_moments": 2,
+     "twist": 2,
+     "characters": 2,
+     "data_density": 3,
+     "personal_payoff": 1
+    },
+    "script_scope": "₹100 at a TASMAC counter; Deepavali sales; flip: a tax machine, not a shop; 5 chapters."
+   },
+   "source_ids": [
+    "S2",
+    "S4",
+    "S15",
+    "S16",
+    "S17",
+    "S18",
+    "S19",
+    "S36"
+   ]
+  },
+  {
+   "id": "T5",
+   "title": "Who Earns From Your Sabarimala Season? Not Only the Temple | In Tamil",
+   "angle": "From the black dhoti and irumudi to the bus, the hotel and the prasadam counter: follow a Tamil devotee's season spend and who earns from it.",
+   "route": "R2",
+   "wallet_stake": true,
+   "pillar": "P1",
+   "vein": "other",
+   "format": "long",
+   "timing": {
+    "kind": "TIMELESS",
+    "daily_trigger": "The season runs from about 16 Nov to 20 Jan, so devotees spend all through our publish window"
+   },
+   "drivers": {
+    "D1": {
+     "score": 2,
+     "why": "Clear question: where does a devotee's season money go?"
+    },
+    "D2": {
+     "score": 2,
+     "why": "Lakhs of Tamil families take part; not every home"
+    },
+    "D3": {
+     "score": 2,
+     "why": "A cost they knowingly pay"
+    },
+    "D4": {
+     "score": 3,
+     "why": "Dress and kit shops, buses, hotels, the temple board, prasadam: a big machine"
+    },
+    "D5": {
+     "score": 3,
+     "why": "Mass faith at its peak season"
+    },
+    "D6": {
+     "score": 1,
+     "why": "Mild flip"
+    },
+    "D7": {
+     "score": 1,
+     "why": "Mild interest; we keep away from faith debates"
+    },
+    "D8": {
+     "score": 2,
+     "why": "A good fact: ₹92 crore in the first 15 days last season [S20]"
+    },
+    "D9": {
+     "score": 1,
+     "why": "Some pride in the pilgrimage"
+    },
+    "D10": {
+     "score": 1,
+     "why": "Faceless trades"
+    },
+    "D11": {
+     "score": 1,
+     "why": "A little budgeting use"
+    },
+    "D12": {
+     "score": 3,
+     "why": "The season is live through our publish window"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 0,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0
+   },
+   "fit": {
+    "five_questions": {
+     "buy_use_love_fear": {
+      "yes": true,
+      "why": "Lakhs of Tamil devotees go every year"
+     },
+     "who_profits_3_players": {
+      "yes": true,
+      "why": "Kit shops, transport, hotels, the temple board, prasadam makers"
+     },
+     "rupee_or_data_shock": {
+      "yes": true,
+      "why": "₹92 crore in the first 15 days of last season [S20]"
+     },
+     "provable": {
+      "yes": true,
+      "why": "The temple board announces season collections; bus and hotel fares are public (not read yet)"
+     },
+     "new_angle": {
+      "yes": true,
+      "why": "Tamil Sabarimala videos are devotional; none follows the money"
+     }
+    },
+    "foreign_or_unknown": false,
+    "pure_tech": false,
+    "repeat_of": null,
+    "new_angle_on_repeat": null,
+    "why": "A mass season with a money chain, if told with respect"
+   },
+   "safety": {
+    "political_side": false,
+    "stock_tips": false,
+    "fan_war": false,
+    "defamation_risk": false,
+    "faith_or_tragedy_risk": false,
+    "why": "We follow the trip money, never question the faith; we avoid the temple gold case"
+   },
+   "data": {
+    "core_numbers_checkable": true,
+    "primary_source_ids": [
+     "S32"
+    ],
+    "why": "The temple board's statements are the primary; not read yet"
+   },
+   "saturation": {
+    "verdict": "CROWDED",
+    "method": "youtube_supply",
+    "angle_fresh": true,
+    "angle_clearly_new": false,
+    "numbers": {
+     "relevance": {
+      "n_tamil": 21,
+      "median_views_tamil": 66825,
+      "max_views_tamil": 1493139,
+      "n_tamil_100k": 8
+     },
+     "this_year": {
+      "n_tamil": 2,
+      "median_views_tamil": 16437,
+      "max_views_tamil": 32858,
+      "n_tamil_100k": 0
+     }
+    },
+    "angle_overlap_max": 0.25,
+    "why": "Big Tamil Sabarimala videos are devotional; only 2 this year and none on money [S4]",
+    "source_ids": [
+     "S4"
+    ]
+   },
+   "demand": {
+    "level": 0,
+    "evidence": [
+     {
+      "kind": "news_volume",
+      "text": "The season opens on 16 Nov (estimated, peg calendar)",
+      "source_ids": [
+       "S21"
+      ]
+     }
+    ],
+    "outlier": null,
+    "why": "No viewer asks found this run"
+   },
+   "value": {
+    "viewer_gets": "They see where their season money goes, from the kit shop to the bus to the hotel",
+    "values": [
+     "V1",
+     "V2",
+     "V8"
+    ],
+    "curiosity_point": "The temple board took ₹92 crore in 15 days last season. Who earned the rest?",
+    "why_it_works": [
+     "₹92 crore in the first 15 days of last season [S20]",
+     "The season covers our whole publish window [S21]"
+    ],
+    "who_profits": "Kit and dress shops, buses and taxis, hotels on the route, the temple board and prasadam counters",
+    "careful": "We never question the faith; season dates are estimated [S21].",
+    "stage": "not a deal"
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 3,
+     "system_size": 3,
+     "stake_moments": 2,
+     "twist": 1,
+     "characters": 1,
+     "data_density": 3,
+     "personal_payoff": 1
+    },
+    "script_scope": "One devotee's trip, rupee by rupee; the board's numbers; 4 chapters."
+   },
+   "source_ids": [
+    "S4",
+    "S20",
+    "S21",
+    "S32"
+   ]
+  },
+  {
+   "id": "T6",
+   "title": "Why Your Loan Rate Rises Fast but Your FD Rate Rises Slow | In Tamil",
+   "angle": "RBI raised its key rate to 5.50% on 7 Oct. Loans tied to it must reset within 3 months, so our EMI or loan tenure grows; FDs have no such rule and banks are slow to move them.",
+   "route": "R2",
+   "wallet_stake": true,
+   "pillar": "P3",
+   "vein": "money_systems",
+   "format": "long",
+   "timing": {
+    "kind": "NOW",
+    "peg": "RBI policy decision; the MPC meets 2 to 4 Dec 2026",
+    "peg_date": "2026-12-04",
+    "publish_by": "2026-12-02",
+    "peg_type": "scheduled",
+    "status": "scheduled_ahead",
+    "measured": false,
+    "source_ids": [
+     "S22"
+    ]
+   },
+   "drivers": {
+    "D1": {
+     "score": 2,
+     "why": "Clear question: why does my loan move before my FD?"
+    },
+    "D2": {
+     "score": 2,
+     "why": "Most families with a loan or an FD meet it"
+    },
+    "D3": {
+     "score": 3,
+     "why": "A cost they pay without knowing who pockets the gap"
+    },
+    "D4": {
+     "score": 2,
+     "why": "RBI, the bank and you: a 3-player deal, with the bank's spread in the middle"
+    },
+    "D5": {
+     "score": 2,
+     "why": "Banks and EMIs are familiar"
+    },
+    "D6": {
+     "score": 2,
+     "why": "Clear flip: a rule makes your loan reset; nothing makes your FD move [S23][S37]"
+    },
+    "D7": {
+     "score": 2,
+     "why": "Fair anger the rule book supports"
+    },
+    "D8": {
+     "score": 2,
+     "why": "A good fact: loans tied to RBI's rate reset at least every 3 months [S23][S38]"
+    },
+    "D9": {
+     "score": 0,
+     "why": "No pride angle"
+    },
+    "D10": {
+     "score": 0,
+     "why": "No people"
+    },
+    "D11": {
+     "score": 2,
+     "why": "One clear action: check your loan's reset date and your FD's rate"
+    },
+    "D12": {
+     "score": 3,
+     "why": "Scheduled peak: RBI decides again on 4 Dec [S22]"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 1,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0
+   },
+   "fit": {
+    "five_questions": {
+     "buy_use_love_fear": {
+      "yes": true,
+      "why": "Home, vehicle and gold loans and FDs are in most Tamil families"
+     },
+     "who_profits_3_players": {
+      "yes": true,
+      "why": "RBI, banks, borrowers, depositors"
+     },
+     "rupee_or_data_shock": {
+      "yes": true,
+      "why": "Repo up to 5.50% on 7 Oct [S22]; loans reset at least every 3 months [S23]"
+     },
+     "provable": {
+      "yes": true,
+      "why": "RBI's own minutes and circular, read 15 Nov 2026"
+     },
+     "new_angle": {
+      "yes": true,
+      "why": "Tamil repo videos say who is affected; none asks why loans move before FDs"
+     }
+    },
+    "foreign_or_unknown": false,
+    "pure_tech": false,
+    "repeat_of": "The Truth About Banks Nobody Explains",
+    "new_angle_on_repeat": "the speed gap between loan and deposit rates after RBI moves, not how banks create money",
+    "why": "A hidden bank-profit gap in two things our viewers own"
+   },
+   "safety": {
+    "political_side": false,
+    "stock_tips": false,
+    "fan_war": false,
+    "defamation_risk": false,
+    "faith_or_tragedy_risk": false,
+    "why": "We never guess RBI's next decision and give no product or investment advice"
+   },
+   "data": {
+    "core_numbers_checkable": true,
+    "primary_source_ids": [
+     "S22",
+     "S23",
+     "S38"
+    ],
+    "why": "RBI's MPC minutes (21 Oct 2026), its 2019 circular and the 2026 draft Directions, read on rbi.org.in"
+   },
+   "saturation": {
+    "verdict": "SATURATED",
+    "method": "youtube_supply",
+    "angle_fresh": true,
+    "angle_clearly_new": true,
+    "numbers": {
+     "relevance": {
+      "n_tamil": 27,
+      "median_views_tamil": 565,
+      "max_views_tamil": 381296,
+      "n_tamil_100k": 2
+     },
+     "this_year": {
+      "n_tamil": 25,
+      "median_views_tamil": 530,
+      "max_views_tamil": 381296,
+      "n_tamil_100k": 2
+     }
+    },
+    "angle_overlap_max": 0.33,
+    "why": "25 Tamil repo videos this year, all 'who is affected'; none asks why loans move before FDs [S4]",
+    "source_ids": [
+     "S4"
+    ]
+   },
+   "demand": {
+    "level": 1,
+    "evidence": [
+     {
+      "kind": "audience_theme",
+      "text": "Credit cards, EMIs, minimum due and loan rates (theme 8)",
+      "source_ids": [
+       "S2"
+      ]
+     }
+    ],
+    "outlier": null,
+    "why": "One ask kind (theme 8); this run's EMI comment matches were jokes about an ad, not asks"
+   },
+   "value": {
+    "viewer_gets": "They check when their loan resets and ask why their FD has not moved",
+    "values": [
+     "V1",
+     "V2",
+     "V3",
+     "V11"
+    ],
+    "curiosity_point": "RBI raised its key rate to 5.50%. Why does your loan feel it before your FD?",
+    "why_it_works": [
+     "RBI raised its key rate to 5.50% on 7 Oct [S22]",
+     "Loans tied to RBI's rate change at least every 3 months [S23]",
+     "Banks have been slow to raise FD rates [S37]"
+    ],
+    "who_profits": "When rates rise, the bank collects more on repo-linked (EBLR) loans within 3 months, while deposit rates follow at the bank's own pace; the gap widens the bank's margin for a while",
+    "careful": "Only RBI-rate loans must reset in 3 months [S23]; a draft would widen it [S38]. We never guess 4 Dec.",
+    "stage": "not a deal"
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 3,
+     "system_size": 2,
+     "stake_moments": 3,
+     "twist": 3,
+     "characters": 0,
+     "data_density": 3,
+     "personal_payoff": 3
+    },
+    "script_scope": "One family's loan and FD after the 7 Oct hike; RBI's rule book; flip: no rule for FDs; 5 chapters."
+   },
+   "source_ids": [
+    "S2",
+    "S4",
+    "S22",
+    "S23",
+    "S24",
+    "S25",
+    "S37",
+    "S38"
+   ]
+  },
+  {
+   "id": "T7",
+   "title": "Black Friday Is Here. Why Does a Crossed-Out Price Make You Buy? | In Tamil",
+   "angle": "Sale apps show a big struck-out price next to the real one. Your brain judges the deal against the first number it sees. One trick, 60 seconds.",
+   "route": "R2",
+   "wallet_stake": true,
+   "pillar": "P2",
+   "vein": "fmcg_food_retail",
+   "format": "short",
+   "timing": {
+    "kind": "NOW",
+    "peg": "Black Friday and year-end sales, 27 Nov 2026",
+    "peg_date": "2026-11-27",
+    "publish_by": "2026-11-25",
+    "peg_type": "yearly",
+    "status": "scheduled_ahead",
+    "measured": false,
+    "source_ids": [
+     "S21"
+    ]
+   },
+   "drivers": {
+    "D1": {
+     "score": 2,
+     "why": "Clear question: why does a cut price feel like a win?"
+    },
+    "D2": {
+     "score": 2,
+     "why": "Most young adults shop online sometimes"
+    },
+    "D3": {
+     "score": 2,
+     "why": "A cost they pay knowingly, with a hidden nudge"
+    },
+    "D4": {
+     "score": 1,
+     "why": "One trick (anchoring)"
+    },
+    "D5": {
+     "score": 2,
+     "why": "Online sales are familiar"
+    },
+    "D6": {
+     "score": 2,
+     "why": "Clear flip: the struck-out number is there to anchor you"
+    },
+    "D7": {
+     "score": 1,
+     "why": "Mild"
+    },
+    "D8": {
+     "score": 2,
+     "why": "Good fact to retell"
+    },
+    "D9": {
+     "score": 0,
+     "why": "No pride angle"
+    },
+    "D10": {
+     "score": 0,
+     "why": "No people"
+    },
+    "D11": {
+     "score": 2,
+     "why": "One clear action: check the price history before buying"
+    },
+    "D12": {
+     "score": 2,
+     "why": "Dated peg ahead of publish"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 1,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 1,
+    "unclear": 0
+   },
+   "fit": {
+    "five_questions": {
+     "buy_use_love_fear": {
+      "yes": true,
+      "why": "Tamil shoppers use sale apps"
+     },
+     "who_profits_3_players": {
+      "yes": true,
+      "why": "Brand, platform, seller and you"
+     },
+     "rupee_or_data_shock": {
+      "yes": true,
+      "why": "Struck-out prices on sale apps"
+     },
+     "provable": {
+      "yes": true,
+      "why": "The CCPA's dark patterns rules are public"
+     },
+     "new_angle": {
+      "yes": false,
+      "why": "Our 3 Nov Short and Price Anchor Shorts did this"
+     }
+    },
+    "foreign_or_unknown": false,
+    "pure_tech": false,
+    "repeat_of": "No More Fake Discounts? New Rules for Online Shopping (Short, 3 Nov 2026); also our two Price Anchor Shorts (Jan 2025)",
+    "new_angle_on_repeat": null,
+    "why": "Marketing psychology, our main Shorts lane"
+   },
+   "safety": {
+    "political_side": false,
+    "stock_tips": false,
+    "fan_war": false,
+    "defamation_risk": false,
+    "faith_or_tragedy_risk": false,
+    "why": "We name no platform as cheating"
+   },
+   "data": {
+    "core_numbers_checkable": true,
+    "primary_source_ids": [
+     "S28"
+    ],
+    "why": "The CCPA guidelines are the primary; not read yet"
+   },
+   "saturation": {
+    "verdict": "NOT CHECKED",
+    "method": "not_checked",
+    "angle_fresh": true,
+    "angle_clearly_new": false,
+    "why": "YouTube cap (12 a day) used on the 6 long ideas"
+   },
+   "demand": {
+    "level": 1,
+    "evidence": [
+     {
+      "kind": "audience_theme",
+      "text": "Supermarket and retail psychology (theme 15)",
+      "source_ids": [
+       "S2"
+      ]
+     }
+    ],
+    "outlier": null,
+    "why": "One ask kind"
+   },
+   "value": {
+    "viewer_gets": "They spot the struck-out price trick before they tap buy",
+    "values": [
+     "V2",
+     "V3"
+    ],
+    "curiosity_point": "Why does a crossed-out price make the real price look cheap?",
+    "why_it_works": [
+     "Retail psychology is a Tamil viewer theme [S2]",
+     "Black Friday falls on 27 Nov [S21]"
+    ],
+    "who_profits": "The seller and the platform, when the anchor makes you buy",
+    "careful": "We show the trick, not a claim that any seller broke a rule.",
+    "stage": "not a deal"
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 1,
+     "system_size": 1,
+     "stake_moments": 1,
+     "twist": 1,
+     "characters": 0,
+     "data_density": 1,
+     "personal_payoff": 2
+    },
+    "script_scope": "One product page, one trick, one tip; 60 seconds."
+   },
+   "source_ids": [
+    "S2",
+    "S21",
+    "S28"
+   ]
+  },
+  {
+   "id": "T8",
+   "title": "Surf Excel ₹235 to ₹245. Why Brands Raise Prices in Small Steps | In Tamil",
+   "angle": "HUL raised Surf Excel Quick Wash 1 kg from ₹235 to ₹245 (reported 7 Oct); other packs rose ₹1 to ₹10. Why brands raise prices in small steps we barely notice.",
+   "route": "R2",
+   "wallet_stake": true,
+   "pillar": "P2",
+   "vein": "fmcg_food_retail",
+   "format": "short",
+   "timing": {
+    "kind": "NOW",
+    "peg": "HUL raises Surf Excel, Rin and Wheel prices (first dated report 7 Oct 2026; Upstox 11 Nov)",
+    "peg_date": "2026-10-07",
+    "publish_by": "2026-11-22",
+    "peg_type": "business",
+    "status": "past_peak",
+    "measured": true,
+    "days_since_peak": 16,
+    "share_of_peak_today": 0.5895,
+    "peak_date": "2026-10-29",
+    "day2_share": 0.7105,
+    "rise_days": 1,
+    "peak_over_baseline": 1.36,
+    "wiki_peak_views": 380,
+    "wiki_article": "en:Hindustan_Unilever",
+    "source_ids": [
+     "S5",
+     "S26",
+     "S34"
+    ]
+   },
+   "drivers": {
+    "D1": {
+     "score": 2,
+     "why": "Clear question: why raise a price ₹5 or ₹10 at a time?"
+    },
+    "D2": {
+     "score": 3,
+     "why": "Almost every home buys detergent"
+    },
+    "D3": {
+     "score": 2,
+     "why": "A cost they pay knowingly"
+    },
+    "D4": {
+     "score": 1,
+     "why": "One trick: small steps under the price we notice"
+    },
+    "D5": {
+     "score": 2,
+     "why": "Surf Excel is a daily brand"
+    },
+    "D6": {
+     "score": 2,
+     "why": "Clear flip: small steps are chosen so we barely notice"
+    },
+    "D7": {
+     "score": 2,
+     "why": "Mild fair anger"
+    },
+    "D8": {
+     "score": 2,
+     "why": "Good fact: Surf Excel Quick Wash 1 kg, ₹235 to ₹245 [S34]"
+    },
+    "D9": {
+     "score": 0,
+     "why": "No pride angle"
+    },
+    "D10": {
+     "score": 0,
+     "why": "No people"
+    },
+    "D11": {
+     "score": 1,
+     "why": "Awareness"
+    },
+    "D12": {
+     "score": 1,
+     "why": "News from October; price rounds keep coming"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 1,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 1,
+    "unclear": 0
+   },
+   "fit": {
+    "five_questions": {
+     "buy_use_love_fear": {
+      "yes": true,
+      "why": "Every home buys detergent"
+     },
+     "who_profits_3_players": {
+      "yes": true,
+      "why": "HUL, distributors, shops, you"
+     },
+     "rupee_or_data_shock": {
+      "yes": true,
+      "why": "Surf Excel Quick Wash 1 kg: ₹235 to ₹245 [S34][S26]"
+     },
+     "provable": {
+      "yes": true,
+      "why": "Price lists and HUL's results are public"
+     },
+     "new_angle": {
+      "yes": true,
+      "why": "A small-steps pricing Short, not our shrinkflation video"
+     }
+    },
+    "foreign_or_unknown": false,
+    "pure_tech": false,
+    "repeat_of": null,
+    "new_angle_on_repeat": null,
+    "why": "Marketing psychology on a daily brand, our Shorts lane"
+   },
+   "safety": {
+    "political_side": false,
+    "stock_tips": false,
+    "fan_war": false,
+    "defamation_risk": false,
+    "faith_or_tragedy_risk": false,
+    "why": "We say what changed and why brands do it; no claim of cheating"
+   },
+   "data": {
+    "core_numbers_checkable": true,
+    "primary_source_ids": [
+     "S27"
+    ],
+    "why": "HUL's own results and price lists are the primary; not read yet"
+   },
+   "saturation": {
+    "verdict": "NOT CHECKED",
+    "method": "not_checked",
+    "angle_fresh": true,
+    "angle_clearly_new": false,
+    "why": "YouTube cap (12 a day) used on the 6 long ideas"
+   },
+   "demand": {
+    "level": 1,
+    "evidence": [
+     {
+      "kind": "audience_theme",
+      "text": "Pack-size and shrinkflation tricks (theme 3) and price rise (theme 2)",
+      "source_ids": [
+       "S2"
+      ]
+     }
+    ],
+    "outlier": null,
+    "why": "One kind of ask: the audience themes on pack size and price rise"
+   },
+   "value": {
+    "viewer_gets": "They spot small price steps on daily brands and check the MRP before they buy",
+    "values": [
+     "V1",
+     "V2"
+    ],
+    "curiosity_point": "Why do brands raise prices ₹5 or ₹10 at a time, not all at once?",
+    "why_it_works": [
+     "Surf Excel Quick Wash 1 kg went from ₹235 to ₹245 [S34]",
+     "Price tricks are a top viewer theme [S2]"
+    ],
+    "who_profits": "The brand protects its margin a few rupees at a time, so most buyers do not switch",
+    "careful": "No report dates the new MRP, so we never say it came after Diwali; HUL cites input costs [S26].",
+    "stage": "not a deal"
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 1,
+     "system_size": 1,
+     "stake_moments": 1,
+     "twist": 1,
+     "characters": 0,
+     "data_density": 1,
+     "personal_payoff": 1
+    },
+    "script_scope": "One pack, two prices, one small-steps trick; 60 seconds."
+   },
+   "source_ids": [
+    "S2",
+    "S3",
+    "S5",
+    "S26",
+    "S27",
+    "S34"
+   ]
+  },
+  {
+   "id": "T9",
+   "title": "GTA 6 Is Out on 19 Nov. Who Gets Your ₹5,999? | In Tamil",
+   "angle": "The biggest game launch of the year lands in India at ₹5,999. Follow the money to Sony, Rockstar, the government's taxes and the shop.",
+   "route": "R3",
+   "wallet_stake": true,
+   "pillar": "P4",
+   "vein": "tech_startups",
+   "format": "long",
+   "timing": {
+    "kind": "NOW",
+    "peg": "GTA 6 launch",
+    "peg_date": "2026-11-19",
+    "publish_by": "2026-11-28",
+    "peg_type": "film",
+    "status": "scheduled_ahead",
+    "measured": true,
+    "peak_date": "2026-11-13",
+    "rise_days": 2,
+    "peak_over_baseline": 3.96,
+    "wiki_peak_views": 74974,
+    "wiki_article": "en:Grand_Theft_Auto_VI",
+    "source_ids": [
+     "S5",
+     "S29"
+    ]
+   },
+   "drivers": {
+    "D1": {
+     "score": 2,
+     "why": "Clear question for gamers"
+    },
+    "D2": {
+     "score": 1,
+     "why": "One segment: gamers with a console"
+    },
+    "D3": {
+     "score": 2,
+     "why": "A cost they pay knowingly"
+    },
+    "D4": {
+     "score": 2,
+     "why": "Sony, Rockstar, taxes, shop: a 3 to 4 player deal"
+    },
+    "D5": {
+     "score": 2,
+     "why": "Mass among gamers"
+    },
+    "D6": {
+     "score": 1,
+     "why": "Mild flip"
+    },
+    "D7": {
+     "score": 1,
+     "why": "Mild"
+    },
+    "D8": {
+     "score": 2,
+     "why": "A good fact for gamers"
+    },
+    "D9": {
+     "score": 0,
+     "why": "No pride angle"
+    },
+    "D10": {
+     "score": 1,
+     "why": "Faceless companies"
+    },
+    "D11": {
+     "score": 1,
+     "why": "Awareness"
+    },
+    "D12": {
+     "score": 3,
+     "why": "Launch on 19 Nov, live in our window"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 1,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0
+   },
+   "fit": {
+    "five_questions": {
+     "buy_use_love_fear": {
+      "yes": true,
+      "why": "Gamers buy it"
+     },
+     "who_profits_3_players": {
+      "yes": true,
+      "why": "Sony, Rockstar, the government, the shop"
+     },
+     "rupee_or_data_shock": {
+      "yes": true,
+      "why": "₹5,999 Standard edition [S29]"
+     },
+     "provable": {
+      "yes": true,
+      "why": "Store listings are public"
+     },
+     "new_angle": {
+      "yes": false,
+      "why": "Our GTA video already did the pricing triggers"
+     }
+    },
+    "foreign_or_unknown": false,
+    "pure_tech": false,
+    "repeat_of": "The Genius Business Strategy Behind GTA 6",
+    "new_angle_on_repeat": "launch-week money split, not the pricing tricks",
+    "why": "A world launch with a small Indian money link"
+   },
+   "safety": {
+    "political_side": false,
+    "stock_tips": false,
+    "fan_war": false,
+    "defamation_risk": false,
+    "faith_or_tragedy_risk": false,
+    "why": "No stock tips (our last GTA video had to cut them)"
+   },
+   "data": {
+    "core_numbers_checkable": true,
+    "primary_source_ids": [],
+    "why": "No official India price read; listings only via news"
+   },
+   "saturation": {
+    "verdict": "NOT CHECKED",
+    "method": "not_checked",
+    "angle_fresh": false,
+    "angle_clearly_new": false,
+    "why": "YouTube cap used on the 6 long ideas"
+   },
+   "demand": {
+    "level": 1,
+    "evidence": [
+     {
+      "kind": "trends",
+      "text": "Wikipedia GTA VI views climbed to 74,974 on 13 Nov, about 4x usual",
+      "source_ids": [
+       "S5"
+      ]
+     }
+    ],
+    "outlier": null,
+    "why": "One ask kind"
+   },
+   "value": {
+    "viewer_gets": "Gamers see where their ₹5,999 goes",
+    "values": [
+     "V1",
+     "V2",
+     "V10"
+    ],
+    "curiosity_point": "Your ₹5,999 for GTA 6: how much reaches Rockstar?",
+    "why_it_works": [
+     "Launch on 19 Nov, ₹5,999 in India [S29]",
+     "Our GTA video did 3.9x our usual [S30]"
+    ],
+    "who_profits": "Sony's store cut, Rockstar, GST and the shop",
+    "careful": "The India price is a store listing, not confirmed by Rockstar [S29].",
+    "stage": "not a deal"
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 2,
+     "system_size": 3,
+     "stake_moments": 2,
+     "twist": 1,
+     "characters": 1,
+     "data_density": 2,
+     "personal_payoff": 1
+    },
+    "script_scope": "One ₹5,999 purchase split; 4 chapters."
+   },
+   "source_ids": [
+    "S5",
+    "S29",
+    "S30"
+   ]
+  },
+  {
+   "id": "T10",
+   "title": "Ramayana Broke Records. So Who Really Earns From Your Ticket? | In Tamil",
+   "angle": "The biggest film of the month is pulling crowds in Tamil Nadu too. Follow ₹100 of a ticket: the theatre, the distributor, the producer and the taxes.",
+   "route": "R2",
+   "wallet_stake": true,
+   "pillar": "P4",
+   "vein": "cinema_celebrity",
+   "format": "long",
+   "timing": {
+    "kind": "NOW",
+    "peg": "Ramayana: Part 1 release and collections",
+    "peg_date": "2026-11-05",
+    "publish_by": "2026-11-29",
+    "peg_type": "film",
+    "status": "past_peak",
+    "measured": true,
+    "days_since_peak": 4,
+    "share_of_peak_today": 0.6921,
+    "peak_date": "2026-11-10",
+    "day2_share": 0.8746,
+    "rise_days": 2,
+    "peak_over_baseline": 25.26,
+    "wiki_peak_views": 840888,
+    "wiki_article": "en:Ramayana:_Part_1",
+    "source_ids": [
+     "S33"
+    ]
+   },
+   "drivers": {
+    "D1": {
+     "score": 2,
+     "why": "Clear question"
+    },
+    "D2": {
+     "score": 1,
+     "why": "A Hindi film; one segment of Tamil viewers"
+    },
+    "D3": {
+     "score": 2,
+     "why": "A cost they pay knowingly"
+    },
+    "D4": {
+     "score": 2,
+     "why": "Theatre, distributor, producer, taxes"
+    },
+    "D5": {
+     "score": 3,
+     "why": "A mass film at its peak"
+    },
+    "D6": {
+     "score": 1,
+     "why": "Mild flip; we already told the ticket split"
+    },
+    "D7": {
+     "score": 1,
+     "why": "Mild"
+    },
+    "D8": {
+     "score": 2,
+     "why": "Good fact"
+    },
+    "D9": {
+     "score": 1,
+     "why": "Little Tamil angle"
+    },
+    "D10": {
+     "score": 1,
+     "why": "Named stars"
+    },
+    "D11": {
+     "score": 0,
+     "why": "None"
+    },
+    "D12": {
+     "score": 2,
+     "why": "Films last; still a repeat"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 1,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0
+   },
+   "fit": {
+    "five_questions": {
+     "buy_use_love_fear": {
+      "yes": true,
+      "why": "People buy tickets"
+     },
+     "who_profits_3_players": {
+      "yes": true,
+      "why": "Theatre, distributor, producer, taxes"
+     },
+     "rupee_or_data_shock": {
+      "yes": false,
+      "why": "Only tracker box-office figures"
+     },
+     "provable": {
+      "yes": false,
+      "why": "Tracker figures, not filed numbers"
+     },
+     "new_angle": {
+      "yes": false,
+      "why": "Our Jana Nayagan video already split the ticket; box office is on DO NOT PITCH"
+     }
+    },
+    "foreign_or_unknown": false,
+    "pure_tech": false,
+    "repeat_of": "Can Jana Nayagan REALLY Cross ₹1,000 Crore?",
+    "new_angle_on_repeat": null,
+    "why": "The week's biggest trend, but a box-office story we do not pitch"
+   },
+   "safety": {
+    "political_side": false,
+    "stock_tips": false,
+    "fan_war": false,
+    "defamation_risk": false,
+    "faith_or_tragedy_risk": true,
+    "why": "A film of an epic: faith feelings run high; box-office talk invites fan wars"
+   },
+   "data": {
+    "core_numbers_checkable": false,
+    "primary_source_ids": [],
+    "why": "Box-office numbers are tracker estimates"
+   },
+   "saturation": {
+    "verdict": "NOT CHECKED",
+    "method": "not_checked",
+    "angle_fresh": false,
+    "angle_clearly_new": false,
+    "why": "Not checked: dropped at Step 1"
+   },
+   "demand": {
+    "level": 1,
+    "evidence": [
+     {
+      "kind": "trends",
+      "text": "Google Trends Tamil Nadu: 'ranbir kapoor ramayana movie collection' 1,000+ searches on 15 Nov",
+      "source_ids": [
+       "S1"
+      ]
+     }
+    ],
+    "outlier": null,
+    "why": "One ask kind"
+   },
+   "value": {
+    "viewer_gets": "Where a ticket's money goes",
+    "values": [
+     "V8",
+     "V10"
+    ],
+    "curiosity_point": "Who earns from the month's biggest film?",
+    "why_it_works": [
+     "Wikipedia views peaked at 8.4 lakh a day, 25x usual [S33]"
+    ],
+    "who_profits": "Theatre, distributor, producer, taxes",
+    "careful": "Box-office forecasts and fights are on our DO NOT PITCH list.",
+    "stage": "not a deal"
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 2,
+     "system_size": 3,
+     "stake_moments": 1,
+     "twist": 1,
+     "characters": 2,
+     "data_density": 2,
+     "personal_payoff": 1
+    },
+    "script_scope": "Ticket split again; 4 chapters."
+   },
+   "source_ids": [
+    "S1",
+    "S33"
+   ]
+  }
+ ],
+ "fix_notes": [
+  "15 Nov 2026 run: D1 to D12 scored blind from title and angle first (scratch file a5_ideas_and_blind_scores.md); research facts sit in each driver's why.",
+  "15 Nov 2026 checker fixes: T8 after-Diwali twist dropped (7 Oct report S34); T7 dropped as a repeat of our 3 Nov and Price Anchor Shorts; T3 repeat of our July petrol Short recorded; T6 demand set to 1 (EMI comment matches were noise), FD and reset sources added; Reddit web-search fallback run for the top 6 ideas (no threads found); T4 and T1 wording sourced."
+ ]
+}

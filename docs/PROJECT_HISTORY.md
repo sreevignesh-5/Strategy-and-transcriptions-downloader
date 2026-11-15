@@ -382,6 +382,13 @@ The readable copies leave out tool calls and tool output. The raw zips have ever
       - **claude.ai:** the skill was replaced in place (now v3). The run finished in one reply in about 9 minutes with about 22 tool calls (was about 52) and attached all 4 files. The top pick was bank-sold insurance ("Up to Half Your First Premium Goes to the Seller"), and the A2B card kept the agreed-stage wording.
       - **Reddit:** that run skipped it to stay inside the budget, so one or two Reddit searches were added to the budget afterwards. That last change was not re-run.
       - Log: `build_log/16_review_v102.json`, `17_v102_fewer_tool_calls.md`.
+    - **The user's verdict (15 Nov 2026):** leave the Claude chat version as it is, and add no new code to the Claude Code version. Our assessment is that about 70% of the request works. The gap is views prediction, which needs our own logged videos, not more code.
+    - **Live Claude Code run on 1.0.2 (15 Nov 2026), on the user's "Yes, run it":**
+      - Run: CODE_LIVE Job A, one agent at a time (run, check, fix, confirm).
+      - Result: 1 GO, "Why Your Loan Rate Rises Fast but Your FD Rate Rises Slow" (publish by 2 Dec, before RBI's 4 Dec decision; RBI minutes read), plus 6 MAYBE and 3 drops.
+      - The independent check found 5 medium issues: an undated "after Diwali" claim, the Reddit fallback skipped, two repeats of our own Shorts, and noisy demand evidence. All were fixed and confirmed, and the main session fixed the last few.
+      - Page: `channels/nukeit/briefs/topic_finder/2026-11-15_topics.html`.
+      - Log: `build_log/18` to `22`.
 
 ## Decisions to keep
 
