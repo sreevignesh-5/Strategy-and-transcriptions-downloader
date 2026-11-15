@@ -1,0 +1,81 @@
+{
+ "title": "NukeIt topics for early December 2026",
+ "picks": [
+  {
+   "pillar": "P1 Business story",
+   "tags": [
+    "GO",
+    "TIMELESS",
+    "Long"
+   ],
+   "title": "Tata Is NOT Owned by a Billionaire. Charity Trusts Own 66% of Tata Sons",
+   "when": "Any time from 6 Dec. Recheck after the Tata Sons board meets on 26 Nov.",
+   "scope": [
+    "Story: who owns Tata Sons, the company above all the Tata brands. Charity trusts own about 66%. The SP group (Mistry family) owns about 18%.",
+    "People care: Tata salt, tea and Tanishq are in most Tamil homes. RBI wants Tata Sons listed. The trusts say no."
+   ],
+   "why": [
+    "One big surprise: India's most famous family name is mostly owned by charity.",
+    "'Who really owns this?' is a top question in Tamil comments.",
+    "A live fight with a date: the board meets on 26 Nov."
+   ],
+   "hook": "Everyone calls it the Tata family company. So why do charity trusts own two thirds of it?",
+   "gets": "who really controls Tata, and why the Tata brands they buy have many other owners too."
+  },
+  {
+   "pillar": "P2 Marketing psychology",
+   "tags": [
+    "MAYBE",
+    "TIMELESS",
+    "Short"
+   ],
+   "title": "Surf Excel ₹235 to ₹245. Why Brands Raise Prices in Small Steps",
+   "when": "Any time. A 60-second Short.",
+   "scope": [
+    "Story: Surf Excel Quick Wash 1 kg went from ₹235 to ₹245. Brands raise prices a little at a time, so we do not notice.",
+    "People care: every home buys detergent."
+   ],
+   "why": [
+    "Price tricks are a top theme in our viewers' comments.",
+    "One clean fact, perfect for a Short."
+   ],
+   "hook": "Why do brands raise prices ₹5 or ₹10 at a time, not all at once?",
+   "gets": "the habit of checking the MRP and noticing small price steps."
+  },
+  {
+   "pillar": "P3 Money system",
+   "tags": [
+    "GO",
+    "TIMELESS",
+    "Long"
+   ],
+   "title": "Your Repo-Linked Loan Follows RBI Within 3 Months. Your FD Doesn't Have To",
+   "when": "Around 6 Dec, just after RBI's 4 Dec decision. Keep it apart from the loan app video.",
+   "scope": [
+    "Story: an RBI rule makes bank loans tied to the repo rate change at least every 3 months. No rule makes the FD rate follow. The bank earns from that gap.",
+    "People care: most families have a bank loan or an FD. RBI raised its rate to 5.50% on 7 Oct and decides again on 4 Dec."
+   ],
+   "why": [
+    "A fair-anger story, proved by RBI's own rule.",
+    "One clear action: check when your loan resets.",
+    "Timely: RBI decides 2 days before we publish."
+   ],
+   "hook": "RBI raises its rate. Why does your loan feel it within 3 months, but your FD may not?",
+   "gets": "when their loan rate resets, and the right question to ask their bank about FD rates."
+  }
+ ],
+ "sources": [
+  "Tata group, read 15 Nov 2026: '66% of Tata Sons is owned by trusts'. tata.com/about-us",
+  "Business Today, 22 Sep 2026: who controls Tata Sons; SP group 18.4%; the 17 Sep board vote. businesstoday.in/latest/corporate/story/who-controls-tata-sons-why-tata-trusts-66-stake-does-not-tell-the-whole-story-557097-2026-09-22",
+  "The Federal, 14 Nov 2026: Noel Tata and the listing push. thefederal.com/category/business/noel-tata-sons-philanthropy-rbi-public-listing-262907",
+  "Outlook Business, about 30 Oct 2026: Tata Sons board to take up the restructuring and the SP group plea on 26 Nov. outlookbusiness.com/corporate/noel-writes-to-tata-sons-to-take-biz-recast-sp-groups-funding-plea-at-nov-26-meet",
+  "Trendlyne, Mar 2026: Tata Consumer Products shareholding (Tata Sons 28.68%). trendlyne.com/equity/share-holding/1359/TATACONSUM/latest/tata-consumer-products-ltd",
+  "Trendlyne, Dec 2024: Titan shareholding (TIDCO 27.88%, Tata Sons 20.84%). trendlyne.com/equity/share-holding/1403/TITAN/31-12-2024/titan-company-ltd",
+  "BW Retail World, 10 Nov 2026: HUL raises prices of Surf Excel, Rin and Wheel. bwretailworld.com/fmcg/hul-raises-prices-of-surf-excel-rin-wheel-by-up-to-11",
+  "Upstox, 11 Nov 2026: HUL raises prices; Dabur signals an increase. upstox.com/news/market-news/stocks/hul-raises-prices-dabur-signals-increase-is-india-s-fmcg-sector-entering-a-new-pricing-cycle/article-203257/",
+  "RBI, 4 Sep 2019: circular RBI/2019-20/53, external benchmark loans reset at least once in 3 months. rbi.org.in/Scripts/NotificationUser.aspx?Id=11677&Mode=0",
+  "RBI, 21 Oct 2026: MPC minutes, repo rate raised to 5.50%; next meeting 2 to 4 Dec. rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63839",
+  "Outlook Money, 25 Aug 2026: RBI's 3-month reset rule; MCLR loans can wait up to a year. outlookmoney.com/banking/rbis-3-month-reset-rule-how-it-may-impact-your-loan-emis",
+  "The Federal, 21 Oct 2026: why banks are not raising FD rates despite the repo hike. thefederal.com/category/business/why-banks-are-not-raising-fd-rates-despite-rbis-repo-rate-hike-260193"
+ ]
+}

@@ -31,6 +31,10 @@ Dropped: Margazhi season (weak money link), the cyclone and floods idea (a forec
 - **Surf Excel:** say "Quick Wash 1 kg" (about 4.3%); do not attach the "up to 11%" figure to it.
 - **Jio:** the lock runs till 5 Sep 2027, so about 9 months for a December buyer. No tariff hike is announced.
 
+## The user's trim (15 Nov 2026)
+
+After seeing the first PDF, the user asked to remove the line naming Prabha, the "In short" box and the notes below the table, and to drop Jio, Namakkal eggs and the IPL auction. The PDF now has only 3 topics: Tata (GO), the Surf Excel Short (MAYBE) and Loan vs FD (GO), with their 12 sources. There is no trending pick in it now; that was the user's call. The full 6-pick version is kept as `picks.json` in the work archive; the trimmed one is `picks_final.json`.
+
 ## Files
 
 - PDF and HTML for Prabha: `channels/nukeit/briefs/topic_finder/2026-11-15_prabha_topics_for_6_dec.pdf` and `.html` (also copied to the user's Content folder).

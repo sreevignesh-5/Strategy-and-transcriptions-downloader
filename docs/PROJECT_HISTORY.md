@@ -405,6 +405,7 @@ The readable copies leave out tool calls and tool output. The raw zips have ever
       - Picks: Tata trusts own 66% (GO), repo-linked loan vs FD (GO), Jio's ₹300 price lock, a Surf Excel Short, a Namakkal egg price Short, and the IPL auction bid vs pay as the one trending topic (13 to 15 Dec). The four MAYBEs only need their Tamil YouTube counts.
       - Left out by the user's call: Nvidia and the Anthropic IPO (not trending in 3 weeks).
       - PDF for Prabha: `channels/nukeit/briefs/topic_finder/2026-11-15_prabha_topics_for_6_dec.pdf`. Log: `build_log/25`.
+      - The user then trimmed the PDF to 3 topics (Tata, the Surf Excel Short, Loan vs FD) and removed the notes, so it has no trending pick.
 
 ## Decisions to keep
 

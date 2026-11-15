@@ -28,9 +28,9 @@ for p in data["picks"]:
   <td class="hook">{e(p['hook'])}<div class="gets"><b>Viewers get:</b> {e(p['gets'])}</div></td>
 </tr>""")
 
-notes = "".join(f"<li>{e(n)}</li>" for n in data["notes"])
-dropped = "".join(f"<li><b>{e(d[0])}</b>: {e(d[1])}</li>" for d in data["dropped"])
-checks = "".join(f"<li><b>{e(c[0])}</b>: {e(c[1])}</li>" for c in data["checks"])
+notes = "".join(f"<li>{e(n)}</li>" for n in data.get("notes", []))
+dropped = "".join(f"<li><b>{e(d[0])}</b>: {e(d[1])}</li>" for d in data.get("dropped", []))
+checks = "".join(f"<li><b>{e(c[0])}</b>: {e(c[1])}</li>" for c in data.get("checks", []))
 sources = "".join(f"<li>{e(s)}</li>" for s in data["sources"])
 
 page = f"""<!doctype html>
@@ -69,14 +69,14 @@ h2 {{ font-size: 11.5pt; margin: 12px 0 4px; }}
 .sources ol {{ margin: 2px 0 0 16px; padding: 0; }}
 </style></head><body>
 <h1>{e(data['title'])}</h1>
-<p class="sub">{e(data['subtitle'])}</p>
-<div class="note"><b>In short</b><ul>{notes}</ul></div>
+{f'<p class="sub">{e(data["subtitle"])}</p>' if data.get('subtitle') else ''}
+{f'<div class="note"><b>In short</b><ul>{notes}</ul></div>' if notes else ''}
 <table>
 <tr><th>Pillar</th><th>Topic</th><th>Scope (story and why people care)</th><th>Why it will hit</th><th>Hook (the question viewers ask)</th></tr>
 {''.join(rows)}
 </table>
-<div class="small"><h2>Check before scripting</h2><ul>{checks}</ul></div>
-<div class="small"><h2>Not picked, and why</h2><ul>{dropped}</ul></div>
+{f'<div class="small"><h2>Check before scripting</h2><ul>{checks}</ul></div>' if checks else ''}
+{f'<div class="small"><h2>Not picked, and why</h2><ul>{dropped}</ul></div>' if dropped else ''}
 <div class="sources"><h2>Sources</h2><ol>{sources}</ol></div>
 </body></html>"""
 for ch in ("\u2013", "\u2014"):
