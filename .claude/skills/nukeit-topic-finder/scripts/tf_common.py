@@ -22,7 +22,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-SKILL_VERSION = "1.0.1"
+SKILL_VERSION = "1.0.2"
 CHAT_OUTPUTS = "/mnt/user-data/outputs"   # claude.ai sandbox: files here can be downloaded
 
 

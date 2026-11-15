@@ -3,7 +3,7 @@ name: nukeit-topic-finder
 description: Finds YouTube topics Tamil viewers will watch for NukeIt (Tamil Tanglish business and marketing explainers) on 3 routes, Tamil Nadu, India to Tamil and World to Tamil. Ranks each idea in 7 steps, predicts if a trend will still be wanted on publish day 1 to 2 weeks later, and says why in very simple words. Reads live trends, news, Tamil YouTube supply and fresh audience comments (YouTube, Reddit; Instagram only after the user okays the Apify cost) in Claude Code, or web search plus a built-in offline scorer in Claude chat. Ends with a very short HTML page (PDF optional) of GO and MAYBE topics, or "No topic for today". Learns from the channel's own YouTube Studio exports. Use when the user asks what NukeIt should make next, wants long-form or Shorts topic ideas, asks whether a trend will last, wants a topic scored or checked, or says "NukeIt-ku topic kudu", "indha week enna video podalam", "indha trend last aaguma", "Shorts idea venum". For deep research on a pick, hand off to nukeit-research.
 compatibility: Claude Code with Python 3.10 or later (live signals need internet; yt-dlp is optional, for YouTube comments and supply counts). Claude chat needs code execution (Python 3.11, standard library only) and web search; with no network it scores offline. No third-party packages and no API keys inside the skill.
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   model_version: "v1.2"
   built: "2026-11-14"
 ---
@@ -39,11 +39,26 @@ Run `env_check.py` first. It prints a short report, warnings, and one line `MODE
 |---|---|---|---|---|
 | CODE_LIVE | Claude Code, internet works | `collect_signals.py`, `collect_comments.py`, `youtube_supply.py`, plus the WebSearch tool for news context and the 3 checks | `score_topics.py` | `make_page.py`, saved in the repo (section 6) |
 | CODE_OFFLINE | Claude Code, no internet from Python | `--offline` cache only if a run from the last 24 hours exists; else the WebSearch tool, as in Chat | same | same |
-| CHAT_NET | claude.ai sandbox with egress to the signal sites | `collect_signals.py` (never the YouTube scripts), plus web search | same | HTML in the outputs folder, also shown as an HTML artifact |
+| CHAT_NET | claude.ai sandbox with egress to the signal sites | `collect_signals.py` (never the YouTube scripts), plus web search | same | HTML in the outputs folder, presented with the other files (Chat rules below) |
 | CHAT_SEARCH (the usual Chat case) | claude.ai sandbox, "package managers only" | web search recipes ([signal_recipes.md](references/signal_recipes.md)); timing and saturation are "rough" | same | same |
 | NO_CODE | Python cannot run, or a script keeps failing | web search | by hand with [scoring_rubric.md](references/scoring_rubric.md) section 10; write "scored by hand" | write the HTML artifact by hand in the page layout of `assets/page_template.html` |
 
 Read the WARN lines: a synced copy of the skill (the repo copy wins), an old snapshot (rebuild or read the live repo files), `TF_CONTACT` not set (fine; Wikimedia asks for one), weights self-check failed (do not trust model numbers).
+
+**In Claude chat, save tool calls.** A claude.ai reply stops after a set number of tool calls. The 15 Nov 2026 test run hit that limit before it could attach the prediction log. So in Chat:
+- **Read this file once.** If the first view is cut, read the missing lines in one more view.
+- **Read the references with `python3 scripts/brief.py`.** Part 1 says how many parts there are; run each part once (`--part 2` and so on). Do not open the reference files one by one.
+- **Web search: about 20 searches and page reads in all.** That covers:
+  - this week's news, one or two per route;
+  - one combined "<topic> tamil youtube" search per surviving idea, for saturation and outlier proof;
+  - each idea's dated primary source;
+  - the A12 checks for any GO.
+
+  Stop once each idea has its sources.
+- **Write `candidates.json` in one file write.** Score and build the page in one command: `python3 scripts/score_topics.py --scorer-offsets <this skill's folder>/model/scorer_offsets.json --page`. That offsets file is for Claude Opus 5.5; with another model, leave out `--scorer-offsets`. Fix what it prints (problems and `WARN` lines) and run it again.
+- **If an idea comes out GO,** do its A12 checks, add the sources and run the command again before you present anything.
+- **Do not take screenshots, render the page at phone width, or edit its HTML or CSS.** The card limits keep the page short. Say "not checked at phone width".
+- **Present the files together.** After the last run, present the page, `prediction_log.csv`, `candidates.json` and `scored.json` in one step. The HTML file shows as a preview, so an artifact is optional; if you make one, use the file unchanged. Then write the reply.
 
 ## 2. What the user can ask
 
@@ -74,7 +89,7 @@ Copy this checklist into your notes and tick each step. Save every file before t
 [ ] A10 write candidates.json
 [ ] A11 score_topics.py until it exits 0
 [ ] A12 3 independent checks of each GO pick's headline number
-[ ] A13 make_page.py; look at it at desktop and phone width
+[ ] A13 make_page.py; look at it at desktop and phone width (Chat: score_topics.py --page, no phone check)
 [ ] A14 reply in 5 short lines plus the page
 ```
 
@@ -83,6 +98,7 @@ Copy this checklist into your notes and tick each step. Save every file before t
 **A2. Memory.** Always read [channel_card.md](references/channel_card.md) and [peg_calendar.md](references/peg_calendar.md).
 - Repo open: the live files win: `channels/nukeit/research/longform_topic_backlog.md` (picked, backups, DO NOT PITCH), `docs/STATS.md`, and our earlier picks (`python3 ${CLAUDE_SKILL_DIR}/scripts/log_tool.py --list`).
 - No repo: [past_videos_snapshot.md](references/past_videos_snapshot.md) (every long video and Short with date, views and theme) and [do_not_pitch.md](references/do_not_pitch.md). Their date is at the top; say it on the page if it is over 30 days old.
+- Chat: `brief.py` prints all of these, plus the search recipes, the schema, the rubric and plain words, in a few parts (section 1).
 
 **A3. Signals.**
 - CODE_LIVE or CHAT_NET: `python3 ${CLAUDE_SKILL_DIR}/scripts/collect_signals.py --news-query "<Tamil words>" --news-query "en:<English words>"` (Trends India and Tamil Nadu, Google News, Reddit; caps in [signal_recipes.md](references/signal_recipes.md)). It writes `signals.json` and adds to `trend_history.jsonl`.
@@ -124,7 +140,7 @@ Copy this checklist into your notes and tick each step. Save every file before t
 
 **A12. Three checks per GO pick.** For the headline number of each GO pick (the number in its title or curiosity point), find 3 independent sources that agree (different publishers; at least one primary: a filing, regulator or official page). Check the words around each number too: they must match the source's definition (what is counted, per what, of which company), not only the value. For example "food spend per viewer ₹153" is not "popcorn ₹153", and "66% of Tata Sons" is not "66% of Tata". A claim like "food pays, not films" needs the rupee amounts, not only the margins. If they disagree, fix the number or the words, or drop the pick. A primary counts only once read: cite its exact page (never a bare homepage), and never list it as "to read during research" or "not found"; if no primary is read, the code makes the pick MAYBE. For a private company's deal with no filing, the companies' joint statement counts; say so in Careful. Add the sources and run A11 again if anything changed.
 
-**A13. Page.** `python3 ${CLAUDE_SKILL_DIR}/scripts/make_page.py` (add `--pdf` if the user wants a PDF). Look at the page at desktop width and on our test phone: 375 x 812, content 375 px wide with no scrollbar (phones hide it). It must fit in 3 of those screens before the sources (the 14 Nov sample page: 3.00; on a 360 x 800 Android it runs about 3.1). If `make_page.py` prints a `WARN plain words` line, rewrite that line in `candidates.json` and score again. If you cannot preview it, say so.
+**A13. Page.** (Chat: done by `score_topics.py --page`; skip the rest of this step, see section 1.) `python3 ${CLAUDE_SKILL_DIR}/scripts/make_page.py` (add `--pdf` if the user wants a PDF). Look at the page at desktop width and on our test phone: 375 x 812, content 375 px wide with no scrollbar (phones hide it). It must fit in 3 of those screens before the sources (the 14 Nov sample page: 3.00; on a 360 x 800 Android it runs about 3.1). If `make_page.py` prints a `WARN plain words` line, rewrite that line in `candidates.json` and score again. If you cannot preview it, say so.
 
 **A14. Reply** in 5 short lines plus the page ([plain_words.md](references/plain_words.md) section 5): one sentence each, about 80 words for the 5. The page holds the reasons, so do not retell them. Then at most one line for a decision the user must make (for example, a dropped topic our own numbers liked), and one log line so the model can learn:
 - Claude Code: "When we make a topic, mark it with `log_tool.py --pick <id> --run-date <date> --video <VIDEO_ID>`."
@@ -152,7 +168,7 @@ Follow [retrain_guide.md](references/retrain_guide.md). In short: the user expor
 - `channels/nukeit/briefs/topic_finder/<YYYY-MM-DD>_topics.html` (and `.pdf`).
 - `channels/nukeit/research/topic_finder/cache/` (kept out of git).
 
-Outside the repo the same layout sits in one output folder. In Chat, also show the HTML as an artifact.
+Outside the repo the same layout sits in one output folder. In Chat, present the HTML file with the other files (section 1); an artifact is optional and uses the file unchanged.
 
 **The page** (`make_page.py` builds it; never write it by hand except in NO_CODE):
 - Top: "NukeIt topics, <date>", one line ("2 to make, 1 maybe. 1 tied to news, 2 timeless. Checked <date>. Model v1.2.", plus "No Shorts today (...)" when Job A asked for Shorts and none passed) and, for Job A, a routes line: per route, the cards shown and any GO or MAYBE not shown; "nothing today" only when no idea on that route passed.
@@ -183,6 +199,7 @@ Outside the repo the same layout sits in one output folder. In Chat, also show t
 ## 8. Files in this skill
 
 - `scripts/env_check.py`: mode check (run first).
+- `scripts/brief.py`: the references a Chat run needs, in a few big parts (fewer tool calls).
 - `scripts/collect_signals.py`: Trends, Google News, Reddit and Wikipedia curves, politely, with a cache.
 - `scripts/collect_comments.py`: fresh YouTube comments from NukeIt and 7 Tamil business channels; the Instagram cost plan.
 - `scripts/youtube_supply.py`: Tamil YouTube supply counts and the saturation verdict; `--outlier` for Step 5 outlier proof.

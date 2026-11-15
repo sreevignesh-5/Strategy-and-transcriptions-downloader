@@ -28,6 +28,8 @@ What it checks:
               "closed" needs Careful to cite a listed source; "not a deal" is never blocked (a check line instead);
               inline [S#] ids must exist; malformed files never crash; the bundled Opus 5.5 scorer offsets load and
               match the repo copy; source labels ('Note:' for notes, links for www); one version everywhere
+  round 5     fewer tool calls in Claude chat: brief.py packs the references into at most 5 parts, and
+              score_topics.py --page scores and builds the page in one command
   checks      candidates.json errors are caught (missing driver, inflated demand, missing cite, certainty words,
               saturation verdict that does not match its numbers)
   end to end  the bundled example scores and renders offline: 1 GO, 2 MAYBE, 2 dropped, all 3 routes, one Short;
@@ -435,7 +437,7 @@ def test_retrain(tmpdir):
 # ------------------------------------------------------------------ code rules
 ALLOWED = {"argparse", "ast", "copy", "csv", "datetime", "email", "hashlib", "html", "importlib", "io", "json", "math",
            "os", "platform", "random", "re", "shutil", "statistics", "subprocess", "sys", "tempfile", "time", "tokenize", "traceback",
-           "urllib", "xml", "pathlib", "contextlib", "tf_common", "tf_model", "score_topics", "make_page", "log_tool",
+           "urllib", "xml", "pathlib", "contextlib", "tf_common", "tf_model", "score_topics", "make_page", "log_tool", "brief",
            "retrain", "collect_signals", "collect_comments", "youtube_supply", "env_check", "calibrate_scorer"}
 OPTIONAL = {"yt_dlp", "playwright"}
 
@@ -970,6 +972,46 @@ def test_round4(tmpdir):
           f"{m.group(1) if m else None} vs {tc.SKILL_VERSION}")
 
 
+def test_round5(tmpdir):
+    """Fewer tool calls in Claude chat (claude.ai find-topics run, 15 Nov 2026)."""
+    import brief
+    import score_topics as st
+    parts = brief.pack(brief.items(SKILL))
+    text = "".join(t for _, t in parts)
+    names = [n for n, _, _ in brief.PLAN]
+    printed = [len(quiet(brief.main, ["--part", str(i)])[1]) for i in range(1, len(parts) + 1)]
+    check("brief (round 5): the Chat references come in at most 5 parts, each printed part at most 26,000 "
+          "characters, and every planned file is in them, with the saturation verdict rules and the outlier channels",
+          len(parts) <= 5 and max(printed) <= brief.LIMIT and all(f"references/{n}" in text for n in names)
+          and "## 1. The 5 verdicts" in text and "## 5. Whose comments we read" in text, str(printed))
+    nl = chr(10)
+    big = brief.pack([("big.md", "# Big" + nl + "## 1. One long section" + nl + ("x" * 90 + nl) * 400)], limit=10000)
+    check("brief (round 5): a section longer than a part is cut at line breaks, so no part goes over the limit",
+          len(big) >= 4 and all(len(t) <= 10000 for _, t in big), str([len(t) for _, t in big]))
+    check("brief (round 5): the rubric's worked example and the Shorts ids are left out; the Shorts titles and the "
+          "DO NOT PITCH list stay", "## 10. Worked example" not in text and "QAaR5Ul_7F4" not in text
+          and "Why Brands Change Your Clothing Size" in text and "DO NOT PITCH" in text, "")
+    rc_b, out_b = quiet(brief.main, ["--part", "1"])
+    rc_x, out_x = quiet(brief.main, ["--part", "99"])
+    check("brief (round 5): part 1 names how many parts there are and the next command; a part that does not exist "
+          "exits 2", rc_b == 0 and f"part 1 of {len(parts)}" in out_b and "--part 2" in out_b and rc_x == 2, out_b[:200])
+    rc, txt = quiet(st.main, [str(SKILL / "assets" / "candidates_example.json"), "--out-dir", str(Path(tmpdir) / "pg"),
+                              "--page", "--scorer-offsets", str(SKILL / "model" / "scorer_offsets.json")])
+    pg = Path(tmpdir) / "pg" / "nukeit_topic_finder" / "2026-11-14_topics.html"
+    pages = list((Path(tmpdir) / "pg").rglob("*_topics.html"))
+    check("page (round 5): score_topics.py --page scores, builds the page and names the files to present in one step",
+          rc == 0 and pages and "present these together, in one step" in txt and "prediction_log.csv" in txt,
+          txt[-300:] + f" | pages {pages} {pg}")
+    dj = example()
+    dj["candidates"][0]["value"]["viewer_gets"] = "How an NBFC gold loan adds to the bill"
+    fj = Path(tmpdir) / "warn_candidates.json"
+    fj.write_text(json.dumps(dj, ensure_ascii=False), encoding="utf-8")
+    rc_j, txt_j = quiet(st.main, [str(fj), "--out-dir", str(Path(tmpdir) / "pgw"), "--no-log", "--page"])
+    check("page (round 5): with a plain-words WARN on a card, --page says to fix it and does not say to present yet",
+          rc_j == 0 and "WARN plain words" in txt_j and "do not present the page yet" in txt_j
+          and "present these together" not in txt_j, txt_j[-300:])
+
+
 W = None
 
 
@@ -982,7 +1024,8 @@ def main():
         for fn, args in ((test_model, (W,)), (test_gates, ()), (test_timing, ()), (test_steps, ()), (test_verdict, ()),
                          (test_validation, (tmpdir,)), (test_end_to_end, (tmpdir,)), (test_retrain, (tmpdir,)),
                          (test_code, ()), (test_parsers, ()), (test_fixes, (tmpdir,)), (test_round2, (tmpdir,)),
-                         (test_round3, (tmpdir,)), (test_round4, (tmpdir,))):
+                         (test_round3, (tmpdir,)), (test_round4, (tmpdir,)),
+                         (test_round5, (tmpdir,))):
             try:
                 fn(*args)
             except Exception as e:  # a crash is a failed check, never a silent pass

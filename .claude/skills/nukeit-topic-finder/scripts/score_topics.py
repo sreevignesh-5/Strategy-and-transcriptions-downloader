@@ -2,7 +2,7 @@
 
 Usage:
   python score_topics.py [candidates.json] [--weights FILE] [--out-dir DIR] [--scored FILE] [--no-log]
-                         [--usual-long N] [--usual-short N] [--run-date YYYY-MM-DD] [--scorer-offsets FILE]
+                         [--usual-long N] [--usual-short N] [--run-date YYYY-MM-DD] [--scorer-offsets FILE] [--page]
 
   candidates.json   default: <run folder>/candidates.json for --run-date (else TF_RUN_DATE, else today); if that is
                     missing and no date was given, the newest run folder of the last 2 days (a run past midnight)
@@ -12,6 +12,8 @@ Usage:
   --scored FILE     where to write scored.json (default: <run folder>/scored.json)
   --no-log          do not touch prediction_log.csv (tests)
   --weights FILE    use another weights file (for example weights_<date>.json from a Chat retrain)
+  --page            also build the page (make_page.py) in the same command, then print the files to present
+                    together (fewer tool calls in Claude chat; claude.ai test, 15 Nov 2026)
 
 Exit codes: 0 scored; 2 candidates.json has errors (all of them are printed, fix and run again); 1 other failure.
 Python 3.11, standard library only.
@@ -427,6 +429,7 @@ def main(argv=None):
     ap.add_argument("--usual-long", type=float)
     ap.add_argument("--usual-short", type=float)
     ap.add_argument("--scorer-offsets")
+    ap.add_argument("--page", action="store_true")
     tc.add_run_date_arg(ap)
     a = ap.parse_args(argv)
     if a.candidates:
@@ -514,6 +517,17 @@ def main(argv=None):
     for t in scored["topics"]:
         for w in t["model"].get("warnings", []):
             print(f"  warning {t['id']}: {w}")
+    if a.page:
+        import make_page
+        rc = make_page.main([str(out)] + (["--out-dir", a.out_dir] if a.out_dir else []))
+        if rc:
+            return rc
+        if make_page.jargon_problems(Path(paths.page).read_text(encoding="utf-8")):
+            print("fix the WARN plain words lines above in candidates.json, then run this command again (do not "
+                  "present the page yet)")
+            return 0
+        files = [paths.page, paths.log_csv, cpath, out] if not a.no_log else [paths.page, cpath, out]
+        print("present these together, in one step: " + ", ".join(str(f) for f in files))
     return 0
 
 
