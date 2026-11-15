@@ -30,6 +30,8 @@ What it checks:
               match the repo copy; source labels ('Note:' for notes, links for www); one version everywhere
   round 5     fewer tool calls in Claude chat: brief.py packs the references into at most 5 parts, and
               score_topics.py --page scores and builds the page in one command
+  round 6     official APIs (offline, with fake answers): Reddit posts and comments, our own Instagram comments,
+              the real-viewer filter, stop at HTTP 429, "skipped" without keys, tokens never in results or caches
   checks      candidates.json errors are caught (missing driver, inflated demand, missing cite, certainty words,
               saturation verdict that does not match its numbers)
   end to end  the bundled example scores and renders offline: 1 GO, 2 MAYBE, 2 dropped, all 3 routes, one Short;
@@ -435,9 +437,9 @@ def test_retrain(tmpdir):
 
 
 # ------------------------------------------------------------------ code rules
-ALLOWED = {"argparse", "ast", "copy", "csv", "datetime", "email", "hashlib", "html", "importlib", "io", "json", "math",
+ALLOWED = {"argparse", "ast", "base64", "copy", "csv", "datetime", "email", "hashlib", "html", "importlib", "io", "json", "math",
            "os", "platform", "random", "re", "shutil", "statistics", "subprocess", "sys", "tempfile", "time", "tokenize", "traceback",
-           "urllib", "xml", "pathlib", "contextlib", "tf_common", "tf_model", "score_topics", "make_page", "log_tool", "brief",
+           "urllib", "xml", "pathlib", "contextlib", "tf_common", "tf_model", "score_topics", "make_page", "log_tool", "brief", "api_listen",
            "retrain", "collect_signals", "collect_comments", "youtube_supply", "env_check", "calibrate_scorer"}
 OPTIONAL = {"yt_dlp", "playwright"}
 
@@ -1012,6 +1014,98 @@ def test_round5(tmpdir):
           and "present these together" not in txt_j, txt_j[-300:])
 
 
+def test_round6(tmpdir):
+    """Official APIs for Reddit and our own Instagram (15 Nov 2026), tested offline with fake answers."""
+    import api_listen as al
+
+    class FakeF:
+        def __init__(self, routes):
+            self.routes, self.blocked, self.calls = routes, {}, []
+
+        @staticmethod
+        def host(url):
+            return url.split("/")[2] if "://" in url else url
+
+        def get(self, url, ttl_hours=6.0, headers=None, cache_key=None):
+            self.calls.append((url, dict(headers or {}), cache_key))
+            for part, (status, body) in self.routes.items():
+                if part in url:
+                    return {"ok": status == 200, "status": status, "text": json.dumps(body),
+                            "error": None if status == 200 else f"HTTP {status}"}
+            return {"ok": False, "status": 404, "text": "", "error": "HTTP 404"}
+
+    listing = {"data": {"children": [{"data": {"id": "p1", "title": "Rice prices in Chennai", "score": 120,
+                                                "num_comments": 30, "created_utc": 1794700000,
+                                                "permalink": "/r/Chennai/comments/p1/rice/"}}]}}
+    comments = [{}, {"data": {"children": [
+        {"data": {"body": "Please make a video on why rice costs so much", "score": 40}},
+        {"data": {"body": "Visit https://spam.example for loans", "score": 1}},
+        {"data": {"body": "Please make a video on why rice costs so much", "score": 2}}]}}]
+    F = FakeF({"/top?": (200, listing), "/comments/p1": (200, comments)})
+    r = al.reddit_listen(F, ["Chennai"], None, 5, 10, token_fn=lambda: ("TOKEN-XYZ", "ok"))
+    dump = json.dumps(r)
+    check("api (round 6): Reddit API posts and top comments are read; the real-viewer filter drops the link and the "
+          "copy; the 'make a video' ask is found; the token never reaches the result or a cache key",
+          r["subreddits"]["Chennai"][0]["title"] == "Rice prices in Chennai" and r["summary"]["n_comments_read"] == 1
+          and r["summary"]["requests"] and "TOKEN-XYZ" not in dump
+          and all("TOKEN-XYZ" not in (c[2] or "") and "TOKEN-XYZ" not in c[0] for c in F.calls)
+          and all(c[1].get("Authorization") == "bearer TOKEN-XYZ" for c in F.calls) and r["status"].startswith("read: 1 posts"),
+          r["status"])
+    noisy = [{}, {"data": {"children": [
+        {"kind": "t1", "data": {"body": "[deleted]", "score": 50}},
+        {"kind": "t1", "data": {"body": "[removed]", "score": 40}},
+        {"kind": "t1", "data": {"body": "Read the rules first", "score": 30, "author": "AutoModerator", "stickied": True}},
+        {"kind": "more", "data": {"count": 12}},
+        {"kind": "t1", "data": {"body": "Rice in Madurai is cheaper, why?", "score": "7"}}]}}]
+    Fn = FakeF({"/top?": (200, listing), "/comments/p1": (200, noisy)})
+    rn = al.reddit_listen(Fn, ["Chennai"], None, 5, 10, token_fn=lambda: ("T", "ok"))
+    Fp = FakeF({"/top?": (200, listing), "/comments/p1": (429, {})})
+    rp = al.reddit_listen(Fp, ["Chennai"], None, 5, 10, token_fn=lambda: ("T", "ok"))
+    check("api (round 6, review): deleted, removed and AutoModerator comments are left out (a text score is read); "
+          "a post read before a 429 on its comments is kept", rn["summary"]["n_comments_read"] == 1
+          and rn["summary"]["top5"][0]["likes"] == 7 and len(rp["subreddits"]["Chennai"]) == 1
+          and "stopped at HTTP 429" in rp["status"], rn["status"] + " | " + rp["status"])
+    F2 = FakeF({"/top?": (429, {})})
+    r2 = al.reddit_listen(F2, ["Chennai", "TamilNadu"], None, 5, 10, token_fn=lambda: ("T", "ok"))
+    check("api (round 6): Reddit API stops at the first HTTP 429 and says so", len(F2.calls) == 1
+          and "stopped at HTTP 429" in r2["status"], r2["status"])
+    keep = {k: os.environ.pop(k) for k in ("REDDIT_CLIENT_ID", "REDDIT_CLIENT_SECRET", "IG_ACCESS_TOKEN", "IG_USER_ID",
+                                           "IG_API_HOST", "IG_GRAPH_VERSION") if k in os.environ}
+    try:
+        F3 = FakeF({})
+        r3 = al.reddit_listen(F3, ["Chennai"], None, 5, 10)
+        i3 = al.instagram_listen(F3, 5, 10)
+        check("api (round 6): without keys both sources say 'skipped: no API keys set' and make no call",
+              r3["status"].startswith("skipped: no API keys set") and i3["status"].startswith("skipped: no API keys set")
+              and not F3.calls, r3["status"] + " | " + i3["status"])
+        os.environ["IG_ACCESS_TOKEN"], os.environ["IG_USER_ID"] = "IGSECRET-1", "17841"
+        F4 = FakeF({"comments?": (200, {"data": [
+                        {"text": "Please make a video on gold loans", "like_count": 9, "username": "viewer1"},
+                        {"text": "Thank you!", "like_count": 0, "username": "nukeit"}]}),
+                    "/media?": (200, {"data": [
+                        {"id": "m1", "caption": "Who profits from gold", "comments_count": 2, "permalink": "https://www.instagram.com/p/m1/"},
+                        {"id": "m2", "caption": "No comments here", "comments_count": 0, "permalink": "https://www.instagram.com/p/m2/"}]}),
+                    "17841?fields=username": (200, {"username": "nukeit"})})
+        i4 = al.instagram_listen(F4, 5, 10)
+        a4 = i4["media"][0]["analysis"]
+        check("api (round 6): our own Instagram comments are read through the Graph API with the token in a header; our "
+              "own reply is left out; the ask is found; a post with no comments costs no call; the token never "
+              "reaches the result", i4["account"] == "nukeit" and a4["n_comments_read"] == 1
+              and a4["n_dropped"]["uploader"] == 1 and a4["requests"] and len(F4.calls) == 3
+              and all(c[1].get("Authorization") == "Bearer IGSECRET-1" and "IGSECRET-1" not in c[0] for c in F4.calls)
+              and "IGSECRET-1" not in json.dumps(i4), i4["status"])
+        del os.environ["IG_ACCESS_TOKEN"], os.environ["IG_USER_ID"]
+        rc, txt = quiet(al.main, ["--out-dir", str(Path(tmpdir) / "api"), "--run-date", "2026-11-14"])
+        out = json.loads((Path(tmpdir) / "api" / "2026-11-14" / "api_listening.json").read_text(encoding="utf-8"))
+        check("api (round 6): api_listen.py with no keys still writes api_listening.json with 'skipped' listening lines",
+              rc == 0 and "skipped" in out["listening_lines"]["reddit"] and "skipped" in out["listening_lines"]["instagram"],
+              txt[-200:])
+    finally:
+        for k in ("IG_ACCESS_TOKEN", "IG_USER_ID"):
+            os.environ.pop(k, None)
+        os.environ.update(keep)
+
+
 W = None
 
 
@@ -1025,7 +1119,7 @@ def main():
                          (test_validation, (tmpdir,)), (test_end_to_end, (tmpdir,)), (test_retrain, (tmpdir,)),
                          (test_code, ()), (test_parsers, ()), (test_fixes, (tmpdir,)), (test_round2, (tmpdir,)),
                          (test_round3, (tmpdir,)), (test_round4, (tmpdir,)),
-                         (test_round5, (tmpdir,))):
+                         (test_round5, (tmpdir,)), (test_round6, (tmpdir,))):
             try:
                 fn(*args)
             except Exception as e:  # a crash is a failed check, never a silent pass

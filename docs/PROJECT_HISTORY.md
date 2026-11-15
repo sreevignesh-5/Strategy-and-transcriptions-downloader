@@ -394,6 +394,11 @@ The readable copies leave out tool calls and tool output. The raw zips have ever
       - What is in it: the raw research data (including the 8,183-video competitor pool and `driver_scan.py`), model work, tests, every review report, the 9 workflow scripts and their results, all 51 agent chats as markdown, and the saved tool outputs (screenshots, claude.ai page copies, 7 public PDFs the web tool saved on its own during research).
       - The 1.0.2 claude.ai upload zip is in `deliverables/`. Memory and the main chat copy are already in the repo.
       - Left out on purpose: raw `.jsonl` logs (account details; their readable copies are in), browser profile caches and repo clones. See the archive README.
+    - **Version 1.0.3 (15 Nov 2026), on the user's "try to use API ... for Reddit and Instagram ... only one rule":**
+      - What changed: new `scripts/api_listen.py` reads Reddit through its official API and our own Instagram comments through the Instagram Graph API. Keys come only from environment variables the user sets, and the script says "skipped" without them. There is one new A4 rule in SKILL.md, plus `references/api_setup.md`. Selftest has 156 checks.
+      - Review: one independent review found no high issues. Its medium point, that Reddit has had to approve API access since Nov 2025, is now in the setup steps, and its low points are fixed.
+      - Not tested against the live APIs, because no keys exist yet. claude.ai stays at 1.0.2, as the user asked.
+      - Log: `build_log/23`, `24`.
 
 ## Decisions to keep
 

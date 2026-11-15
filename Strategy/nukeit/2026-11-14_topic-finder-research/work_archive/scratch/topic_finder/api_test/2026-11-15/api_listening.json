@@ -1,0 +1,18 @@
+{
+ "run_date": "2026-11-15",
+ "made_at": "2026-11-15 11:54",
+ "reddit": {
+  "status": "skipped: no API keys set (REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET; references/api_setup.md)",
+  "subreddits": {},
+  "summary": null
+ },
+ "instagram": {
+  "status": "skipped: no API keys set (IG_ACCESS_TOKEN and IG_USER_ID; references/api_setup.md)",
+  "account": null,
+  "media": []
+ },
+ "listening_lines": {
+  "reddit": "Reddit API: skipped: no API keys set (REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET; references/api_setup.md)",
+  "instagram": "Instagram API: skipped: no API keys set (IG_ACCESS_TOKEN and IG_USER_ID; references/api_setup.md)"
+ }
+}

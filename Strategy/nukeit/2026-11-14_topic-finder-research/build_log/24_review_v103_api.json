@@ -1,0 +1,79 @@
+{
+ "verdict": "fail",
+ "issues": [
+  {
+   "severity": "medium",
+   "issue": "references/api_setup.md tells the user to make a Reddit 'script' app at reddit.com/prefs/apps and copy the keys, and calls it 'free for this small use'. Since 11 Nov 2025, Reddit's Responsible Builder Policy has closed self-service API access. New apps must request approval first, so the setup steps as written may not give working keys.",
+   "evidence": "The r/redditdev announcement 'Introducing the Responsible Builder Policy' (11 Nov 2025), as quoted in search results, says self-service access to the public Data API is closed and builders must request approval. Third-party 2026 guides say applications go through Reddit's Developer Support form ('I'm a Developer' > 'register to use the Reddit API'). Example: https://molehill.pages.dev/blog/reddit_killed_self-service_api_keys_your_options_for_automated_reddit_integration. I could not confirm this on the official pages because support.reddithelp.com (Responsible Builder Policy and Data API Wiki) returned HTTP 403 to WebFetch, and www.reddit.com cannot be fetched. The code itself fails safely: a token refusal gives 'stopped: Reddit token request gave HTTP 401/403 (check the keys)'.",
+   "fix": "Add one line to api_setup.md Reddit step 1: 'Since Nov 2025 Reddit asks you to request API access first (Reddit Developer Support form, I'm a Developer, register to use the Reddit API). Until it is approved the script stops at the token step, and the RSS then web-search route in A4 stays.' The code needs no change."
+  },
+  {
+   "severity": "low",
+   "issue": "JSON with an unexpected shape crashes api_listen.py. main() has no guard, so a crash means no api_listening.json is written at all. The reddit_token() parse errors are also reported as 'no connection'.",
+   "evidence": "Offline probes in review_v103/robust.py crashed in these cases: Reddit listing body that is a list or a string ('list'/'str' object has no attribute 'get', line 101); a listing child that is not a dict (line 102); a comments reply shaped [x, []] (line 110); a non-numeric score (int() ValueError, line 113); an Instagram username answer that is a list (line 156); a media item without 'id' (KeyError at m['id'], line 167); media 'data' items that are not dicts (line 163). reddit_token() on an HTML or list body returns 'stopped: no connection to Reddit (JSONDecodeError/AttributeError)'. The real APIs do not return these shapes with HTTP 200, so the risk is low.",
+   "fix": "In main(), wrap each of reddit_listen and instagram_listen in try/except Exception and set status to 'stopped: unexpected answer (<ExceptionName>)', so the file is always written. Optionally add isinstance(dict) checks, use m.get('id') in the comments condition, and in reddit_token report a parse error as 'Reddit gave an unexpected answer'."
+  },
+  {
+   "severity": "low",
+   "issue": "Deleted, removed and AutoModerator Reddit comments are kept as viewer comments.",
+   "evidence": "A probe with bodies '[deleted]', '[removed]' and a stickied AutoModerator comment kept all three, giving n_comments_read = 3. real_viewer_filter only drops owner, empty, duplicate and link/promo comments, so these can show up in top5 and inflate the counts.",
+   "fix": "In reddit_listen, skip a child when c.get('kind') != 't1', when cd['body'].strip() is '[deleted]' or '[removed]', or when cd.get('author') == 'AutoModerator' or cd.get('stickied')."
+  },
+  {
+   "severity": "low",
+   "issue": "For Instagram, only HTTP 401, 403 and 429 stop the run. The Graph API reports throttling with error codes in the JSON body (4, 17, 32, 613, 80002) and does not document the HTTP status. Graph errors usually arrive as HTTP 400, which does not stop the comments loop.",
+   "evidence": "https://developers.facebook.com/docs/graph-api/overview/rate-limiting lists the codes but no HTTP status. In a probe, HTTP 400 on every comments call still made one call per post (7 calls for 5 posts). It stays bounded at 27 calls or fewer, under the cap of 40. Fetcher discards the error body, so the code is never seen. A token error at the first call (username) still stops the run correctly.",
+   "fix": "For the graph hosts, treat a 400 on a comments call as a stop (mark F.blocked[host]), or stop after 2 failed comments calls in a row."
+  },
+  {
+   "severity": "low",
+   "issue": "The IG comments edge returns at most 50 comments per query and does not document 'limit', but --ig-comments accepts up to 100.",
+   "evidence": "https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-media/comments: 'a maximum of 50 comments' per query; limit/after are documented only on /ordered_comments. The default of 50 is fine, but asking for more than 50 silently returns 50.",
+   "fix": "Cap at 50: max(0, min(a.ig_comments, 50)). No pagination is needed for this use."
+  },
+  {
+   "severity": "low",
+   "issue": "When a Reddit comments call is stopped (401, 403 or 429), the post that was already read is dropped and the status says 'read nothing'.",
+   "evidence": "A probe with a 200 listing and a 429 on /comments/p1 gave subreddits {'A': []} and the status 'read nothing; r/A comments: HTTP 429; stopped at HTTP 429'. The 'break' at line 118 runs before items.append(post), and out[sub] is not set to the partial list.",
+   "fix": "Append the post (and set out[sub] = items) before breaking, or replace the inner break with a flag checked after items.append."
+  },
+  {
+   "severity": "low",
+   "issue": "The default plan needs more calls than the 40-call cap, so the last subreddit's last posts silently get no comments.",
+   "evidence": "4 default subs × (1 listing + 10 comment calls) = 44 calls, more than the cap of 40 (Fetcher cap confirmed with the real Fetcher: 40 calls, about 1 s apart, then 'cap of 40 calls reached for oauth.reddit.com'). The status shows only errors[:3].",
+   "fix": "Make --posts default to 9, or say 'cap reached: N posts without comments' in the status."
+  },
+  {
+   "severity": "low",
+   "issue": "The Reddit User-Agent falls back to '(by /u/unset)'. Reddit's rules ask for the real username as a contact.",
+   "evidence": "https://github.com/reddit-archive/reddit/wiki/API gives the format '<platform>:<app ID>:<version string> (by /u/<reddit username>)'. The code sends 'script:nukeit-topic-finder:1.0.3 (by /u/unset)' when REDDIT_USERNAME is not set. api_setup.md makes REDDIT_USERNAME optional.",
+   "fix": "In api_setup.md, make REDDIT_USERNAME recommended rather than optional, or add 'user agent has no username' to the Reddit status when it is unset."
+  },
+  {
+   "severity": "low",
+   "issue": "The SKILL.md description still says Instagram comments come 'only after the user okays the Apify cost', but our own Instagram comments can now come through the free API.",
+   "evidence": "SKILL.md front-matter description, unchanged in the diff. A4 and api_setup.md correctly say competitors' comments still need Apify.",
+   "fix": "Optional, given the user asked for minimal changes: change it to '(YouTube, Reddit, our own Instagram by API; other Instagram only after the user okays the Apify cost)'."
+  }
+ ],
+ "checked": [
+  "selftest.py: 155 of 155 checks passed, exit 0 (round 6 api checks all PASS)",
+  "api_listen.py with no keys, --out-dir review_v103/run: both sources 'skipped: no API keys set', exit 0, wrote review_v103/run/2026-11-15/api_listening.json",
+  "Reddit token request captured offline: POST https://www.reddit.com/api/v1/access_token, body grant_type=client_credentials, Authorization Basic base64(id:secret), User-Agent set; matches https://github.com/reddit-archive/reddit/wiki/OAuth2 (confidential clients use client_credentials; Basic auth with client_id/client_secret)",
+  "Bearer header 'bearer <token>' to oauth.reddit.com: matches the OAuth2 wiki ('Authorization: bearer TOKEN', requests go to oauth.reddit.com)",
+  "Reddit endpoints and parameters: /r/<sub>/top?t=week&limit, /r/<sub>/search?q&restrict_sr=1&sort=top&t=month, /r/<sub>/comments/<id>?sort=top&limit&depth=1&raw_json=1. The response shapes (Listing with data.children; comments = [post listing, comment listing]) are right; 'more' children have no body and are skipped. Rate: 40 calls 1 s apart is under both 60/min (archived wiki) and 100 QPM over 10 min (current wiki, via secondary sources)",
+  "Instagram: Bearer header is shown in Meta's content-publishing examples (graph.facebook.com and the <HOST_URL> placeholder), https://developers.facebook.com/docs/instagram-platform/content-publishing. Host graph.facebook.com for Facebook Login and graph.instagram.com for Instagram Login, as the docs say",
+  "IG Media fields caption, timestamp, like_count, comments_count, permalink, media_type and id are valid; like_count may be missing, and the code handles None (https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-media)",
+  "IG Comment fields text, timestamp, like_count, username and id are valid (https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-comment)",
+  "Comments only on media owned by the token's user: confirmed ('a User who created the IG Media object'); top-level only; at most 50 per query (ig-media/comments reference)",
+  "Key handling: keys only from env; never printed; not in any URL (tested, including the real Fetcher); not in api_listening.json; cache files hold the cache_key URL, status and body, never headers (42 real Fetcher calls with a fake token: 40 cache files, 0 contain the token; log lines are 'GET host -> status' only). Error messages use only the HTTP code or exception class name",
+  "Fetcher cap and pause for oauth.reddit.com: 40 calls, about 1 s apart, then refused; graph hosts get the same rule via setdefault (does not alter existing hosts)",
+  "Stops: 401/403/429 on the Reddit listing make 1 call and stop; 429 on comments stops; 403 on IG comments stops; 400 does not (see issue). Token endpoint 401/403/500 and network error give clean 'stopped' messages",
+  "Empty subreddit gives 'read nothing' with no crash; empty IG comments give 0 read with no crash",
+  "Python 3.10/3.11 syntax parses; stdlib only (argparse, base64, json, os, sys, time, urllib); selftest ALLOWED list extended only with base64 and api_listen",
+  "Diff scope: tf_common.py and signal_recipes.md change only the version string; SKILL.md changes only the version, one A4 'APIs' bullet and one file-list line; no 1.0.2 left in the skill",
+  "Fetcher cache dir channels/nukeit/research/topic_finder/cache/ is gitignored, so raw API answers (which contain commenter usernames) are not pushed; api_listening.json holds comment text but no usernames",
+  "deliverables/channel_skills_master_2026-11-05.zip also changed: it contains api_listen.py and api_setup.md, has SKILL.md version 1.0.3, and every skill file in it matches the working copy (line endings ignored)"
+ ],
+ "summary": "The code is sound. selftest gives 155/155. With no keys, api_listen.py prints 'skipped' for both sources and exits 0. Keys never reach output, URLs, api_listening.json, the HTTP cache or logs. The Reddit OAuth app-only flow, the endpoints and the Instagram Graph calls and fields match the official docs. Meta's own examples show the Bearer header, and comments really are owner-only, at most 50 per query. The diff scope is as described, and the master zip copy is in sync. One medium issue, in the setup doc rather than the code: since Nov 2025 Reddit no longer gives self-service API keys, so api_setup.md should say to request access first. I took this from the announcement as quoted in search results and from third-party guides, because the official help pages returned 403. The other findings are low: unusual JSON shapes crash the script and lose the whole output file; '[deleted]', '[removed]' and AutoModerator comments are kept; HTTP 400 throttling from Instagram does not stop the run; --ig-comments goes above the API's 50 per query; a post is lost when the comments call is stopped; the default plan is 44 calls against a cap of 40; '/u/unset' goes into the user agent; the SKILL.md description is a little out of date. Scratch probe: <work folder>/review_v103/robust.py"
+}

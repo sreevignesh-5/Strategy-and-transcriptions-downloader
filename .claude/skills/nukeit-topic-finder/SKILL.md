@@ -3,7 +3,7 @@ name: nukeit-topic-finder
 description: Finds YouTube topics Tamil viewers will watch for NukeIt (Tamil Tanglish business and marketing explainers) on 3 routes, Tamil Nadu, India to Tamil and World to Tamil. Ranks each idea in 7 steps, predicts if a trend will still be wanted on publish day 1 to 2 weeks later, and says why in very simple words. Reads live trends, news, Tamil YouTube supply and fresh audience comments (YouTube, Reddit; Instagram only after the user okays the Apify cost) in Claude Code, or web search plus a built-in offline scorer in Claude chat. Ends with a very short HTML page (PDF optional) of GO and MAYBE topics, or "No topic for today". Learns from the channel's own YouTube Studio exports. Use when the user asks what NukeIt should make next, wants long-form or Shorts topic ideas, asks whether a trend will last, wants a topic scored or checked, or says "NukeIt-ku topic kudu", "indha week enna video podalam", "indha trend last aaguma", "Shorts idea venum". For deep research on a pick, hand off to nukeit-research.
 compatibility: Claude Code with Python 3.10 or later (live signals need internet; yt-dlp is optional, for YouTube comments and supply counts). Claude chat needs code execution (Python 3.11, standard library only) and web search; with no network it scores offline. No third-party packages and no API keys inside the skill.
 metadata:
-  version: "1.0.2"
+  version: "1.0.3"
   model_version: "v1.2"
   built: "2026-11-14"
 ---
@@ -108,6 +108,7 @@ Copy this checklist into your notes and tick each step. Save every file before t
 **A4. Listening.**
 - CODE_LIVE with yt-dlp: `python3 ${CLAUDE_SKILL_DIR}/scripts/collect_comments.py` (NukeIt plus 7 Tamil business channels; each channel's newest uploads, one per channel before any second; at most 12 videos, 100 comments each, half by top and half by newest sort; polite pauses; stops at the first block). It writes `comments.json`: themes, "please make a video on X" requests, language split, punish signals.
 - Reddit came with A3. If `signals.json` status has `reddit_stopped`, or fewer than 2 Reddit feeds say ok, run the `site:reddit.com` recipes ([signal_recipes.md](references/signal_recipes.md) section 2) with the WebSearch tool for the top 6 ideas. Record each thread as `reddit` evidence with its URL and date, and write "Reddit via web search" in `listening.reddit`.
+- **APIs (Claude Code, when the user has set the keys):** run `python3 ${CLAUDE_SKILL_DIR}/scripts/api_listen.py`. It reads Reddit through its official API (top posts and comments, not blocked like the RSS feeds) and the comments on our own Instagram posts through the Instagram Graph API. It writes `api_listening.json` and the `listening` lines. Without keys it says "skipped" and nothing changes. Never ask for, type or save the keys ([api_setup.md](references/api_setup.md)). Competitors' Instagram comments still need Apify (next line).
 - Instagram: `python3 ${CLAUDE_SKILL_DIR}/scripts/collect_comments.py --instagram-plan --reels 4 --comments-per-reel 50 --price-per-1000 <USD from the actor's page>`. It cuts the plan to fit 0.50 USD and prints the question with that plan's own cost. Ask it once. Only after a clear yes, run it through the user's own Apify connector, with the actor's result limit set to the approved number of comments (and a maximum charge of 0.50 USD if the connector offers one); otherwise `listening.instagram` = "skipped: ...".
 - World to Tamil (R3) ideas, optional: read 1 or 2 English explainer videos of the same story, kept apart from the Tamil read: `python3 ${CLAUDE_SKILL_DIR}/scripts/collect_comments.py --video-ids ID1,ID2 --max-videos 2 --out-name comments_world.json`.
 - Chat: use the 25 themes in [audience_themes.md](references/audience_themes.md) and Reddit threads found by web search; say that fresh YouTube comments were not read.
@@ -201,6 +202,7 @@ Outside the repo the same layout sits in one output folder. In Chat, present the
 
 - `scripts/env_check.py`: mode check (run first).
 - `scripts/brief.py`: the references a Chat run needs, in a few big parts (fewer tool calls).
+- `scripts/api_listen.py`: Reddit and our own Instagram comments through the official APIs, once the user has set the keys ([api_setup.md](references/api_setup.md)).
 - `scripts/collect_signals.py`: Trends, Google News, Reddit and Wikipedia curves, politely, with a cache.
 - `scripts/collect_comments.py`: fresh YouTube comments from NukeIt and 7 Tamil business channels; the Instagram cost plan.
 - `scripts/youtube_supply.py`: Tamil YouTube supply counts and the saturation verdict; `--outlier` for Step 5 outlier proof.
