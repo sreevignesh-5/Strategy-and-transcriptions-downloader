@@ -370,6 +370,12 @@ The readable copies leave out tool calls and tool output. The raw zips have ever
       - **The real runs did not change:** the 14 Nov run and the example rescore identically, with `value.stage` added.
       - **claude.ai:** the first upload and test chat had disappeared from the account (not by us), so 1.0.1 was uploaded as a new private skill. The retest on the A2B question wrote "Is Taking Control of A2B", stated the agreed stage in Careful, corrected "vaangidichaam" to "vaanga pogudhu", and used the offsets.
       - Log: `build_log/10` to `14` in the dossier.
+    - **Full find-topics run on 1.0.1 in claude.ai (15 Nov 2026, on the user's "Yes, run it"):**
+      - Result: 5 MAYBE topics (3 long, 2 Shorts) and 3 drops, in about 13 minutes. The top pick is Jio Prime's ₹300 price lock ("Jio Is Selling You Protection From Jio's Own Prices"). Next come Tamil Nadu's 7.29% price rise with the rice money chain, and the A2B deal.
+      - The fixes worked: the A2B title read "Is Buying Most of", the offsets were applied, and the sources were labelled right.
+      - New finding: the run hit claude.ai's tool limit for one reply (23 commands plus 7 tools) and needed "Continue" to attach the log.
+      - The Chat prediction logs are not imported to the repo yet.
+      - Log: `build_log/15_claude_ai_find_topics_v101.md`.
 
 ## Decisions to keep
 
