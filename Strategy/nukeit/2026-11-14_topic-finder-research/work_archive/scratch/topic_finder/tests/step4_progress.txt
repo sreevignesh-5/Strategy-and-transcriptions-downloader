@@ -1,0 +1,13 @@
+step4 started Sat Nov 14 23:48:29 IST 2026
+A1 env_check done: CODE_LIVE Sat Nov 14 23:49:15 IST 2026
+A2 memory read; A3 signals done (reddit 429 on 2nd sub) Sat Nov 14 23:51:13 IST 2026
+A4 comments done (12 videos) Sat Nov 14 23:56:39 IST 2026
+A8 supply done 12/12; outlier lookups (4 yt-dlp calls) done; clock rolled to 15 Nov Sun Nov 15 00:00:43 IST 2026
+A7 wiki measured (A2B rising 2266; Tata Sons past_peak; GTA rising 74974); moved 15th folder to 14/signals_wiki_a7.json Sun Nov 15 00:02:56 IST 2026
+research done for 10 candidates; writing candidates.json Sun Nov 15 00:09:42 IST 2026
+A12 checks done; rescored Sun Nov 15 00:14:21 IST 2026
+A11 scored, A13 page made; screenshots done (Chrome headless; iframe for true 390) Sun Nov 15 00:17:07 IST 2026
+PART A done Sun Nov 15 00:17:25 IST 2026
+PART B done Sun Nov 15 00:21:41 IST 2026
+PART C done; selftest rerun Sun Nov 15 00:23:21 IST 2026
+PART D done; report sent Sun Nov 15 00:24:31 IST 2026

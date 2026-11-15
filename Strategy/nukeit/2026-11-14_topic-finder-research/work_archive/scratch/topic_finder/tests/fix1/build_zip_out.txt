@@ -1,0 +1,28 @@
+validate channel-strategy-brain: OK (1 warning(s))
+   warn  description is 965 characters (over 200: keep the key trigger words in the first 200)
+validate nukeit-research: OK (1 warning(s))
+   warn  description is 1021 characters (over 200: keep the key trigger words in the first 200)
+validate nukeit-script: FAIL (2 warning(s))
+   ERROR frontmatter is not valid YAML (ScannerError)
+   warn  description is 815 characters (over 200: keep the key trigger words in the first 200)
+   warn  scripts/make_script_pdf.py: third-party imports outside a try block ['reportlab']
+validate nukeit-topic-finder: OK (1 warning(s))
+   warn  description is 1006 characters (over 200: keep the key trigger words in the first 200)
+validate epaphra-research: OK (1 warning(s))
+   warn  description is 1023 characters (over 200: keep the key trigger words in the first 200)
+validate epaphra-script: FAIL (1 warning(s))
+   ERROR frontmatter is not valid YAML (ScannerError)
+   warn  description is 972 characters (over 200: keep the key trigger words in the first 200)
+validate thinkschool-research: FAIL (1 warning(s))
+   ERROR frontmatter is not valid YAML (ScannerError)
+   warn  description is 941 characters (over 200: keep the key trigger words in the first 200)
+validate thinkschool-script: FAIL (1 warning(s))
+   ERROR frontmatter is not valid YAML (ScannerError)
+   warn  description is 754 characters (over 200: keep the key trigger words in the first 200)
+validate kallaway-research: FAIL
+   ERROR description is 1284 characters (must be 1 to 1,024)
+validate kallaway-script: FAIL
+   ERROR description is 1116 characters (must be 1 to 1,024)
+   ERROR frontmatter is not valid YAML (ScannerError)
+validate_skills: 10 skill(s), 7 error(s)
+wrote deliverables\channel_skills_master_2026-11-05.zip: 343 files, 7.1 MB

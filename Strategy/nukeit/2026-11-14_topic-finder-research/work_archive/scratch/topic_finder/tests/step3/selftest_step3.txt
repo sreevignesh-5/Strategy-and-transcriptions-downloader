@@ -1,0 +1,78 @@
+PASS model: weights match train.py, anchors (IPL and Pepsi above NEET, RTE, Jana Nayagan), NEET fails G2, input checks
+PASS model: Who Runs India recorded as a known miss (not tested as an anchor)
+PASS model: the views model never says Medium or High on its own in v1.2
+PASS gates: a policy topic with no money system (D4 1) fails G2
+PASS gates: that policy topic is dropped at Step 2
+PASS gates: a policy topic with a money system (D4 3) passes G2
+PASS gates: a forecast fails G2
+PASS gates: stock tips fail G2
+PASS gates: G4 routes D4 1 to a Short, and a Short needs only D4 1 for G1
+PASS gates: a world story with no wallet stake fails G1
+PASS gates: R3 with a wallet stake is R2 for the model (rubric route)
+PASS timing: a trend at 10% of its peak on day 2 gets SKIP NEWS ANGLE (05 anchor, 14-day lead)
+PASS timing: the same at 10% for a business trend is also SKIP NEWS ANGLE
+PASS timing: a rising film trend gets GO NEWS (85 in 100 still wanted)
+PASS timing: with the trend's size not measured, GO NEWS drops to HOOK ONLY
+PASS timing: a dated event still ahead gets GO NEWS (publish 0 to 3 days before)
+PASS timing: a dated event that falls before our publish date gets SKIP NEWS ANGLE
+PASS timing: 60% of the peak on day 3 gets GO NEWS
+PASS timing: the plain line uses a natural frequency
+PASS saturation: 3 Tamil videos is an OPEN GAP
+PASS saturation: 8 fresh videos with median under 20,000 is SATURATED
+PASS saturation: 2 fresh videos over 1 lakh is HOT
+PASS saturation: few fresh videos and weak old ones is DEAD
+PASS saturation: otherwise CROWDED
+PASS saturation: the coded order is OPEN GAP, SATURATED, HOT, DEAD, CROWDED
+PASS demand: nothing is level 0
+PASS demand: news volume alone does not count
+PASS demand: one ask kind is level 1
+PASS demand: two ask kinds is level 2
+PASS demand: outlier plus one ask kind is level 2
+PASS demand: outlier plus two ask kinds is level 3
+PASS demand: an outlier older than 12 months does not count
+PASS demand: an evidence item without a source does not count
+PASS value: a long idea without V1 or V2 is weak
+PASS scope: sit test under 14 turns a long idea into a Short
+PASS score: 55 passes, 54.9 is weak, 39.9 drops
+PASS rules: the numbers in RULES match the lead's decision (55, 40, demand 1, sit 14, 3 cards, 4 Shorts, 60% and 20%)
+PASS verdict: all steps pass is GO
+PASS verdict: one weak step is MAYBE
+PASS verdict: two weak steps drop at the second one
+PASS verdict: a failed step drops there
+PASS verdict: a skipped timing step (TIMELESS) is not weak
+PASS order: GO before MAYBE, then P, then demand, then the model's centred value
+PASS page: at most 3 long cards and 4 Shorts; the rest go to Also checked with 'Page limit'
+PASS checks: the bundled example has no errors
+PASS checks: missing driver, inflated demand, missing cite, bad route and a past publish date are refused
+PASS checks: certainty words are refused ('guaranteed', 'definitely')
+PASS checks: 'make sure' is allowed
+PASS checks: a saturation verdict that does not match its numbers is refused
+PASS example: scores offline with exit 0
+PASS example: T1 and T2 GO, T3 MAYBE, T4 dropped at Step 2, T5 dropped at Step 4
+PASS example: all 3 routes and one Short among the picks
+PASS example: T5's news angle is SKIP NEWS ANGLE (10% of the peak on day 2)
+PASS example: every passing long topic has a views range and the word Low
+PASS page: renders with exit 0
+PASS page: no em or en dashes and no emojis
+PASS page: no certainty words
+PASS page: one numbered source list, at the end
+PASS page: at most 3 long cards
+PASS page: Also checked names the step each dropped topic stopped at
+PASS page: the card fields are there
+PASS page: light and dark colour tokens, phone width
+PASS page: dashes and emojis in Claude's text are stripped
+PASS log: a rerun on the same day replaces its rows (no double counting)
+PASS log: a picked row survives a rerun
+PASS page: 'No topic for today' with the next dated peg when nothing passes
+PASS retrain: zero change reproduces the shipped quantiles, tail tables, calibration table and centre
+PASS retrain: 5 logged videos on the SAMPLE file take the fewer-than-12 path (coefficients unchanged, usual views updated)
+PASS retrain: 13 logged videos run the full fit (lambda chosen by leave-one-out, 5% rule applied)
+PASS code: Python 3.11 syntax (ast feature_version) in all 11 scripts
+PASS code: no Python 3.12-only f-strings
+PASS code: standard library only; yt_dlp and playwright only inside try blocks
+PASS code: no email addresses or API keys anywhere in the skill
+PASS code: no stray control characters (for example a backspace inside a regex)
+PASS parsers: Trends RSS item, traffic and date are read
+PASS parsers: the Wikipedia curve gives peak, days since peak, today's share, day-2 share and climb days
+
+selftest: 76 of 76 checks passed

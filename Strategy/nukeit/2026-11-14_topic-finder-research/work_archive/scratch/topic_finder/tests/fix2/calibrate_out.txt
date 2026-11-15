@@ -1,0 +1,4 @@
+wrote <repo>\channels\nukeit\research\topic_finder\scorer_offsets.json
+45 anchors scored. Offsets (yours minus the labellers'): D1 +0.08, D2 -0.09, D3 -0.11, D4 -0.05, D5 +0.05, D6 +0.19, D7 -0.30, D8 -0.24, D9 -0.01, D10 +0.40, D11 +0.09, D12 -0.17
+On a long idea this moves P by about +0.0 points once the offsets are applied.
+Use it: score_topics.py --scorer-offsets <repo>\channels\nukeit\research\topic_finder\scorer_offsets.json

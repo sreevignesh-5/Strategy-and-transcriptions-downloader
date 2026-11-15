@@ -1,0 +1,16 @@
+{
+ "note": "Blind driver scores D1..D12 for T1..T10, written by the fix-2 agent from each idea's title and one-line angle only (printed with nothing else), BEFORE reading the old driver scores, research notes or model/anchor_calibration.csv. Scored with the anchors in references/scoring_rubric.md section 3. Not fully fresh: this agent had read review round 2, which names a few facts (Tata 66%, theatre Rs 298 and Rs 153) and the old P values (70 to 80).",
+ "scored_at": "2026-11-15",
+ "scores": {
+  "T1": {"D1":2,"D2":2,"D3":1,"D4":2,"D5":2,"D6":2,"D7":1,"D8":2,"D9":2,"D10":2,"D11":0,"D12":1},
+  "T2": {"D1":2,"D2":2,"D3":2,"D4":2,"D5":2,"D6":1,"D7":2,"D8":2,"D9":0,"D10":1,"D11":1,"D12":2},
+  "T3": {"D1":2,"D2":2,"D3":3,"D4":2,"D5":2,"D6":2,"D7":2,"D8":2,"D9":0,"D10":1,"D11":2,"D12":2},
+  "T4": {"D1":2,"D2":2,"D3":1,"D4":3,"D5":2,"D6":2,"D7":2,"D8":2,"D9":1,"D10":2,"D11":0,"D12":2},
+  "T5": {"D1":2,"D2":3,"D3":2,"D4":2,"D5":2,"D6":1,"D7":1,"D8":2,"D9":2,"D10":1,"D11":1,"D12":2},
+  "T6": {"D1":2,"D2":2,"D3":1,"D4":3,"D5":2,"D6":2,"D7":2,"D8":3,"D9":2,"D10":3,"D11":0,"D12":2},
+  "T7": {"D1":2,"D2":3,"D3":3,"D4":2,"D5":2,"D6":2,"D7":1,"D8":2,"D9":0,"D10":1,"D11":1,"D12":2},
+  "T8": {"D1":2,"D2":1,"D3":1,"D4":2,"D5":2,"D6":1,"D7":1,"D8":2,"D9":0,"D10":1,"D11":1,"D12":3},
+  "T9": {"D1":2,"D2":2,"D3":3,"D4":2,"D5":3,"D6":2,"D7":2,"D8":2,"D9":0,"D10":1,"D11":2,"D12":2},
+  "T10": {"D1":2,"D2":0,"D3":0,"D4":1,"D5":1,"D6":2,"D7":1,"D8":1,"D9":0,"D10":3,"D11":0,"D12":1}
+ }
+}

@@ -1,0 +1,12 @@
+group	n	question_pct	request_video_pct	disagree_correction_pct	complaint_format_pct	praise_general_pct	praise_specific_value_pct	money_worry_pct	personal_story_pct	trust_distrust_brand_pct	pride_tamil_india_pct	question_likeshare_pct	request_video_likeshare_pct	disagree_correction_likeshare_pct	complaint_format_likeshare_pct	praise_general_likeshare_pct	praise_specific_value_likeshare_pct	money_worry_likeshare_pct	personal_story_likeshare_pct	trust_distrust_brand_likeshare_pct	pride_tamil_india_likeshare_pct	question_mean_likes	request_video_mean_likes	disagree_correction_mean_likes	complaint_format_mean_likes	praise_general_mean_likes	praise_specific_value_mean_likes	money_worry_mean_likes	personal_story_mean_likes	trust_distrust_brand_mean_likes	pride_tamil_india_mean_likes	all_mean_likes
+a2d	300	4.3	8.0	5.0	0.7	7.7	2.0	1.0	1.0	2.0	0.3	4.0	2.2	4.8	2.2	3.2	1.2	0.1	0.0	0.8	0.0	27.1	7.9	27.9	96.5	12	18.2	2	1.3	12	4	29.1
+biznez	439	7.5	9.1	0.7	0.0	24.1	11.2	5.9	0.9	1.1	2.7	4.6	1.3	0.4	0.0	17.2	8.7	1.3	0.2	0.5	14.2	3.2	0.7	3		3.7	4.0	1.2	1.2	2.2	26.8	5.1
+bosswallah	279	14.7	2.2	2.9	0.7	21.9	9.7	18.6	1.4	0.7	3.9	7.0	0.6	1.2	0.0	12.7	2.2	42.5	1.9	2.2	2.7	2.1	1.2	1.9	0	2.6	1.0	10.2	6	13.5	3.1	4.5
+epaphra	447	3.8	2.2	1.1	0.7	28.0	15.7	6.7	3.4	1.1	20.4	4.9	0.2	0.3	0.1	16.5	4.7	2.9	12.0	0.2	23.5	32.2	2	6.2	3.7	14.6	7.4	10.6	88.2	4.2	28.5	24.7
+madangowri	108	0.0	0.9	0.0	0.0	6.5	0.0	0.0	0.0	0.0	0.0	0.0	16.2	0.0	0.0	3.8	0.0	0.0	0.0	0.0	0.0		26			0.9						1.5
+moneypechu	300	13.0	2.7	2.0	0.3	19.7	2.7	10.7	2.3	1.3	3.3	5.3	0.4	0.5	0.1	9.1	0.8	18.7	1.8	0.5	1.9	3.6	1.2	2.2	3	4.1	2.5	15.3	6.9	3.5	4.9	8.7
+mrtamilan	399	9.0	3.0	4.5	1.5	21.3	4.5	4.8	2.0	0.5	4.0	27.3	0.4	4.0	0.1	15.1	3.0	6.6	0.5	0.0	3.5	26.1	1.2	7.7	0.7	6.1	5.8	12.1	2.2	0.5	7.5	8.6
+nukeit_long	726	7.6	4.3	2.6	1.4	29.3	10.2	3.6	0.7	1.4	5.1	1.6	1.8	0.9	0.2	11.4	2.1	0.6	0.3	1.1	4.6	0.8	1.5	1.3	0.5	1.4	0.8	0.7	1.6	2.8	3.3	3.6
+nukeit_shorts	805	6.6	1.0	3.2	1.2	9.1	2.1	3.1	0.7	0.9	5.1	0.3	0.6	0.6	0.3	11.8	1.1	1.5	0.1	0.0	0.4	0.6	10.4	2.9	3.8	21.9	9.1	8.1	3.2	0	1.5	16.9
+paisa	205	3.4	6.8	0.5	2.0	22.9	4.9	2.4	3.9	0.5	4.4	2.8	4.3	0.1	2.5	18.3	1.9	8.0	4.5	0.4	2.3	3	2.3	1	4.8	2.9	1.4	12	4.2	3	1.9	3.6
+ALL	4008	7.3	3.8	2.5	0.9	19.9	7.0	5.4	1.5	1.0	5.7	4.9	1.0	1.6	0.6	11.7	2.6	4.0	3.2	0.4	7.1	7.7	3.0	7.2	7.2	6.8	4.3	8.6	24.7	4.2	14.6	11.6

@@ -1,0 +1,252 @@
+{
+ "schema": "nukeit-topic-finder/candidates v1",
+ "run_date": "2026-11-14",
+ "job": "B",
+ "mode": "CHAT_SEARCH",
+ "lead_days": 14,
+ "listening": {
+  "youtube_comments": "skipped: Chat cannot read fresh YouTube comments; used the 25 themes (14 Nov 2026)",
+  "reddit": "skipped: no Reddit thread found by web search for this topic",
+  "instagram": "skipped: needs Apify (paid); not asked",
+  "trends_news": "web search only (rough)"
+ },
+ "next_peg": {
+  "date": "2026-12-04",
+  "name": "RBI policy decision (EMIs), 4 Dec 2026",
+  "source_ids": [
+   "S41"
+  ]
+ },
+ "sources": [
+  {
+   "id": "S2",
+   "title": "Listening study: 4,008 viewer comments on 39 Tamil YouTube videos, about 1,000 Reddit posts and 372 news items; the 25 themes Tamil viewers want explained",
+   "publisher": "NukeIt topic finder research (report 04)",
+   "date": "2026-11-14",
+   "file": "Strategy/nukeit/2026-11-14_topic-finder-research/research/04_listening.md"
+  },
+  {
+   "id": "S17",
+   "title": "PVR INOX investor presentation Q1 FY27 (filed 23 Jul 2026): average ticket ₹273, food spend per head ₹161, film hire 43.9% of ticket sales, food raw cost 21.2% of food sales",
+   "publisher": "PVR INOX on BSE (primary)",
+   "date": "2026-07-23",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0c38ab27-2bbe-426d-8cc4-a821561c5856.pdf"
+  },
+  {
+   "id": "S18",
+   "title": "PVR INOX Q2 FY27: average ticket ₹298, food spend per head ₹153, film hire 44.5%, food and drink sales ₹668 crore",
+   "publisher": "IndianTelevision.com",
+   "date": "2026-10-28",
+   "url": "https://indiantelevision.com/mam/pvr-inox-posts-its-biggest-quarter-ever-as-net-profit-more-than-doubles/"
+  },
+  {
+   "id": "S19",
+   "title": "PVR INOX Q2 FY27 slides: average ticket ₹298, food spend per head ₹153, film hire 44.5%, food raw cost 21.5%",
+   "publisher": "Investing.com",
+   "date": "2026-10-28",
+   "url": "https://ca.investing.com/news/stock-market-news/pvr-inox-q2-fy27-slides-profit-doubles-turns-net-cash-positive-93CH-4909054"
+  },
+  {
+   "id": "S21",
+   "title": "PVR INOX Q2 FY27 earnings call transcript, 28 Oct 2026 (primary; the fetch timed out on 15 Nov, read it during research)",
+   "publisher": "PVR INOX on NSE (primary)",
+   "date": "2026-11-03",
+   "url": "https://nsearchives.nseindia.com/corporate/PVRINOXLTD_03112026181747_PVRINOXEarningsCallTranscript28102026.pdf"
+  },
+  {
+   "id": "S50",
+   "title": "Web search (rough): theatre owner earnings, popcorn and ticket money in Tamil Nadu; news and columns 2017 to 2021, no Tamil YouTube results seen",
+   "publisher": "Web search",
+   "date": "2026-11-14",
+   "url": "https://www.thenewsminute.com/article/popcorn-and-drinks-are-burning-holes-pockets-filmgoers-metro-cities-179766"
+  },
+  {
+   "id": "S41",
+   "title": "RBI monetary policy meeting 2 to 4 Dec 2026 (decision 4 Dec), schedule for 2026-27",
+   "publisher": "Reserve Bank of India",
+   "date": "2026-03-23",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62422"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "B1",
+   "title": "Your Theatre Is NOT a Movie Business. It's a Popcorn Business | In Tamil",
+   "angle": "Of every ₹100 of ticket money, the theatre keeps about ₹56; of every ₹100 of snacks, about ₹78 before rent. Theatres live on food, ads and fees.",
+   "route": "R2",
+   "wallet_stake": true,
+   "pillar": "P3",
+   "vein": "cinema_celebrity",
+   "format": "long",
+   "timing": {
+    "kind": "TIMELESS",
+    "daily_trigger": "Tamil families go to theatres every weekend and grumble about snack prices; Pongal releases come in January"
+   },
+   "drivers": {
+    "D1": {
+     "score": 3,
+     "why": "Ticket ₹298, popcorn ₹153: most guess the ticket pays the theatre; the filings flip it"
+    },
+    "D2": {
+     "score": 2,
+     "why": "Most adults go to a theatre sometimes"
+    },
+    "D3": {
+     "score": 2,
+     "why": "A cost they pay knowingly, with a hidden split behind it"
+    },
+    "D4": {
+     "score": 3,
+     "why": "Producer, distributor, theatre, GST, advertisers, snack suppliers and you: a big money map"
+    },
+    "D5": {
+     "score": 2,
+     "why": "Tamil cinema is a mass passion, though no big release falls in our window"
+    },
+    "D6": {
+     "score": 3,
+     "why": "Provable flip: per rupee, the theatre keeps more from food than from films"
+    },
+    "D7": {
+     "score": 2,
+     "why": "Fair anger at ₹300 popcorn, softened by the reason"
+    },
+    "D8": {
+     "score": 3,
+     "why": "One breath: the theatre keeps ₹78 of your ₹100 popcorn, ₹56 of your ticket"
+    },
+    "D9": {
+     "score": 1,
+     "why": "An Indian angle; Chennai's Sathyam is now part of PVR INOX"
+    },
+    "D10": {
+     "score": 2,
+     "why": "Theatre owners and the single screens that closed"
+    },
+    "D11": {
+     "score": 1,
+     "why": "General awareness"
+    },
+    "D12": {
+     "score": 2,
+     "why": "Timeless with a weekly trigger"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 0,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0
+   },
+   "fit": {
+    "five_questions": {
+     "buy_use_love_fear": {
+      "yes": true,
+      "why": "Tamils love cinema and pay for tickets and snacks"
+     },
+     "who_profits_3_players": {
+      "yes": true,
+      "why": "Producer, distributor, theatre, GST, advertisers, snack suppliers"
+     },
+     "rupee_or_data_shock": {
+      "yes": true,
+      "why": "₹56 of ₹100 ticket money against ₹78 of ₹100 snack money [S17]"
+     },
+     "provable": {
+      "yes": true,
+      "why": "PVR INOX filings on BSE and NSE"
+     },
+     "new_angle": {
+      "yes": true,
+      "why": "Tamil videos ask what an owner earns; we follow the viewer's rupee"
+     }
+    },
+    "foreign_or_unknown": false,
+    "pure_tech": false,
+    "repeat_of": "Can Jana Nayagan REALLY Cross ₹1,000 Crore? (it showed a ticket split)",
+    "new_angle_on_repeat": "the theatre's own money from food, ads and fees, not the film's ticket split or box office",
+    "why": "A who-profits system behind something Tamils pay for every month"
+   },
+   "safety": {
+    "political_side": false,
+    "stock_tips": false,
+    "fan_war": false,
+    "defamation_risk": false,
+    "faith_or_tragedy_risk": false,
+    "why": "No box-office fight and no film compared with another, so no fan war"
+   },
+   "data": {
+    "core_numbers_checkable": true,
+    "primary_source_ids": [
+     "S17",
+     "S21"
+    ],
+    "why": "Ticket, food and film hire numbers come from PVR INOX filings"
+   },
+   "saturation": {
+    "verdict": "OPEN GAP",
+    "method": "web_search_rough",
+    "angle_fresh": true,
+    "angle_clearly_new": false,
+    "why": "Rough: web search showed news and columns on theatre money, but no Tamil YouTube video on it [S50]",
+    "source_ids": [
+     "S50"
+    ]
+   },
+   "demand": {
+    "level": 1,
+    "evidence": [
+     {
+      "kind": "audience_theme",
+      "text": "How much a local business earns is theme 4; theatres are named in the requests (listening study, 14 Nov 2026)",
+      "source_ids": [
+       "S2"
+      ]
+     }
+    ],
+    "outlier": null,
+    "why": "Chat cannot read fresh comments or see a channel usual, so no outlier claim"
+   },
+   "value": {
+    "viewer_gets": "Next time they buy popcorn, they know who keeps the money and why tickets alone do not pay",
+    "values": [
+     "V1",
+     "V2",
+     "V5",
+     "V7"
+    ],
+    "curiosity_point": "Ticket ₹298, popcorn ₹153. Which one really keeps the theatre alive?",
+    "why_it_works": [
+     "Local business money is a top Tamil viewer theme [S2]",
+     "PVR INOX filings give the full money split [S17]",
+     "Theatre snack prices are a common complaint [S50]"
+    ],
+    "who_profits": "Film hire takes about 44 of every ₹100 of ticket money; snack raw cost about 21 of every ₹100 of snacks; the rest pays rent, staff and profit",
+    "careful": "These are PVR INOX numbers; single-screen Tamil Nadu theatres differ, and we say so."
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 3,
+     "system_size": 3,
+     "stake_moments": 2,
+     "twist": 3,
+     "characters": 1,
+     "data_density": 3,
+     "personal_payoff": 2
+    },
+    "script_scope": "One ticket and one popcorn, rupee by rupee; 10+ filed numbers; flip: food pays, not films; 5 turns."
+   },
+   "source_ids": [
+    "S2",
+    "S17",
+    "S18",
+    "S19",
+    "S21",
+    "S50"
+   ]
+  }
+ ]
+}

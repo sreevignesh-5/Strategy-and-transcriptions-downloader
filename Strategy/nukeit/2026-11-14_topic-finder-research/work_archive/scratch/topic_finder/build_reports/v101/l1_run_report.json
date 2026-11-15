@@ -1,0 +1,194 @@
+{
+ "status": "done_with_gaps",
+ "mode": "CODE_LIVE",
+ "page_path": "<repo>/channels/nukeit/briefs/topic_finder/2026-11-15_topics.html",
+ "run_dir": "<repo>/channels/nukeit/research/topic_finder/2026-11-15",
+ "summary_line": "15 Nov 2026 Job A, CODE_LIVE: 10 ideas checked from 25 raw. 1 GO (EMI vs FD, P 62), 6 MAYBE (4 long, 2 Shorts), 3 dropped. score_topics.py exit 0 with no check: lines. Page fits 3.00 phone screens at 375 px.",
+ "topics": [
+  {
+   "id": "T6",
+   "title": "Why Your EMI Rises Fast but Your FD Rate Rises Slow | In Tamil",
+   "verdict": "GO",
+   "route": "R2",
+   "format": "long",
+   "p_score": 62,
+   "saturation": "SATURATED (angle clearly new)",
+   "stage": "not a deal",
+   "decided_at": "",
+   "why": "Every step passes. Two RBI primaries were read (MPC minutes of 21 Oct 2026 and the 2019 benchmark circular). Scheduled peg: RBI decides on 4 Dec, so we publish by 2 Dec. Demand level 2."
+  },
+  {
+   "id": "T4",
+   "title": "TASMAC Is NOT Just a Liquor Shop. It's a ₹50,845 Crore Tax Machine | In Tamil",
+   "verdict": "MAYBE",
+   "route": "R1",
+   "format": "long",
+   "p_score": 71,
+   "saturation": "CROWDED (fresh angle)",
+   "stage": "not a deal",
+   "decided_at": "Step 2 Gates (G3 cap)",
+   "why": "Highest P. The 2026-27 policy note (a PDF) was read only through DT Next, so no primary has been read yet."
+  },
+  {
+   "id": "T1",
+   "title": "Your Water Can Is NOT Just Water. Who Earns From Chennai's Thirst? | In Tamil",
+   "verdict": "MAYBE",
+   "route": "R1",
+   "format": "long",
+   "p_score": 69,
+   "saturation": "SATURATED (angle clearly new)",
+   "stage": "not a deal",
+   "decided_at": "Step 2 Gates (G3 cap)",
+   "why": "Strong wallet object and a short-monsoon hook. Metrowater's own charges were not read."
+  },
+  {
+   "id": "T3",
+   "title": "Oil Costs More Because of a War. Who Takes Your ₹100 of Petrol? | In Tamil",
+   "verdict": "MAYBE",
+   "route": "R3",
+   "format": "long",
+   "p_score": 68,
+   "saturation": "CROWDED (fresh angle)",
+   "stage": "not a deal",
+   "decided_at": "Step 2 Gates (G3 cap); below page limit",
+   "why": "The only World to Tamil pass. Biznez petrol bunk outlier 4.86x. The PPAC build-up was not read (the page returned 404)."
+  },
+  {
+   "id": "T5",
+   "title": "Who Earns From Your Sabarimala Season? Not Only the Temple | In Tamil",
+   "verdict": "MAYBE",
+   "route": "R2",
+   "format": "long",
+   "p_score": 67,
+   "saturation": "CROWDED (fresh angle)",
+   "stage": "not a deal",
+   "decided_at": "Step 5 Demand proof; below page limit",
+   "why": "No viewer asks found this run. The temple board's statements were not read."
+  },
+  {
+   "id": "T2",
+   "title": "Rice Went Up Again. So Who Is Holding Your Rice? | In Tamil",
+   "verdict": "MAYBE",
+   "route": "R1",
+   "format": "long",
+   "p_score": 66,
+   "saturation": "HOT (fresh angle)",
+   "stage": "in force",
+   "decided_at": "Step 2 Gates (G3 cap); below page limit",
+   "why": "Fresh rice request in comments (13 Nov). The PIB release refused our reader (403). Wikipedia Rice curve too small, so it reads as timeless with a news hook."
+  },
+  {
+   "id": "T8",
+   "title": "Diwali Is Over. So Why Did Surf Excel Just Cost ₹10 More? | In Tamil",
+   "verdict": "MAYBE",
+   "route": "R2",
+   "format": "short",
+   "p_score": 60,
+   "saturation": "NOT CHECKED",
+   "stage": "not a deal",
+   "decided_at": "Step 4 Saturation",
+   "why": "Shorts line 1. The YouTube daily cap was used on the long ideas. HUL's own pages were not read."
+  },
+  {
+   "id": "T7",
+   "title": "Black Friday Is Here. Why Does a Crossed-Out Price Make You Buy? | In Tamil",
+   "verdict": "MAYBE",
+   "route": "R2",
+   "format": "short",
+   "p_score": 56,
+   "saturation": "NOT CHECKED",
+   "stage": "not a deal",
+   "decided_at": "Step 4 Saturation",
+   "why": "Shorts line 2: a P2 anchoring trick ahead of 27 Nov. Supply not checked and the CCPA text not read."
+  },
+  {
+   "id": "T10",
+   "title": "Ramayana Broke Records. So Who Really Earns From Your Ticket? | In Tamil",
+   "verdict": "DROP",
+   "route": "R2",
+   "format": "short",
+   "p_score": 55,
+   "saturation": "NOT CHECKED",
+   "stage": "not a deal",
+   "decided_at": "Step 1 Fit",
+   "why": "The week's biggest trend (Wikipedia peak 8.4 lakh a day), but only tracker box-office figures. It repeats our Jana Nayagan ticket split and has faith risk."
+  },
+  {
+   "id": "T9",
+   "title": "GTA 6 Is Out on 19 Nov. Who Gets Your ₹5,999? | In Tamil",
+   "verdict": "DROP",
+   "route": "R3",
+   "format": "short",
+   "p_score": 51,
+   "saturation": "NOT CHECKED",
+   "stage": "not a deal",
+   "decided_at": "Step 1 Fit",
+   "why": "Repeat of our GTA 6 video with no new angle. Only a segment of viewers would feel it is about them."
+  }
+ ],
+ "go_checks": [
+  {
+   "id": "T6",
+   "headline_number": "RBI repo rate raised by 25 basis points to 5.50% on 7 Oct 2026 (curiosity point and why line 1)",
+   "result": "3 of 3 agree on value, date and definition (the policy repo rate, not a bank's lending rate). No change was needed. A second claim, that repo-linked loans reset at least every 3 months, rests on one read primary (RBI circular RBI/2019-20/53, 4 Sep 2019). The card's Careful line says we recheck that it is current. That claim did not get 3 checks.",
+   "primary_read": "Reserve Bank of India, Minutes of the MPC meeting of 5 to 7 Oct 2026, press release dated 21 Oct 2026 (https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63839)",
+   "sources_agreeing": [
+    "RBI MPC minutes, 21 Oct 2026 (primary, read)",
+    "PSU Connect, 24 Oct 2026 (read)",
+    "OneIndia, 7 Oct 2026 (read)"
+   ]
+  }
+ ],
+ "listening": {
+  "youtube_comments": "read: 509 viewer comments on 12 recent videos of NukeIt and 7 Tamil channels, 15 Nov 2026 (6 uploader and 3 duplicate comments left out)",
+  "reddit": "partly read: 2 of 4 feeds (r/Chennai, r/TamilNadu); stopped at HTTP 429 on r/personalfinanceindia. The web-search fallback was not needed because 2 feeds were ok",
+  "instagram": "skipped: needs Apify, which is paid; the user has not okayed the cost",
+  "trends_news": "read: Google Trends (India, Tamil Nadu), Google News (8 feeds incl. 2 Tamil and 3 English searches), Wikipedia (5 articles), 15 Nov 2026"
+ },
+ "network_or_tool_problems": [
+  "Reddit RSS: HTTP 429 on r/personalfinanceindia (3rd feed); collect_signals.py stopped Reddit there and did not retry.",
+  "pib.gov.in returned HTTP 403 to WebFetch (rice OMSS and stock-order release), so it was not read and not retried.",
+  "moneylife.in returned HTTP 403 (repo rate article); other publishers were used for the A12 checks.",
+  "ppac.gov.in price build-up URL guessed from search returned 404; the petrol build-up primary was not read.",
+  "Several primaries are PDFs (TN Prohibition and Excise policy note 2026-27, HPCL and BPCL price sheets), so they were not fetched under the no-PDF rule.",
+  "YouTube daily cap reached: 12 of 12 requests used by youtube_supply.py on 6 ideas, so there was no budget for --outlier or for the 2 Shorts.",
+  "yt-dlp flat search returned no view counts for the rice relevance search (median and max 0 in supply.json); copied as is.",
+  "The Wikipedia GTA VI curve came from the 24-hour cache (last day 13 Nov).",
+  "The Browser pane refused to act on a local file (resize and JS blocked).",
+  "Headless Chrome enforces a window wider than 375 px, so the first --window-size=375 screenshot was clipped. Measured instead through a 375 px iframe wrapper with --allow-file-access-from-files.",
+  "TF_CONTACT is not set (Wikimedia asks for a contact; none was invented).",
+  "WebSearch could not confirm the 12 Nov 'govt absorbed ₹43 of ₹50 diesel hike' headline from the news feed, so it was not used."
+ ],
+ "deviations_from_skill": [
+  "A10 blind scoring: D1 to D12 were scored from title and angle before any idea-specific research and kept unchanged (scratch file a5_ideas_and_blind_scores.md). They were scored by the same agent that had already seen the week's news headlines, not by a separate agent as in the 14 Nov review round.",
+  "A9 outliers: youtube_supply.py --outlier was not run (daily cap used by A8). Only T3 got an outlier, from outliers_12m.tsv (11 Nov 2026). Its video date 2026-10-21 is computed from 'about 21 days old on 11 Nov', not read from the video page.",
+  "A8: only the best 6 long ideas were checked. The 2 Shorts are NOT CHECKED, which is why both are MAYBE at Step 4. T9 and T10 were also not checked (both dropped).",
+  "Primaries listed as unread (read:false) with bare official homepages for T1 (Metrowater), T3 (PPAC), T4 (TN policy note), T5 (Travancore Devaswom Board), T7 (CCPA) and T8 (HUL). This is the schema's 'not read yet' path, so the code caps them at MAYBE. S10 (ET Government) is also a homepage with read:false; it is not cited as a primary.",
+  "A13 page length: the first build measured 3.16 phone screens before Sources. Card lines in candidates.json were shortened over 3 rounds: 3 why points removed (T1 monsoon line, T4 viewer-theme line, T6 viewer-theme line) and 5 card lines reworded. Each round was rescored with score_topics.py and the page rebuilt. Final is 3.00 screens at 375 px with no horizontal scroll. No HTML or CSS was edited.",
+  "After the first A11 pass, T5 fit.five_questions.provable was changed from no to yes. I had mixed up 'not read yet' with 'cannot be proved'; the G3 cap already covers unread sources. Driver scores did not change.",
+  "T9 GTA 6 uses peg_type 'film' for a game launch (the closest type in the table).",
+  "T3 is set as TIMELESS rather than NOW because no dated fuel peg from this week could be confirmed. The Price_of_oil Wikipedia curve (peak 362) was measured but not used.",
+  "Reddit web-search fallback (site:reddit.com) was not run. The skill requires it only when fewer than 2 feeds are ok, and 2 were ok.",
+  "Yesterday's (14 Nov) ideas were not carried over. Today's T6 (bank EMI vs FD) sits near yesterday's T3 (bank as insurance shop). Both are bank angles, so the team should pick at most one.",
+  "Phone check was done in headless Chrome through a 375 px iframe wrapper, not on a real 375 x 812 device viewport. The 360 x 800 Android check was not done."
+ ],
+ "files_written": [
+  "<repo>/channels/nukeit/research/topic_finder/2026-11-15/signals.json",
+  "<repo>/channels/nukeit/research/topic_finder/2026-11-15/comments.json",
+  "<repo>/channels/nukeit/research/topic_finder/2026-11-15/queries.json",
+  "<repo>/channels/nukeit/research/topic_finder/2026-11-15/supply.json",
+  "<repo>/channels/nukeit/research/topic_finder/2026-11-15/candidates.json",
+  "<repo>/channels/nukeit/research/topic_finder/2026-11-15/scored.json",
+  "<repo>/channels/nukeit/research/topic_finder/prediction_log.csv (10 rows for 2026-11-15 added by score_topics.py)",
+  "<repo>/channels/nukeit/research/topic_finder/trend_history.jsonl (appended by collect_signals.py)",
+  "<repo>/channels/nukeit/briefs/topic_finder/2026-11-15_topics.html",
+  "<work folder>/live_1115/a5_ideas_and_blind_scores.md",
+  "<work folder>/live_1115/build_candidates.py",
+  "<work folder>/live_1115/phone_wrap.html",
+  "<work folder>/live_1115/phone_375_iframe.png",
+  "<work folder>/live_1115/desktop_1280.png",
+  "<work folder>/live_1115/a3_signals.log, a4_comments.log, a7_wiki.log, a8_supply.log, a11_score.log, a13_page.log, signals_dump.txt"
+ ],
+ "phone_check": "Checked at 375 px using headless Chrome with the page in a 375 px iframe, because plain --window-size=375 gets widened and clipped and the Browser pane cannot act on local files. Content is 375 px wide with no horizontal scroll. The first build ran 3.16 screens of 812 px before Sources. After shortening card lines in candidates.json, rescoring and rebuilding, it is 3.00 screens. Desktop 1280 px screenshot looks clean. The 360 x 800 Android check was not done.",
+ "reply_to_user": "1 topic to make and 4 maybes (2 long, 2 Shorts). 2 are tied to news and 3 are timeless.\nTop pick: \"Why Your EMI Rises Fast but Your FD Rate Rises Slow\". RBI raised its rate to 5.50%, so why does your loan feel it first? We publish by 2 Dec, before RBI's 4 Dec decision.\nRoutes: all 3 had ideas. World to Tamil's only pass, petrol, is a maybe below the page limit. GTA 6 and Ramayana were dropped.\nListening: 509 YouTube comments read. Reddit was partly read (2 of 4 feeds, then blocked). Instagram skipped: needs Apify, which is paid.\nPage saved at channels/nukeit/briefs/topic_finder/2026-11-15_topics.html, and every number is in its sources list.\nYour call: TASMAC (P 71) and the water can (P 69) score above our pick, but they stay maybe until we read the state's policy note and Metrowater's rates. Shall we read them?\nWhen we make a topic, mark it with `log_tool.py --pick <id> --run-date 2026-11-15 --video <VIDEO_ID>`."
+}

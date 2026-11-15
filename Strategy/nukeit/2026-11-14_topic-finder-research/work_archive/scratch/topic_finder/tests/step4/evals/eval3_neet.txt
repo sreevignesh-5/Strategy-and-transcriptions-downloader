@@ -1,0 +1,7 @@
+wrote <work folder>\tests\step4\evals\neet\2026-11-14\scored.json
+prediction log: <work folder>\tests\step4\evals\neet\prediction_log.csv (1 rows)
+model v1.2; 1 checked; page: 0 long, 0 Shorts, 1 also checked
+  N1   DROP  at Step 1 Fit: Why Are Students Protesting About NEET Again? | In Tamil | short | P 49 | demand 0 | views 15,000 to 3.2 lakh
+        why: topic filter 'who profits 3 players' is no (A policy debate, no money system)
+No topic for today. Next dated peg: RBI policy decision (EMIs), 4 Dec 2026 on 2026-12-04
+wrote <work folder>\tests\step4\evals\neet\2026-11-14_topics.html

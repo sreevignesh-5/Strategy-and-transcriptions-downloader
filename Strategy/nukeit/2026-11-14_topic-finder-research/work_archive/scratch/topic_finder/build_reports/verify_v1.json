@@ -1,0 +1,155 @@
+{
+ "verdict": "fix",
+ "fix2_claims": [
+  {
+   "claim": "1. One-sided P evidence fixed in model_card.md, scoring_rubric.md s8, dossier README and the page's Details",
+   "holds": "yes",
+   "evidence": "model_card.md lines 3, 14, 17, 30, 32, 96 and scoring_rubric.md line 149 now give both sides. Dossier README line 18 does too. The numbers match m5_v12.md lines 68, 72, 112 to 115 (0.462, 0.464, 0.452, S2 1.98/1.83 against P 1.25/1.25, 67% against 23%). The page Details says 'on the newest videos it ranked ideas no better than a coin'. Small nit: model_card says 'worse than a coin' for 0.462, whose interval (0.40 to 0.54) includes 0.5."
+  },
+  {
+   "claim": "2. Tata still-hot line: a too-small or near-normal curve is not read with the tables; a peak 3+ days before the peg is held at HOOK ONLY; hard date rules are never overridden; 5 new selftest checks",
+   "holds": "partly",
+   "evidence": "Ran my own probe (verify2/timing_probe.py). Tata-like input gives HOOK ONLY with no chance, the 'Too small... about 2x usual' line and a JUDGMENT label. A big curve whose peak is 5 days before the peg gives 'check again in 2 days'. scheduled_ahead and past yearly days are unchanged. Selftest has 4 new timing (round 2) checks plus 1 changed one. Bug: tf_model.py line 819 computes peak_day as run_date minus days_since_peak. But collect_signals counts days_since_peak from the curve's last_date (13 Nov), so the page prints 'the curve's peak (30 Oct)' while signals_wiki_a7.json and source [8] say 29 Oct. The guard can also miss a real 3-day gap."
+  },
+  {
+   "claim": "3. Blind T1 to T10 scores written (42 drivers changed); 45 anchors scored blind and scorer_offsets.json written; without offsets the bands are marked rough; passing P now 57 to 71; 6 of 10 keep the top-fifth flag",
+   "holds": "partly",
+   "evidence": "42 changed drivers counted against fix2/candidates_before.json. candidates.json matches blind_scores_T.json with 0 mismatches. calibrate_scorer.py --scores fix2/anchor_scores.json gives identical offsets (p_shift_long -0.02; P moves +0.02). The offline example prints the 'no --scorer-offsets' note and 'bands are rough'. P values: GO 65, 63, 58, 57; MAYBE 71, 64, 62. prediction_log shows 6 of 10 p_top_fifth True. Caveat, as the fixer said: the scorer was not a fresh agent (it had read review 2)."
+  },
+  {
+   "claim": "4. Stale dossier example page rebuilt from assets/candidates_example.json with --run-date 2026-11-14; README links the real run page",
+   "holds": "yes",
+   "evidence": "I rebuilt the example from the extracted upload zip, offline. It is byte-identical to Strategy/nukeit/2026-11-14_topic-finder-research/example_topics_page_2026-11-14.html. There are 0 hits for 'Top fifth for us', 'Sit test' and 'agent 3'. README line 28 links channels/nukeit/briefs/topic_finder/2026-11-14_topics.html."
+  },
+  {
+   "claim": "5. Page length: 3.00 screens at 375x812, 2.82 at 390x844, 3.09 at 360x800, no scrollbar; A13 names the test phone",
+   "holds": "yes",
+   "evidence": "My own headless Chrome measure (verify2/measure2.py, iframe at the exact size, scrollbars hidden, scrollW equals width) gives Sources at 3.00 / 2.82 / 3.09 / 2.50 (412x915). SKILL.md A13 line 124 names 375 x 812. There is zero margin, as the fixer said."
+  },
+  {
+   "claim": "6. Repo paths carry the skill prefix; the M2 source says which tables were tested; each card's method says 'not tested on later months'",
+   "holds": "partly",
+   "evidence": "Every 'File in our repo' path on the page exists. Both GO NOW cards' Details say 'this table was not tested on later months'. But the new M2 text says the day-2 table was 'right about 84 times in 100'. 0.84 is an AUC (it ranks a lasting trend above a fading one), not accuracy. The old wording was correct (03_trend_timing.md line 97)."
+  },
+  {
+   "claim": "7. Shorts: optional formats key; top line says 'No Shorts today (none was checked)'; A5 asks for 3+ Short or P2 ideas",
+   "holds": "yes",
+   "evidence": "FORMATS_ASKED is in tf_model. SKILL.md A5 line 99 and candidates_schema.md line 18 are updated. The top line on the page reads 'No Shorts today (none was checked).' No Short was researched for 14 Nov, so the lane is untested. T10 was turned into a Short by the code and dropped at Step 1, which the count leaves out on purpose."
+  },
+  {
+   "claim": "8. Three checks for GO numbers: Tata primary added; theatre primary read; bank's 28% and 45% agree across 3 secondary sources but have no primary",
+   "holds": "partly",
+   "evidence": "tata.com/about-us reads '66% of Tata Sons is owned by trusts' (fetched). The Federal (14 Nov, 'around 66 per cent') and Business Today (22 Sep, 'roughly 66%') agree. Bank: PolicyCircle has 28% and 45%. Outlook Money (S22) has only 'up to 45 per cent' and no 28%. Business Standard (S46) returned 403 to me. So each number has 2 sources, not 3. The IRDAI paper still could not be found on irdai.gov.in by my search. Process breach: the fixer downloaded the NSE PDF with curl without asking."
+  },
+  {
+   "claim": "9. OPEN GAP needs 3 or fewer Tamil long videos in both searches; only Tata changed (OPEN GAP to HOT)",
+   "holds": "yes",
+   "evidence": "Probe: saturation_verdict(rel n 3, this year n 5 with 2 over 1 lakh) gives HOT, and (3, 3) gives OPEN GAP. The supply.json before and after differ only on the Tata query (OPEN GAP to HOT). saturation_check.md lines 11 and 18 are updated, and there is a selftest check. weights.json still describes the old rule (the fixer said so)."
+  },
+  {
+   "claim": "10. Outlier results are cached 24 h by video id (offline reads any age); the log stores offsets as JSON; retrain applies them per row; old 'yes' rows are read raw",
+   "holds": "yes",
+   "evidence": "youtube_supply.py lines 259 to 280 hold the 24 h or offline check. The prediction_log.csv scorer_offsets column holds JSON. retrain.py line 387 handles old 'yes' rows. Selftest checks 117 to 119 pass."
+  },
+  {
+   "claim": "11. Jargon WARN in make_page; plain_words swaps; card text cleaned; 'G1 fit: D2 self-relevance is 1' still on the page",
+   "holds": "yes",
+   "evidence": "make_page.JARGON line 37 and plain_words.md lines 28 to 30 are in place. The rerun printed no WARN. The Also-checked line still shows 'G1 fit: D2 self-relevance is 1 (needs 2)', and the routes line says 'wallet stake'."
+  },
+  {
+   "claim": "12. collect_comments --out-name; R3 recipe; share counts explained",
+   "holds": "yes",
+   "evidence": "collect_comments.py lines 24 and 331 to 347, signal_recipes.md lines 69 to 71, audience_themes.md lines 94 to 96 and SKILL.md A4 lines 94 and 96 are all in place."
+  },
+  {
+   "claim": "13. scored.json stores a repo-relative candidates path",
+   "holds": "yes",
+   "evidence": "The repo scored.json has 'candidates_file': 'channels/nukeit/research/topic_finder/2026-11-14/candidates.json'. My temp rerun differs from it only in this field."
+  },
+  {
+   "claim": "14. Six other skills fail upload rules: not fixed",
+   "holds": "yes",
+   "evidence": "Running validate_skills.py over all skills gives '10 skill(s), 7 error(s)' and exit 0. epaphra-script, kallaway-research, kallaway-script, nukeit-script, thinkschool-research and thinkschool-script fail. nukeit-topic-finder passes with 1 warning (description 1,006 characters)."
+  },
+  {
+   "claim": "Checks: selftest 119/119; 12/12 scripts pass 3.11 syntax; zip has 36 files identical to disk; page and scored.json reproduce",
+   "holds": "yes",
+   "evidence": "selftest exit 0, 119 of 119. My ast feature_version (3, 11) check plus a nested f-string, 3.12-API and control-character scan is clean on all 12 scripts, and fstring311_check exits 0. The only non-stdlib import is playwright, inside a try. The outer zip has 343 entries. The inner nukeit-topic-finder.zip has 36 files, one top folder, byte-identical to disk and the outer skills/ copy, with no pycache. The temp rescore with offsets gives an identical page and prediction log. The offline example from the extracted zip (proxy 127.0.0.1:9, CLAUDECODE unset) runs env_check, score_topics and make_page with exit 0. MODE is CODE_OFFLINE on Windows, by design."
+  }
+ ],
+ "issues": [
+  {
+   "severity": "medium",
+   "issue": "Two of the 3 GO cards pass G3 and are shown with no read primary source for their headline number. The listed 'primary' is a bare homepage that was never read. This breaks the skill's own rule 10 and A12 ('at least one primary... before the page is shown').",
+   "evidence": "T3 bank: data.primary_source_ids ['S23'], url https://irdai.gov.in, title says 'not found... read it during research'. My site search of irdai.gov.in also found nothing. T1 A2B: primary_source_ids ['S12'], url https://www.mca.gov.in, 'to read during research'; its \u20b91,600 crore rests on news reports of a joint statement. tf_model.gate_step lines 589 to 592 only check that the list is not empty.",
+   "fix": "(a) In tf_model.gate_step, fail G3 with 'primary source not read yet' when a primary_source_ids source has a url with no path (bare domain) or a title containing 'to read during research' or 'not found'. Add a selftest case. (b) T3: find the IRDAI paper by browsing irdai.gov.in (Consultation Papers or What's New) and cite its exact page. Otherwise leave G3 failing so T3 drops and the theatre GO (primary NSE transcript read) takes card 2. (c) T1: set primary_source_ids to ['S5'] with S5 titled 'companies' joint statement (via Reuters)'. Add one line to A12: 'for a private deal with no filing, the companies' joint statement counts; say so in Careful'. Add to T1 careful: 'Deal size is from the companies' joint statement; A2B is private, so there is no filing.' Rerun score_topics.py --scorer-offsets and make_page.py, then rebuild the zip."
+  },
+  {
+   "severity": "medium",
+   "issue": "The A2B GO title and curiosity point overstate the facts.",
+   "evidence": "Title: 'A Hollywood Family Just Bought A2B. Why Pay \u20b91,600 Crore for Sweets?'. Reuters (S5, joint statement) calls James Murdoch and Uday Shankar 'media veterans'. Bodhi Tree, led by both, takes a majority stake, size not disclosed. Storyboard18 says the same: 'majority stake', 'over \u20b91,600 crore'. Nobody calls them a Hollywood family, and they did not buy all of A2B. Also, the card cites [19] (Reuters, which gives only $180 million) for '\u20b91,600 crore'. The 'Why it will work' line says the KING 24x7 video got 19x 'in a day', but S9 counts views on 15 Nov 00:20 IST for a 13 Nov upload, which is up to about 2 days, and no upload time is stored.",
+   "fix": "In candidates.json T1: title 'Murdoch's Son's Firm Now Controls A2B. Why Pay \u20b91,600 Crore for Sweets? | In Tamil'. Curiosity point: 'Why would a firm run by Rupert Murdoch's son pay \u20b91,600 crore for most of a Chennai sweet shop chain?'. why_it_works[0]: '...19x its channel's usual in under 2 days [S9]'. why_it_works[2]: cite [S6] next to S5. Rerun score_topics.py and make_page.py."
+  },
+  {
+   "severity": "medium",
+   "issue": "New dossier files committed to the repo carry the scratchpad path. That path includes the Windows user folder (8.3 form) and AppData.",
+   "evidence": "25 lines in 10 files under Strategy/nukeit/2026-11-14_topic-finder-research/: model/audit1.json (2), model/audit2.json (1), model/m3_backtest.md (5), model/m4_after_audit.md (2), model/m5_v12.md (2), research/01_our_videos.md (2), research/02_psychology_algorithm.md (1), research/03_trend_timing.md (1), research/04_listening.md (2), research/05_packaging.md (7). Each is of the form '<home>/AppData/Local/Temp/claude/d82a.../scratchpad/topic_finder/...'. The fixer flagged only the research reports. Skill files, run files, page and zips are clean. No emails, tokens or keys; no file over 50 MB. The CLAUDE.md user-folder line and the owner URL lines in CLAUDE.md and MASTER_GUIDE are already in HEAD, not new.",
+   "fix": "In those 10 files, replace each scratchpad path with the dossier-relative path of the copied file (for example 'model/kit/...' or 'data/...'), or with 'the build's work folder (not kept)'. Then check that grep -rn '<user>\\|AppData\\|C:/Users' Strategy/nukeit/2026-11-14_topic-finder-research returns nothing."
+  },
+  {
+   "severity": "low",
+   "issue": "The before-peg guard is off by one day.",
+   "evidence": "tf_model.py line 819 uses run_date - days_since_peak. collect_signals counts days_since_peak from the curve's last_date (run_date - 1). The page Details says 'the curve's peak (30 Oct)', but signals_wiki_a7.json peak_date and source [8] say 29 Oct.",
+   "fix": "Have collect_signals' peak_date copied into timing (optional field 'peak_date') and use it. Otherwise use run_date - 1 - days_since_peak (Wikipedia data ends the day before). Add a selftest case with a 3-day gap."
+  },
+  {
+   "severity": "low",
+   "issue": "The M2 source line misstates an AUC as accuracy.",
+   "evidence": "Page source [3] and tf_model M2 say 'the day-2 table (right about 84 times in 100)'. 03_trend_timing.md line 97 gives AUC 0.84.",
+   "fix": "In tf_model M2 title: 'the day-2 table put a lasting trend above a fading one about 84 times in 100, and a type-only table 75 in 100'. Rerun make_page.py."
+  },
+  {
+   "severity": "low",
+   "issue": "The card face mixes 'NOW, publish by 28 Nov' and '2 tied to news' with 'so it is timeless'. A 10-year-old reader gets two messages.",
+   "evidence": "Tata and A2B cards: label 'NOW, publish by 28 Nov'; still-hot line '...Too small to read as a trend..., so it is timeless; the news is just our hook.'",
+   "fix": "In tf_model._small_words, use: 'Partly. The news is small (Wikipedia visits only about 2x usual), so we tell it as a timeless story and use the news only as the opening'. When timing too_small is true, have make_page show the label 'TIMELESS, news hook (publish by 28 Nov)'."
+  },
+  {
+   "severity": "low",
+   "issue": "The Upstox source has a wrong date.",
+   "evidence": "Source S48 says 14 Nov 2026, but the Upstox page says 'Published on April 17, 2026'.",
+   "fix": "Set S48 date to 2026-04-17 in candidates.json and rerun."
+  },
+  {
+   "severity": "low",
+   "issue": "A user ask is not covered: comments from 'real users, long term in the YouTube'.",
+   "evidence": "collect_comments.py has no spam, duplicate, link or uploader filter for themes. by_owner is stored but grep shows no filtering. Nothing in SKILL.md or signal_recipes explains how real viewers are told apart.",
+   "fix": "In collect_comments.py, drop comments by the uploader, exact duplicates, and comments that are mostly links or promo words before counting themes. Weight themes by likes. Add one line to audience_themes.md: account age is not public through yt-dlp, so likes from other viewers stand in for real, long-term users."
+  },
+  {
+   "severity": "low",
+   "issue": "The sample run skipped two of the skill's own steps.",
+   "evidence": "There are no Short or P2 ideas in candidates.json (A5 now asks for 3). Reddit read 1 of 4 feeds (HTTP 429), and the A4 site:reddit.com fallback was not run. The bank card's Reddit evidence comes from the older listening study.",
+   "fix": "Next run, or a redo of 14 Nov: add 3 Short/P2 ideas and run the A4 Reddit web-search fallback for the top 6 ideas. Otherwise state on the lead's report that these lanes are untested."
+  },
+  {
+   "severity": "low",
+   "issue": "Jargon is left outside the cards.",
+   "evidence": "Also checked: 'G1 fit: D2 self-relevance is 1 (needs 2)'. Routes line: 'no world story had a Tamil wallet stake'.",
+   "fix": "In tf_model gate reasons, print 'too far from our viewers' own life (scored 1 of 3, needs 2)'. Add 'wallet stake' to make_page.JARGON with the swap 'money link to Tamil viewers'."
+  },
+  {
+   "severity": "low",
+   "issue": "The page fits 3 phone screens with zero margin and runs over on a common Indian Android size.",
+   "evidence": "My measure: 3.00 screens at 375x812 and 3.09 at 360x800 before Sources.",
+   "fix": "Optional: shorten each card's 'Enough for a long video?' line to the chapter count plus story strength, and move the plan into Details."
+  },
+  {
+   "severity": "low",
+   "issue": "The master zip ships 6 skills that fail upload validation, and validate_skills.py exits 0 on errors.",
+   "evidence": "'validate_skills: 10 skill(s), 7 error(s)', exit 0.",
+   "fix": "Lead's call: fix the 6 frontmatters, or make build_zip.py run validate_skills.py --strict and stop on errors."
+  }
+ ],
+ "summary": "Verdict: fix. I checked fix round 2 on my own and changed nothing in the skill or the repo. I ran no git command that changes anything (git status still shows the same 26 entries), started no paid service and downloaded no files.\n\nOf the 14 fix-2 claims, 10 hold and 4 hold partly:\n- Claim 2: the before-peg guard is off by one day, so the page shows 30 Oct for a 29 Oct peak.\n- Claim 3: the blind scores were not done by a fresh agent, as the fixer said.\n- Claim 6: the new M2 line calls AUC 0.84 'right 84 times in 100'.\n- Claim 8: the bank's 28% has only 2 sources (S45, S46), and Outlook Money has no 28%. The fixer also downloaded the NSE PDF without asking.\n\nRuns, all passing:\n- selftest.py: 119 of 119.\n- validate_skills.py on nukeit-topic-finder: OK. On all skills it shows 7 errors in 6 other skills and still exits 0.\n- Python 3.11 syntax: 12 of 12 scripts pass ast.parse (3, 11), my extra f-string and 3.12-API scan, and fstring311_check.\n- Today's run, rescored in a temp copy with the offsets: the page and prediction_log.csv are byte-identical. scored.json differs only in its relative candidates path.\n- Upload zip: the inner zip has 36 files, byte-identical to disk.\n- Offline example from the extracted zip (dead proxy, CLAUDECODE unset): env_check, score_topics and make_page all exit 0. Its page is byte-identical to the dossier example.\n- Page length in headless Chrome: 3.00 screens at 375x812, 2.82 at 390x844, 3.09 at 360x800.\n\nMedium issues left (3):\n1. Two GO cards (bank, A2B) pass the data gate on a placeholder 'primary' source: a bare irdai.gov.in or mca.gov.in homepage that was never read. That breaks the skill's own 'one primary source before showing' rule. The IRDAI paper is still not found.\n2. The A2B title overstates. 'Hollywood family' and 'Just Bought A2B' do not match the sources: Reuters calls them media veterans, and Bodhi Tree took a majority stake of undisclosed size. Also, '19x in a day' is unverified (up to about 2 days), and the cited [19] has no rupee figure.\n3. 10 new dossier files (model/audit1.json, audit2.json, m3, m4, m5, research 01 to 05) hold 25 lines with the <home>/AppData scratchpad path. Skill files, run files, the page and the zips are clean. No emails, tokens or files over 50 MB. The CLAUDE.md user-folder and owner-URL lines were already in HEAD.\n\nFacts on the 3 GO cards:\n- Tata's 66% is confirmed by tata.com (primary), The Federal and Business Today. The Upstox source date is wrong (17 Apr 2026, not 14 Nov).\n- The bank's 28% and 45% match PolicyCircle, plus Business Standard (28%) and Outlook Money (45%), but there is no primary source.\n- A2B's $180 million and over \u20b91,600 crore match Reuters, Storyboard18 and others. Only the wording is off.\n\nCompleteness against the user's request: mostly met. Gaps:\n- No filter for 'real, long-term' YouTube commenters.\n- The Shorts lane and the Reddit fallback were not exercised in the sample run.\n- Some kid-unfriendly jargon is left in 'Also checked' and the routes line.\n- The NOW cards also say 'it is timeless'.\n\nAll my files are in <work folder>/tests/verify2/:\n- progress.txt\n- selftest_out.txt, validate_out.txt, validate_all_out.txt, syntax_out.txt\n- rerun/ (the temp rescore of today's run)\n- chat_sim/ (the offline example run) and zipx/ (the extracted upload zip)\n- timing_probe.py, timing_probe_out.txt, measure2.py, measure_out.txt\n- privacy_scan.py, privacy_out.txt\n- page_text.txt"
+}

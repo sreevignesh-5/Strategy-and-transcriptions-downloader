@@ -1,0 +1,8 @@
+T1: water can business tamil -> SATURATED | Tamil long videos 25 (median 6,557); this year 13 (median 812, 1 over 1 lakh); angle overlap 0.25
+T2: rice price business tamil -> HOT | Tamil long videos 22 (median 0); this year 15 (median 25,434, 3 over 1 lakh); angle overlap 0.25
+T3: petrol price tax tamil -> CROWDED | Tamil long videos 27 (median 413); this year 6 (median 80, 0 over 1 lakh); angle overlap 0.29
+T4: tasmac business tamil -> CROWDED | Tamil long videos 12 (median 53,872); this year 2 (median 0, 0 over 1 lakh); angle overlap 0.14
+T5: sabarimala business tamil -> CROWDED | Tamil long videos 21 (median 66,825); this year 2 (median 16,437, 0 over 1 lakh); angle overlap 0.25
+T6: repo rate emi fd tamil -> SATURATED | Tamil long videos 27 (median 565); this year 25 (median 530, 2 over 1 lakh); angle overlap 0.33
+wrote <repo>\channels\nukeit\research\topic_finder\2026-11-15\supply.json; YouTube requests used today: 12 of 12
+Copy each result's verdict, method and numbers into candidates.json saturation; decide angle_fresh yourself.

@@ -1,0 +1,93 @@
+== shipped terms with |coefficient| >= 0.045 (coefficients_final.chosen)
+  vein_tech_startups           -0.231
+  vein_cinema_celebrity        +0.225
+  D5                           +0.095
+  unclear                      -0.084
+  vein_local_business_earnings +0.080
+  news_peg                     -0.073
+  gate_fit_fail                +0.070
+  vein_politics_policy         -0.063
+  vein_x_vs_y                  -0.056
+  forecast                     +0.055
+  pillar_P4                    -0.053
+  fits_in_60_seconds           -0.050
+  tips_or_warning_list         +0.049
+  pillar_P2                    +0.049
+  vein_money_systems           -0.047
+  gate_format_short            +0.047
+  D12                          +0.046
+  pity_or_sadness              +0.045
+  intercept -0.2789
+
+== selection honest count: On the newest 173 videos (one test set, scored twice, and the time split also fed the stage 1 rule), S2 beat P on 3 of 9 paired checks. On LCO (845 items) no difference is significant; on business channels alone no difference is significant. S2 and P are close. S2 ships because the stage 1 rule picked it and P's NukeIt edge is in-sample (its weights were tuned on those videos).
+  business lco {'spearman': [0.042, -0.029, 0.103], 'pair_concordance': [0.021, -0.003, 0.045], 'within_channel_auc_2x': [0.032, -0.032, 0.081]}
+  business time_split {'spearman': [0.186, -0.01, 0.398], 'pair_concordance': [0.13, -0.025, 0.305], 'within_channel_auc_2x': [0.166, -0.019, 0.352]}
+  business lco_time {'spearman': [0.201, -0.008, 0.421], 'pair_concordance': [0.112, -0.022, 0.276], 'within_channel_auc_2x': [0.133, -0.033, 0.274]}
+  all-channel paired: {'lco': {'spearman': [0.012, -0.072, 0.083], 'pair_concordance': [0.008, -0.026, 0.04], 'within_channel_auc_2x': [0.016, -0.038, 0.062]}, 'time_split': {'spearman': [0.126, -0.069, 0.304], 'pair_concordance': [0.067, -0.022, 0.174], 'within_channel_auc_2x': [0.203, 0.081, 0.322]}, 'lco_time': {'spearman': [0.168, -0.035, 0.358], 'pair_concordance': [0.085, 0.011, 0.18], 'within_channel_auc_2x': [0.185, 0.071, 0.29]}}
+  guard conditions {'i_nukeit_worse': True, 'ii_lco_spearman_diff_includes_0': True, 'iii_no_clean_test_favours_pick': False} NukeIt diff {'diff': -0.775, 'ci95': [-1.203691, -0.109674]}
+
+== confidence: upper False low True flop False challenger upper True
+  P: LCO bus top-fifth rate 0.343 base 0.227 lift 1.51 (1.12 to 1.75); time 1.25; lco-time 1.25; own LCO 1.47 (1.18 to 1.74) 0.333 vs 0.199; own newest 2.15 (1.19 to 3.01)
+  S2: LCO bus top-fifth rate 0.294 base 0.227 lift 1.30 (0.71 to 1.69); time 1.98; lco-time 1.83; own LCO 1.23 (0.87 to 1.59) 0.278 vs 0.214; own newest 2.04 (1.16 to 2.75)
+  S2 bottom20 2x lift 0.69 (0.29 to 0.99); time 0.58; lco-time 0.67
+  P bottom20 2x lift 1.04 (0.68 to 1.48); time 0.98; lco-time 0.98
+  cap 0.18730208993033562 {'business_safety_fail_2x_rate': 0.18730208993033562, 'business_safety_fail_n': 35, 'all_channel_safety_fail_2x_rate': 0.12326656394453006, 'all_channel_safety_fail_n': 87, 'business_base_2x': 0.22690097259062775}
+  tail table {'use_low': True, 'use_high': False, 'q20': -0.08176782066923918, 'q80': 0.0961590321434727, 'low': 0.15723170780018222, 'mid': 0.24423981307121234, 'high': None, 'n_low': 83, 'n_mid': 334, 'n_high': 0}
+  brier tail vs base 0.177107 {'diff': -0.000668, 'ci95': [-0.003222, 0.002761], 'share_of_draws_worse_than_base': 0.3105}
+
+== table rows (centred)
+   {'pred_lr_mean': -0.187, 'n': 83, 'mult_p10': 0.3718, 'mult_p90': 2.7852, 'p_2x': 0.1572, 'mult_mid': 0.9788}
+   {'pred_lr_mean': -0.0482, 'n': 83, 'mult_p10': 0.3025, 'mult_p90': 5.2164, 'p_2x': 0.2134, 'mult_mid': 0.9788}
+   {'pred_lr_mean': 0.006, 'n': 94, 'mult_p10': 0.3909, 'mult_p90': 4.4264, 'p_2x': 0.2354, 'mult_mid': 1.0845}
+   {'pred_lr_mean': 0.0592, 'n': 83, 'mult_p10': 0.3894, 'mult_p90': 3.2968, 'p_2x': 0.2354, 'mult_mid': 1.0845}
+   {'pred_lr_mean': 0.1725, 'n': 74, 'mult_p10': 0.364, 'mult_p90': 4.7815, 'p_2x': 0.2942, 'mult_mid': 1.0845}
+  residual sd 0.9929083157093478 1.380296998311951 widen 1.3901555425345062
+  coverage business {'target': 0.8, 'all_business': 0.8119394972843249, 'n_business': 417, 'newest_business': 0.7359974716437828, 'n_newest_business': 93, 'per_channel_min_median_max': [0.5648148148148148, 0.7989066193853431, 1.0]}
+  coverage NukeIt {'inside_unwidened': 10, 'inside_widened': 11, 'n': 15, 'widen_factor': 1.3901555425345062, 'inside_widened_leave_one_out': 11, 'widen_factor_leave_one_out_min_max': [1.2261917370803939, 1.4423306034837677], 'note': 'inside_widened is in-sample (the widen factor came from these 15 videos); the leave-one-out count estimates the factor without the video being checked'}
+
+== gate check competitors
+  all fit: pass 39 fail 806 share fail (weighted) 0.966 2x pass 0.304 fail 0.190 diff +0.114 (-0.09 to 0.29)
+  all safety: pass 758 fail 87 share fail (weighted) 0.116 2x pass 0.203 fail 0.123 diff +0.080 (-0.01 to 0.15)
+  all any: pass 37 fail 808 share fail (weighted) 0.968 2x pass 0.281 fail 0.191 diff +0.090 (-0.10 to 0.27)
+  business fit: pass 28 fail 389 share fail (weighted) 0.949 2x pass 0.404 fail 0.217 diff +0.187 (-0.13 to 0.42)
+  business safety: pass 382 fail 35 share fail (weighted) 0.100 2x pass 0.231 fail 0.187 diff +0.044 (-0.22 to 0.16)
+  business any: pass 26 fail 391 share fail (weighted) 0.953 2x pass 0.372 fail 0.220 diff +0.153 (-0.13 to 0.36)
+
+== NukeIt: 2x 6 flop 3 mean p2x 0.2114 pflop 0.1918
+  chosen: -0.364 (-0.76 to 0.20) p 0.904
+  chosen_rank_with_gates: +0.171 (-0.47 to 0.72) p 0.268
+  P: +0.411 (-0.22 to 0.76) p 0.065
+  L: -0.414 (-0.78 to 0.14) p 0.934
+  G: +0.064 (-0.50 to 0.63) p 0.406
+  B1_keywords: -0.086 (-0.63 to 0.53) p 0.609
+  auc 2x chosen 0.222222 P 0.666667
+  top_fifth_calls {'n_calls': 4, 'hits_in_calls': 0, 'n_others': 11, 'hits_in_others': 6, 'titles_called': ['Only 1% Can Guess All These Brands! Can you?', 'This Chocolate Was BANNED in the US but Loved in India!', 'Can Jana Nayagan REALLY Cross ₹1,000 Crore? 😳 #tamil', "They're STEALING Your Food! REAL TRUTH Explained #shrinkflation"]}
+  bottom_fifth_calls {'n_calls': 5, 'hits_in_calls': 3, 'n_others': 10, 'hits_in_others': 3, 'titles_called': ['Who Really Runs India? 😳 From Councillor to PM Full Breakdown (Tamil) #tvk', 'Why Are Students Protesting at Jantar Mantar? | NEET Explained🤯 #tamil', "India's Secret Gold Move😳 #tamil", 'How Credit Card Really Work in Tamil', 'The Genius Business Strategy Behind GTA 6 🤯 #tamil'], 'calls_that_pass_both_gates': 0}
+  gates {'pass_both': 4, 'hits_among_pass': 3, 'fail_any': 11, 'hits_among_fail': 3}
+  challenger_top_fifth_calls {'n_calls': 3, 'hits_in_calls': 3, 'n_others': 12, 'hits_in_others': 3, 'titles_called': ['This One Family Controls Pepsi, KFC, Pizza Hut & More!', 'IPL Is NOT Cricket 😳 It’s a ₹50,000 Crore Business Empire #tamil', 'Who Profits When Trains Are Full? | IRCTC Explained In Tamil'], 'centre_prior_score': 50.466667, 'note': "in-sample: P's weights were tuned on these videos (02 section 1.0), so this is not evidence for P"}
+  leans_low_flags {'n_flags': 5, 'hits_in_flags': 3, 'flops_in_flags': 1}
+  rows:
+    -1.414 What Happens When Rich & Poor Kids Studied Togethe
+    +2.605 This One Family Controls Pepsi, KFC, Pizza Hut & M
+    -0.662 Only 1% Can Guess All These Brands! Can you?
+    -0.230 ⁠The Truth About Banks Nobody Explains | In Tamil
+    -0.174 This Chocolate Was BANNED in the US but Loved in I
+    -0.746 Can Jana Nayagan REALLY Cross ₹1,000 Crore? 😳 #tam
+    +0.369 Don’t Buy Land Until You Know This One Thing
+    +1.989 Who Really Runs India? 😳 From Councillor to PM Ful
+    -0.539 They're STEALING Your Food! REAL TRUTH Explained #
+    +3.100 IPL Is NOT Cricket 😳 It’s a ₹50,000 Crore Business
+    -1.060 Why Are Students Protesting at Jantar Mantar? | NE
+    -0.236 India's Secret Gold Move😳 #tamil
+    +1.341 How Credit Card Really Work in Tamil
+    +1.390 The Genius Business Strategy Behind GTA 6 🤯 #tamil
+    +0.721 Who Profits When Trains Are Full? | IRCTC Explaine
+
+== Shorts {'n': 130, 'n_base_rates': 126, 'base_rate_2x': 0.246032, 'base_rate_flop': 0.285714, 'under_14_days': {'n': 4, 'flops': 2, 'hits': 1}, 'all_shorts_multiples_p10_p50_p90': [0.324022, 0.930603, 7.026647], 'base_rate_2x_all_incl_under_14_days': 0.246154, 'base_rate_flop_all_incl_under_14_days': 0.292308}
+  prior 0.075114 [-0.107113, 0.255522] long model 0.172391 [0.001141, 0.326974]
+
+== medians {'long_target_20_nearest': 14906.0, 'long_recent_90_days': 42960.0, 'shorts_target_15_nearest_standalone': 45419.0, 'shorts_recent_all_13': 11252.0, 'shorts_standalone_pool_all': 78664.5}
+== challenger P centre 50.46666666666667 {'p20': -10.305350857972972, 'p50': -0.9288958465892261, 'p80': 10.149548510048216}
+== retrain: lambda 1000 grid [1, 3, 10, 30, 100, 300, 1000, 3000, 10000] floor 0.0113 neg terms 18 checked {'zero_change_reproduces_shipped': True, 'random_change_matches_recentring': True, 'nukeit_centre_shift_matches': True, 'max_abs_diff_random': 3.885780586188048e-16}
+== backtest summary {'lco_weighted_spearman': 0.075, 'lco_pair_concordance': 0.528, 'lco_pair_concordance_business': 0.526, 'lco_within_channel_auc_2x': 0.589, 'lco_within_channel_auc_flop': 0.552, 'lco_r2_oos': -0.004, 'lco_business_spearman': 0.071, 'time_split_weighted_spearman': 0.097, 'time_split_pair_concordance': 0.533, 'time_split_within_channel_auc_2x': 0.675, 'time_split_r2_oos': -0.015, 'lco_time_weighted_spearman': 0.141, 'lco_time_pair_concordance': 0.55, 'lco_time_within_channel_auc_2x': 0.653, 'base_2x_rate_all': 0.194, 'base_2x_rate_business': 0.227, 'nukeit_long_spearman': -0.364, 'nukeit_long_n': 15, 'shorts_long_model_spearman': 0.172, 'shorts_n': 130, 'range_coverage_business_cross_fitted': 0.812, 'range_coverage_business_newest': 0.736, 'selection_optimism': "the shipped model's numbers come after picking among 4 candidates on the same LCO and time-split metrics, so they carry a small winner's-curse bias (slightly optimistic)"}
+== top-level blocks 30 ['version', 'model_id', 'trained_on', 'n_rows', 'target', 'chosen_model', 'features', 'feature_plain_names', 'feature_rules', 'long', 'score_to_multiple', 'nukeit_range', 'prior', 'veins', 'timing', 'saturation', 'shorts', 'challenger', 'ranking_in_skill', 'retrain', 'channel_medians', 'channel_median_definitions', 'default_usual', 'confidence_rule', 'scorer_calibration', 'anchor_tests', 'runtime', 'backtest_summary', 'selfcheck', 'provenance']

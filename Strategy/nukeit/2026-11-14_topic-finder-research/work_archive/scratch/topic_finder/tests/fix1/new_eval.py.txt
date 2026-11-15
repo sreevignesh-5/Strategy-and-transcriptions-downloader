@@ -1,0 +1,181 @@
+def evaluate_topic(c, run_date, weights, usual_long=None, usual_short=None, scorer_offsets=None):
+    """All 7 steps for one candidate, the verdict, the views model output and the card lines.
+
+    scorer_offsets (optional, from calibrate_scorer.py): per-driver offsets subtracted from Claude's scores before
+    P and the views model, so P sits on the scale of the blind labellers it was tested with. The gates still read
+    Claude's whole-number scores."""
+    steps = [fit_step(c)]
+    g, fmt, routed_g4 = gate_step(c, c["format"])
+    steps.append(g)
+    tstep, tcall = timing_step(c, run_date, weights)
+    steps.append(tstep)
+    sstep = saturation_step(c, weights)
+    steps.append(sstep)
+    dstep = demand_step(c, run_date)
+    steps.append(dstep)
+    vstep, fmt, routed_scope = value_scope_step(c, fmt)
+    steps.append(vstep)
+    rc = rubric_candidate(c)
+    p_raw = prior_score(rc, weights, fmt)
+    if scorer_offsets:
+        p = prior_score(dict(rc, **corrected_drivers(rc, scorer_offsets)), weights, fmt)
+    else:
+        p = p_raw
+    steps.append(score_step(p))
+    verdict, at_step, why = verdict_from_steps(steps)
+    model = predict(rc, weights, fmt=fmt, usual=usual_long if fmt == "long" else usual_short,
+                    demand_proof=dstep["outlier_strong"], saturation=sstep["verdict"], scorer_offsets=scorer_offsets)
+    long_model = model if fmt == "long" else predict(rc, weights, fmt="long", usual=usual_long,
+                                                     demand_proof=dstep["outlier_strong"], saturation=sstep["verdict"],
+                                                     scorer_offsets=scorer_offsets)
+    rough = []
+    if c["saturation"]["method"] == "web_search_rough":
+        rough.append("saturation from web search only")
+    if tcall and tcall.get("rough"):
+        rough.append("timing from news counts")
+    t = {"id": c["id"], "title": c["title"], "angle": c["angle"], "route": c["route"], "route_name": PAGE_ROUTE[c["route"]],
+         "model_route": rc["route"], "pillar": c["pillar"], "pillar_name": PAGE_PILLAR[c["pillar"]], "vein": c["vein"],
+         "format_asked": c["format"], "format": fmt, "routed_to_short": bool(fmt == "short" and c["format"] == "long"),
+         "routed_by": ("G4" if routed_g4 else ("sit test" if routed_scope else None)),
+         "kind": c["timing"]["kind"], "publish_by": c["timing"].get("publish_by"), "peg": c["timing"].get("peg"),
+         "peg_date": c["timing"].get("peg_date"), "timing_inputs": c["timing"],
+         "verdict": verdict, "decided_at_step": at_step, "decided_at": STEP_NAMES.get(at_step) if at_step else None,
+         "reason": why, "steps": steps, "p_score": p, "p_score_raw": p_raw, "scorer_offsets_used": bool(scorer_offsets),
+         "p_format": fmt,
+         "p_centred": long_model["challenger"]["p_centred"], "p_top_fifth": long_model["challenger"]["p_top_fifth"],
+         "s2_centred": long_model["centred_lr"], "s2_leans_low": long_model["leans_low"],
+         "demand_level": dstep["level"], "timing": tcall, "saturation_verdict": sstep["verdict"], "model": model,
+         "long_model_log": long_model["log"], "rubric": rc, "rough": rough,
+         "drivers": c["drivers"], "flags": c["flags"], "value": c["value"], "scope": c["scope"],
+         "demand": c["demand"], "saturation": c["saturation"], "source_ids": c["source_ids"]}
+    t["card"] = card_lines(t, c, weights)
+    return t
+
+
+def card_lines(t, c, weights):
+    """The plain lines on the card (design decision 1). Model source ids M1 (views model), M2 (timing study)."""
+    v = c["value"]
+    careful = v["careful"].rstrip()
+    if t["verdict"] == "MAYBE":
+        careful = careful + ("" if careful.endswith(".") else ".") + " MAYBE because: " + t["reason"] + "."
+    lines = {"why_it_works": list(v["why_it_works"])[:3], "curiosity": v["curiosity_point"], "viewer_gets": v["viewer_gets"],
+             "careful": careful, "who_profits": v["who_profits"]}
+    if t["timing"]:
+        lines["still_hot"] = t["timing"]["plain"] + " [M2]"
+    else:
+        lines["still_hot"] = None
+    sit = next(s for s in t["steps"] if s["step"] == 6)["sit_total"]
+    if t["format"] == "long":
+        lines["long_enough"] = f"Yes: {c['scope']['script_scope'].rstrip('.')}. Story strength {sit} of 21."
+    elif t["routed_to_short"]:
+        why = ("the whole answer fits in 60 seconds, or the money system is too small" if t["routed_by"] == "G4"
+               else f"story strength {sit} of 21, under the 14 a 10 to 15 minute video needs")
+        lines["long_enough"] = f"No, so it becomes a Short: {why}."
+    else:
+        lines["long_enough"] = "Short by design: one idea, told in under 60 seconds."
+    m = t["model"]
+    lo, hi = m["views_range"]
+    u = m["usual_views"]
+    conf = m["confidence"]
+    note = ""
+    if t["format"] == "long" and m.get("leans_low"):
+        note = " Leans low."
+    why_conf = {"Low": "no idea score picks hits reliably yet", "Medium": "a top idea, but most such ideas still miss",
+                "High": "a top idea with proof of demand, never a promise"}[conf]
+    lines["likely_views"] = f"About {views_words(lo)} to {views_words(hi)} (our usual {views_words(u)}) [M1]. Confidence: {conf}.{note}"
+    lines["confidence_why"] = why_conf
+    lines["likely_short"] = f"About {views_words(lo)} to {views_words(hi)} views [M1]."
+    lines["p2x_plain"] = f"{in_10(m['p_2x'])} ideas like this became big hits (2x our usual) in testing [M1]"
+    lines["rough"] = ("Rough: " + " and ".join(t["rough"]) + ".") if t.get("rough") else ""
+    return lines
+
+
+def select_for_page(topics):
+    """Order, then fill at most 3 long cards and 4 Shorts lines. The rest go to Also checked.
+
+    Route mix (JUDGMENT, review round 1): if the 3 long cards all share one route and a GO from another route is
+    ranked below them, that GO takes the third card, so the page mixes routes (the user asked for all 3 routes;
+    CLAUDE.md asks for variety). The card it replaces goes to Also checked with the reason."""
+    ordered = sorted(topics, key=order_key)
+    by = {t["id"]: t for t in ordered}
+    long_ok = [t for t in ordered if t["verdict"] != "DROP" and t["format"] == "long"]
+    short_ok = [t for t in ordered if t["verdict"] != "DROP" and t["format"] == "short"]
+    cards = [t["id"] for t in long_ok[:RULES["max_long_cards"]]]
+    shorts = [t["id"] for t in short_ok[:RULES["max_short_lines"]]]
+    swapped = None
+    if len(cards) == RULES["max_long_cards"]:
+        routes = {by[i]["route"] for i in cards}
+        if len(routes) == 1:
+            other = next((t for t in long_ok[RULES["max_long_cards"]:] if t["verdict"] == "GO" and t["route"] not in routes), None)
+            if other is not None:
+                swapped = {"out": cards[-1], "in": other["id"]}
+                cards[-1] = other["id"]
+    also = []
+    for t in ordered:
+        if t["verdict"] == "DROP":
+            also.append({"id": t["id"], "title": t["title"], "step": t["decided_at"], "reason": t["reason"]})
+        elif t["id"] in cards or t["id"] in shorts:
+            continue
+        elif swapped and t["id"] == swapped["out"]:
+            inn = by[swapped["in"]]
+            also.append({"id": t["id"], "title": t["title"], "step": "Page limit",
+                         "reason": (f"{t['verdict']}, swapped out for route mix: the top 3 were all {t['route_name']}, so "
+                                    f"the best {inn['route_name']} GO ({inn['title']}) took the third card")})
+        else:
+            limit = "3 long ideas" if t["format"] == "long" else "4 Shorts"
+            also.append({"id": t["id"], "title": t["title"], "step": "Page limit",
+                         "reason": f"{t['verdict']}, but ranked below the top {limit} the page shows"})
+    return ordered, {"cards": cards, "shorts": shorts, "also_checked": also, "route_mix_swap": swapped}
+
+
+def route_counts(ordered, page, routes_checked):
+    """Per route: shown on the page, GO and MAYBE (shown or not), dropped, and Claude's note (design decision 4)."""
+    shown = set(page["cards"]) | set(page["shorts"])
+    out = {}
+    for r in ("R1", "R2", "R3"):
+        rt = [t for t in ordered if t["route"] == r]
+        rc = (routes_checked or {}).get(r, {})
+        out[r] = {"name": PAGE_ROUTE[r], "picks": sum(1 for t in rt if t["id"] in shown),
+                  "go": sum(1 for t in rt if t["verdict"] == "GO"), "maybe": sum(1 for t in rt if t["verdict"] == "MAYBE"),
+                  "hidden_go": sum(1 for t in rt if t["verdict"] == "GO" and t["id"] not in shown),
+                  "hidden_maybe": sum(1 for t in rt if t["verdict"] == "MAYBE" and t["id"] not in shown),
+                  "dropped": sum(1 for t in rt if t["verdict"] == "DROP"), "candidates": len(rt),
+                  "ideas_checked": rc.get("ideas"), "note": rc.get("note", "")}
+    return out
+
+
+def run(doc, weights, usual_long=None, usual_short=None, scorer_offsets=None):
+    """candidates.json (already validated) -> scored dict."""
+    run_date = doc["run_date"]
+    topics = [evaluate_topic(c, run_date, weights, usual_long, usual_short, scorer_offsets) for c in doc["candidates"]]
+    ordered, page = select_for_page(topics)
+    shown = set(page["cards"]) | set(page["shorts"])
+    routes = route_counts(ordered, page, doc.get("routes_checked"))
+    n_go = sum(1 for t in ordered if t["verdict"] == "GO" and t["id"] in shown)
+    n_maybe = sum(1 for t in ordered if t["verdict"] == "MAYBE" and t["id"] in shown)
+    n_now = sum(1 for t in ordered if t["kind"] == "NOW" and t["id"] in shown)
+    return {"schema": "nukeit-topic-finder/scored v1", "run_date": run_date, "job": doc["job"], "mode": doc["mode"],
+            "example": bool(doc.get("example")), "model_version": weights["version"], "model_id": weights["model_id"],
+            "lead_days": doc.get("lead_days", RULES["lead_days_default"]), "rules": {k: (list(v) if isinstance(v, tuple) else v) for k, v in RULES.items()},
+            "scorer_offsets": scorer_offsets or None,
+            "routes": routes, "listening": doc["listening"], "next_peg": doc["next_peg"], "sources": doc["sources"],
+            "model_sources": model_sources(weights), "topics": ordered, "page": page,
+            "summary": {"shown_go": n_go, "shown_maybe": n_maybe, "shown_now": n_now, "shown_timeless": len(shown) - n_now,
+                        "checked": len(ordered), "dropped": sum(1 for t in ordered if t["verdict"] == "DROP")}}
+
+
+def model_sources(weights):
+    bs = weights["backtest_summary"]
+    med, dflt = weights["channel_medians"], weights["default_usual"]
+    return [
+        {"id": "M1", "title": (f"NukeIt topic model {weights['version']}: back-test on 845 Tamil long videos from 28 channels; "
+                               f"picks the better of two ideas {round(bs['lco_pair_concordance_business'] * 100)} times in 100 "
+                               f"on business channels (a coin gets 50); our usual long video {views_words(med[dflt['long']])} "
+                               f"views and usual Short {views_words(med[dflt['short']])} views"),
+         "publisher": "NukeIt topic finder, views model", "date": "2026-11-14", "file": "model/weights.json"},
+        {"id": "M2", "title": ("Trend timing study: 223 random India Wikipedia spikes, Apr to Oct 2026; on later months, "
+                               "the day-2 share put a lasting trend above a fading one about 84 times in 100"),
+         "publisher": "Trend timing study (research report 03)", "date": "2026-11-14", "file": "model/weights.json (timing)"},
+    ]
+
+

@@ -1,0 +1,122 @@
+{
+ "verdict": "fail",
+ "issues": [
+  {
+   "severity": "medium",
+   "topic_id": "T8",
+   "issue": "The Short's title and its main twist say HUL raised the price after Diwali ('Diwali Is Over', 'after the sale, not before'). No dated source supports that timing, and one dated source goes against it. The '₹10 more' also applies to only one Surf Excel pack.",
+   "evidence": "Upstox (S26, 11 Nov 2026) and Angel One (10 Nov 2026) give no date for the hike and only say it was 'announced recently'. NewsKarnataka, 'HUL hikes Wheel, Surf Excel and Rin prices', dated 7 Oct 2026 (newskarnataka.com/business/hul-hikes-wheel-surf-excel-and-rin-prices/07102026/), reports the same Quick Wash 1 kg change from ₹235 to ₹245 a month before Diwali (8 Nov). Upstox also gives Easy Wash 1 kg as +₹5 (₹167 to ₹172). The run's own timing note says the Wikipedia peak (29 Oct) came before the 11 Nov news.",
+   "fix": "Drop 'Diwali Is Over' and the 'after the sale' twist, or show a dated source for when the new MRP took effect. Name the pack: 'Surf Excel Quick Wash 1 kg: ₹235 to ₹245'. Add the 7 Oct report to the sources and recheck the order of the price rounds."
+  },
+  {
+   "severity": "medium",
+   "topic_id": "A4",
+   "issue": "The run skipped the Reddit web-search fallback that SKILL.md requires, and it described the rule wrongly in its list of deviations.",
+   "evidence": "signals.json status has \"reddit_stopped\": \"HTTP 429 (too many requests)\". SKILL.md A4 and signal_recipes.md line 17 say: 'if reddit_stopped is in the status, or fewer than 2 feeds say ok, use the site:reddit.com recipes ... for the top 6 ideas'. The run's deviation says the fallback is needed 'only when fewer than 2 feeds are ok'. listening.reddit does not say 'Reddit via web search'.",
+   "fix": "Run the site:reddit.com WebSearch recipes for the top 6 ideas. Add the threads as reddit evidence with URL and date, set listening.reddit to match, then rescore."
+  },
+  {
+   "severity": "medium",
+   "topic_id": "T7",
+   "issue": "The Black Friday Short ('crossed-out price makes you buy') was not checked against our own Shorts. We have already made anchoring Shorts and, 12 days ago, a Short on fake struck-out discounts. fit.repeat_of is null.",
+   "evidence": "past_videos_snapshot.md lists the Shorts 'Price Anchor #tamil' (about 10 and 11 Jan 2025, 20,000 and 41,000 views) and 'No More Fake Discounts? New Rules for Online Shopping' (3 Nov 2026, 19,211 views). The run's new_angle compares the idea only with our Diwali discount long video.",
+   "fix": "Set repeat_of to the 3 Nov Short and the Price Anchor Shorts, and write a clearly new angle, or drop the idea at Step 1."
+  },
+  {
+   "severity": "medium",
+   "topic_id": "T3",
+   "issue": "The petrol idea ('Who Takes Your ₹100 of Petrol?') repeats our own petrol price-split Short, but the run did not record it. fit.repeat_of is null.",
+   "evidence": "past_videos_snapshot.md line 71: 2026-07-01 'The Hidden Truth Behind Petrol Prices #tamil', 31,454 views, theme 'petrol price split'. T3's new_angle compares the idea only with other channels' videos.",
+   "fix": "Set repeat_of to that Short and either explain the new angle (the war and oil companies' side) or treat it as a long sequel to a Short, and say so."
+  },
+  {
+   "severity": "medium",
+   "topic_id": "T6",
+   "issue": "The 'fresh comments' demand proof on the GO card is mostly keyword noise, not viewers asking about loan rates. Demand level 2 is overstated; the honest level is 1, which still passes, so the verdict does not change.",
+   "evidence": "comments.json themes.credit_card_emi_loans: 13 comments, 124 likes. The best quote (75 of the 124 likes) is a joke about an EMI ad inside a video: '4:36 emi offer on a video like this. We're cooked'. Other matches include 'Very informative and interesting content' and 'I hope this one will be interesting'.",
+   "fix": "Drop the fresh_comments item, or replace it with real asks about EMIs and loan rates. Set demand.level to 1 and rescore."
+  },
+  {
+   "severity": "low",
+   "topic_id": "T6",
+   "issue": "The title's premise ('FD Rate Rises Slow') has no source on the card, and 'Your EMI Rises Fast' is stated as certain. Many banks extend the loan tenure instead of raising the EMI, and MCLR loans reset only every 6 to 12 months.",
+   "evidence": "No FD-rate source is cited. Supporting dated sources exist: The Federal, 'Why banks are not raising FD rates despite RBI's Oct 7 repo rate hike', and Upstox's FD-rates-after-the-October-hike piece. In the week to 18 Oct, only Suryoday SFB had revised its FD rates.",
+   "fix": "Cite a dated source for slow FD transmission. Write 'your EMI or loan tenure' and 'repo-linked (EBLR) loans', not every loan."
+  },
+  {
+   "severity": "low",
+   "topic_id": "T6",
+   "issue": "The Careful line names 'RBI's 2019 circular' as the reset rule. RBI has since issued Commercial Banks (Interest Rate on Advances) Directions, 2025, and an Aug 2026 draft (Interest Rates on Loans and Advances Directions, 2026). Both keep resets at no more than 3 months, but the 2019 circular may no longer be the current citation.",
+   "evidence": "WebFetch of RBI/2019-20/53 confirms 'reset at least once in three months'. A search shows the 2025 Directions and the 12 Aug 2026 draft (reset periodicity 'not exceeding three months').",
+   "fix": "Cite the current Directions in the research. The Careful line already says we recheck it before scripting."
+  },
+  {
+   "severity": "low",
+   "topic_id": "T4",
+   "issue": "Careful says 'the shop sale plan is only proposed' but cites only a 29 Jul source. The plan is for licensees to run the shops, not to sell them. A newer dated source shows retail still run by the state.",
+   "evidence": "DT Next, 2 Nov 2026: 'TASMAC retail outlets remain State-run as govt revises rules for private bars'. It says the 23 Oct G.O. 'does not provide for transferring the operation of TASMAC's retail liquor outlets to private players'.",
+   "fix": "Reword to 'a plan to let private players run city shops is still only a plan; a 23 Oct order kept shops State-run' and cite the 2 Nov source."
+  },
+  {
+   "severity": "low",
+   "topic_id": "T3",
+   "issue": "Two problems with T3's sources. The angle says 'pump prices rose in May for the first time in four years', but the cited source does not say that. The source title is also wrong.",
+   "evidence": "Business Today, 23 May 2026 calls it the 'third time this month' and does not say 'first in four years'. In that article ₹92.49 is Delhi diesel and ₹110.64 is Kolkata petrol, so 'Delhi rates hit ₹92.49 to ₹110.64' in S13 (shown in the page's Sources list) is wrong.",
+   "fix": "Correct the S13 title. Source the 'first in four years' claim or drop it."
+  },
+  {
+   "severity": "low",
+   "topic_id": "T1",
+   "issue": "'The monsoon is 12.6% short' (T1's daily trigger and its strong-feeling driver) comes only from a Reddit post title, with no IMD figure.",
+   "evidence": "S7 is r/Chennai, 12 Nov 2026. A web search found no 2026 IMD or RMC deficit figure for Chennai.",
+   "fix": "Cite an IMD or RMC Chennai bulletin, or write 'a weak monsoon so far' without the number."
+  },
+  {
+   "severity": "low",
+   "topic_id": "T4",
+   "issue": "One driver reason says 'about a quarter of the state's own tax comes from liquor', with no source or date.",
+   "evidence": "The D6 reason in candidates.json and the page details have no source id.",
+   "fix": "Add the TN budget figure for own tax revenue with a source, or drop the share."
+  },
+  {
+   "severity": "low",
+   "topic_id": "page",
+   "issue": "The GO card's main lines use 'repo rate' and 'Repo-linked loans reset', which a 10-year-old will not follow.",
+   "evidence": "T6 'Why it will work' lines on the page.",
+   "fix": "Say 'RBI's key rate' and 'loans tied to RBI's rate change at least every 3 months'."
+  },
+  {
+   "severity": "low",
+   "topic_id": "page",
+   "issue": "I measured the page myself. It fits the 375 x 812 rule, but runs longer on the 360 x 800 Android screen, which the run did not check.",
+   "evidence": "Headless Chrome, 375 px iframe with the scrollbar hidden: Sources start at 2,447 px, which is 3.01 screens of 812. At 360 x 800 it is 3.20 screens; the 14 Nov sample ran about 3.1.",
+   "fix": "Optional: shorten one more card line if the 360 px screen matters."
+  },
+  {
+   "severity": "low",
+   "topic_id": "A5",
+   "issue": "The raw list had only 2 ideas written as Shorts or marketing-psychology (P2) ideas (#13 HUL and #20 Black Friday). SKILL.md A5 asks for at least 3. T9 and T10 became Shorts only through the code's routing.",
+   "evidence": "a5_ideas_and_blind_scores.md in the live_1115 scratch folder.",
+   "fix": "Add a third P2 Short idea in future runs."
+  }
+ ],
+ "checked": [
+  "T6 GO headline: RBI MPC minutes (rbi.org.in prid=63839, 21 Oct 2026) read. Repo up 25 bps to 5.50% at the 5 to 7 Oct meeting, unanimous; next meeting 2 to 4 Dec 2026. Confirmed by PSU Connect, OneIndia and a web search. Stage 'not a deal' is correct.",
+  "RBI/2019-20/53 (4 Sep 2019) read: 'reset at least once in three months' for new floating-rate retail and MSE loans. The Aug 2026 draft Directions keep a reset of no more than 3 months.",
+  "T4: DT Next 1 Sep 2026: ₹50,845 crore to the state in 2025-26 (VAT ₹39,010 crore plus excise ₹11,836 crore, per the policy note). DT Next 9 Nov 2026: ₹441.38 crore on 7 and 8 Nov. Both correct.",
+  "T1: DT Next 21 Mar 2026: 20-litre can ₹30 to ₹35, raw materials up nearly 40%. Correct.",
+  "T2: The Week (PTI) 6 Nov 2026: declarations every Friday; 5 southern states including TN may cap stocks till 31 Jan 2027; OMSS target 25 to 50 lakh tonnes. Correct.",
+  "T5: Onmanorama 1 Dec 2025: TDB reported ₹92 crore in the first 15 days, aravana ₹47 crore. Season opens about 16 Nov 2026 (estimated).",
+  "T8: Upstox, Angel One and NewsKarnataka on the Surf Excel prices and their dates.",
+  "T3: Business Today 23 May 2026 figures and wording.",
+  "TASMAC privatisation stage: DT Next 29 Jul and 2 Nov 2026.",
+  "Black Friday 2026 is 27 Nov (calendar).",
+  "do_not_pitch.md and past_videos_snapshot.md checked against all 10 ideas.",
+  "comments.json theme counts and quotes for T6 and T8; S2 report line for TASMAC (606 likes).",
+  "signals.json status (reddit_stopped present).",
+  "Page: no U+2013, U+2014 or emojis; 3 long cards and 2 Shorts; all sources in one list at the end; routes line and top line match scored.json; measured 3.01 screens at 375 x 812 and 3.20 at 360 x 800.",
+  "prediction_log.csv: 10 rows for 2026-11-15, appended only. Verdict, P, format, decided_at, saturation, timing, p_2x and views_mid match scored.json for every topic.",
+  "git status (read-only): no edits to the skill or the 2026-11-14 folder."
+ ],
+ "summary": "The GO pick is right. T6's 5.50% repo hike on 7 Oct 2026 checks out against the RBI minutes (read) and two other publishers, and its stage and peg (4 Dec) are correct. The run still fails on medium issues. (1) The T8 Short says the Surf Excel price went up after Diwali, but no dated source shows that. A 7 Oct 2026 report gives the same ₹235 to ₹245 change a month before Diwali, and the ₹10 rise is only on the Quick Wash 1 kg pack. (2) The Reddit web-search fallback was required because reddit_stopped is in the status, but it was skipped and the rule was misdescribed. (3) T7 and T3 repeat our own Shorts (Price Anchor and the 3 Nov fake-discounts Short; the 1 Jul petrol price-split Short), but repeat_of is not set. (4) T6's 'fresh comments' demand proof is keyword noise. The rest are low: unsourced lines, a wrong source title, an older TASMAC stage source, jargon, and 3.20 screens at 360 px. House style, card limits and the prediction log are fine. 375 px measures 3.01 screens."
+}

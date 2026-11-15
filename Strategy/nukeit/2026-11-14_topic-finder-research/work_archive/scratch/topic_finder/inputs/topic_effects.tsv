@@ -1,0 +1,10 @@
+topic_tag	n_with	median_ratio_with	n_without	median_ratio_without	n_with_ratio_ge_2
+auto (bike/car/truck)	28	1.3900000000000001	92	0.9199999999999999	10
+local business economics (how much does X earn)	16	1.235	104	0.9299999999999999	4
+rise & fall / failure	37	1.52	83	0.87	16
+success / empire	44	1.2999999999999998	76	0.745	15
+rivalry / breakup / vs	7	1.61	113	0.97	3
+Ambani / Tata / Adani / tycoon	16	0.9299999999999999	104	1.085	5
+FMCG / food / retail	25	1.91	95	0.87	11
+telecom / tech / startup	19	0.66	101	1.03	4
+global / foreign company	11	2.0	109	0.89	6

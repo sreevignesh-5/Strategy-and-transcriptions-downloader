@@ -1,0 +1,654 @@
+{
+ "raw_rows": 9218,
+ "raw_channels": 36,
+ "ts_order_violations_vs_playlist": 0,
+ "distinct_ts_per_channel_range": [
+  1,
+  29
+ ],
+ "drops": {
+  "nukeit_rows_handled_separately": 15,
+  "missing_or_zero_views": 441,
+  "shorter_than_240s": 165,
+  "younger_than_30_days": 553,
+  "rows_in_channels_under_40": 82,
+  "channels_under_40": {
+   "BrandHistoryTamil": 26,
+   "BusinessKadhaipom": 1,
+   "But-l7k": 1,
+   "biznezstoriesoffl": 7,
+   "iRTamil2.0": 33,
+   "paisaastories": 14
+  }
+ },
+ "kw_recomputed_competitor_rows": 0,
+ "corr_lr_vs_driver_scan_lr": 0.9724,
+ "n_overlap_driver_scan": 7962,
+ "nukeit_long_rows": 15,
+ "nukeit_long_median": 14906.0,
+ "nukeit_long_under_30_days": [
+  "How Credit Card Really Work in Tamil",
+  "Who Profits When Trains Are Full? | IRCTC Explained In Tamil"
+ ],
+ "nukeit_target_v12": {
+  "rule": "lr = ln(views / median of the other long videos), video excluded (v1.2); v1.1 included the video itself",
+  "n_neighbours": [
+   14
+  ],
+  "count_2x_v11_v12": [
+   6,
+   6
+  ],
+  "count_flop_v11_v12": [
+   2,
+   3
+  ],
+  "max_abs_lr_change": 0.1901,
+  "same_order": true,
+  "labelling_strata": "lr_q and the 3 NukeIt long anchors still come from lr_design (frozen blind sample)"
+ },
+ "competitor_rows": 7962,
+ "competitor_channels": 28,
+ "competitor_business_rows": 3016,
+ "competitor_business_channels": 14,
+ "lr_dist": {
+  "mean": 0.042,
+  "sd": 0.912,
+  "p05": -1.356,
+  "p25": -0.454,
+  "p50": 0.0,
+  "p75": 0.503,
+  "p95": 1.583
+ },
+ "lr_chan_dist": {
+  "mean": -0.026,
+  "sd": 1.193,
+  "p05": -1.798,
+  "p25": -0.535,
+  "p50": 0.0,
+  "p75": 0.539,
+  "p95": 1.715
+ },
+ "outlier_rate": 0.1925,
+ "flop_rate": 0.1686,
+ "outlier_rate_chan": 0.2038,
+ "flop_rate_chan": 0.204,
+ "by_group": {
+  "business": {
+   "n": 3016,
+   "outlier": 0.2248,
+   "flop": 0.1986,
+   "lr_sd": 1.024
+  },
+  "general": {
+   "n": 4946,
+   "outlier": 0.1729,
+   "flop": 0.1502,
+   "lr_sd": 0.837
+  }
+ },
+ "corr_lr_lr_chan": 0.7236,
+ "lr_by_age_bucket": {
+  "30-90": {
+   "n": 910,
+   "mean_lr": 0.077,
+   "mean_lr_chan": 0.43
+  },
+  "90-180": {
+   "n": 936,
+   "mean_lr": 0.016,
+   "mean_lr_chan": -0.131
+  },
+  "180-365": {
+   "n": 1842,
+   "mean_lr": 0.009,
+   "mean_lr_chan": -0.015
+  },
+  "365-730": {
+   "n": 1714,
+   "mean_lr": 0.047,
+   "mean_lr_chan": -0.036
+  },
+  "730+": {
+   "n": 2560,
+   "mean_lr": 0.059,
+   "mean_lr_chan": -0.15
+  }
+ },
+ "lr_newest10_vs_rest": {
+  "newest10_mean_lr": 0.064,
+  "rest_mean_lr": 0.041
+ },
+ "split_time_counts": {
+  "train": 6367,
+  "test": 1595
+ },
+ "test_vs_train_rates": {
+  "test": {
+   "outlier": 0.1762,
+   "flop": 0.158,
+   "mean_lr": 0.039
+  },
+  "train": {
+   "outlier": 0.1966,
+   "flop": 0.1712,
+   "mean_lr": 0.043
+  }
+ },
+ "channel_table": [
+  {
+   "fold_channel": 1,
+   "handle": "a2dchannel",
+   "channel": "A2D Channel",
+   "group": "general",
+   "n": 388,
+   "med_views": 646000.0,
+   "outlier": 0.075,
+   "flop": 0.034,
+   "lr_sd": 0.418
+  },
+  {
+   "fold_channel": 2,
+   "handle": "almosteverything",
+   "channel": "Almost Everything",
+   "group": "business",
+   "n": 329,
+   "med_views": 134000.0,
+   "outlier": 0.204,
+   "flop": 0.204,
+   "lr_sd": 0.843
+  },
+  {
+   "fold_channel": 3,
+   "handle": "BigBangBogan",
+   "channel": "Big Bang Bogan",
+   "group": "general",
+   "n": 385,
+   "med_views": 130000.0,
+   "outlier": 0.138,
+   "flop": 0.151,
+   "lr_sd": 0.679
+  },
+  {
+   "fold_channel": 4,
+   "handle": "bosswallahtamil",
+   "channel": "Boss Wallah (Tamil)",
+   "group": "business",
+   "n": 369,
+   "med_views": 34000.0,
+   "outlier": 0.344,
+   "flop": 0.309,
+   "lr_sd": 1.396
+  },
+  {
+   "fold_channel": 5,
+   "handle": "BusinessTamizha",
+   "channel": "Business Tamizha",
+   "group": "business",
+   "n": 390,
+   "med_views": 24000.0,
+   "outlier": 0.269,
+   "flop": 0.264,
+   "lr_sd": 1.076
+  },
+  {
+   "fold_channel": 6,
+   "handle": "channel_UCNwcxhfBVDgwx9Lv3CBpu6A",
+   "channel": "Let's Make Education Simple",
+   "group": "general",
+   "n": 335,
+   "med_views": 102000.0,
+   "outlier": 0.149,
+   "flop": 0.122,
+   "lr_sd": 0.924
+  },
+  {
+   "fold_channel": 7,
+   "handle": "ENNUVATHELLAMUYARVU",
+   "channel": "ENNUVATHELLAM UYARVU",
+   "group": "business",
+   "n": 307,
+   "med_views": 17000.0,
+   "outlier": 0.189,
+   "flop": 0.114,
+   "lr_sd": 0.792
+  },
+  {
+   "fold_channel": 8,
+   "handle": "epaphraa",
+   "channel": "Explore with Epaphra",
+   "group": "business",
+   "n": 97,
+   "med_views": 152000.0,
+   "outlier": 0.258,
+   "flop": 0.268,
+   "lr_sd": 0.99
+  },
+  {
+   "fold_channel": 9,
+   "handle": "ettamil",
+   "channel": "ET Tamil",
+   "group": "business",
+   "n": 228,
+   "med_views": 7250.0,
+   "outlier": 0.259,
+   "flop": 0.241,
+   "lr_sd": 1.01
+  },
+  {
+   "fold_channel": 10,
+   "handle": "finance.boosan",
+   "channel": "Finance Boosan",
+   "group": "business",
+   "n": 259,
+   "med_views": 84000.0,
+   "outlier": 0.251,
+   "flop": 0.216,
+   "lr_sd": 1.007
+  },
+  {
+   "fold_channel": 11,
+   "handle": "GobinathOfficial",
+   "channel": "Gobinath",
+   "group": "general",
+   "n": 226,
+   "med_views": 250500.0,
+   "outlier": 0.314,
+   "flop": 0.208,
+   "lr_sd": 1.208
+  },
+  {
+   "fold_channel": 12,
+   "handle": "IsraelJebasinghOfficial",
+   "channel": "Israel Jebasingh Ex IAS",
+   "group": "general",
+   "n": 374,
+   "med_views": 20000.0,
+   "outlier": 0.246,
+   "flop": 0.184,
+   "lr_sd": 0.914
+  },
+  {
+   "fold_channel": 13,
+   "handle": "KarkaKasadaraOfficial",
+   "channel": "Karka Kasadara",
+   "group": "general",
+   "n": 375,
+   "med_views": 48000.0,
+   "outlier": 0.243,
+   "flop": 0.235,
+   "lr_sd": 1.1
+  },
+  {
+   "fold_channel": 14,
+   "handle": "madangowri",
+   "channel": "Madan Gowri",
+   "group": "general",
+   "n": 369,
+   "med_views": 502000.0,
+   "outlier": 0.07,
+   "flop": 0.041,
+   "lr_sd": 0.444
+  },
+  {
+   "fold_channel": 15,
+   "handle": "MaduraiVeeranMoneyCoach",
+   "channel": "Madurai Veeran Money Coach",
+   "group": "business",
+   "n": 79,
+   "med_views": 114000.0,
+   "outlier": 0.177,
+   "flop": 0.089,
+   "lr_sd": 0.725
+  },
+  {
+   "fold_channel": 16,
+   "handle": "MoneyPechu",
+   "channel": "Money Pechu",
+   "group": "business",
+   "n": 368,
+   "med_views": 180000.0,
+   "outlier": 0.027,
+   "flop": 0.003,
+   "lr_sd": 0.288
+  },
+  {
+   "fold_channel": 17,
+   "handle": "Mr.tamilancasestudy",
+   "channel": "Mr.Tamilan Case Study",
+   "group": "business",
+   "n": 141,
+   "med_views": 1600.0,
+   "outlier": 0.291,
+   "flop": 0.213,
+   "lr_sd": 1.334
+  },
+  {
+   "fold_channel": 18,
+   "handle": "MrGKTamil",
+   "channel": "Mr. GK",
+   "group": "general",
+   "n": 388,
+   "med_views": 317000.0,
+   "outlier": 0.111,
+   "flop": 0.082,
+   "lr_sd": 0.529
+  },
+  {
+   "fold_channel": 19,
+   "handle": "NanayamVikatanYT",
+   "channel": "Nanayam Vikatan",
+   "group": "business",
+   "n": 168,
+   "med_views": 5600.0,
+   "outlier": 0.161,
+   "flop": 0.149,
+   "lr_sd": 0.943
+  },
+  {
+   "fold_channel": 20,
+   "handle": "PsychologyinTamil",
+   "channel": "Psychology in Tamil",
+   "group": "general",
+   "n": 380,
+   "med_views": 49500.0,
+   "outlier": 0.142,
+   "flop": 0.089,
+   "lr_sd": 0.62
+  },
+  {
+   "fold_channel": 21,
+   "handle": "SharanyaTuradiOG",
+   "channel": "Sharanya Turadi",
+   "group": "business",
+   "n": 101,
+   "med_views": 183000.0,
+   "outlier": 0.228,
+   "flop": 0.248,
+   "lr_sd": 1.115
+  },
+  {
+   "fold_channel": 22,
+   "handle": "TamilFactory.",
+   "channel": "Tamil Factory",
+   "group": "general",
+   "n": 379,
+   "med_views": 77000.0,
+   "outlier": 0.219,
+   "flop": 0.185,
+   "lr_sd": 0.874
+  },
+  {
+   "fold_channel": 23,
+   "handle": "TamilPokkisham",
+   "channel": "Tamil Pokkisham",
+   "group": "general",
+   "n": 374,
+   "med_views": 204500.0,
+   "outlier": 0.059,
+   "flop": 0.094,
+   "lr_sd": 0.583
+  },
+  {
+   "fold_channel": 24,
+   "handle": "thekatshow.official",
+   "channel": "THE KAT SHOW",
+   "group": "business",
+   "n": 72,
+   "med_views": 8450.0,
+   "outlier": 0.319,
+   "flop": 0.306,
+   "lr_sd": 1.514
+  },
+  {
+   "fold_channel": 25,
+   "handle": "TheLeadermindset-h4m",
+   "channel": "The Leader mindset",
+   "group": "business",
+   "n": 108,
+   "med_views": 3600.0,
+   "outlier": 0.315,
+   "flop": 0.306,
+   "lr_sd": 1.403
+  },
+  {
+   "fold_channel": 26,
+   "handle": "themagnetfacts",
+   "channel": "The Magnet Family 3.0",
+   "group": "general",
+   "n": 243,
+   "med_views": 145000.0,
+   "outlier": 0.198,
+   "flop": 0.111,
+   "lr_sd": 0.726
+  },
+  {
+   "fold_channel": 27,
+   "handle": "theneeridaivelai",
+   "channel": "Theneer Idaivelai",
+   "group": "general",
+   "n": 382,
+   "med_views": 83000.0,
+   "outlier": 0.296,
+   "flop": 0.322,
+   "lr_sd": 1.287
+  },
+  {
+   "fold_channel": 28,
+   "handle": "varun_vlogs",
+   "channel": "Varun Talks",
+   "group": "general",
+   "n": 348,
+   "med_views": 46000.0,
+   "outlier": 0.23,
+   "flop": 0.261,
+   "lr_sd": 0.962
+  }
+ ],
+ "nukeit_long": [
+  {
+   "title": "This One Family Controls Pepsi, KFC, Pizza Hut & More!",
+   "views": 197818.0,
+   "age_days": 655.0,
+   "lr": 2.605
+  },
+  {
+   "title": "They're STEALING Your Food! REAL TRUTH Explained #shrinkflation",
+   "views": 10520.0,
+   "age_days": 502.0,
+   "lr": -0.539
+  },
+  {
+   "title": "This Chocolate Was BANNED in the US but Loved in India!",
+   "views": 14906.0,
+   "age_days": 495.0,
+   "lr": -0.174
+  },
+  {
+   "title": "Don’t Buy Land Until You Know This One Thing",
+   "views": 21147.0,
+   "age_days": 487.0,
+   "lr": 0.369
+  },
+  {
+   "title": "Only 1% Can Guess All These Brands! Can you?",
+   "views": 9300.0,
+   "age_days": 473.0,
+   "lr": -0.662
+  },
+  {
+   "title": "Who Really Runs India? 😳 From Councillor to PM Full Breakdown (Tamil) #tvk",
+   "views": 106863.0,
+   "age_days": 203.0,
+   "lr": 1.989
+  },
+  {
+   "title": "IPL Is NOT Cricket 😳 It’s a ₹50,000 Crore Business Empire #tamil",
+   "views": 324475.0,
+   "age_days": 187.0,
+   "lr": 3.1
+  },
+  {
+   "title": "India's Secret Gold Move😳 #tamil",
+   "views": 14243.0,
+   "age_days": 181.0,
+   "lr": -0.236
+  },
+  {
+   "title": "Can Jana Nayagan REALLY Cross ₹1,000 Crore? 😳 #tamil",
+   "views": 8550.0,
+   "age_days": 113.0,
+   "lr": -0.746
+  },
+  {
+   "title": "Why Are Students Protesting at Jantar Mantar? | NEET Explained🤯 #tamil",
+   "views": 6244.0,
+   "age_days": 111.0,
+   "lr": -1.06
+  },
+  {
+   "title": "What Happens When Rich & Poor Kids Studied Together? 🤯 #tamil",
+   "views": 4384.0,
+   "age_days": 102.0,
+   "lr": -1.414
+  },
+  {
+   "title": "The Genius Business Strategy Behind GTA 6 🤯 #tamil",
+   "views": 58694.0,
+   "age_days": 47.0,
+   "lr": 1.39
+  },
+  {
+   "title": "⁠The Truth About Banks Nobody Explains | In Tamil",
+   "views": 14326.0,
+   "age_days": 32.0,
+   "lr": -0.23
+  },
+  {
+   "title": "How Credit Card Really Work in Tamil",
+   "views": 55875.0,
+   "age_days": 19.0,
+   "lr": 1.341
+  },
+  {
+   "title": "Who Profits When Trains Are Full? | IRCTC Explained In Tamil",
+   "views": 30045.0,
+   "age_days": 11.0,
+   "lr": 0.721
+  }
+ ],
+ "shorts_raw": 167,
+ "shorts_promo_excluded": 37,
+ "shorts_rows": 130,
+ "shorts_date_estimated": 58,
+ "shorts_lt14": 4,
+ "shorts_lr_dist": {
+  "mean": 0.105,
+  "sd": 1.194,
+  "p05": -1.388,
+  "p25": -0.844,
+  "p50": -0.08,
+  "p75": 0.685,
+  "p95": 2.441
+ },
+ "shorts_outlier_rate": 0.2462,
+ "shorts_flop_rate": 0.2923,
+ "shorts_chan_med": 78664.5,
+ "shorts_lr_by_estimated": {
+  "0": 0.1,
+  "1": 0.111
+ },
+ "lr_quintile_cuts": [
+  -0.5801,
+  -0.1649,
+  0.1638,
+  0.664
+ ],
+ "sample_alloc_per_quintile_per_channel": {
+  "1": {
+   "min": 1,
+   "max": 7
+  },
+  "2": {
+   "min": 6,
+   "max": 7
+  },
+  "3": {
+   "min": 6,
+   "max": 7
+  },
+  "4": {
+   "min": 6,
+   "max": 7
+  },
+  "5": {
+   "min": 6,
+   "max": 7
+  }
+ },
+ "sample_competitor": 845,
+ "sample_weight_sum": 7962.0,
+ "sample_weight_range": [
+  1.0,
+  35.17
+ ],
+ "sample_per_channel_range": [
+  25,
+  32
+ ],
+ "sample_group_counts": {
+  "general": 428,
+  "business": 417
+ },
+ "sample_outlier_rate_unweighted": 0.1941,
+ "sample_outlier_rate_weighted": 0.1938,
+ "sample_flop_rate_weighted": 0.1577,
+ "sample_split_test_share": 0.205,
+ "items_total": 990,
+ "titles_changed_by_blinding": 488,
+ "title_ta_kept_distinct": 8,
+ "anchors": {
+  "n": 45,
+  "by_source": {
+   "competitor_long": 38,
+   "nukeit_short": 4,
+   "nukeit_long": 3
+  },
+  "by_quintile_competitor": {
+   "1": 8,
+   "2": 8,
+   "3": 7,
+   "4": 7,
+   "5": 8
+  },
+  "competitor_channels": 28,
+  "by_group": {
+   "business": 26,
+   "general": 19
+  }
+ },
+ "batch_1": {
+  "rows": 360,
+  "short": 46,
+  "nukeit_long": 7,
+  "competitor": 307,
+  "channels": 28,
+  "mean_lr_q_comp": 2.997
+ },
+ "batch_2": {
+  "rows": 360,
+  "short": 46,
+  "nukeit_long": 7,
+  "competitor": 307,
+  "channels": 28,
+  "mean_lr_q_comp": 2.997
+ },
+ "batch_3": {
+  "rows": 360,
+  "short": 46,
+  "nukeit_long": 7,
+  "competitor": 307,
+  "channels": 28,
+  "mean_lr_q_comp": 3.0
+ }
+}

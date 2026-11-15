@@ -1,0 +1,5 @@
+Studio rows: 20 (16 long, 4 Shorts). Views column used: Engaged views.
+Logged long videos usable: 0 (need 12 to change the coefficients).
+Usual views now: long 10,448, Shorts 39,164 (Engaged views).
+Fewer than 12 logged long videos: the coefficients stay; only the usual views (and the range widen factor from 5 videos up) were updated.
+dry run: nothing written

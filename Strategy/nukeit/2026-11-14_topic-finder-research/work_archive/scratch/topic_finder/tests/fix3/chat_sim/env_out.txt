@@ -1,0 +1,40 @@
+{
+ "python": "3.14.2",
+ "python_ok": true,
+ "os": "Windows",
+ "skill_dir": "<work folder>\\tests\\fix3\\zipx\\nukeit-topic-finder",
+ "skill_version": "1.0.0",
+ "synced_copy": false,
+ "weights_version": "v1.2",
+ "weights_selfcheck": true,
+ "repo": null,
+ "claudecode_env": false,
+ "chat_outputs_folder": false,
+ "output": {
+  "kind": "local",
+  "repo": null,
+  "run_dir": "<work folder>\\tests\\fix3\\chat_sim\\nukeit_topic_finder_output\\2026-11-15",
+  "log": "<work folder>\\tests\\fix3\\chat_sim\\nukeit_topic_finder_output\\prediction_log.csv",
+  "history": "<work folder>\\tests\\fix3\\chat_sim\\nukeit_topic_finder_output\\trend_history.jsonl",
+  "cache": "<work folder>\\tests\\fix3\\chat_sim\\nukeit_topic_finder_output\\cache",
+  "page": "<work folder>\\tests\\fix3\\chat_sim\\nukeit_topic_finder_output\\2026-11-15_topics.html"
+ },
+ "net": {
+  "trends": false,
+  "wikimedia": false,
+  "gnews": false
+ },
+ "net_probe": "live",
+ "yt_dlp": true,
+ "playwright": false,
+ "yt_api_key_set": false,
+ "contact_set": false,
+ "snapshot_age_days": {
+  "past_videos_snapshot.md": 0.0,
+  "do_not_pitch.md": 0.0
+ },
+ "run_date": "2026-11-15",
+ "run_date_from": "today"
+}
+WARN: TF_CONTACT is not set (Wikimedia asks for a contact; the user sets a team contact; never invent one)
+MODE=CODE_OFFLINE

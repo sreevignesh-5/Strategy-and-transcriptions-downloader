@@ -1,0 +1,17 @@
+===== 5 picked rows
+Studio rows: 20 (16 long, 4 Shorts). Views column used: Engaged views.
+Logged long videos usable: 5 (need 12 to change the coefficients).
+Usual views now: long 10,448, Shorts 39,164 (Engaged views).
+Range widen factor from our 15 labelled videos plus 5 logged ones: 1.22 (was 1.39).
+Fewer than 12 logged long videos: the coefficients stay; only the usual views (and the range widen factor from 5 videos up) were updated.
+wrote <work folder>\tests\retrain_test\o5\weights_2026-11-14.json
+wrote <work folder>\tests\retrain_test\o5\retrain_report_2026-11-14.html
+Claude chat cannot change the installed skill: download this file and use score_topics.py --weights, or bring it to Claude Code and replace model/weights.json there.
+===== 13 picked rows
+Studio rows: 20 (16 long, 4 Shorts). Views column used: Engaged views.
+Logged long videos usable: 13 (need 12 to change the coefficients).
+Usual views now: long 10,448, Shorts 39,164 (Engaged views).
+Range widen factor from our 15 labelled videos plus 13 logged ones: 1.14 (was 1.39).
+Lambda 10000: leave-one-out error 0.5537 against 0.5490 for the current slopes (-0.8% lower; 5% needed).
+Not accepted: the error did not drop by 5% or more. The coefficients stay.
+dry run: nothing written

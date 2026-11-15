@@ -1,0 +1,34 @@
+handle	name	group	subs	lf_total_listed	shorts_total_listed	lf_90d	lf_180d	lf_365d	shorts_90d_est	shorts_90d_note	shorts_180d_est	shorts_share_90d	lf_last20_median_views	lf_last20_mean_views	lf_last20_median_over_subs	lf_12m_median_views	lf_last20_median_minutes	lf_last20_share_over_20min	lf_last20_share_under_8min	shorts_last30_median_views	shorts_last30_mean_views	shorts_all_listed_median	shorts_last30_span_days	newest_short_date	newest_lf_age_days	shorts_median_over_subs	titles_with_english_translation(of last40LF+30S)	lf_last40_over_40min	lf_last40_podcast_or_ft	lf_last40_part_or_series	has_ta_title_pull
+@NukeIt_Official	NukeIt (client)	client	89300	15	167	4	8	10	26	interp	60	0.87	14000	61908	0.157	22000.0	6.9	0.07	0.73	17500.0	32480	53000	109	20261110	10	0.196	14	0	0	0	True
+@epaphraa	Epaphra	in-niche	908000	108	200+	24	37	52	19	interp	35	0.44	266000	295105	0.293	216500.0	18.9	0.35	0.0	135000.0	175900	144500.0	166	20261107	7	0.149	6	9	10	8	True
+@MoneyPechu	Money Pechu (Anand Srinivasan)	in-niche	1660000	400	200+	92	185	367	200	>= (capped list)	200	0.68	260500.0	264550	0.157	181000	14.1	0.05	0.0	6600.0	17576	11000.0	6	20261111	0	0.004	0	0	0	0	True
+@bosswallahtamil	Boss Wallah (Tamil)	in-niche	4060000	400	200+	85	160	294	69	interp	181	0.45	66500.0	169790	0.016	41000	13.4	0.05	0.0	32000.0	153841	51500.0	42	20261111	0	0.008	0	0	0	0	True
+@almosteverything	Almost Everything	in-niche	1830000	400	46	14	29	64	2	interp	3	0.12	119000.0	143150	0.065	103000.0	15.8	0.1	0.0	75000.0	89567	102500.0		20261018	1	0.041	0	0	0	0	True
+@KarkaKasadaraOfficial	Karka Kasadara	in-niche	430000	400	200+	26	52	100	0	newest older than window	8	0.0	131000.0	163550	0.305	114000	48.4	1.0	0.0	54500.0	73667	7300	307	20260624	3	0.127	0	30	0	0	True
+@MaduraiVeeranMoneyCoach	Madurai Veeran Money Coach	in-niche	425000	93	15	21	42	84	2	interp	5	0.09	116500.0	134250	0.274	114000	17.0	0.25	0.1	620000	981733	620000		20260921	4	1.459	13	1	0	3	True
+@Mr.tamilancasestudy	Mr.Tamilan Case Study	in-niche	68300	151	10	28	43	65	0	newest older than window	2	0.0	120000.0	500500	1.757	64000	16.2	0.15	0.0	1600.0	2910	1600.0	638	20260720	6	0.023	1	0	0	0	True
+@biznezstoriesoffl	Biznez Stories	in-niche	41200	20	0	20	20	20	0	no shorts tab	0	0.0	299500.0	540444	7.269	226500.0	12.0	0.0	0.1						3		4	0	0	0	True
+@paisaastories	Paisa Stories	in-niche	21900	24	0	22	24	24	0	no shorts tab	0	0.0	262500.0	334322	11.986	231500.0	11.3	0.0	0.0						1		20	0	0	0	True
+@TheLeadermindset-h4m	The Leader Mindset	in-niche	38500	117	31	27	53	103	0	newest older than window	0	0.0	30500.0	99065	0.792	5500	14.2	0.05	0.0	3400.0	4888	3300		20260410	0	0.088	0	0	0	0	True
+@madangowri	Madan Gowri	adjacent	9090000	400	200+	92	185	368	113	interp	192	0.55	1100000.0	1174000	0.121	525000.0	14.0	0.0	0.0	899000.0	1135433	373000.0	28	20261110	0	0.099	0	0	0	2	True
+@a2dchannel	A2D Channel	adjacent	2700000	400	200+	38	70	147	40	interp	81	0.51	943500.0	986700	0.349	640000	14.7	0.1	0.0	815000.0	1215867	1300000.0	70	20261110	2	0.302	1	0	2	3	True
+@GobinathOfficial	Gobinath	adjacent	1750000	249	200+	17	34	60	200	>= (capped list)	200	0.92	573500.0	763450	0.328	410500.0	49.7	0.85	0.0	4850.0	8710	31500.0	11	20261111	0	0.003	26	28	0	0	True
+@MrGKTamil	Mr. GK	adjacent	1700000	400	190	27	44	75	23	interp	50	0.46	524000	523706	0.308	317000.0	18.1	0.35	0.0	101500.0	164867	282500.0	109	20261106	0	0.06	54	3	1	0	True
+@TamilPokkisham	Tamil Pokkisham	adjacent	2370000	400	200+	75	148	391	88	interp	152	0.54	219000.0	238050	0.092	206000	12.6	0.0	0.0	46000.0	110427	35000.0	28	20261110	1	0.019	0	0	0	0	True
+@BigBangBogan	Big Bang Bogan	adjacent	821000	400	200+	40	85	172	91	interp	181	0.69	210500.0	229450	0.256	135000.0	21.1	0.6	0.0	14000.0	15700	16000.0	29	20261111	0	0.017	34	1	0	1	True
+@SharanyaTuradiOG	Sharanya Turadi	adjacent	533000	107	200+	16	30	44	7	interp	19	0.3	231500.0	331400	0.434	210000.0	40.0	0.95	0.0	91500.0	234033	34000.0	265	20260930	1	0.172	0	21	0	0	True
+@finance.boosan	Finance Boosan	checked-not-selected	659000	291	200+	14	35	66	8	interp	17	0.36	97000	122737	0.147	70000	13.2	0.0	0.05	83000	118069	64000	303	20261103	21	0.126	0	1	0	1	True
+@itsbreakingmoney	Breaking Money (NukeIt collab)	checked-not-selected	4950	1	101	1	1	1		no probe						5000	7.3	0.0	1.0	2500.0	7465	2100			3	0.505	0	0	0	0	True
+@channel_UCNwcxhfBVDgwx9Lv3CBpu6A	LMES (Let's Make Education Simple)	checked-not-selected	2030000	400	200+	0	6	15		no probe			39500.0	77375	0.019	36000	6.6	0.0	0.7	127500.0	308100	130500.0			123	0.063	2	0	1	1	True
+@varun_vlogs	Varun Talks	checked-not-selected	363000	400	86	143	279	400		no probe			82500.0	114200	0.227	48500.0	11.3	0.2	0.0	6500.0	20363	7250.0			1	0.018	0	4	7	0	True
+@IsraelJebasinghOfficial	Israel Jebasingh	checked-not-selected	228000	400	101	38	66	119		no probe			33000.0	44800	0.145	20000	15.6	0.15	0.05	8050.0	54053	8100			3	0.035	4	2	0	0	True
+@ENNUVATHELLAMUYARVU	Ennuvathellam Uyarvu	checked-not-selected	621000	400	90	30	58	137		no probe			29000	72600	0.047	14000.0	11.8	0.05	0.35	13000	13817	19000			5	0.021	0	1	8	8	True
+@NanayamVikatanYT	Nanayam Vikatan	checked-not-selected	675000	400	200+	84	173	290		no probe			3850.0	5725	0.006	3200.0	15.6	0.3	0.0	6250.0	14437	5050.0			0	0.009	2	2	0	0	True
+@ettamil	ET Tamil	checked-not-selected	504000	400	200+	400	400	400		no probe			7400.0	11540	0.015	6800.0	11.1	0.05	0.2	3250.0	4428	3650.0			0	0.006	0	0	0	0	True
+@BusinessTamizha	Business Tamizha	checked-not-selected	1140000	400	200+	6	35	51		no probe			8000	23625	0.007	9700.0	23.2	0.65	0.0	2000.0	5914	3200.0			61	0.002	0	3	0	0	False
+@PsychologyinTamil	Psychology in Tamil	checked-not-selected	1620000	400	30	6	13	33		no probe			47500.0	66750	0.029	53000	12.9	0.1	0.1	40000.0	59100	40000.0			14	0.025	16	0	0	0	True
+@theneeridaivelai	Theneer Idaivelai	checked-not-selected	3770000	400	200+	66	138	304		no probe			105500.0	201650	0.028	87500.0	7.3	0.2	0.6	35000.0	71520	45000.0			0	0.009	0	0	0	0	False
+@BrandHistoryTamil	Brand History Tamil	checked-not-selected	3730	42	26	39	42	42		no probe			3900.0	13047	1.046	2150.0	17.9	0.35	0.0	49.0	126	49.0			0	0.013	0	0	0	0	False
+@BusinessKadhaipom	Business Kadhaipom	checked-not-selected	1950	5	0	5	5	5	0	no shorts tab	0	0.0	7816.5	37556	4.008	15000	12.4	0.2	0.2						4		0	0	0	0	False
+@But-l7k	Business Uncovered Tamil	checked-not-selected	364	4	0	3	4	4	0	no shorts tab	0	0.0	78000	78000	214.286	30400.0	8.4	0.0	0.0						1		0	0	0	0	True
+@themagnetfacts	The Magnet Facts	checked-not-selected	938000	258	200+	13	27	52		no probe			175000	207053	0.187	188500.0	8.5	0.0	0.05	718000.0	828267	1400000.0			3	0.765	0	0	0	0	True

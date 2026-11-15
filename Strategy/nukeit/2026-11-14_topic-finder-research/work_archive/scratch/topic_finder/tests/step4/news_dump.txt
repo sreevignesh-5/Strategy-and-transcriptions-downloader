@@ -1,0 +1,122 @@
+===== ta_top <class 'dict'> ['items', 'n_items', 'per_day']
+ - 2026-11-14 | மதுரை தனிஷ்க் கொள்ளை: இன்ஸ்டா பிரபலம் மீனாட்சியை அழைத்துச் சென்று நகையை மீட்ட போலீசார்.. - Polimer News
+ - 2026-11-14 | கள்ளக்குறிச்சி: தவெக எம்எல்ஏ அருள் விக்னேஷ் - பெண் ஐஏஎஸ் அதிகாரி விவகாரத்தில் இதுவரை என்ன நடந்தது? ஒரு தொகுப்பு - BBC
+ - 2026-11-14 | 'வங்கக்கடலில் உருவாகும் புயல் தீவிர புயலாக வலுப்பெறும்' - சென்னையில் இன்றும் நாளையும் மழை பெய்யுமா? - BBC
+ - 2026-11-14 | மதுரை: லாரி ஓட்டுநர் மரணத்தில் சந்தேகம் - செக்கானூரணி காவல் நிலையத்தில் என்ன நடந்தது? - BBC
+ - 2026-11-14 | செஞ்சி சிறுமியை தேடிய போது மீட்கப்பட்ட மனித எலும்புக்கூடு: போலீசார் தீவிர விசாரணை - Makkal Kural
+ - 2026-11-14 | திருச்செந்தூர் முருகன் கோவிலில் குவியும் பக்தர்கள்: அரோகரா கோஷத்துடன் பரவசம் - Dinamalar
+ - 2026-11-14 | மிதுன ராசி நேயர்களே! ராகு, கேது பெயர்ச்சி பலன்களைத் தெரிந்துகொள்ளுங்கள்! - DinaMani
+ - 2026-11-14 | லேசா கிசு கிசு வந்தாலே அதிமுகவில் ஆக்சன்தான்; ஆனால் முதல்வர் விஜய்… நயினார் கேள்வி - Dinamalar
+ - 2026-11-14 | மேகதாது அணை - அனைத்துக் கட்சிக் கூட்டத்துக்கு மு.க.ஸ்டாலின் வலியுறுத்தல்.. - Polimer News
+ - 2026-11-14 | திருத்தந்தையின் இலத்தீன் அமெரிக்க நாடுகளுக்கான திருத்தூதுப் பயணத்தின் ஒன்பதாம் நாள் நிகழ்வுகள் - Vatican News
+ - 2026-11-14 | "அரபு குடிமக்கள் இஸ்ரேலின் அங்கம்" : நெதன்யாகுவுக்கு ஐசன்கோட் பதிலடி.. வருகிறதா புதிய மாற்றம்? - Puthiyathalaimurai
+ - 2026-11-14 | அமெரிக்காவில் விமானங்களை இயக்க 4 மணி நேரம் நீடித்த தடை - என்ன நடந்தது? - BBC
+ - 2026-11-14 | முன்னோட்டம்: அண்மைச் செய்திகள் - Quick News & Shorts by Tamil Murasu - Tamil Murasu
+ - 2026-11-14 | பதவி விலகிய என்விடியா சி.இ.ஒ.வுக்கு எலான் மஸ்க் ஆதரவு.. - Polimer News
+ - 2026-11-14 | தங்கம் விலை 5 நாளில் ரூ.5,000+ சரிவு - காரணம் என்ன? - Hindu Tamil Thisai
+===== ta_business <class 'dict'> ['items', 'n_items', 'per_day']
+ - 2026-11-14 | பதவி விலகிய என்விடியா சி.இ.ஒ.வுக்கு எலான் மஸ்க் ஆதரவு.. - Polimer News
+ - 2026-11-14 | தங்கம் விலை 5 நாளில் ரூ.5,000+ சரிவு - காரணம் என்ன? - Hindu Tamil Thisai
+ - 2026-11-14 | 'மைக்ரோசாப்ட் டவுன்! மண்டே வரை சரி பண்ணாதீங்க!'- பிரார்த்திக்கும் ஐ.டி ஊழியர்களின் வைரல் மீம்ஸ் - Nakkheeran
+ - 2026-11-07 | சந்தை விலை நிலவரம் - Dinamalar
+ - 2026-11-13 | அவசரப்பட்டு வாங்காதீர்கள்: தங்கம் வெள்ளி முதலீடு செய்முன் இதைத் தெரிந்துகொள்ளுங்கள்! - Kalki Online
+ - 2026-11-14 | ஸ்மால் கேப் பங்குகளின் மகுடம்: பேராசையில் இழக்காமல் எப்படி சம்பாதிப்பது? - Kalki Online
+ - 2026-11-14 | கடைக்காரர்களே QR கோடு வச்சிருக்கீங்களா? அரசாங்கம் தரும் ரூ.750 ஊக்கத்தொகையை நீங்களும் பெறலாம்..! - Kalki Online
+ - 2026-11-12 | Milk Rate Hike | பால் விலையை அதிரடியாக உயர்த்திய பிரபல நிறுவனங்கள்..அதிர்ச்சியில் வாடிக்கையாளர்கள் - Thanthi TV
+ - 2026-11-09 | சென்னையில் இன்றைய பெட்ரோல், டீசல் விலை நிலவரம் - Daily Thanthi
+ - 2026-11-13 | ரூ. 35 விலையில் OTT பலன்களை வழங்கும் தளங்கள் ... - Jaffna News
+ - 2026-11-10 | இந்தியாவில் மின்சார கார்கள் விற்பனை 76.47% உயர்வு: FADA தரவுகளுடன் முதலிடத்தில் டாடா - NewsBytes Tamil
+ - 2026-11-13 | ஏ2பி உணவகத்தின் பங்குகளை ரூ. 1,600 கோடிக்கு வாங்கிய தொழிலதிபர் ஜேம்ஸ் முர்டோச்! - DinaMani
+ - 2026-11-11 | ராப்டி.ஹெச்.வி நிறுவனத்தின் புதிய மையத்தை முதல்வர் விஜய் திறந்து வைத்தார் - Hindu Tamil Thisai
+ - 2026-11-13 | ரீசார்ஜ் கட்டணங்ளை உயர்த்துகிறதா ஏர்டெல்? நிறுவனர் சுனில் மிட்டல் கூறியது என்ன? - Puthiyathalaimurai
+ - 2026-11-13 | Gold Rate | America | அமெரிக்காவில் தலைகீழாக மாறிய நிலவரம் - தங்க நகை பிரியர்களுக்கு பெரிய ஜாக்பாட் - Thanthi TV
+===== en_in_business <class 'dict'> ['items', 'n_items', 'per_day']
+ - 2026-11-14 | Marco Rubio rewrote CIA assessment on Jensen Huang's alleged China spy link and used more forceful langua - The Times of India
+ - 2026-11-14 | Microsoft Outage updates: Global outage ends after tech giant restores services across all affected systems - The Hindu
+ - 2026-11-14 | Listing may change 'Tata way', put profits ahead of philanthropy: Noel - Business Standard
+ - 2026-11-14 | Pune, Bengaluru, Mumbai: The Cities Right Behind Delhi In Pollution-Linked Health Insurance Claims - NDTV Profit
+ - 2026-11-14 | Air India issues travel advisory amid communication outage at US airports - News On AIR
+ - 2026-11-12 | Murdoch, Shankar firm to take majority stake in south Indian food chain for $180 million - Reuters
+ - 2026-11-13 | Taking Stock: Market snaps 3-day gains; Nifty below 25,150, Sensex slips 319 pts - Moneycontrol.com
+ - 2026-11-13 | Delhivery signs MoUs to deploy up to 2,000 electric commercial vehicles - Business Standard
+ - 2026-11-14 | Q2 Results 14th Nov Highlights: Ashok Leyland, Sammaan Capital, DEE Development Engineers log gains, Patanjali Foods, Swelect Energy Q2 prof
+ - 2026-11-13 | Huang's China affair may fix Howard Lutnick, the man who wanted to fix India - The Times of India
+ - 2026-11-14 | Daily Voice: RBI rate hike in December cannot be ruled out, says Nine Rivers Capital founder - Moneycontrol.com
+ - 2026-11-14 | Nvidia Approaches UK Chipmaker Arm CEO Rene Haas To Succeed Jensen Huang - NDTV
+ - 2026-11-13 | India overtakes China as global real estate investors pump $5.5 billion into property market - Moneycontrol.com
+ - 2026-11-14 | Mahanadi Coalfields IPO: Coal India subsidiary files RHP - Latest GMP at ₹12.5; check key dates, size, valuation, more - Livemint
+ - 2026-11-13 | Indian rupee snaps rising streak on hawkish Fed, oil rise - Reuters
+===== search_ta:விலை உயர்வு <class 'dict'> ['items', 'n_items', 'per_day']
+ - 2026-11-12 | தீபாவளி முடிந்ததும் விலை உயர்வு பரிசு... குடும்பங்களுக்கு அதிர்ச்சி! பால் விலை உயர்வின் பின்னணி என்ன? #MilkPriceHike #AmulMilkPrice #MotherD
+ - 2026-11-13 | எண்ணெய் விலை உயர்வு, பணவீக்க அச்சத்தால் இந்தியப் பங்குகள் சரிவு - Tamil Murasu
+ - 2026-11-09 | ஏலக்காய் விலை உயர்வு :விவசாயிகள் மகிழ்ச்சி - Dinamalar
+ - 2026-11-09 | தங்கம் விலை உயர்வு – இன்றைய நிலவரம் என்ன? - News7 Tamil
+ - 2026-11-09 | தங்கம் விலை உயர்வு: இன்றைய நிலவரம் (நவ. 9)! - DinaMani
+ - 2026-11-07 | தீபாவளியால் விலை உயர்வு: குண்டு மல்லி கிலோ ரூ.1,100 - Hindu Tamil Thisai
+ - 2026-11-11 | இல்லத்தரசிகளுக்கு அடுத்த ஷாக்..! துணி சோப்பு, பவுடர்களின் விலை அதிரடி உயர்வு..! - Kalki Online
+ - 2026-11-12 | #NewsUpdate | விலை உயர்வு! #ZeeTamilNews | #Amul | #MotherDairy - Facebook
+ - 2026-11-08 | வாழை இலை விலை உயர்வு - Dinamalar
+ - 2026-11-12 | இன்று முதல் அமுல் பால் விலை அதிரடி உயர்வு! லிட்டருக்கு ₹4 வரை அதிகரிப்பு..! - Kalki Online
+ - 2026-11-12 | ரியல் எஸ்டேட் நிறுவன பங்குகள் விலை உயர்வு - Dinamalar
+ - 2026-11-11 | பால் விலை லிட்டருக்கு ரூ.4 உயர்வு.. அதிர்ச்சியில் மக்கள்.. மதர் டெய்ரி நிறுவனம் அறிவிப்பு #MotherDairyCowMilk #MilkPriceHike - Facebook
+ - 2026-11-12 | ஆயுள் காப்பீட்டு நிறுவன பங்குகளின் விலை உயர்வு - Dinamalar
+ - 2026-11-10 | ZEE Tamil News. . 🔴LIVE: சென்னையில் ஆபரண தங்கத்தின் விலை, அதிரடியாக உயர்வு சரிவு என மாறி மாறி போக்குகாட்டி வந்த நிலையில், 🚀இன்றைய தினம், சவர
+ - 2026-11-13 | ‘டிஜிட்டல் வாலட்’ அனுமதியால் பேடி எம் பங்கு விலை உயர்வு - Dinamalar
+===== search_en:Tamil Nadu company <class 'dict'> ['items', 'n_items', 'per_day']
+ - 2026-11-12 | WEG opts for Tamil Nadu over Andhra Pradesh with Rs 2,000 crore Dharmapuri investment - The New Indian Express
+ - 2026-11-12 | Brazil firm picks Tamil Nadu over Andhra for Rs 2,000-crore manufacturing unit - India Today
+ - 2026-11-10 | Tamil Nadu approves new corporation to execute government construction projects above ₹200 crore - ET Infra
+ - 2026-11-12 | Tamil Nadu CM Inaugurates Raptee.HV's Flagship Experience Centre In Chennai - BW Auto World
+ - 2026-11-10 | Karnataka liquor market booms as companies target Tamil Nadu growth - BusinessLine
+ - 2026-11-11 | Meet 8 Tamil Nadu startups that showcased their innovations to PM Modi - YourStory.com
+ - 2026-11-11 | Tamil Nadu CM Vijay virtually inaugurates Raptee.HV’s flagship experience centre in Chennai - The Hindu
+ - 2026-11-10 | 3 workers die of asphyxiation at Tata's iPhone parts factory in Tamil Nadu - Business Standard
+ - 2026-11-13 | WEG to Invest Rs 2,000 Crore in Dharmapuri, Tamil Nadu; Project to Generate 3,000 Jobs - ProjectsMonitor
+ - 2026-11-13 | From Rs 3,500 Salary to Rs 1.5 Crore Business: Tamil Nadu's farmer's son quit 9-year IT career and built... - Moneycontrol.com
+ - 2026-11-14 | Tamil Nadu Telecom Q2FY27 Results: Net loss widens 4.5% YoY to ₹44.9 lakh - scanx.trade
+ - 2026-11-13 | Adyar Ananda Bhavan sells majority stake to Bodhi Tree for $180 million - The News Minute
+ - 2026-11-12 | Brazil's WEG picks Tamil Nadu over Andhra Pradesh's Kuppam, to invest Rs 2,000 crore in Dharmapuri - Deccan Herald
+ - 2026-11-09 | Tamil Nadu Establishes New PSU to Execute Major Infrastructure and Construction Projects - Bold News
+ - 2026-11-13 | WEG Picks TN's Dharmapuri Over AP's Kuppam for Rs 2K Crore Investment - Deccan Chronicle
+===== search_en:India price hike consumers <class 'dict'> ['items', 'n_items', 'per_day']
+ - 2026-11-09 | Inflation Bites: Why Top Consumer Brands Are Avoiding Price Hikes In India - NDTV
+ - 2026-11-12 | PM says govt absorbed Rs 43 of Rs 50 per litre diesel price hike to protect farmers - India Today
+ - 2026-11-13 | November inflation may accelerate to 6.3%, strengthen case for another rate hike: UBI - bfsi.economictimes.indiatimes.com
+ - 2026-11-11 | FMCG firms may face volume pressure in H2 as inflation drives price hikes - Business Standard
+ - 2026-11-14 | Inflation is settling in. Now for the interest rate hike - The Indian Express
+ - 2026-11-11 | Festive consumer appliance sales see value growth amid price hikes - The Hitavada
+ - 2026-11-12 | Price Hike in India: Milk, Ghee, Soap, Restaurants Menu, Commercial LPG, CNG Cost Rises: Check State-Wise Rates List, Key Causes - Jagran Jo
+ - 2026-11-12 | Amul hikes milk prices by Rs 2–4 per litre across India - The Avenue Mail
+ - 2026-11-13 | Inflation Crosses Comfort Zone, Rural Consumers Suffer More - TheWire.in
+ - 2026-11-11 | Amul Milk Prices Rise by Rs 2-4/Litre Effective Thursday - Rediff MoneyWiz
+ - 2026-11-12 | Hot US inflation keeps Fed on course for December hike - https://www.indiagazette.com/
+ - 2026-11-11 | Consumer chiefs flag risks to discretionary spending; cite high food inflation, interest rates and AI-led... - Moneycontrol.com
+ - 2026-11-13 | List: Which everyday expenses are hitting your pocket harder as CPI crosses 6%, food inflation nears 9% in Oct 2026? - Livemint
+ - 2026-11-13 | Indian government limited petrol and diesel price hikes amid global oil surge - India Today - India Today
+ - 2026-11-11 | Mother Dairy Hikes Milk Prices by Rs 2-4/Litre, Effective Nov 12 - Rediff MoneyWiz
+===== reddit
+ - 2026-11-08 | Especially these NRIs, they treat us like slaves.
+ - 2026-11-08 | Never seen this much of pollution in my 30 years of Diwali.
+ - 2026-11-11 | Captured an actual galaxy from heavily light-polluted Chennai balcony!!!
+ - 2026-11-10 | true?
+ - 2026-11-09 | Mindless bursting of crackers at midnight - Shouted at when pointed the time
+ - 2026-11-08 | AQI crossed 1000!?
+ - 2026-11-08 | Chennai airport looked beautiful today
+ - 2026-11-13 | Nandini milk in Chennai
+ - 2026-11-11 | Perungalathur - accident today morning. Anyone knows what exactly happened? Traumatised!
+ - 2026-11-11 | Chennai vs Mumbai
+ - 2026-11-12 | Chennai hit Day Zero in 2019. This year's monsoon is 12.6% short. Our house 2 hours away has drunk only roof rainwater for 3 years. Full set
+ - 2026-11-10 | Unpaid salary at a chennai based startup
+ - 2026-11-09 | Find this people
+ - 2026-11-09 | Chennai has an accountability problem
+ - 2026-11-14 | Experienced Colourism at Sephora, Express Avenue, Chennai
+ - 2026-11-08 | Hotel Chennayvania
+ - 2026-11-09 | iPhone says, “Dei thoda daw”!
+ - 2026-11-13 | Sky closer to home
+ - 2026-11-08 | This feels like wettest Deepawali in a long time
+ - 2026-11-08 | PSA: Never book Balcony seats at Kasi Theatre, Ashok Nagar Worst seating arrangement & locked recliners
+ - 2026-11-08 | How's the Air Quality of Chennai so much worse than even New Delhi?!
+ - 2026-11-11 | Is driving in Chennai really this chaotic, or have I just had a terrible experience?
+ - 2026-11-09 | Is Chennai's Real Estate Market Overinflated?
+ - 2026-11-09 | Loaded up ecr muthukadu in Beamng earth
+ - 2026-11-07 | Salary for family in chennai

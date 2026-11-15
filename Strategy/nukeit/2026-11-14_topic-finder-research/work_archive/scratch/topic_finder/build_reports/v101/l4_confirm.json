@@ -1,0 +1,53 @@
+{
+ "verdict": "fail",
+ "issues": [
+  {
+   "severity": "medium",
+   "topic_id": "T8",
+   "issue": "T8's 'fresh comments' demand proof is the same kind of keyword noise as the T6 issue the checker flagged. The fixer cleaned up T6 but not T8, so T8 still shows demand level 2 on the page.",
+   "evidence": "comments.json themes.price_rise_cost_of_living has 4 comments, 25 likes, 1 video. The best quote (19 of the 25 likes) is a joke about silver prices: 'விலைவாசி எல்லாம் ஏறுது வெள்ளி மட்டும் அய்யோ அய்யோ'. It sits under Money Pechu's market and gold-price video N0VJ1Cad0v0 ('ITC : next super plan Ready ... GoldPrice'). No viewer is asking why FMCG brands raise prices in small steps. The page shows 'fresh comments: Price-rise comments on Money Pechu this week ... 25 likes' and 'Step 5 Demand proof Pass (level 2)'.",
+   "fix": "In candidates.json, drop T8's fresh_comments item or replace it with a real ask about detergent or FMCG price rises. Set T8 demand.level to 1 and rerun score_topics.py and make_page.py. T8 stays MAYBE (Step 4)."
+  },
+  {
+   "severity": "low",
+   "topic_id": "T6",
+   "issue": "The GO card line 'Banks have not raised FD rates since [4]' says more than S37 does. It is also dated 21 Oct, but 'since' reads as true up to 15 Nov.",
+   "evidence": "The Federal, 21 Oct 2026 (S37): banks 'have had little reason' to raise FD rates, and 'some financial institutions have already adjusted deposit rates'. It gives no FD rate data after the hike.",
+   "fix": "Reword to 'Banks have been slow to raise FD rates (21 Oct) [4]' or similar."
+  },
+  {
+   "severity": "low",
+   "topic_id": "T6",
+   "issue": "The Careful line cites S38 for 'Only loans tied to RBI's rate (EBLR) must reset this fast'. S38 is a draft that would make every floating-rate loan reset within 3 months. It has no issue date ('XX, 2026'), would take effect on 1 Apr 2027, and is shown dated by its page-update date (14 Nov 2026). It does not support 'only EBLR'.",
+   "evidence": "RBI draft (Interest Rates on Loans and Advances) Directions, 2026, para 12(i): 'The benchmark on a floating rate loan shall be reset at a periodicity chosen by the RE, not exceeding three months'. Effective 1 Apr 2027. The 'only EBLR' rule today comes from the 2019 circular (S23).",
+   "fix": "Cite [2] (S23) for the current EBLR-only rule. Add, at draft stage, that a draft would extend the 3-month reset to all floating loans from 1 Apr 2027."
+  },
+  {
+   "severity": "low",
+   "topic_id": "T1",
+   "issue": "The fixer removed the unsourced 12.6% monsoon figure from T1's demand text, but it is still in the S7 source title. The page's Sources list still shows 'This year's monsoon is 12.6% short'.",
+   "evidence": "Page Sources: 'Reddit r/Chennai, r/Chennai: Chennai hit Day Zero in 2019. This year's monsoon is 12.6% short, 12 Nov 2026'. S7 read=None. No IMD figure backs it.",
+   "fix": "Shorten the S7 title to 'r/Chennai: worry about a short monsoon and another Day Zero', or mark it as the post's own claim."
+  },
+  {
+   "severity": "low",
+   "issue": "Reply line 2 does not match the page. It says 'Three long maybes: TASMAC, Chennai's water can and petrol's ₹100 split', but petrol (T3) is not a card. The page shows TASMAC and water can as the long MAYBE cards and puts petrol under 'Also checked' with Sabarimala and rice, so the run has 5 long maybes.",
+   "evidence": "scored.json page.cards = [T6, T4, T1]. page.also_checked includes T3, T5, T2 (MAYBE, page limit). The page header says '1 to make, 3 maybe' (T4, T1 and the Short T8).",
+   "fix": "Rewrite reply line 2: 'Two long maybes on the page: TASMAC's ₹50,845 crore and Chennai's water can; petrol, Sabarimala and rice are below the page limit. Each needs one official source read first.'"
+  }
+ ],
+ "checked": [
+  "T8 (medium): fixed. The title and angle no longer say 'Diwali Is Over' or 'after the sale' and now name Surf Excel Quick Wash 1 kg ₹235 to ₹245. S34 (NewsKarnataka, 7 Oct 2026) was fetched and confirms the 1 kg change. It also shows other packs rose by ₹1 (Wheel 500 g) to ₹10, which supports 'other packs rose ₹1 to ₹10', and it gives no date for when the new MRP took effect. Upstox (S26, updated 11 Nov) was fetched: it gives no date ('announced recently') and lists Quick Wash 500 g as ₹123 to ₹128, so the fixer's note that the two reports disagree is right. peg_date is 2026-10-07 and Careful says we never claim the hike came after Diwali.",
+  "A4 (medium): fixed. listening.reddit reads '2 of 4 feeds, then HTTP 429; Reddit via web search for the top 6 ideas found no new threads', which includes the 'Reddit via web search' wording SKILL.md line 110 asks for. signals.json status shows reddit_stopped HTTP 429. I ran 2 site:reddit.com searches myself (personalfinanceindia repo/EMI/FD; r/Chennai water can). Both returned only news pages, which matches the fixer's no-threads result.",
+  "T7 (medium): fixed. repeat_of names the 3 Nov 2026 Short and the two Price Anchor Shorts; all three are in past_videos_snapshot.md lines 38, 198 and 199. new_angle is now no, and scored.json shows DROP at Step 1 Fit. G1 still says pass, which is consistent with the gate logic (G1 scores D2, and T9 fails G1 on D2).",
+  "T3 (medium): fixed. repeat_of = 'The Hidden Truth Behind Petrol Prices #tamil (Short, 1 Jul 2026, 31,454 views)', which matches snapshot line 71. The note recording it as a long sequel (the war and the oil companies' losses) is recorded. The new S35 (Angel One, 15 May 2026) supports 'first rise since 2022'.",
+  "T6 (medium): fixed. The fresh_comments item was removed and demand.level is 1. scored.json Step 5 passes at level 1 (demand_go 1), and the verdict is still GO at P 62.",
+  "scored.json matches candidates.json for all 10 topics: title, angle, route, pillar, vein, drivers, flags, value, source_ids, timing_inputs, demand, saturation, scope and demand_level. sources (38) and listening are identical. Nothing was rerun.",
+  "prediction_log.csv has 20 data rows plus the header. Its 10 rows for 2026-11-15 carry the new titles and verdicts (T7 DROP, T8 new title).",
+  "Page: no U+2013, U+2014, U+2012, U+2015 or U+2212, and no emoji code points. The only non-ASCII character is the rupee sign.",
+  "Page: the Sources list is the last section, followed only by the legend line.",
+  "GO card T6: the headline 5.50% comes from S22 (RBI MPC minutes, read=True, primary), backed by S24 and S25 (read). The 3-month reset comes from S23 (RBI circular 2019, read). S38 was fetched and confirmed as a draft with para 12(i) as quoted. S37 (The Federal, 21 Oct 2026) was fetched and confirmed.",
+  "Git: no commits made by this check. git status shows only modified and untracked run files. The skill folder and the 2026-11-14 folder were not touched by me."
+ ],
+ "summary": "The fixer did fix all 5 checker issues. T8 drops the after-Diwali claim, names the 1 kg pack and cites the 7 Oct NewsKarnataka report, which I fetched and checked. The Reddit web-search fallback was run and recorded, and my own two searches also found no Reddit threads. T7 is now dropped at Step 1 as a repeat. T3 records the repeat of our July petrol Short. T6 demand is level 1 and T6 stays GO. scored.json matches candidates.json exactly. The page has no en or em dashes and no emojis, and the Sources list is at the end. The GO card's 5.50% has a read RBI primary source (S22). One medium issue remains, missed in the same way as the T6 issue: T8's 'fresh comments' proof is a joke about silver prices under a Money Pechu market-update video, so its demand level 2 is overstated. Fixing it would not change T8's MAYBE. There are 4 low issues. T6's FD line says more than S37 does. T6's Careful cites the draft S38 for an 'only EBLR' rule the draft would remove. The unsourced 12.6% monsoon figure is still in the S7 source title. Reply line 2 calls petrol a long maybe, but on the page it sits below the page limit. Files checked: <repo>/channels/nukeit/research/topic_finder/2026-11-15/candidates.json, its scored.json and comments.json, and <repo>/channels/nukeit/briefs/topic_finder/2026-11-15_topics.html."
+}

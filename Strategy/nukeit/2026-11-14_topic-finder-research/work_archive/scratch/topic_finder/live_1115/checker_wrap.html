@@ -1,0 +1,5 @@
+<!doctype html><html><head><meta charset="utf-8"><style>body{margin:0}iframe{border:0;width:WIDTHpx;height:HEIGHTpx;display:block}</style></head><body>
+<iframe id="f" src="file:///<repo>/channels/nukeit/briefs/topic_finder/2026-11-15_topics.html?chk=1"></iframe><pre id="out">waiting</pre>
+<script>
+document.getElementById('f').onload=function(){try{var d=this.contentDocument;d.documentElement.style.scrollbarWidth="none";void d.body.offsetHeight;var h=[].slice.call(d.querySelectorAll('h2')).filter(function(e){return e.textContent.trim()==='Sources'})[0];var top=h.getBoundingClientRect().top+d.documentElement.scrollTop;document.getElementById('out').textContent=JSON.stringify({clientW:d.documentElement.clientWidth,scrollW:d.documentElement.scrollWidth,total:d.documentElement.scrollHeight,sourcesTop:top,screens:(top/HEIGHTSCR).toFixed(3)});}catch(e){document.getElementById('out').textContent='ERR '+e}};
+</script></body></html>

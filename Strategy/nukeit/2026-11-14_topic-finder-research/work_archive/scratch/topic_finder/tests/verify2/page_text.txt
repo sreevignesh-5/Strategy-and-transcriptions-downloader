@@ -1,0 +1,198 @@
+NukeIt topics 14 Nov 2026
+NukeIt topics, 14 Nov 2026
+3 to make. 2 tied to news, 1 timeless. No Shorts today (none was checked). Checked 14 Nov 2026. Model v1.2.
+Routes: Tamil Nadu: 1 shown, 2 MAYBE not shown; India to Tamil: 2 shown, 1 GO and 1 MAYBE not shown; World to Tamil: nothing today (no world story had a Tamil wallet stake except GTA 6).
+GONOW, publish by 28 NovIndia to TamilBusiness storyLong
+1Tata Is NOT Owned by a Billionaire. Charity Trusts Own 66% of Tata Sons | In Tamil
+Why it will work'Who owns what' maps are a top Tamil theme; our Pepsi map got 13x [1]
+Tata products sit in almost every Tamil home
+The listing fight is live news this week [2]
+Curiosity pointYou buy Tata salt every month. Who actually gets the profit?
+What viewers getThey learn who really earns when they buy Tata products, and why Tamil Nadu owns part of Titan
+Still hot on publish day?Partly. Too small to read as a trend (Wikipedia visits only about 2x usual), so it is timeless; the news is just our hook. [3]
+Enough for a long video?Yes: One Tata salt packet to the trusts; 10+ company numbers; twist: Tamil Nadu owns part of Titan; 5 chapters. Story strength 18 of 21.
+Likely viewsAbout 3,000 to 1.3 lakh (our usual 15,000) [4]. Confidence: Low.
+CarefulThe Tamil Nadu government's 27.88% of Titan is from one report; we check Titan's filing and take no side.
+Show details
+StepResultWhyLabel
+Step 1 FitPassA hidden owner behind brands Tamils use daily, with a Tamil Nadu twistJUDGMENT
+Step 2 GatesPass (G1 pass, G2 pass, G3 pass, G4 Long)all 4 gates passJUDGMENT (scores) and EVIDENCE (G3 sources)
+Step 3 TimingPassHOOK ONLY: Partly. Too small to read as a trend (Wikipedia visits only about 2x usual), so it is timeless; the news is just our hook.JUDGMENT (the curve is too small for the 03 tables, so no table chance is used)
+Step 4 SaturationPass (HOT)HOT: our angle is fresh; Only 3 Tamil long videos in the main search (best 27,162 views), but 5 this year with 2 over 1 lakh; none follows a Tata rupee to the trusts and the Tamil Nadu government's Titan share [5]EVIDENCE (YouTube search counts)
+Step 5 Demand proofPass (level 1)level 1: audience theme; no outlier proofEVIDENCE
+Step 6 Value and scopePassviewers get: They learn who really earns when they buy Tata products, and why Tamil Nadu owns part of Titan; story strength (sit test) 18 of 21JUDGMENT
+Step 7 ScorePasspsychology score 65 of 100 (55+ passes, 40 to 54 is weak, under 40 drops)JUDGMENT (rubric scores by Claude)
+Psychology score (P): 65 of 100, long-form weights. Scorer offsets from the 45 anchor titles were applied (Claude's raw score 65). P was tested on blind scores of titles alone; the drivers should be scored blind too (title and angle first), and the offsets put them on that scale. P sorts today's ideas. Its top fifth passed our upside rule on business channels, but on the newest videos it ranked ideas no better than a coin, so treat P as a rough guide [4]. JUDGMENT (rubric scores by Claude)
+Views model: the middle is about 1.0x our usual; about 2 in 10 ideas like this became big hits; confidence Low, because no idea score picks hits reliably yet (an ordinary idea for the model: thumbnail, title, timing and luck will decide) [4] EVIDENCE (weak: it barely beats a coin)
+Sources for this idea: [6] [7] [5] [2] [8] [9] [1] [10] [11] [12]
+Timing: HOOK ONLY. table of past trends: 15 days after the peak, today at 51% of the peak (20 past trends like this, 03; this table was not tested on later months).  Notes: based on only 20 past trends, so it is thin; 15 days after the peak is outside our tables (they stop at day 7), so we read the day-7 row and treat the chance as rough; the curve's peak (30 Oct) is before the news on 14 Nov, so the curve does not show this news yet; measure it again in 2 days (Job E); too small to read as a trend: Wikipedia peak 1,275 a day (tables learned on 5,000+); peak 1.9x its normal level (under 3x: near normal, so a tenth of the peak is reached by normal interest alone); the table would say nearly all, but it does not apply, so it is not shown on the card. [3] JUDGMENT (the curve is too small for the 03 tables, so no table chance is used)
+Saturation: HOT. Tamil long videos found: 3 (median 8,100 views); this year: 5 (median 27,000, 2 over 1 lakh). Only 3 Tamil long videos in the main search (best 27,162 views), but 5 this year with 2 over 1 lakh; none follows a Tata rupee to the trusts and the Tamil Nadu government's Titan share [5]
+Demand proof, level 1:
+audience theme: Who owns what (brand family maps) is theme 11; our Pepsi family map got 13.3x our usual [6] [1]
+news volume: Listing news on 14 Nov [2]
+Who profits: Profits flow from Tata firms to Tata Sons; about 66% of its dividends go to Tata Trusts; TIDCO gets Titan dividends for Tamil Nadu
+Viewer values: V1 understand what they always wondered, V2 see the hidden game (who profits), V5 look smart to friends, V6 feel proud, V8 feel awe at the scale JUDGMENT
+Driver0 to 3Why (JUDGMENT)
+D1 Curiosity gap2A clear question: the title gives the answer, so the pull is how and why trusts own Tata Sons
+D2 Self-relevance2Tata salt, tea and Tanishq reach most homes, but the title is about ownership, not the products
+D3 Money at stake1Macro money; no hidden fee on the viewer
+D4 Hidden system (who profits)3Trusts, Tata Sons, listed firms, the Mistry family, Tamil Nadu's TIDCO and you
+D5 Mass passion2Widely known daily brands
+D6 Surprise flip2Clear flip: charity trusts, not a billionaire, own most of Tata Sons
+D7 Strong feeling2One clear feeling: awe at the trusts' scale and the Ratan Tata story
+D8 Shareable fact2A good fact to retell: charity trusts own 66% of Tata Sons
+D9 Pride1An Indian angle; the Tamil Nadu government company that built Titan with Tata is a side note
+D10 People and conflict2Named people with a goal: Noel Tata, the chairman and the Mistry family
+D11 Practical use0No action for the viewer
+D12 Staying power2The listing fight stays in the news
+For the analyst: views model centred score -0.076; timing lookup_spot_day row k 7, c >=50%, n 20, p14_ge10 1.000, p14_ge25 0.550; table not used (too small to be a trend).
+GOTIMELESSIndia to TamilMoney systemLong
+2Your Bank Is NOT Just a Bank. It's an Insurance Shop | In Tamil
+Why it will workLenders got about 28% commission on loan cover, 45% with extras [13]
+Bank mis-selling is a Tamil viewer theme [6]
+Few Tamil videos explain it, and none passed 1 lakh views [14]
+Curiosity pointWhy is your bank manager so eager to sell you insurance with your loan?
+What viewers getNext time a bank pushes a policy with a loan, they know the cut and can ask the right question
+Enough for a long video?Yes: One loan with bundled cover, rupee by rupee; bank-wise numbers; flip: advice is a sale; 5 chapters. Story strength 18 of 21.
+Likely viewsAbout 2,900 to 1.5 lakh (our usual 15,000) [4]. Confidence: Low.
+CarefulThe cap is only a plan; the 45% includes extras and loan companies; we say both and give no advice.
+Show details
+StepResultWhyLabel
+Step 1 FitPassA hidden who-profits system inside a daily wallet objectJUDGMENT
+Step 2 GatesPass (G1 pass, G2 pass, G3 pass, G4 Long)all 4 gates passJUDGMENT (scores) and EVIDENCE (G3 sources)
+Step 3 TimingNot neededTIMELESS: People take loans and get pushed policies at the bank every week; IRDAI's cap plan is the hookJUDGMENT
+Step 4 SaturationPass (CROWDED)CROWDED: our angle is fresh; Few Tamil videos and none over 1 lakh; they warn or review products, none maps the commission [14]EVIDENCE (YouTube search counts)
+Step 5 Demand proofPass (level 2)level 2: audience theme, reddit; no outlier proofEVIDENCE
+Step 6 Value and scopePassviewers get: Next time a bank pushes a policy with a loan, they know the cut and can ask the right question; story strength (sit test) 18 of 21JUDGMENT
+Step 7 ScorePasspsychology score 63 of 100 (55+ passes, 40 to 54 is weak, under 40 drops)JUDGMENT (rubric scores by Claude)
+Psychology score (P): 63 of 100, long-form weights. Scorer offsets from the 45 anchor titles were applied (Claude's raw score 63). P was tested on blind scores of titles alone; the drivers should be scored blind too (title and angle first), and the offsets put them on that scale. P sorts today's ideas. Its top fifth passed our upside rule on business channels, but on the newest videos it ranked ideas no better than a coin, so treat P as a rough guide [4]. JUDGMENT (rubric scores by Claude)
+Views model: the middle is about 1.0x our usual; about 2 in 10 ideas like this became big hits; confidence Low, because no idea score picks hits reliably yet (an ordinary idea for the model: thumbnail, title, timing and luck will decide) [4] EVIDENCE (weak: it barely beats a coin)
+Sources for this idea: [6] [14] [15] [16] [13] [17]
+Saturation: CROWDED. Tamil long videos found: 4 (median 9,100 views); this year: 5 (median 3,100, 0 over 1 lakh). Few Tamil videos and none over 1 lakh; they warn or review products, none maps the commission [14]
+Demand proof, level 2:
+audience theme: Banks and mis-selling (theme 7) and insurance commissions (theme 20) are Tamil viewer themes [6]
+reddit: r/personalfinanceindia threads on bank mis-selling, Oct 2026, from the listening study [6]
+Who profits: The bank earns a commission from the insurer, staff earn target rewards, the insurer gets the premium; the borrower pays for cover chosen for them
+Viewer values: V1 understand what they always wondered, V2 see the hidden game (who profits), V3 avoid a loss, V7 feel justice, V11 decide something soon JUDGMENT
+Driver0 to 3Why (JUDGMENT)
+D1 Curiosity gap2A clear question viewers can guess at: why is the bank so keen to sell me insurance?
+D2 Self-relevance2Most adults with a bank account or a loan meet this
+D3 Money at stake3A cost they pay without knowing, plus who pockets it
+D4 Hidden system (who profits)2Bank, insurer and you, with staff targets behind it: a 3-player deal
+D5 Mass passion2Banks are a familiar daily service
+D6 Surprise flip2Clear flip: the friendly advice is a sale with a big commission
+D7 Strong feeling2One clear feeling: fair anger the regulator's own paper supports
+D8 Shareable fact2About 28% commission on loan cover (45% with extras) is a fact people forward
+D9 Pride0No pride angle
+D10 People and conflict1A faceless institution
+D11 Practical use2One clear action: ask before taking bundled cover with the next loan
+D12 Staying power2Timeless; the IRDAI cap keeps it in the news
+For the analyst: views model centred score -0.052.
+GONOW, publish by 28 NovTamil NaduBusiness storyLong
+3A Hollywood Family Just Bought A2B. Why Pay ₹1,600 Crore for Sweets? | In Tamil
+Why it will workA Tamil video on this deal got about 19x its channel's usual in a day [18]
+Local Tamil brands against big money is a top viewer theme [6]
+Big names, a Tamil founder's story and a ₹1,600 crore number [19]
+Curiosity pointWhy would Rupert Murdoch's son pay ₹1,600 crore for a Chennai sweet shop?
+What viewers getThey learn why big money buys Tamil food brands, and what may change in the sweets they buy
+Still hot on publish day?Partly. Too small to read as a trend (2,266 Wikipedia visits a day at the peak; our tables need 5,000), so it is timeless; the news is just our hook. [3]
+Enough for a long video?Yes: Founders' journey to a ₹3,000 crore value; why investors buy food brands; few public numbers; 4 chapters. Story strength 14 of 21.
+Likely viewsAbout 3,600 to 76,000 (our usual 15,000) [4]. Confidence: Low. Leans low.
+CarefulThe stake size is not public, and sales figures need company filings; we never guess either.
+Show details
+StepResultWhyLabel
+Step 1 FitPassA Tamil brand everyone knows, with a who-profits deal behind itJUDGMENT
+Step 2 GatesPass (G1 pass, G2 pass, G3 pass, G4 Long)all 4 gates passJUDGMENT (scores) and EVIDENCE (G3 sources)
+Step 3 TimingPassHOOK ONLY: Partly. Too small to read as a trend (2,266 Wikipedia visits a day at the peak; our tables need 5,000), so it is timeless; the news is just our hook.JUDGMENT (the curve is too small for the 03 tables, so no table chance is used)
+Step 4 SaturationPass (HOT)HOT: our angle is fresh; Top Tamil A2B videos are owner interviews and one news video; none maps why an investor pays ₹1,600 crore [20]EVIDENCE (YouTube search counts)
+Step 5 Demand proofPass (level 2)level 2: audience theme; outlier: ஆபத்தில் A2B கைமாறிய ரூ.1600 கோடி? Adyar Ananda Bhavan's Journey (KING 24x7) at 19.3x its channel's usualEVIDENCE
+Step 6 Value and scopePassviewers get: They learn why big money buys Tamil food brands, and what may change in the sweets they buy; story strength (sit test) 14 of 21JUDGMENT
+Step 7 ScorePasspsychology score 58 of 100 (55+ passes, 40 to 54 is weak, under 40 drops)JUDGMENT (rubric scores by Claude)
+Psychology score (P): 58 of 100, long-form weights. Scorer offsets from the 45 anchor titles were applied (Claude's raw score 58). P was tested on blind scores of titles alone; the drivers should be scored blind too (title and angle first), and the offsets put them on that scale. P sorts today's ideas. Its top fifth passed our upside rule on business channels, but on the newest videos it ranked ideas no better than a coin, so treat P as a rough guide [4]. JUDGMENT (rubric scores by Claude)
+Views model: the middle is about 1.0x our usual; about 2 in 10 ideas like this became big hits; confidence Low, because no idea score picks hits reliably yet (leans low: in testing, ideas in the model's bottom fifth became big hits about 16 in 100, against 24 in 100 for the rest, but on our own 15 long videos, 3 of the 5 bottom-fifth ideas became big hits, against 3 of the other 10; a note until our logged videos confirm it) [4] EVIDENCE (weak: it barely beats a coin)
+Sources for this idea: [6] [21] [19] [22] [23] [24] [18] [7] [20] [25]
+Timing: HOOK ONLY. table of past rising 'business' trends (24 of them, 03; this table was not tested on later months).  Notes: based on only 24 past trends, so it is thin; too small to read as a trend: Wikipedia peak 2,266 a day (tables learned on 5,000+); peak 27.0x its normal level; the table would say about 5 in 10, but it does not apply, so it is not shown on the card. [3] JUDGMENT (the curve is too small for the 03 tables, so no table chance is used)
+Saturation: HOT. Tamil long videos found: 19 (median 94,000 views); this year: 16 (median 32,000, 4 over 1 lakh). Top Tamil A2B videos are owner interviews and one news video; none maps why an investor pays ₹1,600 crore [20]
+Demand proof, level 2:
+audience theme: Local Tamil brands vs national giants is theme 5; the A2B stake sale was on the Tamil agenda on 14 Nov [6]
+news volume: Tamil and English business news on 12 to 13 Nov [21] [22]
+outlier: ஆபத்தில் A2B கைமாறிய ரூ.1600 கோடி? Adyar Ananda Bhavan's Journey (KING 24x7, 13 Nov 2026) at 19.3x its channel's usual [18]
+Who profits: The founding family sells part of its stake; Bodhi Tree bets the brand grows and lists; future share buyers pay for that growth
+Viewer values: V1 understand what they always wondered, V5 look smart to friends, V6 feel proud, V8 feel awe at the scale, V9 enjoy a story JUDGMENT
+Driver0 to 3Why (JUDGMENT)
+D1 Curiosity gap2A clear question viewers can guess at: why would Rupert Murdoch's son buy a Chennai sweet shop?
+D2 Self-relevance2Many Tamil families buy A2B sweets at festivals or eat there on highway trips
+D3 Money at stake1Macro money: the viewer's stake is the sweet box price, not a hidden fee
+D4 Hidden system (who profits)2Founding family, Bodhi Tree, a new board, future share buyers and you: a few players
+D5 Mass passion2A widely known Tamil food brand
+D6 Surprise flip2Clear flip: your sweet shop is now a media family's investment
+D7 Strong feeling1Mild interest, with some pride and worry about our Tamil brand
+D8 Shareable fact2A good fact to retell: Murdoch's son now controls A2B
+D9 Pride2A Tamil family brand that grew from one sweet shop
+D10 People and conflict2Named people with a goal: the founders, Murdoch and Uday Shankar
+D11 Practical use0No action for the viewer
+D12 Staying power1Deal news that needs a timeless reframe; a later listing plan may bring it back
+For the analyst: views model centred score -0.162; timing rising_by_type business, n 24, column +14 days; table not used (too small to be a trend).
+Also checked
+Below the page limit: Why Your Theatre Loves Your Popcorn More Than Your Ticket (GO); This One Family Controls Your Bike, Its Loan and Its Tyres (MAYBE, Step 4); Your ₹299 Recharge Is NOT All Airtel's Money (MAYBE, Step 4); Milk Went Up Again. So Who Really Earns From Your ₹15 Tea? (MAYBE, Step 4).
+Gold Fell ₹5,000. So Why Didn't Your Jewellery Bill Fall? (Step 1 Fit): topic filter 'new angle' is no (Reel 3 in our pipeline already tells the wastage line [26])
+GTA 6 Costs About ₹76,000 to Play in India. Who Gets the Money? (Step 2 Gates): G1 fit: D2 self-relevance is 1 (needs 2)
+Why Did Nvidia's CEO Step Down? The AI Chip King's Story (Step 1 Fit): it fits none of our 4 pillars
+Listening: YouTube comments: partly read; Reddit: partly read; Instagram: skipped; Trends and news: read.
+YouTube comments: 987 comments on 12 recent videos of 7 Tamil channels, 14 Nov 2026; Mr.Tamilan not reached
+Reddit: 1 of 4 feeds read (r/Chennai); stopped at HTTP 429 on r/TamilNadu
+Instagram: skipped: needs Apify (paid); the user was not asked in this test run
+Trends and news: Google Trends (India, Tamil Nadu), Google News (6 feeds), Wikipedia (4 articles), 14 Nov 2026
+Sources
+nukeit-topic-finder references, NukeIt channel card: our long and Short results to 11 Nov 2026 (Pepsi family map 13.3x our usual; tea-shop Short 2,61,617 views; GTA video 58,694), 14 Nov 2026. File in our repo: .claude/skills/nukeit-topic-finder/references/channel_card.md
+The Federal, Why Noel Tata fears listing could change the 'Tata way' (Tata Trusts hold 66% of Tata Sons), 14 Nov 2026. thefederal.com
+Trend timing study (research report 03), Trend timing study: 223 random India Wikipedia spikes of 5,000+ views a day, Apr to Oct 2026. Tested on later months: the day-2 table (right about 84 times in 100) and a type-only table (75 in 100). The other tables were not tested that way; each card's Details names the table it used, 14 Nov 2026. File in our repo: .claude/skills/nukeit-topic-finder/model/weights.json (timing block)
+NukeIt topic finder, views model, NukeIt topic model v1.2: back-test on 845 Tamil long videos from 28 channels; picks the better of two ideas 53 times in 100 on business channels (a coin gets 50); our usual long video 15,000 views and usual Short 45,000 views, 14 Nov 2026. File in our repo: .claude/skills/nukeit-topic-finder/model/weights.json
+youtube_supply.py, YouTube search 'tata trust ownership tamil': 3 Tamil long videos (median 8,051 views); this year 5 (median 27,162; 2 over 1 lakh). Recounted 15 Nov 2026 from the same search results, leaving out English channels shown in Tamil, 14 Nov 2026. youtube.com
+NukeIt topic finder research (report 04), Listening study: 4,008 viewer comments on 39 Tamil YouTube videos, about 1,000 Reddit posts and 372 news items; the 25 themes Tamil viewers want explained, 14 Nov 2026. File in our repo: Strategy/nukeit/2026-11-14_topic-finder-research/research/04_listening.md
+Wikimedia pageviews API (collect_signals.py), Wikipedia daily views, 45 days to 13 Nov 2026: Adyar Ananda Bhavan (peak 2,266 on 13 Nov), Tata Sons (peak 1,275 on 29 Oct), Grand Theft Auto VI (74,974 on 13 Nov), 15 Nov 2026. wikimedia.org
+Business Today, Titan success story: how TIDCO turned ₹10 crore into nearly ₹1 lakh crore (TIDCO about 27.88% of Titan), 14 Jun 2026. businesstoday.in
+Titan Company, Titan Company shareholding pattern (primary), 24 Jul 2026. titancompany.in
+Tata group, tata.com (primary), About us: 66% of Tata Sons is owned by trusts (Tata group's own page, read 15 Nov 2026), 15 Nov 2026. tata.com
+Business Today, Who controls Tata Sons: why Tata Trusts' 66% stake does not tell the whole story, 22 Sep 2026. businesstoday.in
+Upstox, Tata Trusts vs shareholders: who really controls the Tata Group (Trusts about 66%, SP Group about 18.4%), 14 Nov 2026. upstox.com
+PolicyCircle, IRDAI's commission caps: commission on loan-linked credit life rose from 5% to 28% in two years, about 45% with other payouts; proposed cap as low as 2%, 28 Sep 2026. policycircle.org
+youtube_supply.py, YouTube search 'bank insurance mis selling tamil': 4 Tamil long videos (median 9,135 views); this year 5 (median 3,069; 0 over 1 lakh). Recounted 15 Nov 2026 from the same search results, leaving out English channels shown in Tamil, 14 Nov 2026. youtube.com
+Outlook Money, IRDAI commission reset: distributor payouts on loan-linked credit life cover capped at 2% to 2.5%, down from up to 45%; comments due 25 Oct 2026; a proposal, 2 Oct 2026. outlookmoney.com
+IRDAI, IRDAI consultation paper 'Recalibrating Economics of Insurance Distribution', 23 Sep 2026 (primary; not found on irdai.gov.in by web search on 15 Nov 2026, so read it during research), 23 Sep 2026. irdai.gov.in
+Business Standard, Irdai's draft distribution norms could put insurance volumes at risk (credit life: 2% proposed against 28% now), 24 Sep 2026. business-standard.com
+YouTube, KING 24x7, A2B deal video (uploaded 13 Nov 2026): 1,59,598 views, about 19x the median (8,250) of the channel's 20 nearest uploads (counted 15 Nov 2026, 00:20 IST), 15 Nov 2026. youtube.com
+Reuters (MarketScreener copy), Reuters: Murdoch, Shankar firm to take majority stake in south Indian food chain for $180 million (joint statement), 12 Nov 2026. marketscreener.com
+youtube_supply.py, YouTube search 'adyar ananda bhavan business tamil': 19 Tamil long videos (median 94,409 views); this year 16 (median 31,996; 4 over 1 lakh). Recounted 15 Nov 2026 from the same search results, leaving out English channels shown in Tamil, 14 Nov 2026. youtube.com
+DinaMani via Google News, DinaMani: A2B shares bought for ₹1,600 crore by James Murdoch, 13 Nov 2026. Google News link
+Storyboard18, A2B cedes majority stake to Bodhi Tree in $180 million deal; valuation about $350 million; about 160 outlets in India and 32 abroad, 13 Nov 2026. storyboard18.com
+Business Standard, Adyar Ananda Bhavan sells majority stake to Bodhi Tree for $180 million, 12 Nov 2026. business-standard.com
+YourStory, Adyar Ananda Bhavan sells majority stake to Bodhi Tree Systems for $180M; Uday Shankar to chair the board, 12 Nov 2026. yourstory.com
+Ministry of Corporate Affairs (MCA), Company filings of Adyar Ananda Bhavan Sweets India Pvt Ltd (primary source for revenue and profit), to read during research, 14 Nov 2026. mca.gov.in
+NukeIt research README, Reels pipeline: Reel 3, 'The wastage line on your jewellery bill' (script not written yet), 11 Nov 2026. File in our repo: channels/nukeit/research/README.md
+Google Trends RSS, Google Trends daily trending searches, India and Tamil Nadu (no idea on our 4 pillars in the top 10), 14 Nov 2026. trends.google.com
+collect_comments.py (comments.json), Fresh YouTube comments read this run: 987 comments on 12 recent videos of NukeIt and 6 Tamil money and business channels, 14 Nov 2026. File in our repo: channels/nukeit/research/topic_finder/2026-11-14/comments.json
+youtube_supply.py, YouTube search 'cinema theatre business tamil': 16 Tamil long videos (median 43,394 views); this year 6 (median 2,837; 2 over 1 lakh). Recounted 15 Nov 2026 from the same search results, leaving out English channels shown in Tamil, 14 Nov 2026. youtube.com
+youtube_supply.py, YouTube search 'TVS family history tamil': 26 Tamil long videos (median 12,423 views); this year 21 (median 40,857; 9 over 1 lakh). Recounted 15 Nov 2026 from the same search results, leaving out English channels shown in Tamil, 14 Nov 2026. youtube.com
+PVR INOX on BSE (primary), PVR INOX investor presentation Q1 FY27 (filed 23 Jul 2026): average ticket ₹273, food spend per head ₹161, film hire 43.9% of ticket sales, food raw cost 21.2% of food sales, 23 Jul 2026. bseindia.com
+IndianTelevision.com, PVR INOX Q2 FY27: average ticket ₹298, food spend per head ₹153, film hire 44.5%, food and drink sales ₹668 crore, 28 Oct 2026. indiantelevision.com
+Investing.com, PVR INOX Q2 FY27 slides: average ticket ₹298, food spend per head ₹153, film hire 44.5%, food raw cost 21.5%, 28 Oct 2026. ca.investing.com
+YouTube, Business Ragasiyam, 'how much does a theatre owner earn a month' (uploaded 26 Oct 2026): 10,55,130 views, about 43x the median (24,500) of the channel's other 10 uploads (counted 15 Nov 2026), 15 Nov 2026. youtube.com
+PVR INOX on NSE (primary), PVR INOX Q2 FY27 earnings call transcript, 28 Oct 2026: average ticket price ₹298 and food and beverage spend per head ₹153, both up 14% on a year (read 15 Nov 2026), 3 Nov 2026. nsearchives.nseindia.com
+ETV Bharat, Sunil Mittal bats for mobile tariff hikes; says ₹10 to ₹12 a day is affordable, 12 Nov 2026. etvbharat.com
+TelecomTalk, Airtel chief says mobile tariffs need to be ₹350 a month per user; Airtel's revenue per user was ₹271 in the Sep quarter, 12 Nov 2026. telecomtalk.info
+Bharti Airtel, Bharti Airtel quarterly results (primary for revenue per user), to read during research, 14 Nov 2026. airtel.in
+Business Today, TVS succession: a question of who gets what, 3 Nov 2026. businesstoday.in
+NukeIt growth strategy data (outliers_12m.tsv), Tamil competitor outliers, last 12 months: 'TVS Motor Success Story' (The Leader mindset), 3.91 lakh views, 71x its channel's 12-month median, about 31 days old on 11 Nov 2026, 11 Nov 2026. File in our repo: Strategy/nukeit/2026-11-11_growth-strategy/data/tamil_competitors/outliers_12m.tsv
+TVS Motor Company, TVS Motor Company shareholding and annual reports (primary), to read during research, 14 Nov 2026. tvsmotor.com
+DT Next, Chennai: as LPG prices rise, tea goes from about ₹12 to ₹15 and coffee from ₹15 to ₹20; about 20% of tea shops closed (association president), 20 Mar 2026. dtnext.in
+Rediff MoneyWiz via Google News, Amul hikes milk prices by ₹2 to ₹4 a litre from 12 Nov 2026, 11 Nov 2026. Google News link
+Aavin, Tamil Nadu, Aavin milk prices and Indian Oil commercial LPG prices (primary sources for the tea money map), to read during research, 14 Nov 2026. aavin.tn.gov.in
+Business Today, GTA 6 arrives at midnight on 19 November: India price ₹5,999 Standard, ₹7,499 Ultimate, 4 Nov 2026. businesstoday.in
+Hindu Tamil Thisai via Google News, Hindu Tamil Thisai: gold fell more than ₹5,000 in 5 days, 14 Nov 2026. Google News link
+Polimer News via Google News, Polimer News: Elon Musk backs the Nvidia CEO who stepped down, 14 Nov 2026. Google News link
+Reserve Bank of India, RBI monetary policy meeting 2 to 4 Dec 2026 (decision 4 Dec), schedule for 2026-27, 23 Mar 2026. rbi.org.in
+YouTube, Biznez Stories, '1 பவுன் வித்தா, ஓனருக்கு உண்மையான லாபம் எவ்வளவு?': 24.4 lakh views on 14 Nov 2026, 11.5x the median of the channel's 20 nearest uploads (counted 11 Nov 2026), 14 Nov 2026. youtube.com
+youtube_supply.py, YouTube search 'tea shop business tamil': 32 Tamil long videos (median 16,473 views); this year 26 (median 4,355; 6 over 1 lakh). Recounted 15 Nov 2026 from the same search results, leaving out English channels shown in Tamil, 14 Nov 2026. youtube.com
+BestMediaInfo, PVR INOX Q2 ad revenue up 4.3% to ₹131 crore; average ticket ₹298, food spend per head ₹153, 29 Oct 2026. bestmediainfo.com
+EVIDENCE means a number from data with a source. JUDGMENT means our reading. "Still wanted" means interest on publish day is at least a tenth of the trend's peak. Confidence is High, Medium or Low, never sure. Views are a range, not a promise.

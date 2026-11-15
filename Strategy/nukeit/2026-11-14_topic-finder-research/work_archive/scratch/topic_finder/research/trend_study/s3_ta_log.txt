@@ -1,0 +1,12 @@
+0 {'ok': 1}
+rate 429 wait 46
+rate 429 wait 50
+25 {'ok': 25, 'cached': 1}
+rate 429 wait 51
+rate 429 wait 50
+50 {'ok': 49, 'cached': 2}
+rate 429 wait 50
+rate 429 wait 51
+rate 429 wait 50
+75 {'ok': 74, 'cached': 2}
+done {'ok': 78, 'cached': 2}

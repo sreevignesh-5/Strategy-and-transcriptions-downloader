@@ -1,0 +1,38 @@
+[
+ {
+  "id": "T1",
+  "query": "adyar ananda bhavan business tamil",
+  "angle": "why murdoch bought adyar ananda bhavan sweets who profits",
+  "entity": "adyar,a2b,ananda bhavan,அடையார்,ஆனந்த பவன்,ஆனந்தபவன்"
+ },
+ {
+  "id": "T2",
+  "query": "tea shop business tamil",
+  "angle": "where your 15 rupee tea money goes milk gas rent who profits",
+  "entity": "tea,டீ,chai,தேநீர்"
+ },
+ {
+  "id": "T3",
+  "query": "TVS family history tamil",
+  "angle": "tvs family split who owns your bike tractor",
+  "entity": "tvs,டிவிஎஸ்,டி.வி.எஸ்"
+ },
+ {
+  "id": "T4",
+  "query": "bank insurance mis selling tamil",
+  "angle": "why your bank sells you insurance commission who profits",
+  "entity": "insurance,இன்சூரன்ஸ்,காப்பீடு,bancassurance"
+ },
+ {
+  "id": "T5",
+  "query": "cinema theatre business tamil",
+  "angle": "who earns from your cinema ticket popcorn theatre owner",
+  "entity": "theatre,theater,தியேட்டர்,cinema,ticket,popcorn"
+ },
+ {
+  "id": "T6",
+  "query": "tata trust ownership tamil",
+  "angle": "tata sons listing charity owns tata who profits",
+  "entity": "tata,டாடா"
+ }
+]

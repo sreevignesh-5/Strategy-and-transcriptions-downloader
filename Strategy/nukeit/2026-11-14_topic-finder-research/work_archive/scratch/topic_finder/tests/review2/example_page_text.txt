@@ -1,0 +1,169 @@
+
+NukeIt topics 14 Nov 2026
+EXAMPLE: test data to check the page. Not a real pick list.
+NukeIt topics, 14 Nov 2026
+2 to make, 1 maybe. 2 tied to news, 1 timeless. Checked 14 Nov 2026. Model v1.2.
+Routes: Tamil Nadu: 1 shown; India to Tamil: 1 shown; World to Tamil: 1 shown.
+GONOW, publish by 28 NovTamil NaduMoney systemLong
+1Gold Fell ₹5,000. So Why Didn't Your Jewellery Bill Fall? | In Tamil
+Why it will work
+Gold is the top thing Tamil viewers ask us to explain [1]
+A shop-profit video on gold made 11.5x its channel's usual [2]
+Wedding season keeps gold in the news
+Curiosity pointGold fell ₹5,000. Then why is your bill almost the same?
+What viewers getNext time they buy gold, they can read the bill and ask for the wastage in rupees
+Still hot on publish day?Yes. About 6 in 10 trends like this still had a tenth of their peak interest 2 weeks later, and about 2 in 10 still had a quarter. [3]
+Enough for a long video?Yes: Story of one bill, line by line; 8 or more checkable numbers; our flip is the bill, not the price; 5 turns. Story strength 18 of 21.
+Likely viewsAbout 3,900 to 1.1 lakh (our usual 15,000) [4]. Confidence: Low.
+CarefulWe never say where gold goes next, and we check wastage numbers against real bills.
+[DETAILS] 
+Show details
+StepResultWhyLabel
+Step 1 FitPassA money system behind something Tamils buy for every weddingJUDGMENT
+Step 2 GatesPass (G1 pass, G2 pass, G3 pass, G4 Long)all 4 gates passJUDGMENT (scores) and EVIDENCE (G3 sources)
+Step 3 TimingPassGO NEWS: Yes. About 6 in 10 trends like this still had a tenth of their peak interest 2 weeks later, and about 2 in 10 still had a quarter.EVIDENCE (03 tables)
+Step 4 SaturationPass (HOT)HOT: our angle is fresh; Fresh Tamil gold videos still pull 1 lakh plus; they ask how much the shop earns, we ask why your bill did not fall [5]EVIDENCE (YouTube search counts)
+Step 5 Demand proofPass (level 3)level 3: audience theme, fresh comments; outlier: 1 பவுன் வித்தா, ஓனருக்கு உண்மையான லாபம் எவ்வளவு? (Biznez Stories) at 11.5x its channel's usualEVIDENCE
+Step 6 Value and scopePassviewers get: Next time they buy gold, they can read the bill and ask for the wastage in rupees; story strength (sit test) 18 of 21JUDGMENT
+Step 7 ScorePasspsychology score 80 of 100 (55+ passes, 40 to 54 is weak, under 40 drops)JUDGMENT (rubric scores by Claude)
+Psychology score (P): 80 of 100, long-form weights. P sorts today's ideas. Its test result came from blind scores of titles alone, and Claude scored these ideas after reading about them, so treat P as a rough guide [4]. JUDGMENT (rubric scores by Claude)
+Views model: the middle is about 1.1x our usual; about 2 in 10 ideas like this became big hits; confidence Low, because no idea score picks hits reliably yet (an ordinary idea for the model: thumbnail, title, timing and luck will decide) [4] EVIDENCE (weak: it barely beats a coin)
+Sources for this idea: [6] [1] [2] [5] [7] [8]
+Timing: GO NEWS. table of past trends: 3 days after the peak, today at 60% of the peak (43 past trends like this, 03).Still at a tenth of the peak: about 6 in 10; at a quarter: about 2 in 10. Day-2 table: about 7 in 10 still wanted 14 days after the peak (n 72). Points rule: 6 points, about 8 in 10 at +14 days (tuned on all the data, so optimistic).  [3] EVIDENCE (03 tables)
+Saturation: HOT. Tamil long videos found: 22 (median 15,000 views); this year: 23 (median 30,000, 3 over 1 lakh). Fresh Tamil gold videos still pull 1 lakh plus; they ask how much the shop earns, we ask why your bill did not fall [5] 
+Demand proof, level 3:
+audience theme: Gold and the jewellery bill is the top theme: 205 comments with 2,272 likes across 9 of 10 channel groups [1]
+fresh comments: On Biznez, about 12 viewer questions on wastage %, hallmark charge and GST on wastage [1]
+news volume: 100 Tamil news items on gold in the last 7 days [6]
+outlier: 1 பவுன் வித்தா, ஓனருக்கு உண்மையான லாபம் எவ்வளவு? (Biznez Stories, 21 Oct 2026) at 11.5x its channel's usual [2]
+Who profits: The jeweller's wastage and making charge, plus GST on both, sit on top of the gold price
+Viewer values: V1 understand what they always wondered, V2 see the hidden game (who profits), V3 avoid a loss, V11 decide something soon JUDGMENT
+Driver0 to 3Why (JUDGMENT)
+D1 Curiosity gap3Everyone asks: gold fell, so why did my bill not fall?
+D2 Self-relevance3Almost every Tamil family buys gold for weddings
+D3 Money at stake3Wastage and making charges are money people pay without seeing it
+D4 Hidden system (who profits)3Jeweller, refiner, hallmark centre, GST, gold loan banks and you
+D5 Mass passion3Gold in wedding season is a mass passion
+D6 Surprise flip2The flip: a price fall does not mean a cheaper bill
+D7 Strong feeling2Fairness anger: who keeps the difference?
+D8 Shareable fact2A one-line fact people can forward
+D9 Pride0No pride angle
+D10 People and conflict1Shops and families, no single hero
+D11 Practical use2One clear action: read the bill line by line
+D12 Staying power2Gold stays in the news through the wedding season
+For the analyst: views model centred score +0.018; timing lookup_spot_day row k 3, c >=50%, n 43, p14_ge10 0.628, p14_ge25 0.233.
+GOTIMELESSIndia to TamilBusiness storyLongRough: web search only
+2The Truth About Your Recharge Price Nobody Explains | In Tamil
+Why it will work
+Viewers already talk about this playbook in comments [1]
+A recharge video made 2.8x its channel's usual [9]
+Every viewer pays this bill every month
+Curiosity pointData was almost free 10 years ago. Who planned the price you pay today?
+What viewers getThey see the plan behind their monthly bill and spot it in the next app that starts free
+Enough for a long video?Yes: Price war story with named rivals; revenue per user over 10 years; our flip; 4 to 5 turns. Story strength 17 of 21.
+Likely viewsAbout 3,900 to 78,000 (our usual 15,000) [4]. Confidence: Low.
+CarefulWe show filed numbers and never say any company cheated.
+[DETAILS] 
+Show details
+StepResultWhyLabel
+Step 1 FitPassA business model behind a bill every family paysJUDGMENT
+Step 2 GatesPass (G1 pass, G2 pass, G3 pass, G4 Long)all 4 gates passJUDGMENT (scores) and EVIDENCE (G3 sources)
+Step 3 TimingNot neededTIMELESS: Every family recharges every month, and every tariff story brings it backJUDGMENT
+Step 4 SaturationPass (CROWDED)CROWDED: our angle is fresh; Many Tamil videos list recharge plans; few explain the free-first, pay-later system (rough, from web search)JUDGMENT (rough: web search only)
+Step 5 Demand proofPass (level 3)level 3: audience theme, fresh comments; outlier: Airtel's new calls-only recharge plans (ET Tamil) at 2.8x its channel's usualEVIDENCE
+Step 6 Value and scopePassviewers get: They see the plan behind their monthly bill and spot it in the next app that starts free; story strength (sit test) 17 of 21JUDGMENT
+Step 7 ScorePasspsychology score 75 of 100 (55+ passes, 40 to 54 is weak, under 40 drops)JUDGMENT (rubric scores by Claude)
+Psychology score (P): 75 of 100, long-form weights. P sorts today's ideas. Its test result came from blind scores of titles alone, and Claude scored these ideas after reading about them, so treat P as a rough guide [4]. JUDGMENT (rubric scores by Claude)
+Views model: the middle is about 1.1x our usual; about 2 in 10 ideas like this became big hits; confidence Low, because no idea score picks hits reliably yet (an ordinary idea for the model: thumbnail, title, timing and luck will decide) [4] EVIDENCE (weak: it barely beats a coin)
+Sources for this idea: [1] [9] [10]
+Saturation: CROWDED.  Many Tamil videos list recharge plans; few explain the free-first, pay-later system (rough, from web search) [9]
+Demand proof, level 3:
+audience theme: 'Free first, pay later' is theme 6 of 25 in our listening study [1]
+fresh comments: A viewer comment on the Jio playbook got 177 likes [1]
+outlier: Airtel's new calls-only recharge plans (ET Tamil, 21 Oct 2026) at 2.8x its channel's usual [9]
+Who profits: Telecom companies after the price war, and their investors
+Viewer values: V1 understand what they always wondered, V2 see the hidden game (who profits), V5 look smart to friends, V7 feel justice JUDGMENT
+Driver0 to 3Why (JUDGMENT)
+D1 Curiosity gap3Why does my recharge keep going up after it was almost free?
+D2 Self-relevance3Every phone user pays it every month
+D3 Money at stake2A known monthly cost that keeps rising
+D4 Hidden system (who profits)3Telecom companies, investors, the regulator and you
+D5 Mass passion2A daily object, not a passion
+D6 Surprise flip2The flip: free was the first step of the price rise
+D7 Strong feeling2Mild anger at being trained to pay
+D8 Shareable fact2A retellable line: free first, pay later
+D9 Pride0No pride angle
+D10 People and conflict2Rival companies and a price war
+D11 Practical use1Mostly understanding, a little action
+D12 Staying power2Stays true as long as tariffs rise
+For the analyst: views model centred score +0.056.
+Shorts
+Black Friday Is NOT a Sale. It's a Plan. (MAYBE, NOW, publish by 25 Nov, World to Tamil) Why does the 'sale price' look the same every year? About 15,000 to 3.2 lakh views [4]. 
+[DETAILS] 
+Show details
+What viewers get: They check the price history before they tap buy
+Still hot on publish day?: Yes. The date is 27 Nov, after we publish. For dated events, about 3 in 10 of the extra interest comes before the day, so we publish 0 to 3 days before 27 Nov. [3]
+Why a Short: Short by design: one idea, told in under 60 seconds.
+Careful: Our angle overlaps two big Tamil videos, so we need a new question first. MAYBE because: crowded on Tamil YouTube, and our angle is not new.
+Likely views: About 15,000 to 3.2 lakh (our usual 45,000) [4]. Confidence: Low.
+StepResultWhyLabel
+Step 1 FitPassBuyer psychology on a sale our viewers shop inJUDGMENT
+Step 2 GatesPass (G1 pass, G2 pass, G3 pass, G4 Short)all 4 gates passJUDGMENT (scores) and EVIDENCE (G3 sources)
+Step 3 TimingPassGO NEWS: Yes. The date is 27 Nov, after we publish. For dated events, about 3 in 10 of the extra interest comes before the day, so we publish 0 to 3 days before 27 Nov.EVIDENCE (03 tables)
+Step 4 SaturationWeak (CROWDED)CROWDED: our angle is the same as the others; Boss Wallah and Madan Gowri already did 'real or fake sale' and pulled big views [11] [12]JUDGMENT (rough: web search only)
+Step 5 Demand proofPass (level 2)level 2: audience theme; outlier: Amazon Flipkart Sale, Don't Buy Before Watching! 10 Shopping Mistakes (Boss Wallah (Tamil)) at 7.2x its channel's usualEVIDENCE
+Step 6 Value and scopePassviewers get: They check the price history before they tap buy; story strength (sit test) 8 of 21JUDGMENT
+Step 7 ScorePasspsychology score 56 of 100 (55+ passes, 40 to 54 is weak, under 40 drops)JUDGMENT (rubric scores by Claude)
+Psychology score (P): 56 of 100, Shorts weights. P sorts today's ideas. Its test result came from blind scores of titles alone, and Claude scored these ideas after reading about them, so treat P as a rough guide [4]. JUDGMENT (rubric scores by Claude)
+Views model: our usual Shorts odds (no idea score predicted Shorts in testing); confidence Low, because no idea score picks hits reliably yet (no idea score predicted NukeIt Shorts in testing, so these are our usual Shorts odds) [4] EVIDENCE (weak: it barely beats a coin)
+Sources for this idea: [11] [12] [13]
+Timing: GO NEWS. hard rule: the date is still ahead, so publish 0 to 3 days before it (03 section C step 2).   [3] EVIDENCE (03 tables)
+Saturation: CROWDED.  Boss Wallah and Madan Gowri already did 'real or fake sale' and pulled big views [11] [12] 
+Demand proof, level 2:
+audience theme: Supermarket and sale psychology is theme 15 of 25 [1]
+outlier: Amazon Flipkart Sale, Don't Buy Before Watching! 10 Shopping Mistakes (Boss Wallah (Tamil), 11 Oct 2026) at 7.2x its channel's usual [11]
+Who profits: Apps and brands that move old stock at planned prices
+Viewer values: V2 see the hidden game (who profits), V5 look smart to friends, V11 decide something soon JUDGMENT
+Driver0 to 3Why (JUDGMENT)
+D1 Curiosity gap2Is the sale price real?
+D2 Self-relevance2Most young viewers shop on apps
+D3 Money at stake2Their own cart money
+D4 Hidden system (who profits)1One trick: the planned price
+D5 Mass passion2Known sale season
+D6 Surprise flip2The flip: the sale is planned
+D7 Strong feeling1Mild surprise
+D8 Shareable fact2Easy to forward
+D9 Pride0No pride
+D10 People and conflict0No people
+D11 Practical use2Check the price history
+D12 Staying power3Sale season peaks on the date
+For the analyst: timing hard rule scheduled_ahead (prepeak_by_type SCHED).
+Also checked
+Jio IPO: Should You Apply? (Step 2 Gates): G2 safety: it gives stock tips
+Who Really Profits From a Star Wedding? (Step 4 Saturation): 2 weak steps: the news will be old by publish day (fewer than 1 in 10 still wanted); and crowded on Tamil YouTube, and our angle is not new
+[DETAILS] 
+Listening: YouTube comments: read; Reddit: read; Instagram: skipped; Trends and news: read.
+YouTube comments: from the 14 Nov 2026 listening study (39 videos)
+Reddit: from the same study (12 feeds)
+Instagram: skipped (Apify is paid; not asked in this example)
+Trends and news: Google Trends and Google News, 14 Nov 2026
+Sources
+NukeIt topic finder research (report 04), Listening study: 4,008 viewer comments on 39 Tamil YouTube videos, plus Reddit and Google News; the 25 themes Tamil viewers want explained, 14 Nov 2026. File in our repo: topic_finder research, 04_listening.md
+YouTube, Biznez Stories, '1 பவுன் வித்தா, ஓனருக்கு உண்மையான லாபம் எவ்வளவு?': 22 lakh views, 11.5x the median of the channel's 20 nearest uploads (counted 11 Nov 2026), 11 Nov 2026. youtube.com
+Trend timing study (research report 03), Trend timing study: 223 random India Wikipedia spikes, Apr to Oct 2026; on later months, the day-2 share put a lasting trend above a fading one about 84 times in 100, 14 Nov 2026. File in our repo: model/weights.json (timing)
+NukeIt topic finder, views model, NukeIt topic model v1.2: back-test on 845 Tamil long videos from 28 channels; picks the better of two ideas 53 times in 100 on business channels (a coin gets 50); our usual long video 15,000 views and usual Short 45,000 views, 14 Nov 2026. File in our repo: model/weights.json
+youtube_supply.py, YouTube search 'gold jewellery wastage tamil': 22 Tamil long videos (median 14,526 views); this year 23 (median 30,038; 3 over 1 lakh), 14 Nov 2026. youtube.com
+Google News RSS, Tamil news search for gold (தங்கம்), last 7 days: gold fell below ₹13,000 a gram on 12 to 13 Nov, 14 Nov 2026. Google News link
+Bureau of Indian Standards, Hallmarking rules for gold jewellery (primary source for the parts of a jewellery bill), to read during research, 14 Nov 2026. bis.gov.in
+CBIC GST portal, GST rates on gold and on making charges (primary source), to read during research, 14 Nov 2026. cbic-gst.gov.in
+YouTube, ET Tamil, Airtel's new calls-only recharge plans: 18,000 views, 2.8x the channel's usual (counted 11 Nov 2026), 11 Nov 2026. youtube.com
+BSE India, Company filings: quarterly results of listed companies (Bharti Airtel's revenue per user, Sun TV Network), to read during research, 14 Nov 2026. bseindia.com
+YouTube, Boss Wallah (Tamil), 'Amazon Flipkart Sale, Don't Buy Before Watching! 10 Shopping Mistakes': 2.45 lakh views, 7.2x the channel's usual (counted 11 Nov 2026), 11 Nov 2026. youtube.com
+YouTube, Madan Gowri, 'Real or Fake? Amazon Flipkart Great Online Sale': 15 lakh views, 2.4x the channel's usual (counted 11 Nov 2026), 11 Nov 2026. youtube.com
+NukeIt topic finder research (report 03), Scheduled pegs, 14 Nov 2026 to 14 Feb 2027: Black Friday on 27 Nov 2026 by calendar maths; Indian e-commerce joining is estimated, 14 Nov 2026. File in our repo: topic_finder research, 03_trend_timing.md
+YouTube, Madurai Veeran Money Coach, 'JIO IPO, apply seyyalaama?': 2.6 lakh views, 2.6x the channel's usual (counted 11 Nov 2026), 11 Nov 2026. youtube.com
+Outlook India, IPL 2027 mini-auction date and venue: Goa, 16 Dec 2026 (citing Cricinfo), 26 Oct 2026. outlookindia.com
+Google Trends RSS, Google Trends daily trending searches, Tamil Nadu, 14 Nov 2026. trends.google.com
+SEBI, Offer documents filed for public issues (a draft prospectus is the primary source for any IPO numbers), 14 Nov 2026. sebi.gov.in
+EVIDENCE means a number from data with a source. JUDGMENT means our reading. "Still wanted" means interest on publish day is at least a tenth of the trend's peak. Confidence is High, Medium or Low, never sure. Views are a range, not a promise.
+

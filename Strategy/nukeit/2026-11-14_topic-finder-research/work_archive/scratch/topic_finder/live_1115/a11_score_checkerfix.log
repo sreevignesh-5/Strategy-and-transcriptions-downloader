@@ -1,0 +1,22 @@
+wrote <repo>\channels\nukeit\research\topic_finder\2026-11-15\scored.json
+prediction log: <repo>\channels\nukeit\research\topic_finder\prediction_log.csv (20 rows)
+model v1.2; 10 checked; page: 3 long, 1 Shorts, 6 also checked
+  T6   GO   : Why Your Loan Rate Rises Fast but Your FD Rate Rises Slow |  | long | P 62 | demand 1 | views 3,100 to 1.2 lakh
+  T4   MAYBE at Step 2 Gates: TASMAC Is NOT Just a Liquor Shop. It's a ₹50,845 Crore Tax M | long | P 71 | demand 2 | views 3,900 to 79,000
+        why: we have not read a primary source for its numbers yet (a filing, regulator or official page); we read it before we call it GO
+  T1   MAYBE at Step 2 Gates: Your Water Can Is NOT Just Water. Who Earns From Chennai's T | long | P 69 | demand 2 | views 3,900 to 81,000
+        why: we have not read a primary source for its numbers yet (a filing, regulator or official page); we read it before we call it GO
+  T3   MAYBE at Step 2 Gates: Oil Costs More Because of a War. Who Takes Your ₹100 of Petr | long | P 68 | demand 2 | views 3,100 to 1.4 lakh
+        why: we have not read a primary source for its numbers yet (a filing, regulator or official page); we read it before we call it GO
+  T5   MAYBE at Step 5 Demand proof: Who Earns From Your Sabarimala Season? Not Only the Temple | | long | P 67 | demand 0 | views 3,700 to 1 lakh
+        why: no proof viewers ask for it
+  T2   MAYBE at Step 2 Gates: Rice Went Up Again. So Who Is Holding Your Rice? | In Tamil | long | P 66 | demand 2 | views 3,300 to 1 lakh
+        why: we have not read a primary source for its numbers yet (a filing, regulator or official page); we read it before we call it GO
+  T8   MAYBE at Step 4 Saturation: Surf Excel ₹235 to ₹245. Why Brands Raise Prices in Small St | short | P 60 | demand 2 | views 15,000 to 3.2 lakh
+        why: Tamil YouTube supply not checked
+  T7   DROP  at Step 1 Fit: Black Friday Is Here. Why Does a Crossed-Out Price Make You  | short | P 56 | demand 1 | views 15,000 to 3.2 lakh
+        why: topic filter 'new angle' is no (Our 3 Nov Short and Price Anchor Shorts did this)
+  T10  DROP  at Step 1 Fit: Ramayana Broke Records. So Who Really Earns From Your Ticket | short | P 55 | demand 1 | views 15,000 to 3.2 lakh
+        why: topic filter 'rupee or data shock' is no (Only tracker box-office figures)
+  T9   DROP  at Step 1 Fit: GTA 6 Is Out on 19 Nov. Who Gets Your ₹5,999? | In Tamil | short | P 51 | demand 1 | views 15,000 to 3.2 lakh
+        why: topic filter 'new angle' is no (Our GTA video already did the pricing triggers)

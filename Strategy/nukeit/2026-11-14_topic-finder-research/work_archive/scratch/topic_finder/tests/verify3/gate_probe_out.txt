@@ -1,0 +1,15 @@
+bare domain            unread=True
+bare domain slash      unread=True
+query only             unread=False
+path                   unread=False
+read false             unread=True
+title to read          unread=True
+title Not Found caps   unread=True
+file + bare url        unread=False
+no url (file only)     unread=False
+missing                unread=True
+base {'T4': ('GO', None), 'T3': ('GO', None), 'T1': ('GO', None), 'T2': ('GO', None), 'T6': ('MAYBE', 4), 'T7': ('MAYBE', 4), 'T5': ('MAYBE', 4), 'T9': ('DROP', 1), 'T8': ('DROP', 2), 'T10': ('DROP', 1)}
+T3 bare primary ('MAYBE', 2)
+T2 one of two unread ('GO', None)
+T2 both unread ('MAYBE', 2)
+validate missing id: []

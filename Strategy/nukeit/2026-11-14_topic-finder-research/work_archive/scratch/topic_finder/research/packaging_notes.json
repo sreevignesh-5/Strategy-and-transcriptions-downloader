@@ -1,0 +1,280 @@
+{
+ "agent": "5 of 5 (packaging: Code + Chat skill design)",
+ "started": "2026-11-14",
+ "read": [
+  "repo nukeit-research SKILL.md (frontmatter name+long description; HARD RULES; mode A Topic Finder 60-90 min; refs list; 'Without the repo' snapshot pattern)",
+  "skills_registry.json: zip_name, brain, kit, channels[] each with research+script keys; no field for extra skills",
+  "build_zip.py: SKILLS = brain + each channel research,script; per-skill claude_ai_upload/<name>.zip with folder name at zip root; fixed date_time 2026-11-05",
+  "build_snapshots.py: loops channels, requires research+script folders; recipe nukeit_memory writes channel_memory_snapshot.md; copies brain into both skills",
+  "tools/new_channel_skills.py: appends registry entry with fixed keys",
+  "NEW_CHANNEL_PIPELINE.md 12 steps; house rules",
+  "deliverables/channel_skills_master_README.md says 'The 9 skills' table -> needs a 10th row",
+  "topic_engine.md sections 1-10",
+  "reports 01,02,03 from agents 1-3: 03 rules (points rule, lookup table, free signals: Trends RSS IN/IN-TN, Google News RSS, Wikimedia pageviews 8-10/min then 429, yt-dlp search, Reddit RSS 10s gap, GDELT 429); 02 drivers D1-D12, saturation_check.py verdicts",
+  "inputs/longform_exact_2026-11-11.csv = public yt-dlp data (id, upload_date, views, likes, comments, topic_type...), NOT a Studio export",
+  "Automations/BACKLOG.md: #7 trend scan pillar-only rules (No topic for today; up to 10; auto-reject list); free stack uses YouTube Data API key because scraping blocked twice (PROJECT_HISTORY item 25: IpBlocked, 429 after 3 videos, GitHub servers bot-checked)",
+  "memory: deliverable prefs (we/our, very short, 10-year-old English, no dashes/emojis/icons, every number sourced, NOW vs TIMELESS labelled, render desktop+phone); strategist role (trend scan may return 'No topic for today'); repo-folders (Strategy/Operations/Automations, owner-proof, repo_context.py)",
+  "make_brief.py conventions: stdout reconfigure utf-8, clean() strips dashes, prefers-color-scheme dark, print CSS, Playwright PDF then node fallback then 'print to PDF' message",
+  "Strategy/nukeit/2026-11-11_growth-strategy/data/nukeit_diagnosis/longform_exact_2026-11-11.csv and shorts_timeline_2026-11-11.csv exist in repo -> snapshot recipe source (glob newest)"
+ ],
+ "web": [
+  {
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview",
+   "date_read": "2026-11-14",
+   "facts": [
+    "name max 64 chars, lowercase letters numbers hyphens, no XML tags, no reserved words anthropic/claude",
+    "description non-empty max 1024 chars no XML tags, must say what + when",
+    "L1 metadata ~100 tokens/skill always; L2 SKILL.md body under 5k tokens when triggered; L3 resources none until accessed, scripts output only",
+    "claude.ai custom skills: upload zip; Pro, Max, Ultra, Team, Enterprise with code execution enabled",
+    "custom skills do not sync across surfaces",
+    "claude.ai varying network access (full/partial/none per user/admin settings)",
+    "API: no network, no runtime package install",
+    "Claude Code: full network; ~/.claude/skills or .claude/skills"
+   ]
+  },
+  {
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices",
+   "date_read": "2026-11-14",
+   "facts": [
+    "SKILL.md body under 500 lines",
+    "references one level deep from SKILL.md",
+    "TOC for reference files >100 lines",
+    "description third person, what + when",
+    "forward slashes only",
+    "scripts: solve don't defer, document constants",
+    "claude.ai can install packages from npm and PyPI and pull from GitHub (package dependencies section)",
+    "at least 3 evals; test Haiku/Sonnet/Opus",
+    "plan-validate-execute pattern"
+   ]
+  },
+  {
+   "url": "https://code.claude.com/docs/en/skills",
+   "date_read": "2026-11-14",
+   "facts": [
+    "Claude Code accepts many fields (when_to_use, argument-hint, disable-model-invocation, allowed-tools, model, effort, context, paths...)",
+    "claude.ai upload / Skills API / package_skill.py accept ONLY name, description, license, compatibility, metadata, allowed-tools; any other key = hard error 'Unexpected key(s) in SKILL.md frontmatter'",
+    "compatibility string up to 500 chars",
+    "description+when_to_use capped at 1,536 chars in Claude Code listing; listing budget 1% of context window; least-used skills' descriptions dropped first",
+    "${CLAUDE_SKILL_DIR} substitution; !`cmd` dynamic injection is Claude Code only, not in claude.ai chat or API, and not run for skills synced from claude.ai",
+    "claude.ai account skills sync down into ~/.claude/skills/synced/ (download only); local skill with same name wins /name; synced one is /anthropic-skills:name",
+    "compaction keeps first 5,000 tokens of each invoked skill, 25,000 combined: put key rules at top",
+    "skill body stays in context across turns; not re-read",
+    "live reload of skill dirs"
+   ]
+  },
+  {
+   "url": "https://support.claude.com/en/articles/12512198-creating-custom-skills",
+   "date_read": "2026-11-14",
+   "facts": [
+    "zip must contain the skill folder as its root, folder name = skill name; files directly at zip root = wrong",
+    "name 64 max; description '200 characters maximum' (conflicts with 1,024 in platform docs and spec)",
+    "mentions optional 'dependencies' field (but Claude Code docs: uploads reject keys other than 6 spec keys) -> do not use",
+    "Free, Pro, Max, Ultra, Team, Enterprise; code execution must be on",
+    "Claude can install PyPI/npm packages when loading skills (claude.ai)",
+    "updated 'over 2 weeks ago'"
+   ]
+  },
+  {
+   "url": "https://support.claude.com/en/articles/12512180-using-skills-in-claude",
+   "date_read": "2026-11-14",
+   "facts": [
+    "Upload: Customize > Skills > + > + Create skill > Upload a skill > ZIP",
+    "personal by default; Team/Enterprise can share or publish to org",
+    "code execution required: Settings > Capabilities (individual); org settings (Enterprise owner)",
+    "common failure: ZIP exceeds size limits (no number)",
+    "updated this week"
+   ]
+  },
+  {
+   "url": "https://agentskills.io/specification",
+   "date_read": "2026-11-14",
+   "facts": [
+    "name 1-64, a-z0-9 hyphen, no leading/trailing/double hyphen, must match parent dir",
+    "description 1-1024",
+    "compatibility 1-500",
+    "metadata string->string map",
+    "allowed-tools experimental",
+    "dirs scripts/ references/ assets/",
+    "SKILL.md <500 lines, <5000 tokens recommended",
+    "validator: skills-ref validate"
+   ]
+  },
+  {
+   "url": "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude",
+   "date_read": "2026-11-14",
+   "facts": [
+    "creates xlsx pptx docx pdf; plain text csv md html; PNG charts",
+    "network egress options: off (pre-installed only), package managers only (DEFAULT), package managers + specific domains allowlist, all domains",
+    "Team/Enterprise owners: Organization settings > Capabilities; Free/Pro/Max/Ultra users toggle 'Allow network egress' in Settings",
+    "package-manager allowlist: github.com, npm, pypi.org/files.pythonhosted.org, crates, ubuntu, yarn, api.anthropic.com",
+    "30MB per file up/down; files available for download throughout the conversation",
+    "updated over a week ago"
+   ]
+  },
+  {
+   "url": "https://support.claude.com/en/articles/10684626-enabling-and-using-web-search",
+   "date_read": "2026-11-14",
+   "facts": [
+    "web search: '+' > Web search; Team/Enterprise owner enables in Organization settings > Capabilities",
+    "web fetch of given URLs supported",
+    "search and fetch count toward usage limits",
+    "new Claude experience: no toggle, Claude searches when it helps"
+   ]
+  },
+  {
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool",
+   "date_read": "2026-11-14",
+   "facts": [
+    "API container: Python 3.11, Linux x86_64, 5 GiB RAM, 5 GiB disk, 1 CPU, no internet",
+    "pre-installed: pandas numpy scipy scikit-learn statsmodels matplotlib seaborn pyarrow openpyxl pillow python-pptx python-docx pypdf pdfplumber reportlab pdfkit img2pdf sympy tqdm dateutil pytz joblib; cli unzip rg sqlite",
+    "NOT listed: requests, feedparser, yt-dlp, playwright -> scripts must use urllib/xml.etree only",
+    "claude.ai sandbox not fully documented; assume similar (INFERENCE)"
+   ]
+  },
+  {
+   "url": "https://support.google.com/youtube/answer/9717005?hl=en",
+   "date_read": "2026-11-14",
+   "facts": [
+    "Advanced Mode: YouTube Studio > Insights (renamed from Analytics) > Advanced Mode or See more",
+    "breakdowns: content, traffic source, geography; date; filters incl subscription status",
+    "'Export current view' then choose file format (formats not listed on page)",
+    "'Downloaded reports are limited to 500 rows'; Reporting API for more",
+    "Add comparison"
+   ]
+  },
+  {
+   "url": "https://support.google.com/youtube/answer/7628154?hl=en",
+   "date_read": "2026-11-14",
+   "facts": [
+    "CTR = how often viewers watched after a registered impression on YouTube; external sites and end screens not counted",
+    "half of channels/videos 2% to 10% CTR",
+    "traffic source mix changes CTR; compare long term"
+   ]
+  },
+  {
+   "url": "https://support.google.com/youtube/answer/12220281?hl=en",
+   "date_read": "2026-11-14",
+   "facts": [
+    "metrics: Views, Views (Co-viewed), Unique reach, Engaged views (past initial seconds, no loops), Impressions, Impressions CTR, Average view duration (among those who stayed), Average percentage viewed (among those who stayed), Watch time (hours), Subscribers, Stayed to watch (Shorts), Unique viewers",
+    "page says 'Beginning November 2026, YouTube public view counts on video watch pages incorporate co-views' (third-party sources say co-views private; conflict)"
+   ]
+  },
+  {
+   "url": "https://blog.youtube/inside-youtube/engaged-views-youtube-explained/",
+   "date_read": "2026-11-14",
+   "facts": [
+    "post Aug 19, 2026: from Aug 24, 2026 views counted from first frame for all formats; old view = engaged view",
+    "-> public view counts before/after 24 Aug 2026 not comparable for long-form; Shorts first-frame since Mar 2025 (third-party)"
+   ]
+  },
+  {
+   "url": "https://developers.google.com/youtube/analytics/metrics",
+   "date_read": "2026-11-14 (search snippet)",
+   "facts": [
+    "averageViewDuration seconds; averageViewPercentage; exclude looping clips since 13 Dec 2021"
+   ]
+  },
+  {
+   "url": "https://support.google.com/youtube/answer/9314355?hl=en",
+   "date_read": "2026-11-14",
+   "facts": [
+    "traffic sources: Browse features, Channel pages, Campaign cards, End screens, Shorts, Notifications, Other YouTube features, Playlists, Remixed video, Sound pages, Suggested videos, Video cards, YouTube advertising, YouTube search, Product pages, External, Direct or unknown"
+   ]
+  },
+  {
+   "url": "https://www.freecodecamp.org/news/extract-youtube-analytics-data-and-analyze-in-python/",
+   "date_read": "2026-11-14",
+   "facts": [
+    "(third party, 26 Mar 2025) Advanced mode download: open in Google Sheets or download CSV; CSV zip has Chart data.csv, Table data.csv, Totals.csv",
+    "Table data columns: Content, Video title, Video publish time, Duration, Views, Watch time (hours), Subscribers, Average view duration, Impressions, Impressions click-through rate (%)"
+   ]
+  },
+  {
+   "url": "https://developers.google.com/youtube/v3/determine_quota_cost",
+   "date_read": "2026-11-14",
+   "facts": [
+    "default: 100 search.list calls/day (own bucket), 100 videos.insert, 10,000 units/day for other endpoints",
+    "videos.list, channels.list, playlistItems.list, commentThreads.list = 1 unit each"
+   ]
+  },
+  {
+   "url": "https://claude.com/docs/skills/how-to",
+   "date_read": "2026-11-14",
+   "facts": [
+    "name must match directory; description up to 1,024 (spec)",
+    "scripts: use ${CLAUDE_SKILL_DIR}/scripts/x.py; Claude Code and Cowork replace it; in claude.ai chat the whole folder is copied into the sandbox so keep paths readable relative to SKILL.md",
+    "zip: skill dir as top level; Claude looks for <skill-name>/SKILL.md; check with unzip -l",
+    "validate: skills-ref validate ./my-skill; claude plugin validate",
+    "Customize > Skills to turn on",
+    "no API keys/credentials in skills; for live data from a service use a connector (skill alone can't reach service)",
+    "skill-creator evals: chat one at a time; Code/Cowork baseline+parallel",
+    "Team/Enterprise: Share and Publish to org"
+   ]
+  },
+  {
+   "url": "https://raw.githubusercontent.com/anthropics/skills/main/skills/skill-creator/scripts/quick_validate.py",
+   "date_read": "2026-11-14",
+   "facts": [
+    "allowed keys: name, description, license, allowed-tools, metadata, compatibility",
+    "name lowercase/digits/hyphens, no lead/trail/double hyphen, <=64",
+    "description no < or >, <=1024",
+    "compatibility <=500"
+   ]
+  },
+  {
+   "url": "https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them",
+   "date_read": "2026-11-14",
+   "facts": [
+    "artifacts on Free..Enterprise and Claude Code",
+    "single-page websites; start private",
+    "legacy artifacts can't be newly created after Sep 16, 2026"
+   ]
+  },
+  {
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-fetch-tool",
+   "date_read": "2026-11-14",
+   "facts": [
+    "web fetch only URLs that appeared in user messages, client tool results, or prior web search/fetch results; NOT URLs only in system prompt or Claude's own output; code execution results are not an allowed source",
+    "content types: only text, HTML, PDF; URL max 250 chars; no JS-rendered sites",
+    "-> Chat mode cannot reliably fetch constructed Wikimedia/Trends URLs; workaround: user pastes a prepared links line, or enable network egress domains"
+   ]
+  },
+  {
+   "url": "https://platform.claude.com/docs/en/build-with-claude/skills-guide",
+   "date_read": "2026-11-14",
+   "facts": [
+    "API upload under 30 MB uncompressed; up to 20 skills per request; SKILL.md at upload root or top of one enclosing folder; mounted at /skills/{skill-name}/; description max 1,024"
+   ]
+  },
+  {
+   "url": "https://foundation.wikimedia.org/wiki/Policy:Wikimedia_Foundation_User-Agent_Policy",
+   "date_read": "2026-11-14",
+   "facts": [
+    "UA: <client>/<version> (<contact>) <library>/<version>; contact = email, website or wiki user",
+    "no UA or generic UA -> HTTP 403 on wikis; scripts without contact may be blocked without notice",
+    "no numeric rate limits on that page (see API Usage Guidelines)",
+    "last edited 27 Mar 2026"
+   ]
+  },
+  {
+   "url": "https://pairlist2.pair.net/pipermail/reportlab-users/2025-April/012355.html",
+   "date_read": "2026-11-14 (search snippet)",
+   "facts": [
+    "ReportLab 4.4.0 (Apr 2025): experimental support for RTL, shaping, South Asian scripts; older reportlab renders Indic conjuncts wrongly; sandbox reportlab version unknown -> HTML first, PDF via browser print for Tamil script"
+   ]
+  }
+ ],
+ "todo": [],
+ "finding_existing_repo": [
+  "kallaway-research description 1,284 chars and kallaway-script 1,116 chars exceed the 1,024 spec limit -> claude.ai/API upload likely rejected; epaphra-research 1,023 at edge; build tools have no frontmatter validation"
+ ],
+ "tests": [
+  "stdlib_probe.py: urllib+xml.etree read Trends RSS IN-TN (200, 10 items), Wikimedia pageviews (200), Google News RSS ta (200, 100 items) on 14 Nov 2026 -> collectors need no third-party packages",
+  "inspect_zip.py: existing claude_ai_upload zips: folder at top, forward slashes, 100-708 KB, one SKILL.md each",
+  "validate_skill_prototype.py on 9 repo skills: kallaway-research (1,284) and kallaway-script (1,116) FAIL description > 1,024; all others OK; all >200 chars; make_brief.py imports playwright, make_script_pdf.py imports reportlab",
+  "ast.parse(feature_version=(3,11)) does NOT catch PEP 701 nested-quote f-strings; fstring311_check.py tokenizer check does; repo nukeit scripts + skill_kit clean",
+  "env_check_prototype.py: from repo and outside -> MODE=CODE_LIVE on Windows; CLAUDECODE=1 env var observed in Claude Code shells (use as Code signal)",
+  "fm_final.py: single-line description 876 chars, compatibility 246, parses with yaml.safe_load, no dashes, no angle brackets"
+ ],
+ "status": "all reading done; final frontmatter verified (fm_final.py: description 876, compatibility 246); writing final report"
+}

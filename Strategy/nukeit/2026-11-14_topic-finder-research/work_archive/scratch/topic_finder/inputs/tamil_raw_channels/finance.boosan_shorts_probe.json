@@ -1,0 +1,39 @@
+{
+ "handle": "finance.boosan",
+ "n_shorts_listed": 200,
+ "probes": [
+  {
+   "id": "wyxKMarfv6E",
+   "title": "Zero LTCG Tax - SEBI Proposal",
+   "upload_date": "20261103",
+   "timestamp": 1793707809,
+   "duration": 79,
+   "view_count": 109459,
+   "like_count": 1662,
+   "comment_count": 54,
+   "index": 0
+  },
+  {
+   "id": "zge3WhJT_fQ",
+   "title": "6 questions reveals if you’re spending above your means",
+   "upload_date": "20260722",
+   "timestamp": 1784723099,
+   "duration": 118,
+   "view_count": 23315,
+   "like_count": 946,
+   "comment_count": 48,
+   "index": 9
+  },
+  {
+   "id": "MEwpgWxHt4c",
+   "title": "4 Money Milestones You Must Know",
+   "upload_date": "20260112",
+   "timestamp": 1768214012,
+   "duration": 104,
+   "view_count": 233996,
+   "like_count": 7680,
+   "comment_count": 108,
+   "index": 29
+  }
+ ]
+}

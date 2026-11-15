@@ -1,0 +1,75 @@
+<repo>\.claude\skills\nukeit-topic-finder\SKILL.md:121:[Omitted long matching line]
+<repo>\.claude\skills\nukeit-topic-finder\model\weights.json:1792:  "procedure": "once per new scorer (a new Claude model or rubric wording): score the 45 anchor titles blind; per driver, offset = mean(new scores) - mean(consensus); pass scorer_offsets to predict(), which subtracts them",
+<repo>\.claude\skills\nukeit-topic-finder\scripts\calibrate_scorer.py:16:       writes scorer_offsets.json (default: the topic_finder folder in the repo, or the output folder)
+<repo>\.claude\skills\nukeit-topic-finder\scripts\calibrate_scorer.py:17:  4. python score_topics.py --scorer-offsets <that file>
+<repo>\.claude\skills\nukeit-topic-finder\scripts\calibrate_scorer.py:70:    ap.add_argument("--out", help="where to write scorer_offsets.json")
+<repo>\.claude\skills\nukeit-topic-finder\scripts\calibrate_scorer.py:102:           "note": "subtracted from Claude's driver scores by score_topics.py --scorer-offsets; redo for a new Claude model"}
+<repo>\.claude\skills\nukeit-topic-finder\scripts\calibrate_scorer.py:103:    target = Path(a.out) if a.out else tc.Paths(out_dir=a.out_dir).base / "scorer_offsets.json"
+<repo>\.claude\skills\nukeit-topic-finder\scripts\calibrate_scorer.py:109:    print(f"Use it: score_topics.py --scorer-offsets {target}")
+<repo>\.claude\skills\nukeit-topic-finder\assets\prediction_log_template.csv:1:[Omitted long matching line]
+<repo>\.claude\skills\nukeit-topic-finder\references\model_card.md:35:[Omitted long matching line]
+<repo>\.claude\skills\nukeit-topic-finder\references\model_card.md:36:[Omitted long matching line]
+<repo>\.claude\skills\nukeit-topic-finder\references\model_card.md:37:- **JUDGMENT, the bands:** the 55 and 40 bands sit on the blind labellers' scale. They hold for Claude's scores only with blind driver scores and scorer offsets for that Claude model. Without offsets, `score_topics.py` prints a note and the Step 7 label says the bands are rough. For another Claude model, run `calibrate_scorer.py` first, or P sorts that day's ideas against each other and nothing more.
+<repo>\.claude\skills\nukeit-topic-finder\references\model_card.md:78:- Every scored topic is logged before publishing (`prediction_log.csv`): S2's score, centred score and leans-low flag; P, Claude's raw P (`p_score_raw`), the scorer offsets used (as JSON, so `retrain.py` puts each row on the same scale), P's centred score and top-fifth flag; the timing chance; the verdict; the range.
+<repo>\.claude\skills\nukeit-topic-finder\references\model_card.md:90:| skill fix 2 | 15 Nov 2026 | Weights unchanged. Code: small or near-normal curves are not read with the timing tables; a curve that peaked before the news is held; OPEN GAP needs both searches; Step 7 bands marked rough without calibration; scorer offsets for Claude Opus 5.5; offsets logged as JSON and used by the retrain |
+<repo>\.claude\skills\nukeit-topic-finder\scripts\make_page.py:140:    if t.get("scorer_offsets_used"):
+<repo>\.claude\skills\nukeit-topic-finder\scripts\make_page.py:352:                else "File in our repo: " + clean(where))
+<repo>\.claude\skills\nukeit-topic-finder\scripts\retrain.py:386:    """The scorer offsets logged with a pick (score_topics.py writes them as JSON). Returns (offsets or None, note).
+<repo>\.claude\skills\nukeit-topic-finder\scripts\retrain.py:388:    cell = (r.get("scorer_offsets") or "").strip()
+<repo>\.claude\skills\nukeit-topic-finder\scripts\retrain.py:396:        return None, "its scorer_offsets cell is not valid JSON, so its raw scores are used"
+<repo>\.claude\skills\nukeit-topic-finder\scripts\retrain.py:398:        return None, "its scorer_offsets cell is not a D1 to D12 offset table, so its raw scores are used"
+<repo>\.claude\skills\nukeit-topic-finder\scripts\retrain.py:487:            x = tm.build_features(cand, weights, offs)   # same scale as at pick time (scorer offsets applied)
+<repo>\.claude\skills\nukeit-topic-finder\scripts\score_topics.py:5:                         [--usual-long N] [--usual-short N] [--run-date YYYY-MM-DD] [--scorer-offsets FILE]
+<repo>\.claude\skills\nukeit-topic-finder\scripts\score_topics.py:9:  --scorer-offsets  scorer_offsets.json from calibrate_scorer.py: subtracted from Claude's driver scores before P
+<repo>\.claude\skills\nukeit-topic-finder\scripts\score_topics.py:43:                  "followup_note", "p_score_raw", "scorer_offsets"])
+<repo>\.claude\skills\nukeit-topic-finder\scripts\score_topics.py:67:    """The scorer offsets as compact JSON for the log (retrain.py applies the same offsets to each row)."""
+<repo>\.claude\skills\nukeit-topic-finder\scripts\score_topics.py:111:             "scorer_offsets": offsets_cell(scored.get("scorer_offsets")) if t.get("scorer_offsets_used") else ""}
+<repo>\.claude\skills\nukeit-topic-finder\scripts\score_topics.py:157:    """scorer_offsets.json from calibrate_scorer.py ({"offsets": {"D1": 0.1, ...}} or a plain dict). Returns
+<repo>\.claude\skills\nukeit-topic-finder\scripts\score_topics.py:162:        return None, [f"no scorer offsets file at {path}"]
+<repo>\.claude\skills\nukeit-topic-finder\scripts\score_topics.py:182:    ap.add_argument("--scorer-offsets")
+<repo>\.claude\skills\nukeit-topic-finder\scripts\score_topics.py:211:    if a.scorer_offsets:
+<repo>\.claude\skills\nukeit-topic-finder\scripts\score_topics.py:212:        offsets, oprobs = load_offsets(a.scorer_offsets)
+<repo>\.claude\skills\nukeit-topic-finder\scripts\score_topics.py:217:        print("note: no --scorer-offsets, so P is on Claude's own scale and the Step 7 bands (55, 40) are rough "
+<repo>\.claude\skills\nukeit-topic-finder\scripts\score_topics.py:239:    scored = tm.run(doc, weights, usual_long=a.usual_long, usual_short=a.usual_short, scorer_offsets=offsets)
+<repo>\.claude\skills\nukeit-topic-finder\references\retrain_guide.md:50:2. **Features:** the same 38 (D1 to D12, the 7 flags, pillar, route, veins, 3 gate flags), rebuilt from the pick-time scores in the log. If a row was scored with scorer offsets, the log keeps them as JSON in `scorer_offsets` and the retrain applies the same offsets to that row, so every row sits on one scale (review round 2). An old row that says only "yes" is read on Claude's raw scale, and the report says so.
+<repo>\.claude\skills\nukeit-topic-finder\scripts\selftest.py:17:              host, Instagram capped plan, Tamil supply filters, snapshot date, Chat log import, scorer offsets
+<repo>\.claude\skills\nukeit-topic-finder\scripts\selftest.py:632:                              "--no-log", "--scorer-offsets", str(offf)])
+<repo>\.claude\skills\nukeit-topic-finder\scripts\selftest.py:635:    check("calibration: score_topics.py --scorer-offsets lowers P by the offsets and records the raw score",
+<repo>\.claude\skills\nukeit-topic-finder\scripts\selftest.py:636:          rc == 0 and t1["scorer_offsets_used"] and abs((t1["p_score_raw"] - t1["p_score"]) - 10.0) < 1e-6, txt[-200:])
+<repo>\.claude\skills\nukeit-topic-finder\scripts\selftest.py:655:    check("score (round 2): without scorer offsets the Step 7 label says the bands are rough",
+<repo>\.claude\skills\nukeit-topic-finder\scripts\selftest.py:679:    back, note = rt.row_offsets({"scorer_offsets": cell})
+<repo>\.claude\skills\nukeit-topic-finder\scripts\selftest.py:680:    old, onote = rt.row_offsets({"scorer_offsets": "yes"})
+<repo>\.claude\skills\nukeit-topic-finder\scripts\selftest.py:681:    check("log (round 2): the prediction log stores the scorer offsets as JSON and retrain.py reads them back",
+<repo>\.claude\skills\nukeit-topic-finder\references\scoring_rubric.md:148:- **Bands used:** 55 or more passes; 40 to 54 is weak; under 40 drops. (Report 02 also names 70+ "strong"; it is not used.) JUDGMENT (review round 2): the bands sit on the blind labellers' scale, so they hold for Claude's scores only when the drivers are scored blind first (SKILL.md A10) and `score_topics.py --scorer-offsets` uses the offsets for that Claude model. Without offsets the code prints a note and the Step 7 label says the bands are rough.
+<repo>\.claude\skills\nukeit-topic-finder\references\scoring_rubric.md:150:- **Caveat (review round 1):** that result came from blind scores of titles alone. Claude scoring its own researched ideas scores higher (in the first live run, 8 of 10 ideas landed in P's "top fifth"). So: score the drivers blind first (SKILL.md A10), use scorer offsets when a calibration exists (`calibrate_scorer.py`, `score_topics.py --scorer-offsets`), and the page calls P "a rough guide" and never shows a "top fifth" flag.
+<repo>\.claude\skills\nukeit-topic-finder\scripts\tf_model.py:37:                   are on the blind labellers' scale: they hold for Claude's scores only with scorer offsets
+<repo>\.claude\skills\nukeit-topic-finder\scripts\tf_model.py:182:def check_call(fmt, usual, scorer_offsets):
+<repo>\.claude\skills\nukeit-topic-finder\scripts\tf_model.py:188:    if scorer_offsets is not None:
+<repo>\.claude\skills\nukeit-topic-finder\scripts\tf_model.py:189:        if not isinstance(scorer_offsets, dict):
+<repo>\.claude\skills\nukeit-topic-finder\scripts\tf_model.py:190:            errs.append("scorer_offsets must be a dict like {'D6': 0.1}")
+<repo>\.claude\skills\nukeit-topic-finder\scripts\tf_model.py:192:            for k, v in scorer_offsets.items():
+<repo>\.claude\skills\nukeit-topic-finder\scripts\tf_model.py:194:                    errs.append(f"scorer_offsets: {k!r} must be D1 to D12 with a number between -1 and 1 (got {v!r})")
+<repo>\.claude\skills\nukeit-topic-finder\scripts\tf_model.py:198:def corrected_drivers(c, scorer_offsets=None):
+<repo>\.claude\skills\nukeit-topic-finder\scripts\tf_model.py:199:    off = scorer_offsets or {}
+<repo>\.claude\skills\nukeit-topic-finder\scripts\tf_model.py:203:def gates(c, scorer_offsets=None):
+<repo>\.claude\skills\nukeit-topic-finder\scripts\tf_model.py:205:    dv = corrected_drivers(c, scorer_offsets)
+<repo>\.claude\skills\nukeit-topic-finder\scripts\tf_model.py:212:def build_features(c, weights, scorer_offsets=None):
+<repo>\.claude\skills\nukeit-topic-finder\scripts\tf_model.py:213:    g = gates(c, scorer_offsets)
+<repo>\.claude\skills\nukeit-topic-finder\scripts\tf_model.py:214:    dv = corrected_drivers(c, scorer_offsets)
+<repo>\.claude\skills\nukeit-topic-finder\scripts\tf_model.py:364:            centre=None, widen=None, scorer_offsets=None):
+<repo>\.claude\skills\nukeit-topic-finder\scripts\tf_model.py:366:    errs = check_call(fmt, usual, scorer_offsets) + validate(candidate)
+<repo>\.claude\skills\nukeit-topic-finder\scripts\tf_model.py:373:    g = gates(c, scorer_offsets)
+<repo>\.claude\skills\nukeit-topic-finder\scripts\tf_model.py:390:    x = build_features(c, weights, scorer_offsets)
+<repo>\.claude\skills\nukeit-topic-finder\scripts\tf_model.py:450:                 {"usual": float("nan")}, {"scorer_offsets": {"D13": 0.1}}]
+<repo>\.claude\skills\nukeit-topic-finder\scripts\tf_model.py:1060:    """Step 7 bands. The bands sit on the blind labellers' scale; without scorer offsets the label says they are
+<repo>\.claude\skills\nukeit-topic-finder\scripts\tf_model.py:1100:def evaluate_topic(c, run_date, weights, usual_long=None, usual_short=None, scorer_offsets=None, sources=None):
+<repo>\.claude\skills\nukeit-topic-finder\scripts\tf_model.py:1103:    scorer_offsets (optional, from calibrate_scorer.py): per-driver offsets subtracted from Claude's scores before
+<repo>\.claude\skills\nukeit-topic-finder\scripts\tf_model.py:1119:    if scorer_offsets:
+<repo>\.claude\skills\nukeit-topic-finder\scripts\tf_model.py:1120:        p = prior_score(dict(rc, **corrected_drivers(rc, scorer_offsets)), weights, fmt)
+<repo>\.claude\skills\nukeit-topic-finder\scripts\tf_model.py:1123:    steps.append(score_step(p, calibrated=bool(scorer_offsets)))
+<repo>\.claude\skills\nukeit-topic-finder\scripts\tf_model.py:1126:                    demand_proof=dstep["outlier_strong"], saturation=sstep["verdict"], scorer_offsets=scorer_offsets)
+<repo>\.claude\skills\nukeit-topic-finder\scripts\tf_model.py:1129:                                                     scorer_offsets=scorer_offsets)
+<repo>\.claude\skills\nukeit-topic-finder\scripts\tf_model.py:1142:         "reason": why, "steps": steps, "p_score": p, "p_score_raw": p_raw, "scorer_offsets_used": bool(scorer_offsets),
+<repo>\.claude\skills\nukeit-topic-finder\scripts\tf_model.py:1248:def run(doc, weights, usual_long=None, usual_short=None, scorer_offsets=None):
+<repo>\.claude\skills\nukeit-topic-finder\scripts\tf_model.py:1252:    topics = [evaluate_topic(c, run_date, weights, usual_long, usual_short, scorer_offsets, src) for c in doc["candidates"]]
+<repo>\.claude\skills\nukeit-topic-finder\scripts\tf_model.py:1265:            "scorer_offsets": scorer_offsets or None, "formats": doc.get("formats", "both"),

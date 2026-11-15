@@ -1,0 +1,18 @@
+files scanned 112 over 50 MB []
+== user_folder: 1 hits
+   CLAUDE.md:269: ...'l Windows laptop (user folder `<home>\\`):\n  - `Desktop\\Transcription download'
+== c_users: 7 hits
+   CLAUDE.md:83: ...'ude/projects/<slug>/memory/` (Windows: `C:\\Users\\<you>\\.claude\\projects\\<slug>\\memory\\`).'
+   deliverables/channel_skills_master_2026-11-05.zip!channel_skills_master_2026-11-05/README.md:47: ...'rojects: `~/.claude/skills/` (Windows: `C:\\Users\\<you>\\.claude\\skills\\`);\n   - or for one'
+   deliverables/channel_skills_master_README.md:47: ...'rojects: `~/.claude/skills/` (Windows: `C:\\Users\\<you>\\.claude\\skills\\`);\n   - or for one'
+   docs/MASTER_GUIDE.md:222: ...'ranscribe_skill; cache total 4.4 GB) | `C:\\Users\\<you>\\.cache\\huggingface` (Mac: `~/.cach'
+== appdata: 3 hits
+   CLAUDE.md:274: ...' folders such as Downloads, Desktop or `AppData\\Local\\Temp\\claude`: they hold other pro'
+   docs/MASTER_GUIDE.md:252: ...'- **Never delete Downloads, Desktop or `AppData\\Local\\Temp\\claude` as whole folders.** '
+== home_unix: 2 hits
+   CLAUDE.md:85: ...'sers-Sree-Documents-NukeIt`. On a Mac, `/Users/sree/NukeIt` becomes `-Users-sree-NukeIt`'
+   Strategy/nukeit/2026-11-14_topic-finder-research/research/03_trend_timing.md:25: ...' cycle", KDD (https://www.cs.cornell.edu/home/kleinber/kdd09-quotes.pdf) | **[E]** 90 m'
+== owner: 2 hits
+   CLAUDE.md:215: ...' 11 Nov 2026 it was `https://github.com/<owner>/Strategy-and-transcriptions-downloader`'
+   docs/MASTER_GUIDE.md:15: ...'t?** On 11 Nov 2026: https://github.com/<owner>/Strategy-and-transcriptions-downloader.'
+== emails (distinct):

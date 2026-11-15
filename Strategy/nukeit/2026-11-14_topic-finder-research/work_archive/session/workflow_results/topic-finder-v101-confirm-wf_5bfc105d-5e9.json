@@ -1,0 +1,84 @@
+[
+ {
+  "key": "v2:6fc5216859769263f6f8c06b800655db4890857697a2d5902a125f8d7ce49e78",
+  "agentId": "ab82b9d697b702fcf",
+  "result": {
+   "verdict": "fail",
+   "earlier_issues": [
+    {
+     "issue": "1. False blocks of normal non-deal titles",
+     "status": "fixed",
+     "evidence": "confirm_v101.py: 'How Reels Took Over Tamil Cinema', 'Why Every Shop Now Runs on UPI', 'Why Indians Have Bought More Gold Than Ever', 'How AI Takes Over Your Job', 'Who Now Controls Your Gold Loan Rate?', 'The New Owner of Your Data Is You' all pass. The earlier attack_stage.py SHOULD PASS list: 26 of 27 pass. The one block, 'Zomato Has Acquired Blinkit', is a real deal with no value.stage, and the message asks for stage 'closed'. That is correct behaviour."
+    },
+    {
+     "issue": "2. Loose unlock from any 'closed'/'completed' in Careful",
+     "status": "fixed",
+     "evidence": "The unlock now needs value.stage == 'closed' plus [S#] in Careful. On a deal idea, \"The deal hasn't closed yet [S3]\", 'Expected to be completed by March [S3]' and 'Shops closed on Sundays [S3]' are all blocked, both with stage unset and with 'agreed'. Stage 'closed' with no cite is blocked ('must cite the source'). Stage 'closed' with a cite passes."
+    },
+    {
+     "issue": "3. Missed finished-deal phrasings",
+     "status": "fixed",
+     "evidence": "On a deal idea, all 18 reviewer phrasings are blocked, both with value.stage 'agreed' and with the deal found only through the angle ('agreed to pay'): Is Now Owned by, Acquires, Acquired, Bought ... for Rs 1,600 Crore, Has Taken Control of, Now Has Control of, Now Belongs to, New Owner, Completes A2B Buy, took-over, 'now  owns' (two spaces), vaangitaaru, ippo Murdoch kaila, pudhu owner, Sold to, Now Holds, Now Owns Most of, NOW OWNS. The old attack_stage.py still prints MISS for these only because it edits the title of a gold idea that names no deal, which the redesign skips on purpose. See new issue 1 for the detection gap."
+    },
+    {
+     "issue": "4. Fields not checked (daily_trigger, saturation.why, demand.why, next_peg.name)",
+     "status": "partly fixed",
+     "evidence": "With stage 'agreed', 'now owns' is blocked in timing.daily_trigger, saturation.why, demand.why, drivers.D8.why, curiosity_point, why_it_works, who_profits, fit.why and angle. next_peg.name is checked only when the name itself contains a DEAL_WORDS term: 'Murdoch now owns A2B: deal closes' is blocked, but 'Bodhi Tree now owns A2B' passes. value.careful is never scanned: on an agreed deal, careful 'Bodhi Tree now owns 51% [S3]' passes, and Careful shows on the card face."
+    },
+    {
+     "issue": "5. source_where labels (slash notes, bare www)",
+     "status": "fixed",
+     "evidence": "attack_where.py: 'Tata/Mistry dispute notes', '50/50 split notes', 'price per kg / litre notes', 'data.gov.in notes' and 'to read during research: RBI/SEBI filings' all read 'Note:'. 'www.dtnext.in/news/x' becomes a link to https://www.dtnext.in. Real paths ('references/channel_card.md; ...', 'channels/...json') get 'File in our repo:'. Empty, None and 0 give ''. HTML is escaped."
+    },
+    {
+     "issue": "6. Malformed candidates crashed",
+     "status": "fixed",
+     "evidence": "score_topics.py on bad_int.json (candidates=5) exits 2 with 'candidates must be a list'. On bad_list.json (top-level [1, 2]) it exits 2 with 'must hold one JSON object'. attack_malformed.py: none of the 24 malformed shapes or the 4 non-dict docs crash stage_problems or text_problems."
+    },
+    {
+     "issue": "7. A14 and plain_words section 5 disagreed on reply lines",
+     "status": "fixed",
+     "evidence": "SKILL.md A14 and plain_words.md section 5 now say the same thing: 5 one-sentence lines (about 80 words), then at most one decision line and one log line, with the Chat log line worded once in A14. Eval 11's last expectation matches."
+    },
+    {
+     "issue": "8. No eval case for the stage overclaim",
+     "status": "fixed",
+     "evidence": "evals/evals.json (in the zip too) now has 11 cases. Case 11 is the Tanglish A2B/Bodhi Tree prompt. It expects value.stage 'agreed', no finished-deal words, Careful citing [S#], and exit 2 followed by a rewrite, not a workaround."
+    }
+   ],
+   "new_issues": [
+    {
+     "severity": "medium",
+     "issue": "Deal detection depends on a narrow word list, so the exact claude.ai title still passes with exit 0 on a believable A2B idea where Claude forgot value.stage. DEAL_WORDS has no plain buy or sell verbs ('to buy', 'buys', 'agrees to buy', 'purchase', 'sell to', 'new owners', 'picks up 51%', 'take control'). It misses 'takes over' with a space (only 'takeover' or 'take-over' match). It misses plurals ('deals', 'stakes', 'takeovers'). And value.careful is not read for detection, even when Careful itself says 'Agreed on 12 Nov, not closed yet'.",
+     "evidence": "realistic_slip.py builds this A2B idea: title \"James Murdoch's Firm Now Owns Most of A2B\", peg 'Bodhi Tree to buy most of A2B for $180 million', fit.why 'bought by a global name', D8 'Murdoch now controls A2B', careful 'Agreed on 12 Nov, not closed yet; we check before we publish [S3]', no value.stage. Result: stage_problems = [] and score_topics.py exits 0. confirm_v101.py section (a): pegs 'Bodhi Tree to buy A2B', 'A2B gets new owners', 'Rs 1,600 crore A2B buy', 'Bodhi Tree agrees to buy 51% of A2B', 'Bodhi Tree buys A2B', 'Bodhi Tree takes over A2B', 'Tata Sons to take over Air India', 'Air India and Vistara to combine', 'HDFC Bank and HDFC Ltd become one' and 'A2B founders sell to Bodhi Tree' all let 'Now Owns' through. The 14 Nov real A2B idea is caught only because its angle happens to say 'agreed to pay' and its peg 'majority stake'.",
+     "fix": "Widen detection only where it is safe. Scan timing.peg and value.careful with a broader list: (to|agrees? to|agreed to|will) (buy|acquire|take over|take control); buys; purchase; sells? (to|majority); new owners?; takes? over; picks up \\d+%; (merge|combine|join hands); not closed; closing. Make the plurals (deals?, stakes?, takeovers?) match in DEAL_WORDS. Add realistic_slip.py's idea to selftest as a must-block case."
+    },
+    {
+     "severity": "medium",
+     "issue": "On a known deal (value.stage 'agreed'), close variants of the original overclaim pass: the same claim without 'Now', plus 'Buys', 'Purchased', 'Took Control of', 'Controls' and 'Is Now Under'. Rule 14 promises 'Say the stage, never more', and plain_words 2b says an agreed deal never 'now owns'. The original claude.ai title with 'Now' removed reads the same to a viewer.",
+     "evidence": "confirm_v101.py section (d), stage 'agreed', Careful 'The deal is agreed, not closed ... [S3]'. These pass: 'Murdoch Owns Most of A2B', 'Murdoch Controls A2B', 'Murdoch Took Control of A2B', 'Murdoch Purchased A2B', 'Murdoch Buys A2B', 'Murdoch Snaps Up A2B', 'A2B Is Now Under Murdoch', 'Murdoch Owns A2B Now'. Meanwhile 'Murdoch Has Taken Control of A2B' and 'Murdoch's Firm Acquires A2B' are blocked, which is inconsistent.",
+     "fix": "On a deal idea, add to DONE_STRONG: owns? (most|a majority|\\d+%|the majority) of; controls? <name>; took control; purchased; snaps? up; is now under; owns? .{0,20} now. Add 'buys' to DONE_BROAD next to 'acquires' (headline lines only). Add these to the plain_words 2b Never say column and to the selftest list."
+    },
+    {
+     "severity": "low",
+     "issue": "plain_words.md 2b says the code 'refuses the words in the Never say column above', but the Talks row ('is buying', 'will raise'), the rule rows ('new rule', 'now must') and a bare 'completes' are not checked. With value.stage 'talks', 'Murdoch Is Buying A2B' passes. With 'proposed', 'The New Rule That Ends Cash Gold Buys' and 'Every Jeweller Now Must Show Wastage' pass.",
+     "evidence": "consist.py, run on each quoted phrase in the 2b table: Talks row 'is buying' and 'will raise' NOT CAUGHT; 'completes' NOT CAUGHT ('Completes A2B Buy' is caught only because of the noun); rule row 'new rule' and 'now must' NOT CAUGHT. confirm_v101.py section (d) shows those titles pass with stage talks or proposed. SKILL.md rule 14 also lists only the deal stages, while the code accepts 'proposed' and 'in force'.",
+     "fix": "Either check them by stage (talks: is buying, will buy, will raise; proposed: new rule, now must, from <date> ... must), or change the 2b sentence to say exactly which words the code checks (the agreed-row list, on a deal idea)."
+    },
+    {
+     "severity": "low",
+     "issue": "Ideas that are not deals are still treated as deals when a context line uses 'stake' (ownership share or \"what's at stake\") or 'deal' ('good deal', 'Black Friday deal', 'no big deal'), or says 'sells its brand'. A finished-deal word anywhere else then blocks with exit 2. The message explains the 'not a deal' way out, and setting it clears the block, so this costs one rerun, not a wrong page. Ownership ideas, a core NukeIt pillar, will hit this often.",
+     "evidence": "confirm_v101.py section (b): 8 of 9 normal ideas are blocked, including 'Why Every Shop Now Runs on UPI' with who_profits \"what's at stake is your data\", 'How Amazon Took Over Diwali Shopping' with angle 'Every Black Friday deal', and 'Why Jio Took Over Your Data Habit' with angle 'No big deal?'. Each passes once value.stage is 'not a deal'. A copy of the real run's T4 (Tata Sons ownership) is blocked when who_profits says 'Tata Trusts hold a 66% stake' and D10 says 'N Chandrasekaran took over as chairman in 2017'.",
+     "fix": "Drop bare 'stake' and 'deal' as triggers. Require them next to a buying verb or a company action (e.g. '(buy|sell|take|pick up|raise)s? .{0,20}stake', 'deal (to|for|with)', 'signs? .{0,10}deal'). Or apply the bare words only in timing.peg."
+    },
+    {
+     "severity": "low",
+     "issue": "The 'closed' unlock accepts any [S#] pattern, even a source id that does not exist. Unknown inline cites then vanish from the page without a warning, so a 'closed' claim can reach the page with no visible source.",
+     "evidence": "With stage 'closed' and careful 'The deal closed on 2 Dec 2026 [S99]' (no S99 in sources), validate_candidates + text_problems + stage_problems give no error. make_page's Cites.text replaces an unknown id with '' (self.link(...) or \"\").",
+     "fix": "In stage_problems, check that the [S#] in Careful is one of the doc's source ids, ideally one with a date. More widely, make validate_candidates refuse inline [S#] ids that are not in sources."
+    }
+   ],
+   "summary": "I checked version 1.0.1 by running the code. It fails on two medium gaps that let the original A2B overclaim through.\n\n- **Selftest:** 139 of 139 checks passed.\n- **Real run:** the 14 Nov candidates.json scores with exit 0, with and without the shipped model/scorer_offsets.json (TF_RUN_DATE=2026-11-14, --no-log, scored files written to the review_v101 folder). No repo file was changed.\n- **Upload zip:** it matches the working tree byte for byte. It has one top folder (nukeit-topic-finder), 37 files and SKILL.md version 1.0.1. model/scorer_offsets.json is present and equals the repo copy. There are no hits for 'sreev', 'AppData', 'C:/Users' or email addresses, and no U+2013, U+2014 or emojis in any of the 15 .md files. The description is 1006 characters, under the 1024 limit.\n\n**Earlier issues:** 1, 2, 3, 5, 6, 7 and 8 are fixed. Issue 4 is partly fixed: next_peg.name is checked only when the name itself names a deal, and Careful is never scanned.\n\n**Why it fails:**\n- **Deal detection is narrow.** It runs only on DEAL_WORDS, which leaves out plain buy and sell verbs, 'takes over' with a space, plurals and value.careful. A believable A2B idea that uses 'to buy', 'bought by', 'now controls' and a Careful line saying 'not closed yet', with value.stage unset, still scores exit 0 with the exact claude.ai title \"James Murdoch's Firm Now Owns Most of A2B\".\n- **The 'agreed' check misses close variants.** Even with value.stage 'agreed', 'Owns Most of', 'Controls', 'Took Control of', 'Purchased', 'Buys' and 'Is Now Under' pass.\n\n**Low issues:**\n- plain_words 2b says the code refuses the whole Never say column, but the talks and rule rows and a bare 'completes' are not checked.\n- Normal non-deal ideas get exit 2 when a line says 'stake' or 'deal', for example \\\"what's at stake\\\", 'Black Friday deal', or a Tata ownership idea with a 66% stake and 'took over as chairman'. Setting 'not a deal' clears it in one rerun.\n- The 'closed' unlock accepts a source id that does not exist, such as [S99].\n\n**Docs:** SKILL.md rule 14, A10, candidates_schema.md and plain_words 2b all tell Claude to set value.stage and what to write, so a claude.ai Claude would know. The code is only a backstop, and the backstop is where the gaps are.\n\nAll scripts are in <work folder>/review_v101: confirm_v101.py, realistic_slip.py, consist.py and zipmd.py are new; checks.py, attack_where.py and attack_malformed.py are the earlier reviewers' scripts, re-run."
+  }
+ }
+]

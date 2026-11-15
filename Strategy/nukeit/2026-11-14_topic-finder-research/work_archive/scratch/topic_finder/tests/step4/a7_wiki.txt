@@ -1,0 +1,8 @@
+wrote <repo>\channels\nukeit\research\topic_finder\2026-11-15\signals.json
+status: wiki_en:Adyar_Ananda_Bhavan ok; wiki_en:Tata_Sons ok; wiki_en:Grand_Theft_Auto_VI ok; wiki_en:Tata_Trusts ok
+Wikipedia en:Adyar_Ananda_Bhavan: peak 2266 on 2026-11-13, 0 days ago, today 1.0 of peak, status rising
+Wikipedia en:Tata_Sons: peak 1275 on 2026-10-29, 15 days ago, today 0.5051 of peak, status past_peak
+Wikipedia en:Grand_Theft_Auto_VI: peak 74974 on 2026-11-13, 0 days ago, today 1.0 of peak, status rising
+Wikipedia en:Tata_Trusts: peak 609 on 2026-10-29, 15 days ago, today 0.4319 of peak, status past_peak
+note: TF_CONTACT is not set; Wikimedia asks for a contact in the User-Agent (a team contact the user sets)
+calls this run: wikimedia.org 4

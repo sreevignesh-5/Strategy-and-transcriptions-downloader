@@ -1,0 +1,6 @@
+0 {'ok': 1}
+rate 429 wait 43
+rate 429 wait 51
+25 {'ok': 26}
+rate 429 wait 50
+done {'ok': 27}

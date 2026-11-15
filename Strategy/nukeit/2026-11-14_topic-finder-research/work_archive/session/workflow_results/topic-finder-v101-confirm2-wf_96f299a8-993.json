@@ -1,0 +1,92 @@
+[
+ {
+  "key": "v2:bd0eae6d4d3d1ca757e18025b500805852be66aa5409fd26cb641447b86aee3a",
+  "agentId": "affecec6c57551021",
+  "result": {
+   "verdict": "fail",
+   "earlier_issues": [
+    {
+     "issue": "A (MEDIUM) narrow deal detection let the exact claude.ai title through when Claude forgot value.stage",
+     "status": "fixed",
+     "evidence": "final_probe.py: deleting value.stage on the 'James Murdoch's Firm Now Owns Most of A2B' idea gives 'T1.value.stage is missing: set it to ...' (exit-2 path, score_topics.py line 371). stage_cases.py 'realistic slip' case passes. The same title on 'agreed' is refused. What is left: an idea wrongly marked 'not a deal' depends on the check: line, which misses common deal pegs (new issue below)."
+    },
+    {
+     "issue": "B (MEDIUM) on 'agreed', close variants passed: Owns Most of, Controls, Took Control of, Purchased, Buys, Snaps Up, Is Now Under, Owns A2B Now",
+     "status": "fixed",
+     "evidence": "stage_cases.py: 'normal 19, overclaim 28, safe 5; problems: 0'. All 8 listed variants are in OVERCLAIM and now refused. Sibling variants still pass (new issue below)."
+    },
+    {
+     "issue": "C (LOW) plain_words 2b said the code refuses the whole Never say column, but the talks and rule rows were not checked",
+     "status": "fixed",
+     "evidence": "The code now checks TALKS_WORDS on talks and RULE_WORDS on proposed. In final_probe.py, 'What a Proposed New Rule...' on 'proposed' and Careful '...agreed to yet' on 'talks' are both refused. The 'What the code checks' paragraph now matches the table. Two new doc slips are reported below."
+    },
+    {
+     "issue": "D (LOW) 'stake'/'deal' words in normal ideas caused exit 2 blocks",
+     "status": "fixed",
+     "evidence": "stage_problems on 'The Deal Behind Every Stake in Your Gold Loan' with stage 'not a deal' returns []. 'not a deal' is skipped entirely (score_topics.py line 122). The real 14 Nov run (T4 'Charity Trusts Own 66%', T6 'This One Family Controls...') exits 0 with no check: lines."
+    },
+    {
+     "issue": "E (LOW) the 'closed' unlock accepted an unknown source id like [S99]",
+     "status": "fixed",
+     "evidence": "On 'closed', a Careful of 'The deal closed on 2 Dec 2026 [S99].' is refused ('must cite a source from the sources list'). cite_problems also refuses [S99] anywhere in an idea ('why_it_works[0]: cites S99, which is not in the sources list')."
+    },
+    {
+     "issue": "F (LOW) Careful and next_peg.name were not fully checked",
+     "status": "partly fixed",
+     "evidence": "Careful is now checked: 'Bodhi Tree now owns 51% [S1].' on 'agreed' is refused. next_peg.name is checked only when DONE_STRONG and DEAL_HINT both match, so 'Murdoch now owns A2B: deal closing date' and 'Bodhi Tree takes over A2B (closing)' both pass (final_probe.py). next_peg has no stage, and its name is shown on the 'No topic for today' page."
+    }
+   ],
+   "new_issues": [
+    {
+     "severity": "medium",
+     "issue": "On 'agreed', many overclaim headlines a Claude might write for a catchy YouTube title still pass. The worst is 'Takes Control of': 'Took Control of' is refused, but the present-tense headline form, which also reads as done, is not.",
+     "evidence": "final_probe.py section 2, stage 'agreed', Careful as in the docs: all 31 pass, including 'Murdoch Takes Control of A2B', 'Murdoch Gains Control of A2B', 'A2B Sold for ₹1,600 Crore', 'A2B's Founders Sold Out to Murdoch', 'Murdoch Grabs A2B', 'Murdoch Bags A2B', 'A2B Is Now Murdoch's', 'A2B Under Murdoch: What Changes?', 'A2B's New Majority Owner: Murdoch' (new\\s+owners? needs the words next to each other), 'Murdoch Closes ₹1,600 Crore A2B Deal', 'After Murdoch's Takeover...', 'Murdoch Has 51% of A2B', 'Murdoch Gets 51% of A2B', 'A2B Belongs to Murdoch', 'Murdoch Got A2B', 'A2B's Founders Cash Out'. On card-face lines outside the headline set (value.viewer_gets 'Why Murdoch bought A2B...', scope.script_scope 'How Bodhi Tree acquired A2B...'), DONE_BROAD is not applied, so these pass too and appear on the card.",
+     "fix": "Add to DONE_STRONG: takes/gains/wins/gets/grabs control; sold for / sold out / sold (its|their); grabs|bags|scoops up|swallows|got|gets <proper noun> (headline lines); 'is now X's' / 'now <Name>'s'; under <Name>: ; new \\w+ owner; closes|closed (the )?deal; 'cash(es)? out'; has|gets \\d+%. Apply DONE_BROAD also to value.viewer_gets and scope.script_scope, which show on the card face. Add these cases to stage_cases.py."
+    },
+    {
+     "severity": "medium",
+     "issue": "On deal stages, true and normal lines about the current owner, or about consumers buying, are refused. So a NukeIt company-ownership idea on an agreed deal cannot use honest, catchy wording, and the error message tells Claude to write 'is buying', which does not fit these lines.",
+     "evidence": "final_probe.py section 1 (stage 'agreed' or 'announced'), all exit-2 problems: title 'The Family That Owns A2B Is Selling to Murdoch' ('Owns'); 'Who Owns A2B Today, and Who Will Tomorrow?' ('Owns'); 'Murdoch's Firm Is Buying the Sweets Chennai Families Bought for 50 Years' ('Bought'); 'Disney Agreed to Merge With Reliance. Who Controls Your Cricket?' ('Controls'); 'Jio IPO: Reliance Owns Jio. Who Else Will?' ('Owns'); why_it_works 'Every Chennai family buys A2B sweets at Diwali [S2]' ('buys'); D8 why 'A2B now runs 150 outlets, so everyone knows it [S2]' ('now runs'); viewer_gets 'Who now controls A2B's recipes...' ('now controls'). The 10 'not a deal', 'closed' and 'in force' ideas (gold, Tata Trusts 66%, How Tata Bought Air India [closed, real cite], Reliance-Campa, Zomato-Blinkit, Swiggy IPO, Amul price rise, hallmark rule in force, Saravana Stores) all pass.",
+     "fix": "Drop 'now runs', 'now holds' and 'now under' from the all-lines DONE_STRONG set, or apply them only to headline lines. Make DONE_BROAD subject-aware, or at least do not fire on 'owns'/'controls' when the same line already says the deal in the right tense ('is selling', 'is buying', 'agreed to', 'who will'). Do not fire on 'buys'/'bought' when the object is a product ('sweets', 'gold'). At minimum, say in the refusal that a true line about the current owner can say 'the founding family, which owns A2B today'."
+    },
+    {
+     "severity": "medium",
+     "issue": "The check: line, the only safety net when a deal idea is marked 'not a deal', is silent on the commonest Indian deal headlines. One DEAL_HINT branch has a regex bug: '%' followed by '\\b' can never match before a space or full stop. assets/candidates_example.json has 'not a deal' on all 5 ideas and no deal example, so a Claude that copies the example's value block gets 'not a deal' by default.",
+     "evidence": "final_probe.py section 3, peg on a 'not a deal' idea. SILENT: 'Murdoch's Bodhi Tree to buy A2B for ₹1,600 crore', 'Tata Consumer to buy Capital Foods for ₹5,100 crore', 'Zomato buys Blinkit for $568 million', 'HUL sells Pureit to A.O. Smith', 'Adani Group buys NDTV', 'Airtel in talks to buy Tata Play', 'Swiggy to buy Dineout from Times Internet', 'Reliance Retail picks up 51% in Ed-a-Mamma'. A direct DEAL_HINT test also misses 'Founders sell 51% to Bodhi Tree', 'Bodhi Tree buys 51%.' and 'sells a 51% stake': the pattern '(?:...|\\d+(?:\\.\\d+)?\\s*%|business|...)\\b' needs a word character after '%'. 'Bodhi Tree to buy most of A2B' fires only because of 'most of'.",
+     "fix": "Remove the trailing \\b after the % branch (use (?!\\w) or put \\b only on the word branches). Add 'in talks to (buy|acquire|sell)', 'to buy <Capitalised name>' and '(buys|sells) <Capitalised name>' (match the name case-sensitively so 'to buy gold' stays quiet) and 'sells X to Y'. Give candidates_example.json one deal idea with stage 'agreed' and a cited Careful, so the template does not teach 'not a deal' everywhere."
+    },
+    {
+     "severity": "low",
+     "issue": "plain_words.md section 2b's table has a leftover 3-column header row above the new 4-column header, so the table renders wrongly on GitHub and in previews.",
+     "evidence": "references/plain_words.md lines 43-46: '| Stage the source gives | Say | Never say |' / '|---|---|---|' / '| `value.stage` | Stage the source gives | Say | Never say |' / '|---|---|---|---|'. In GFM the 3-column header wins and the extra cells are dropped. The 'Never say' heading then sits over the column that holds the Say examples, and the real Never say list is not shown.",
+     "fix": "Delete lines 43-44 (the old header and its separator). Also fix the zip, which matches the repo copy."
+    },
+    {
+     "severity": "low",
+     "issue": "The 2b 'What the code checks' paragraph contradicts itself and the code about 'why lines'. It says the plain verbs are checked in the 'why lines' because 'a why line may say families bought A2B sweets for 50 years'. In the code, value.why_it_works is checked (head) and driver/fit whys are not, so that exact example is refused when it is a why_it_works line.",
+     "evidence": "score_topics.py stage_texts: head = title, angle, value.curiosity_point, value.why_it_works. In final_probe.py, why_it_works 'Every Chennai family buys A2B sweets at Diwali [S2]' on 'agreed' is refused ('says buys'), while the same kind of verb in fit.why or a D8 why passes.",
+     "fix": "Write 'the title, angle, curiosity point and why-it-works points (not the driver or fit whys, where a line may say ...)', or move why_it_works out of head."
+    },
+    {
+     "severity": "low",
+     "issue": "Wording the docs invite on 'talks' and 'proposed' stages is refused: Careful 'nothing is agreed to yet' (TALKS_WORDS 'agreed to') and 'proposed new rule' (RULE_WORDS 'new rule'). The docs give no Careful example for talks.",
+     "evidence": "final_probe.py: 'Airtel in Talks to Buy Tata Play' with Careful 'Only talks; nothing is agreed to yet [S1].' gives 'value.careful: says agreed to, but value.stage is talks'. 'What a Proposed New Rule on Gold Loans Means for You' on 'proposed' gives 'says New Rule'.",
+     "fix": "Do not match 'agreed to' when 'not' or 'nothing' comes before it within a few words, and do not match 'new rule' after 'proposed' or 'draft'. Add a talks Careful example to 2b ('Only talks so far, nothing signed [S#]')."
+    },
+    {
+     "severity": "low",
+     "issue": "The real 14 Nov run's T1 Careful states the stage without the source cite that SKILL.md A10 and evals case 11 ask for, and the code does not require a cite on agreed.",
+     "evidence": "channels/nukeit/research/topic_finder/2026-11-14/candidates.json T1 careful: 'The deal is agreed, not closed: we check it has closed before we publish. The stake % is not public.' (no [S#]). A10: 'put the stage in Careful with its source ... [S#]'.",
+     "fix": "Add the [S#] of the joint statement to T1's Careful, and either enforce a cite on every deal stage, as for 'closed', or soften A10."
+    },
+    {
+     "severity": "low",
+     "issue": "The check: line is noisy on everyday marketing words, which NukeIt uses often (customer acquisition, 'sell the brand').",
+     "evidence": "final_probe.py section 3, 'not a deal': 'Swiggy's customer acquisition cost is about ₹500 [S2]', 'Zepto spends crores acquiring new users', 'Why Ads Sell the Brand, Not the Product' and 'Why Tamils Buy the Brand, Not the Bike' all print check: lines. ('who buys gold', 'sell insurance', 'Took Over', 'Owns' and '66% stake' stay quiet, as promised.)",
+     "fix": "Drop 'acquisition/acquiring' when followed by cost/users/customers. Require a company noun after 'brand|business|unit' only with sells/sold/buys to a named party, or match 'buys the brand' only with a capitalised owner."
+    }
+   ],
+   "summary": "Ran selftest.py: 141 of 141 checks passed. Ran stage_cases.py: 'normal 19, overclaim 28, safe 5; problems: 0'. Rescoring the real 14 Nov run with offsets exits 0 with no check: lines, and its verdicts, P scores and page match the committed scored.json.\n\nEarlier issues: A, B, C, D and E are fixed (the missing stage is refused; all 8 listed variants are refused; talks and rule rows are checked and the 2b text describes them; 'not a deal' never blocks; [S99] is refused). F is partly fixed: Careful is checked, but next_peg.name passes 'now owns' and 'takes over' unless a DEAL_HINT word is also present.\n\nNew problems, from the probe script final_probe.py in review_v101:\n1. MEDIUM: 31 natural overclaims still pass on 'agreed'. Examples: 'Takes Control of' (its past tense is refused), 'Sold for ₹1,600 Crore', 'Grabs', 'Bags', 'Is Now Murdoch's', 'New Majority Owner', 'Closes ... Deal', 'Has 51% of'. Card-face lines viewer_gets and script_scope are not checked for 'bought' or 'acquired'.\n2. MEDIUM: on deal stages, honest lines are refused. Examples: 'The Family That Owns A2B Is Selling...', 'Who Owns A2B Today...', 'Who Controls Your Cricket?', 'Reliance Owns Jio', why_it_works 'families buy A2B sweets', D8 'A2B now runs 150 outlets'.\n3. MEDIUM: the check: line misses the commonest deal pegs ('X to buy Y', 'X buys Y', 'X sells Y to Z', 'in talks to buy'). It also has a regex bug ('%\\b') that silences 'picks up 51%', 'sell 51% to' and 'buys 51%.'. The example file teaches 'not a deal' on every idea and has no deal example.\n4. LOW: the 2b table has a stale duplicate header, so the Never say column is lost when rendered.\n5. LOW: the 'why lines' sentence contradicts the code (why_it_works is checked).\n6. LOW: talks and proposed refuse honest 'nothing agreed to yet' and 'proposed new rule'.\n7. LOW: the real T1 Careful has no [S#] cite, although A10 asks for one.\n8. LOW: the check: line is noisy on 'customer acquisition' and 'sell the brand'.\n\nUpload zip: 37 files, one top folder nukeit-topic-finder, SKILL.md version 1.0.1, value.stage on all 5 example candidates, no U+2013, U+2014 or emojis in any .md, no private paths, emails or user names (only the public host names in channel_card.md). The zip is byte-identical to the repo working copy apart from line endings, so it carries the plain_words table defect.\n\nProbe script: <work folder>/review_v101/final_probe.py (run it with the skill folder as its argument). Rescore output: final_real_out.txt and final_real_scored.json in the same folder."
+  }
+ }
+]

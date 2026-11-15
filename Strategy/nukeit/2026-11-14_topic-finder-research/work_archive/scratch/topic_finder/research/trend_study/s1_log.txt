@@ -1,0 +1,52 @@
+rate 429 2026-05-01 wait 16
+ERR 404 2026-05-07 {"detail":"The date(s) you used are valid, but we either do not have data for those date(s), or the country you asked for is not loaded yet. Please check documentation for more information","method":"
+rate 429 2026-05-11 wait 35
+rate 429 2026-05-21 wait 25
+rate 429 2026-05-31 wait 36
+rate 429 2026-06-10 wait 42
+rate 429 2026-06-20 wait 43
+rate 429 2026-06-30 wait 43
+rate 429 2026-07-10 wait 41
+rate 429 2026-07-16 wait 49
+ERR 404 2026-07-19 {"detail":"The date(s) you used are valid, but we either do not have data for those date(s), or the country you asked for is not loaded yet. Please check documentation for more information","method":"
+rate 429 2026-07-26 wait 43
+rate 429 2026-08-05 wait 41
+ERR 404 2026-08-12 {"detail":"The date(s) you used are valid, but we either do not have data for those date(s), or the country you asked for is not loaded yet. Please check documentation for more information","method":"
+ERR 404 2026-08-13 {"detail":"The date(s) you used are valid, but we either do not have data for those date(s), or the country you asked for is not loaded yet. Please check documentation for more information","method":"
+rate 429 2026-08-15 wait 43
+rate 429 2026-08-25 wait 42
+rate 429 2026-09-04 wait 42
+rate 429 2026-09-14 wait 42
+rate 429 2026-09-24 wait 41
+ERR 404 2026-09-28 {"detail":"The date(s) you used are valid, but we either do not have data for those date(s), or the country you asked for is not loaded yet. Please check documentation for more information","method":"
+rate 429 2026-10-04 wait 43
+ERR 404 2026-10-04 {"detail":"The date(s) you used are valid, but we either do not have data for those date(s), or the country you asked for is not loaded yet. Please check documentation for more information","method":"
+rate 429 2026-10-14 wait 42
+ERR 404 2026-10-16 {"detail":"The date(s) you used are valid, but we either do not have data for those date(s), or the country you asked for is not loaded yet. Please check documentation for more information","method":"
+ERR 404 2026-10-17 {"detail":"The date(s) you used are valid, but we either do not have data for those date(s), or the country you asked for is not loaded yet. Please check documentation for more information","method":"
+ERR 404 2026-10-20 {"detail":"The date(s) you used are valid, but we either do not have data for those date(s), or the country you asked for is not loaded yet. Please check documentation for more information","method":"
+rate 429 2026-10-24 wait 44
+ERR 404 2026-10-29 {"detail":"The date(s) you used are valid, but we either do not have data for those date(s), or the country you asked for is not loaded yet. Please check documentation for more information","method":"
+rows 192164 days 204
+project
+en.wikipedia         171820
+hi.wikipedia           2333
+commons.wikimedia      1274
+mr.wikisource           350
+mediawiki               328
+te.wikipedia            315
+ta.wikipedia            269
+en.wikivoyage           251
+en.wikisource           248
+te.wikisource           243
+wikidata                243
+en.wiktionary           226
+ta.wikisource           215
+gu.wikisource           207
+awa.wikipedia           204
+pt.wikisource           193
+bn.wikipedia            192
+mr.wikipedia            189
+en.wikibooks            187
+pt.wikibooks            163
+Name: count, dtype: int64

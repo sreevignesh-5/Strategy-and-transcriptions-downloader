@@ -1,0 +1,506 @@
+{
+ "schema": "nukeit-topic-finder/scored v1",
+ "run_date": "2026-11-14",
+ "job": "B",
+ "mode": "CHAT_SEARCH",
+ "example": false,
+ "model_version": "v1.2",
+ "model_id": "tf_long_S2_v1.2",
+ "lead_days": 14,
+ "rules": {
+  "p_go": 55.0,
+  "p_floor": 40.0,
+  "demand_go": 1,
+  "sit_long_min": 14,
+  "value_long_min": 3,
+  "value_core": [
+   "V1",
+   "V2"
+  ],
+  "value_short_min": 1,
+  "timing_go_news": 0.6,
+  "timing_hook_only": 0.2,
+  "max_long_cards": 3,
+  "max_short_lines": 4,
+  "lead_days_default": 14,
+  "outlier_min_multiple": 2.0,
+  "outlier_strong_multiple": 3.0,
+  "outlier_max_age_days": 365
+ },
+ "routes": {
+  "R1": {
+   "name": "Tamil Nadu",
+   "picks": 0,
+   "ideas_checked": null,
+   "note": ""
+  },
+  "R2": {
+   "name": "India to Tamil",
+   "picks": 1,
+   "ideas_checked": null,
+   "note": ""
+  },
+  "R3": {
+   "name": "World to Tamil",
+   "picks": 0,
+   "ideas_checked": null,
+   "note": ""
+  }
+ },
+ "listening": {
+  "youtube_comments": "skipped: Chat cannot read fresh YouTube comments; used the 25 themes (14 Nov 2026)",
+  "reddit": "skipped: no Reddit thread found by web search for this topic",
+  "instagram": "skipped: needs Apify (paid); not asked",
+  "trends_news": "web search only (rough)"
+ },
+ "next_peg": {
+  "date": "2026-12-04",
+  "name": "RBI policy decision (EMIs), 4 Dec 2026",
+  "source_ids": [
+   "S41"
+  ]
+ },
+ "sources": [
+  {
+   "id": "S2",
+   "title": "Listening study: 4,008 viewer comments on 39 Tamil YouTube videos, about 1,000 Reddit posts and 372 news items; the 25 themes Tamil viewers want explained",
+   "publisher": "NukeIt topic finder research (report 04)",
+   "date": "2026-11-14",
+   "file": "Strategy/nukeit/2026-11-14_topic-finder-research/research/04_listening.md"
+  },
+  {
+   "id": "S17",
+   "title": "PVR INOX investor presentation Q1 FY27 (filed 23 Jul 2026): average ticket ₹273, food spend per head ₹161, film hire 43.9% of ticket sales, food raw cost 21.2% of food sales",
+   "publisher": "PVR INOX on BSE (primary)",
+   "date": "2026-07-23",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0c38ab27-2bbe-426d-8cc4-a821561c5856.pdf"
+  },
+  {
+   "id": "S18",
+   "title": "PVR INOX Q2 FY27: average ticket ₹298, food spend per head ₹153, film hire 44.5%, food and drink sales ₹668 crore",
+   "publisher": "IndianTelevision.com",
+   "date": "2026-10-28",
+   "url": "https://indiantelevision.com/mam/pvr-inox-posts-its-biggest-quarter-ever-as-net-profit-more-than-doubles/"
+  },
+  {
+   "id": "S19",
+   "title": "PVR INOX Q2 FY27 slides: average ticket ₹298, food spend per head ₹153, film hire 44.5%, food raw cost 21.5%",
+   "publisher": "Investing.com",
+   "date": "2026-10-28",
+   "url": "https://ca.investing.com/news/stock-market-news/pvr-inox-q2-fy27-slides-profit-doubles-turns-net-cash-positive-93CH-4909054"
+  },
+  {
+   "id": "S21",
+   "title": "PVR INOX Q2 FY27 earnings call transcript, 28 Oct 2026 (primary; the fetch timed out on 15 Nov, read it during research)",
+   "publisher": "PVR INOX on NSE (primary)",
+   "date": "2026-11-03",
+   "url": "https://nsearchives.nseindia.com/corporate/PVRINOXLTD_03112026181747_PVRINOXEarningsCallTranscript28102026.pdf"
+  },
+  {
+   "id": "S50",
+   "title": "Web search (rough): theatre owner earnings, popcorn and ticket money in Tamil Nadu; news and columns 2017 to 2021, no Tamil YouTube results seen",
+   "publisher": "Web search",
+   "date": "2026-11-14",
+   "url": "https://www.thenewsminute.com/article/popcorn-and-drinks-are-burning-holes-pockets-filmgoers-metro-cities-179766"
+  },
+  {
+   "id": "S41",
+   "title": "RBI monetary policy meeting 2 to 4 Dec 2026 (decision 4 Dec), schedule for 2026-27",
+   "publisher": "Reserve Bank of India",
+   "date": "2026-03-23",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62422"
+  }
+ ],
+ "model_sources": [
+  {
+   "id": "M1",
+   "title": "NukeIt topic model v1.2: back-test on 845 Tamil long videos from 28 channels; picks the better of two ideas 53 times in 100 on business channels (a coin gets 50); our usual long video 14,906 views (median of our 15 long videos) and usual Short 45,419 views",
+   "publisher": "nukeit-topic-finder model/weights.json",
+   "date": "2026-11-14",
+   "file": "model/weights.json"
+  },
+  {
+   "id": "M2",
+   "title": "Trend timing study: 223 random India Wikipedia spikes, Apr to Oct 2026; on later months, the day-2 share put a lasting trend above a fading one about 84 times in 100",
+   "publisher": "nukeit-topic-finder research (agent 3)",
+   "date": "2026-11-14",
+   "file": "model/weights.json (timing)"
+  }
+ ],
+ "topics": [
+  {
+   "id": "B1",
+   "title": "Your Theatre Is NOT a Movie Business. It's a Popcorn Business | In Tamil",
+   "angle": "Of every ₹100 of ticket money, the theatre keeps about ₹56; of every ₹100 of snacks, about ₹78 before rent. Theatres live on food, ads and fees.",
+   "route": "R2",
+   "route_name": "India to Tamil",
+   "model_route": "R2",
+   "pillar": "P3",
+   "pillar_name": "Money system",
+   "vein": "cinema_celebrity",
+   "format_asked": "long",
+   "format": "long",
+   "routed_to_short": false,
+   "routed_by": null,
+   "kind": "TIMELESS",
+   "publish_by": null,
+   "peg": null,
+   "peg_date": null,
+   "timing_inputs": {
+    "kind": "TIMELESS",
+    "daily_trigger": "Tamil families go to theatres every weekend and grumble about snack prices; Pongal releases come in January"
+   },
+   "verdict": "GO",
+   "decided_at_step": null,
+   "decided_at": null,
+   "reason": "",
+   "steps": [
+    {
+     "step": 1,
+     "status": "pass",
+     "reason": "A who-profits system behind something Tamils pay for every month",
+     "label": "JUDGMENT"
+    },
+    {
+     "step": 2,
+     "status": "pass",
+     "gates": {
+      "G1_fit": "pass",
+      "G2_safety": "pass",
+      "G3_data": "pass",
+      "G4_format": "Long"
+     },
+     "all": [],
+     "short": "",
+     "reason": "all 4 gates pass",
+     "label": "JUDGMENT (scores) and EVIDENCE (G3 sources)"
+    },
+    {
+     "step": 3,
+     "status": "skip",
+     "reason": "TIMELESS: Tamil families go to theatres every weekend and grumble about snack prices; Pongal releases come in January",
+     "label": "JUDGMENT"
+    },
+    {
+     "step": 4,
+     "status": "pass",
+     "reason": "few Tamil long videos on this; Rough: web search showed news and columns on theatre money, but no Tamil YouTube video on it [S50]",
+     "short": "",
+     "label": "JUDGMENT (rough: web search only)",
+     "verdict": "OPEN GAP",
+     "computed": null
+    },
+    {
+     "step": 5,
+     "status": "pass",
+     "reason": "level 1: audience theme; no outlier proof",
+     "short": "",
+     "label": "EVIDENCE",
+     "level": 1,
+     "level_computed": 1,
+     "kinds": [
+      "audience_theme"
+     ],
+     "outlier": false,
+     "outlier_strong": false
+    },
+    {
+     "step": 6,
+     "status": "pass",
+     "reason": "viewers get: Next time they buy popcorn, they know who keeps the money and why tickets alone do not pay; sit test 17 of 21",
+     "short": "",
+     "label": "JUDGMENT",
+     "sit_total": 17,
+     "values": [
+      "V1",
+      "V2",
+      "V5",
+      "V7"
+     ]
+    },
+    {
+     "step": 7,
+     "status": "pass",
+     "label": "JUDGMENT (rubric scores by Claude)",
+     "short": "",
+     "reason": "psychology score 77 of 100 (55+ passes, 40 to 54 is weak, under 40 drops)"
+    }
+   ],
+   "p_score": 77.0,
+   "p_format": "long",
+   "p_centred": 26.53333333333333,
+   "p_top_fifth": true,
+   "s2_centred": 0.23860143526014263,
+   "s2_leans_low": false,
+   "demand_level": 1,
+   "timing": null,
+   "saturation_verdict": "OPEN GAP",
+   "model": {
+    "format": "long",
+    "model_version": "v1.2",
+    "pred_lr": 0.4310736927928293,
+    "centred_lr": 0.23860143526014263,
+    "multiple": 1.0845479506354456,
+    "multiple_range": [
+     0.23771215895288608,
+     8.530037809433907
+    ],
+    "range_widen_factor": 1.3901555425345062,
+    "usual_views": 14906.0,
+    "usual_definition": "median views of the 20 most recent NukeIt long uploads (all 15 so far): the same definition as the target (median of the channel's 20 nearest uploads)",
+    "views_mid": 16166.271752171953,
+    "views_range": [
+     3543.33744135172,
+     127148.7435874218
+    ],
+    "p_2x": 0.24423981307121234,
+    "p_flop": 0.19183402804092461,
+    "rank_score": 0.4310736927928293,
+    "prior_score_long": 77.0,
+    "pushed_up": [
+     {
+      "what": "vein: cinema and celebrities",
+      "push": 0.24109863716459196
+     },
+     {
+      "what": "D5 a mass passion or familiar object (scored 2)",
+      "push": 0.08980904719011563
+     },
+     {
+      "what": "D8 a fact people love to share (scored 3)",
+      "push": 0.04858820676670234
+     }
+    ],
+    "held_down": [
+     {
+      "what": "pillar: a money system or industry deep dive",
+      "push": -0.02591816895076659
+     }
+    ],
+    "confidence": "Low",
+    "confidence_reason": "the model leans hit, but within a channel its top-fifth calls did not clearly beat chance in testing; on our own 15 long videos, 0 of the 4 top-fifth ideas became big hits, against 6 of the other 11",
+    "leans_low": false,
+    "gates": {
+     "gate_fit_fail": 0.0,
+     "gate_safety_fail": 0.0,
+     "gate_format_short": 0.0
+    },
+    "challenger": {
+     "model": "P",
+     "pred_lr": 0.29792839233106594,
+     "p_score": 77.0,
+     "p_centred": 26.53333333333333,
+     "p_top_fifth": true
+    },
+    "log": {
+     "model_version": "v1.2",
+     "format": "long",
+     "s2_pred_lr": 0.4310736927928293,
+     "s2_centred_lr": 0.23860143526014263,
+     "s2_leans_low": false,
+     "p_score": 77.0,
+     "p_centred": 26.53333333333333,
+     "p_top_fifth": true,
+     "confidence": "Low",
+     "p_2x": 0.24423981307121234,
+     "views_low": 3543.33744135172,
+     "views_mid": 16166.271752171953,
+     "views_high": 127148.7435874218
+    },
+    "warnings": []
+   },
+   "long_model_log": {
+    "model_version": "v1.2",
+    "format": "long",
+    "s2_pred_lr": 0.4310736927928293,
+    "s2_centred_lr": 0.23860143526014263,
+    "s2_leans_low": false,
+    "p_score": 77.0,
+    "p_centred": 26.53333333333333,
+    "p_top_fifth": true,
+    "confidence": "Low",
+    "p_2x": 0.24423981307121234,
+    "views_low": 3543.33744135172,
+    "views_mid": 16166.271752171953,
+    "views_high": 127148.7435874218
+   },
+   "rubric": {
+    "D1": 3,
+    "D2": 2,
+    "D3": 2,
+    "D4": 3,
+    "D5": 2,
+    "D6": 3,
+    "D7": 2,
+    "D8": 3,
+    "D9": 1,
+    "D10": 2,
+    "D11": 1,
+    "D12": 2,
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 0,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0,
+    "pillar": "P3",
+    "route": "R2",
+    "vein": "cinema_celebrity"
+   },
+   "drivers": {
+    "D1": {
+     "score": 3,
+     "why": "Ticket ₹298, popcorn ₹153: most guess the ticket pays the theatre; the filings flip it"
+    },
+    "D2": {
+     "score": 2,
+     "why": "Most adults go to a theatre sometimes"
+    },
+    "D3": {
+     "score": 2,
+     "why": "A cost they pay knowingly, with a hidden split behind it"
+    },
+    "D4": {
+     "score": 3,
+     "why": "Producer, distributor, theatre, GST, advertisers, snack suppliers and you: a big money map"
+    },
+    "D5": {
+     "score": 2,
+     "why": "Tamil cinema is a mass passion, though no big release falls in our window"
+    },
+    "D6": {
+     "score": 3,
+     "why": "Provable flip: per rupee, the theatre keeps more from food than from films"
+    },
+    "D7": {
+     "score": 2,
+     "why": "Fair anger at ₹300 popcorn, softened by the reason"
+    },
+    "D8": {
+     "score": 3,
+     "why": "One breath: the theatre keeps ₹78 of your ₹100 popcorn, ₹56 of your ticket"
+    },
+    "D9": {
+     "score": 1,
+     "why": "An Indian angle; Chennai's Sathyam is now part of PVR INOX"
+    },
+    "D10": {
+     "score": 2,
+     "why": "Theatre owners and the single screens that closed"
+    },
+    "D11": {
+     "score": 1,
+     "why": "General awareness"
+    },
+    "D12": {
+     "score": 2,
+     "why": "Timeless with a weekly trigger"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 0,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0
+   },
+   "value": {
+    "viewer_gets": "Next time they buy popcorn, they know who keeps the money and why tickets alone do not pay",
+    "values": [
+     "V1",
+     "V2",
+     "V5",
+     "V7"
+    ],
+    "curiosity_point": "Ticket ₹298, popcorn ₹153. Which one really keeps the theatre alive?",
+    "why_it_works": [
+     "Local business money is a top Tamil viewer theme [S2]",
+     "PVR INOX filings give the full money split [S17]",
+     "Theatre snack prices are a common complaint [S50]"
+    ],
+    "who_profits": "Film hire takes about 44 of every ₹100 of ticket money; snack raw cost about 21 of every ₹100 of snacks; the rest pays rent, staff and profit",
+    "careful": "These are PVR INOX numbers; single-screen Tamil Nadu theatres differ, and we say so."
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 3,
+     "system_size": 3,
+     "stake_moments": 2,
+     "twist": 3,
+     "characters": 1,
+     "data_density": 3,
+     "personal_payoff": 2
+    },
+    "script_scope": "One ticket and one popcorn, rupee by rupee; 10+ filed numbers; flip: food pays, not films; 5 turns."
+   },
+   "demand": {
+    "level": 1,
+    "evidence": [
+     {
+      "kind": "audience_theme",
+      "text": "How much a local business earns is theme 4; theatres are named in the requests (listening study, 14 Nov 2026)",
+      "source_ids": [
+       "S2"
+      ]
+     }
+    ],
+    "outlier": null,
+    "why": "Chat cannot read fresh comments or see a channel usual, so no outlier claim"
+   },
+   "saturation": {
+    "verdict": "OPEN GAP",
+    "method": "web_search_rough",
+    "angle_fresh": true,
+    "angle_clearly_new": false,
+    "why": "Rough: web search showed news and columns on theatre money, but no Tamil YouTube video on it [S50]",
+    "source_ids": [
+     "S50"
+    ]
+   },
+   "source_ids": [
+    "S2",
+    "S17",
+    "S18",
+    "S19",
+    "S21",
+    "S50"
+   ],
+   "card": {
+    "why_it_works": [
+     "Local business money is a top Tamil viewer theme [S2]",
+     "PVR INOX filings give the full money split [S17]",
+     "Theatre snack prices are a common complaint [S50]"
+    ],
+    "curiosity": "Ticket ₹298, popcorn ₹153. Which one really keeps the theatre alive?",
+    "viewer_gets": "Next time they buy popcorn, they know who keeps the money and why tickets alone do not pay",
+    "careful": "These are PVR INOX numbers; single-screen Tamil Nadu theatres differ, and we say so.",
+    "who_profits": "Film hire takes about 44 of every ₹100 of ticket money; snack raw cost about 21 of every ₹100 of snacks; the rest pays rent, staff and profit",
+    "still_hot": null,
+    "long_enough": "Yes: One ticket and one popcorn, rupee by rupee; 10+ filed numbers; flip: food pays, not films; 5 turns. Sit test 17 of 21.",
+    "likely_views": "About 3,500 to 1.3 lakh (our usual 15,000) [M1]. Confidence: Low.",
+    "confidence_why": "no idea score picks hits reliably yet",
+    "likely_short": "About 3,500 to 1.3 lakh views [M1].",
+    "p2x_plain": "about 2 in 10 ideas like this became big hits (2x our usual) in testing [M1]"
+   }
+  }
+ ],
+ "page": {
+  "cards": [
+   "B1"
+  ],
+  "shorts": [],
+  "also_checked": []
+ },
+ "summary": {
+  "shown_go": 1,
+  "shown_maybe": 0,
+  "shown_now": 0,
+  "shown_timeless": 1,
+  "checked": 1,
+  "dropped": 0
+ },
+ "candidates_file": "nukeit_topic_finder_output\\2026-11-14\\candidates.json"
+}

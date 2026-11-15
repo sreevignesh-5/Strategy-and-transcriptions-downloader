@@ -1,0 +1,4 @@
+wikidata 429 wait 28
+wikidata 429 wait 51
+wikidata 429 wait 51
+282 rows; 266 with qid; 158 with tawiki

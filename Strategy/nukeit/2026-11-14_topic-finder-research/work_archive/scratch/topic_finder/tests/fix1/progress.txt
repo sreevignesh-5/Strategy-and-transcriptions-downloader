@@ -1,0 +1,14 @@
+fix1 started Sun Nov 15 00:38:14 IST 2026
+Plan (fix round 1). Status per item updated below as DONE.
+H1 routes line | H2 A7 merge signals | M1 P calibration caveat+offsets | M2 still-hot line | M3 film peg past
+M4 instagram capped plan | M5 supply pollution | M6 run-date | M7 route mix swap | M8 theatre/Tata facts
+M9 reddit fallback doc | M10 chat caps (sat NOT CHECKED <5, measured=false cap HOOK ONLY, rough chip)
+L1 plain words | L2 day2 only k<=3 | L3 fetcher conn block | L4 snapshot date | L5 comments fresh+themes
+L6 chat log import | L7 outlier helper, eval3, SAMPLE warn, no-topic reason, build_snapshots path
+Then: selftest, validate_skills, build_snapshots, build_zip, 3.11 checks, rescore, page.
+fix1: tf_common, tf_model(timing, select, run, eval), make_page, score_topics, collect_signals, collect_comments, calibrate_scorer DONE (code); docs/selftest pending
+selftest 104/104 after code fixes (H1,H2,M1 code,M2,M3,M4,M5,M6,M7,M10 code,L1,L2,L3,L4,L5,L6,L7 partial). Next: candidates fix, docs, rescore, page, builds
+candidates fixed (fix_candidates.py then turns->chapters, T2 viewer_gets); rescored
+page compacted: 2.98 screens; listening details; also-checked compact. Next: docs
+docs patched
+final checks: selftest 106/106, builds run

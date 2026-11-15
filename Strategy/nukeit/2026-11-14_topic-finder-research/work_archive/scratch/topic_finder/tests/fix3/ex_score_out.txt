@@ -1,0 +1,13 @@
+note: no --scorer-offsets, so P is on Claude's own scale and the Step 7 bands (55, 40) are rough (model_card.md section 3)
+wrote <work folder>\tests\fix3\ex_run\out\2026-11-14\scored.json
+prediction log: <work folder>\tests\fix3\ex_run\out\prediction_log.csv (5 rows)
+model v1.2; 5 checked; page: 2 long, 1 Shorts, 2 also checked
+  T1   GO   : Gold Fell ₹5,000. So Why Didn't Your Jewellery Bill Fall? |  | long | P 80 | demand 3 | views 3,900 to 1.1 lakh
+  T2   MAYBE at Step 2 Gates: The Truth About Your Recharge Price Nobody Explains | In Tam | long | P 75 | demand 3 | views 3,900 to 78,000
+        why: we have not read a primary source for its numbers yet (a filing, regulator or official page); we read it before we call it GO
+  T3   MAYBE at Step 4 Saturation: Black Friday Is NOT a Sale. It's a Plan. | short | P 56 | demand 2 | views 15,000 to 3.2 lakh
+        why: crowded on Tamil YouTube, and our angle is not new
+  T4   DROP  at Step 2 Gates: Jio IPO: Should You Apply? | In Tamil | short | P 60 | demand 2 | views 15,000 to 3.2 lakh
+        why: G2 safety: it gives stock tips
+  T5   DROP  at Step 4 Saturation: Who Really Profits From a Star Wedding? | In Tamil | short | P 53 | demand 1 | views 15,000 to 3.2 lakh
+        why: 2 weak steps: the news will be old by publish day (fewer than 1 in 10 still wanted); and crowded on Tamil YouTube, and our angle is not new

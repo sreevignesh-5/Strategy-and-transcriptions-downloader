@@ -1,0 +1,7 @@
+verify3 started Sun Nov 15 02:32:45 IST 2026
+checks done Sun Nov 15 02:34:02 IST 2026
+step A runs: selftest 130/130, validate ok (all 7 errors exit 0), syntax 12/12, zip 36 identical, offline netblock run exit 0 + example identical, zip selftest 130/130, today page identical
+step B: privacy scan clean except pre-existing CLAUDE.md/MASTER_GUIDE lines (0 new); measure 3.00/2.84/3.11/2.54; page text read -> page_text.txt; now verifying IRDAI iib.gov.in/dr and A2B facts
+step C: IRDAI iib.gov.in/dr verified in browser (sec 3 para 45 'around 45%' NBFC GCL; sec 8 table B 2%/2.5%/1%); irdai.gov.in LEARN MORE links iib.gov.in/dr; documentId=9852848 is IRDAI listing. Reuters: 'has agreed to invest' (not completed) -> 'Now Controls' slightly ahead; Storyboard18 'over Rs1,600 crore' (industry source), says 'has sold'.
+step D: gate probe ok (bare/to-read/read false/missing cap to MAYBE; one read of two keeps GO); comments filter 992->987 (5 uploader); dossier paths clean, audits parse, kit targets exist; peak_date 29 Oct ok; style scan clean; webfetch PDF at session tool-results (3,225,297 bytes, outside repo). Low: 'Now Controls' vs Reuters 'has agreed to invest'; bank 45% is NBFC but why_it_works/D8 omit 'loan companies'; routes line GTA 6 money link vs G1 drop reason.
+all steps done; verdict pass (no high/medium left); git status still 26

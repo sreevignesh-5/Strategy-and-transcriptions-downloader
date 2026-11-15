@@ -1,0 +1,1 @@
+total 992 kept 987 dropped {'uploader': 5, 'empty': 0, 'duplicate': 0, 'link_or_promo': 0}

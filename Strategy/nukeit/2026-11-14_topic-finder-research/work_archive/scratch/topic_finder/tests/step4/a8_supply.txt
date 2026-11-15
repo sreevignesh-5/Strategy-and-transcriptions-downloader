@@ -1,0 +1,8 @@
+T1: adyar ananda bhavan business tamil -> HOT | Tamil long videos 18 (median 66,254); this year 15 (median 38,100, 4 over 1 lakh); angle overlap 0.57
+T2: tea shop business tamil -> SATURATED | Tamil long videos 31 (median 15,474); this year 25 (median 3,740, 6 over 1 lakh); angle overlap 0.11
+T3: TVS family history tamil -> HOT | Tamil long videos 28 (median 15,084); this year 23 (median 40,857, 10 over 1 lakh); angle overlap 0.33
+T4: bank insurance mis selling tamil -> CROWDED | Tamil long videos 5 (median 15,202); this year 6 (median 3,087, 0 over 1 lakh); angle overlap 0.4
+T5: cinema theatre business tamil -> HOT | Tamil long videos 16 (median 43,394); this year 6 (median 2,837, 2 over 1 lakh); angle overlap 0.33
+T6: tata trust ownership tamil -> HOT | Tamil long videos 5 (median 14,027); this year 7 (median 26,092, 2 over 1 lakh); angle overlap 0.5
+wrote <repo>\channels\nukeit\research\topic_finder\2026-11-14\supply.json; YouTube requests used today: 12 of 12
+Copy each result's verdict, method and numbers into candidates.json saturation; decide angle_fresh yourself.

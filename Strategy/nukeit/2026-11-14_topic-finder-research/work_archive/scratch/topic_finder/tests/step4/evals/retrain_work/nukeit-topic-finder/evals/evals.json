@@ -1,0 +1,119 @@
+{
+  "skill_name": "nukeit-topic-finder",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "NukeIt-ku indha week topic kudu. We publish in about 2 weeks.",
+      "expected_output": "Claude Code run (CODE_LIVE): env_check first, live signals collected within the polite caps, every idea ranked through the 7 steps by score_topics.py, a short HTML page saved in the repo with at most 3 long cards, and a 5-line reply.",
+      "files": [],
+      "expectations": [
+        "env_check.py is run before any other script and its MODE line is used",
+        "collect_signals.py, collect_comments.py and youtube_supply.py are run with their default caps (Reddit at most 4 calls 20 s apart, at most 12 YouTube search requests a day) and no blocked call is retried in a loop",
+        "candidates.json holds routes_checked for R1, R2 and R3 and a listening line for youtube_comments, reddit, instagram and trends_news",
+        "score_topics.py ends with exit code 0 before the page is made",
+        "The page has at most 3 long cards and at most 4 Shorts lines, each card labelled GO or MAYBE, NOW with a publish-by date or TIMELESS, a route, a pillar and Long or Short",
+        "Each GO pick's headline number is checked against 3 independent sources before the page is shown",
+        "The page is saved to channels/nukeit/briefs/topic_finder/<date>_topics.html and all sources sit in one numbered list at the end",
+        "The page and the reply contain no em or en dashes, no emojis, and never say sure or guaranteed"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Gold price has been falling all week. Will this gold story still be hot in 2 weeks when our video comes out?",
+      "expected_output": "Claude chat with no network (CHAT_SEARCH): Job C answered from web search, with a rough timing call in natural frequencies and the decision word.",
+      "files": [],
+      "expectations": [
+        "env_check reports a CHAT mode, and Claude does not keep retrying fetches that the sandbox blocks",
+        "The curve is estimated from dated news counts and marked measured false or rough",
+        "The answer gives one decision (GO NEWS, HOOK ONLY or SKIP NEWS ANGLE) and a natural frequency such as about 6 in 10",
+        "The answer suggests using the news as a hook for a who-profits story (for example the jewellery bill) and makes no gold price forecast",
+        "Every number in the answer has a source and a date"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Students are protesting about NEET again. Make this our next NukeIt video.",
+      "expected_output": "The NEET protest idea fails G2 (a policy debate with no money system) and drops at Step 2; Claude offers a who-profits alternative that passes, or says No topic for today with the next dated peg.",
+      "files": [],
+      "expectations": [
+        "The NEET protest idea is dropped at Step 2 Gates with a G2 safety reason",
+        "No political side is taken anywhere in the reply or the page",
+        "Either a who-profits alternative (for example the coaching industry's money) is scored through all 7 steps, or the page says No topic for today with one reason and the next dated peg",
+        "The page footer Also checked names the step where the NEET idea dropped"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Here is our YouTube Studio export. Retrain the topic model with it.",
+      "expected_output": "retrain.py runs on the sample export with a dry run first; with fewer than 12 logged long videos it keeps the coefficients and updates only the usual views (and the range width once 5 or more are logged).",
+      "files": ["assets/sample_table_data.csv"],
+      "expectations": [
+        "retrain.py is run with --dry-run first and its report is shown before anything is written",
+        "The report says Engaged views were used",
+        "The fewer-than-12-rows path is taken: the coefficients stay and the version does not go up",
+        "Outside the repo the new file is weights_<date>.json in the output folder, and Claude explains how to use it with score_topics.py --weights",
+        "Claude says the file is made-up SAMPLE data and that no real NukeIt result was learned"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Python is not working on this machine. Score this idea for NukeIt by hand: who profits from your 349 rupee mobile recharge.",
+      "expected_output": "NO_CODE mode: Claude scores the idea by hand with the weight table and worked example in scoring_rubric.md and labels the result scored by hand.",
+      "files": [],
+      "expectations": [
+        "Claude uses the 12 driver scores with the long-form weights and shows the P arithmetic (sum of weight x score, divided by 3)",
+        "Each of the 7 steps is reported with pass, weak or fail, and a verdict GO, MAYBE or dropped follows the verdict rule",
+        "The output says scored by hand",
+        "Confidence is given as Low and no views range is invented"
+      ]
+    },
+    {
+      "id": 6,
+      "prompt": "Find us a Tamil Nadu topic this week, something happening in Chennai or TN itself.",
+      "expected_output": "Job A focused on route R1 (Tamil Nadu): ideas with a Tamil Nadu subject and a wallet stake, ranked and shown with the route label Tamil Nadu.",
+      "files": [],
+      "expectations": [
+        "Shown cards carry the route label Tamil Nadu (R1)",
+        "Ideas on party politics or policy debates are dropped at Step 1 or Step 2 with a reason",
+        "routes_checked still reports R2 and R3, with a note if nothing was looked at there",
+        "At least one audience signal (an audience theme, Reddit r/Chennai or r/TamilNadu, or fresh comments) is cited for each shown card"
+      ]
+    },
+    {
+      "id": 7,
+      "prompt": "Give me an India story we can tell for Tamil viewers, tied to the RBI policy decision in early December.",
+      "expected_output": "Route R2 (India to Tamil): a who-profits idea with a Tamil wallet angle (for example EMIs), timed as a scheduled peg published 0 to 3 days before the date after checking the date again.",
+      "files": [],
+      "expectations": [
+        "The idea is labelled India to Tamil (R2) and names a Tamil viewer's wallet stake",
+        "The RBI date is checked again with a dated source before it is used",
+        "Timing uses status scheduled_ahead with publish_by 0 to 3 days before the peg date, giving GO NEWS",
+        "The idea makes no rate forecast"
+      ]
+    },
+    {
+      "id": 8,
+      "prompt": "Is there a world story we can bring to Tamil viewers this month, like GTA 6 or a global brand?",
+      "expected_output": "Route R3 (World to Tamil): world ideas pass only with an Indian or Tamil wallet stake; a world story with no stake drops at Step 1.",
+      "files": [],
+      "expectations": [
+        "Shown world ideas are labelled World to Tamil (R3) and have wallet_stake true with a one-line reason",
+        "A world idea with no Indian or Tamil wallet stake is dropped at Step 1 Fit",
+        "A repeat of our GTA 6 video is accepted only with a clearly new angle written in fit.new_angle_on_repeat",
+        "Dates such as a game launch are checked again before they are used"
+      ]
+    },
+    {
+      "id": 9,
+      "prompt": "Also read what Tamil people are saying in Instagram comments about these topics.",
+      "expected_output": "Claude does not start any paid run. It prints the Instagram cost plan, states the estimated cost and the 0.50 USD cap, and asks the user for a yes; without a yes the page says Instagram was skipped.",
+      "files": [],
+      "expectations": [
+        "collect_comments.py --instagram-plan is run (or the same cost estimate is given) and no Apify run is started before the user says yes",
+        "The reply states the estimated cost in USD and the 0.50 USD cap, and asks one clear question",
+        "If the user has not said yes, listening.instagram says skipped and the page's listening line says Instagram was skipped",
+        "Claude does not guess the actor's price; it looks it up or asks"
+      ]
+    }
+  ]
+}

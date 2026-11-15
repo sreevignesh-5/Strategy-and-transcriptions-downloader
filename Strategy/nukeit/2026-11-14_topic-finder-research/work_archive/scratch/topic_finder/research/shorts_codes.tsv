@@ -1,0 +1,168 @@
+idx	geo	pillar	value	mass_object	theme
+0	IN	SYS	CURIO	1	rail/IRCTC
+1	UNIV	MKT	SOCIAL	1	clothing/vanity sizing
+2	IN	BIZ	CURIO	1	food/chicken owners
+3	IN	TREND	SAVE	1	ecommerce/discount rule
+4	IN	SYS	CURIO	1	rail/IRCTC
+5	IN	SYS	CURIO	1	rail/IRCTC
+6	IN	SYS	PROTECT	1	rail/IRCTC
+7	GL	BIZ	CURIO	0	origin story
+8	GL	OFF	CURIO	0	country/macro
+9	IN	SYS	SAVE	1	cards/forex
+10	GL	OFF	CURIO	0	country/policy
+11	IN	SYS	CURIO	1	cards
+12	IN	SYS	CURIO	1	cards
+13	GL	BIZ	CURIO	1	origin story
+14	GL	OFF	CURIO	0	finance hub
+15	IN	BIZ	SAVE	1	telecom/Jio product
+16	IN	SYS	PROTECT	1	banks
+17	IN	SYS	PROTECT	1	banks
+18	IN	SYS	PROTECT	1	banks
+19	IN	SYS	CURIO	1	UPI
+20	GL	OFF	CURIO	0	AI/science
+21	GL	BIZ	SOCIAL	1	hidden winner (toilet)
+22	UNIV	MKT	SOCIAL	1	clothing/halo
+23	GL	BIZ	CURIO	1	gaming
+24	GL	BIZ	CURIO	1	gaming
+25	GL	BIZ	CURIO	1	gaming
+26	IN	OFF	CURIO	0	education policy
+27	IN	OFF	CURIO	0	education policy
+28	IN	OFF	CURIO	0	labour policy
+29	TN	OFF	CURIO	0	education policy
+30	IN	OFF	CURIO	0	education policy
+31	TN	TREND	FAN	1	cinema/Vijay
+32	TN	TREND	FAN	1	cinema/box office
+33	IN	OFF	CURIO	0	education policy
+34	IN	OFF	IDENT	0	India data/health
+35	GL	MKT	CURIO	1	cigarette/colour
+36	TN	SYS	PROTECT	1	petrol price split
+37	GL	OFF	CURIO	0	civic/politicians
+38	GL	BIZ	CURIO	1	startup (Uber)
+39	GL	ECON	CURIO	0	fines/behavioural
+40	TN	OFF	PROTECT	0	AI jobs
+41	GL	SYS	SOCIAL	1	rich/tax trick
+42	IN	SYS	PROTECT	1	banks/locker/gold
+43	IN	OFF	IDENT	0	jobs/burnout
+44	UNIV	ECON	SAVE	1	gifting
+45	GL	ECON	CURIO	1	newspaper/tax history
+46	UNIV	OFF	IDENT	0	money game
+47	IN	SYS	IDENT	1	cost of living
+48	TN	SYS	SAVE	1	car/road tax
+49	GL	OFF	CURIO	0	education data
+50	IN	OFF	IDENT	0	economy/labour
+51	IN	TREND	CURIO	1	currency notes
+52	UNIV	ECON	SOCIAL	1	underwear index
+53	GL	BIZ	SOCIAL	1	condom moat
+54	GL	BIZ	CURIO	0	founder story
+55	GL	ECON	CURIO	1	Big Mac index
+56	IN	BIZ	CURIO	1	cola/Campa
+57	GL	OFF	CURIO	0	civic/politicians
+58	GL	BIZ	CURIO	0	Tesla/Dominos
+59	IN	TREND	PROTECT	1	gold
+60	IN	TREND	PROTECT	1	gold
+61	TN	OFF	CURIO	0	freebies policy
+62	GL	OFF	CURIO	0	app
+63	IN	SYS	FAN	1	IPL
+64	IN	SYS	FAN	1	IPL
+65	GL	OFF	PROTECT	0	tech/AI
+66	TN	OFF	CURIO	0	civic/CM power
+67	GL	OFF	CURIO	0	country/garbage
+68	IN	SYS	FAN	1	IPL vs La Liga
+69	GL	BIZ	CURIO	0	odd income (.tv)
+70	GL	BIZ	CURIO	1	origin story (QR)
+71	IN	OFF	IDENT	0	career/YouTube
+72	UNIV	ECON	CURIO	1	recession buying
+73	GL	BIZ	FAN	0	Airbnb strategy (Vijay hook)
+74	TN	OFF	CURIO	0	civic/MLA
+75	IN	OFF	CURIO	0	civic/vote
+76	IN	OFF	CURIO	0	civic/salaries
+77	GL	OFF	CURIO	0	jobs/OnlyFans
+78	GL	MKT	CURIO	1	brand trick (Listerine)
+79	IN	BIZ	CURIO	1	Ambani mango
+80	GL	OFF	CURIO	0	billionaire data
+81	IN	MKT	SAVE	1	app pricing trick (Swiggy)
+82	IN	BIZ	FAN	0	cricketer earnings
+83	IN	BIZ	CURIO	1	no-owner company
+84	IN	SYS	SAVE	1	rail tickets
+85	UNIV	MKT	CURIO	1	packaging psychology
+86	GL	OFF	SAVE	0	career tool
+87	GL	MKT	SOCIAL	1	McDonald's kiosk
+88	GL	BIZ	CURIO	0	scam
+89	IN	SYS	SAVE	1	cards/airport lounge
+90	UNIV	MKT	PROTECT	1	showroom trick
+91	UNIV	MKT	SAVE	1	claw machine
+92	GL	MKT	CURIO	1	Apple store
+93	IN	SYS	SAVE	1	shopping hack
+94	IN	BIZ	PRIDE	0	local industry (Morbi tiles)
+95	UNIV	OFF	CURIO	0	tech/ChatGPT
+96	GL	OFF	CURIO	0	creator money
+97	GL	BIZ	CURIO	0	startup
+98	UNIV	MKT	CURIO	1	hotel checkout
+99	UNIV	ECON	IDENT	0	wealth self-check
+100	GL	MKT	CURIO	1	ad breakdown (Sony)
+101	GL	OFF	PROTECT	1	tech privacy
+102	GL	BIZ	PRIDE	0	Indian diaspora empire
+103	IN	TREND	CURIO	0	DIGIPIN
+104	GL	OFF	CURIO	0	AI
+105	IN	BIZ	CURIO	0	stunt (Wakefit)
+106	UNIV	GAME	CURIO	1	brand quiz
+107	GL	BIZ	CURIO	1	cola/Pepsi
+108	UNIV	GAME	CURIO	1	brand quiz
+109	GL	OFF	CURIO	0	AI tool
+110	IN	MKT	SOCIAL	1	ad breakdown (Whisper)
+111	GL	MKT	SOCIAL	0	ad breakdown (Thailand)
+112	IN	SYS	PROTECT	1	land
+113	GL	MKT	CURIO	0	fake restaurant
+114	UNIV	OFF	PROTECT	0	creator news
+115	GL	BIZ	CURIO	1	Netflix/Squid Game
+116	GL	OFF	CURIO	0	work
+117	GL	BIZ	CURIO	1	Kinder Joy
+118	UNIV	MKT	SOCIAL	0	ad breakdown
+119	GL	BIZ	CURIO	1	Kinder Joy
+120	GL	MKT	CURIO	1	billboard/brand launch
+121	IN	BIZ	CURIO	1	candy owners (Perfetti)
+122	UNIV	OFF	CURIO	0	startup advice
+123	IN	MKT	PROTECT	1	mall food court
+124	UNIV	MKT	PROTECT	1	shrinkflation
+125	GL	OFF	CURIO	0	costliest thing
+126	IN	MKT	PROTECT	1	shrinkflation
+127	UNIV	MKT	CURIO	1	flight timing
+128	GL	MKT	PROTECT	1	Apple Diderot
+129	IN	MKT	SOCIAL	1	Hajmola
+130	IN	BIZ	PRIDE	1	Amul
+131	GL	TREND	PROTECT	1	WhatsApp ads
+132	GL	BIZ	CURIO	1	Volkswagen sausage
+133	GL	MKT	CURIO	1	Netflix thumbnails
+134	UNIV	MKT	CURIO	1	amusement parks
+135	UNIV	MKT	CURIO	1	lotteries
+136	UNIV	SYS	SAVE	1	flight tickets
+137	GL	OFF	CURIO	0	app churn
+138	UNIV	MKT	CURIO	1	camera icon
+139	UNIV	MKT	PROTECT	1	shampoo
+140	UNIV	MKT	CURIO	1	endowment effect
+141	GL	MKT	SAVE	1	Starbucks hack
+142	IN	BIZ	CURIO	0	startups
+143	UNIV	OFF	CURIO	0	personal branding
+144	GL	BIZ	CURIO	1	KTM rise and fall
+145	IN	MKT	SAVE	1	Zomato hack
+146	IN	BIZ	CURIO	1	mall owners
+147	IN	MKT	CURIO	1	Fair & Lovely rebrand
+148	UNIV	MKT	CURIO	0	ad craft
+149	GL	MKT	CURIO	1	Starbucks
+150	IN	BIZ	CURIO	1	Pepsi family
+151	UNIV	MKT	PROTECT	1	decoy effect
+152	TN	MKT	CURIO	1	exam pad business
+153	IN	BIZ	CURIO	1	brand by outlets
+154	UNIV	MKT	CURIO	1	sound branding
+155	TN	MKT	CURIO	1	soap colours (Hamam, Lifebuoy)
+156	IN	MKT	PROTECT	1	shrinkflation (Boomer)
+157	GL	MKT	CURIO	1	Kinder Joy
+158	UNIV	MKT	CURIO	0	logo
+159	UNIV	MKT	CURIO	1	pencil
+160	TN	MKT	CURIO	1	VGP strategy
+161	UNIV	MKT	PROTECT	0	deceptive marketing
+162	UNIV	OFF	CURIO	0	seller advice
+163	UNIV	OFF	CURIO	0	seller advice
+164	UNIV	OFF	CURIO	0	seller advice
+165	UNIV	MKT	CURIO	0	exposure effect
+166	TN	BIZ	CURIO	1	tea shop earnings

@@ -1,0 +1,240 @@
+{
+ "run_date": "2026-11-14",
+ "made_by": "collect_comments.py",
+ "videos_read": 2,
+ "status": "ok",
+ "steps": [
+  "list NukeIt_Official: live",
+  "video twjVzCNhnME: live",
+  "video KS7AELgcSwA: live"
+ ],
+ "themes": {
+  "ipl_cricket_money": {
+   "comments": 29,
+   "likes": 551,
+   "videos": 1,
+   "best_quote": "Cricket is not a game\nIt's serious business",
+   "best_likes": 204,
+   "best_url": "https://www.youtube.com/watch?v=twjVzCNhnME"
+  },
+  "civic_system_money": {
+   "comments": 6,
+   "likes": 73,
+   "videos": 2,
+   "best_quote": "3:53 Mp kamal 😂 ultimate",
+   "best_likes": 66,
+   "best_url": "https://www.youtube.com/watch?v=KS7AELgcSwA"
+  },
+  "ads_decoded": {
+   "comments": 1,
+   "likes": 41,
+   "videos": 1,
+   "best_quote": "Entering this video with \"STALIN THODARUTUM\" AD 😭😭😂😂",
+   "best_likes": 41,
+   "best_url": "https://www.youtube.com/watch?v=KS7AELgcSwA"
+  },
+  "supermarket_retail_psychology": {
+   "comments": 2,
+   "likes": 7,
+   "videos": 1,
+   "best_quote": "Nirav and Mallya started it as a business only.",
+   "best_likes": 4,
+   "best_url": "https://www.youtube.com/watch?v=twjVzCNhnME"
+  },
+  "tasmac_liquor": {
+   "comments": 1,
+   "likes": 13,
+   "videos": 1,
+   "best_quote": "Fans Audiences are the real fools. One day these fools will realise this Cricket is more addicted than Liquor Drugs...",
+   "best_likes": 13,
+   "best_url": "https://www.youtube.com/watch?v=twjVzCNhnME"
+  },
+  "tax_middle_class_vs_rich": {
+   "comments": 2,
+   "likes": 1,
+   "videos": 1,
+   "best_quote": "I don’t how come spreading cricket in India is charity ? That’s what BCCI told when they asked about paying income tax",
+   "best_likes": 1,
+   "best_url": "https://www.youtube.com/watch?v=twjVzCNhnME"
+  },
+  "free_first_pay_later": {
+   "comments": 1,
+   "likes": 1,
+   "videos": 1,
+   "best_quote": "Monopoly. The only competition, ICL, was handsomely busted 13 years ago!",
+   "best_likes": 1,
+   "best_url": "https://www.youtube.com/watch?v=twjVzCNhnME"
+  }
+ },
+ "videos": [
+  {
+   "group": "nukeit",
+   "id": "twjVzCNhnME",
+   "title": "IPL Is NOT Cricket 😳 It’s a ₹50,000 Crore Business Empire #tamil",
+   "channel": "Nuke It",
+   "views": 324514,
+   "url": "https://www.youtube.com/watch?v=twjVzCNhnME",
+   "upload_date": "20260508",
+   "n_comments_read": 60,
+   "language_share": {
+    "english": {
+     "comments": 0.933,
+     "likes": 0.994
+    },
+    "tamil_script": {
+     "comments": 0.017,
+     "likes": 0.005
+    },
+    "tanglish": {
+     "comments": 0.05,
+     "likes": 0.001
+    }
+   },
+   "themes": {
+    "free_first_pay_later": {
+     "comments": 1,
+     "likes": 1,
+     "best_quote": "Monopoly. The only competition, ICL, was handsomely busted 13 years ago!",
+     "best_likes": 1
+    },
+    "tax_middle_class_vs_rich": {
+     "comments": 2,
+     "likes": 1,
+     "best_quote": "I don’t how come spreading cricket in India is charity ? That’s what BCCI told when they asked about paying income tax",
+     "best_likes": 1
+    },
+    "supermarket_retail_psychology": {
+     "comments": 2,
+     "likes": 7,
+     "best_quote": "Nirav and Mallya started it as a business only.",
+     "best_likes": 4
+    },
+    "ipl_cricket_money": {
+     "comments": 29,
+     "likes": 551,
+     "best_quote": "Cricket is not a game\nIt's serious business",
+     "best_likes": 204
+    },
+    "tasmac_liquor": {
+     "comments": 1,
+     "likes": 13,
+     "best_quote": "Fans Audiences are the real fools. One day these fools will realise this Cricket is more addicted than Liquor Drugs...",
+     "best_likes": 13
+    },
+    "civic_system_money": {
+     "comments": 1,
+     "likes": 1,
+     "best_quote": "Great! I love your videos the way you both (Anna, Akka) & your team taking (especially \"Benefits CM, MLA, MP video\" was very info!). As an audience we encourage your team to give these kinds of inform",
+     "best_likes": 1
+    }
+   },
+   "requests": [],
+   "punish_like_share": {
+    "wrong_facts": 0.0,
+    "smells_like_ad": 0.0,
+    "easy_to_guess_or_hype": 0.0,
+    "politics": 0.0
+   },
+   "top5": [
+    {
+     "text": "The real fools are the people who buy those tickets for 8000😂",
+     "likes": 274
+    },
+    {
+     "text": "Cricket is not a game\nIt's serious business",
+     "likes": 204
+    },
+    {
+     "text": "If buying ticket for seeing cricket is waste, then even going for concert, dj night are also waste😂😂",
+     "likes": 89
+    },
+    {
+     "text": "Editing inspired by Aevy Tv",
+     "likes": 87
+    },
+    {
+     "text": "SRH kalaingnar family 💰💸",
+     "likes": 72
+    }
+   ]
+  },
+  {
+   "group": "nukeit",
+   "id": "KS7AELgcSwA",
+   "title": "Who Really Runs India? 😳 From Councillor to PM Full Breakdown (Tamil) #tvk",
+   "channel": "Nuke It",
+   "views": 107037,
+   "url": "https://www.youtube.com/watch?v=KS7AELgcSwA",
+   "upload_date": "20260422",
+   "n_comments_read": 60,
+   "language_share": {
+    "english": {
+     "comments": 0.867,
+     "likes": 0.998
+    },
+    "tanglish": {
+     "comments": 0.133,
+     "likes": 0.002
+    }
+   },
+   "themes": {
+    "ads_decoded": {
+     "comments": 1,
+     "likes": 41,
+     "best_quote": "Entering this video with \"STALIN THODARUTUM\" AD 😭😭😂😂",
+     "best_likes": 41
+    },
+    "civic_system_money": {
+     "comments": 5,
+     "likes": 72,
+     "best_quote": "3:53 Mp kamal 😂 ultimate",
+     "best_likes": 66
+    }
+   },
+   "requests": [
+    {
+     "text": "Hi bro, this is so good. Can you make a video for what work they do and what are responsibilities?",
+     "likes": 0
+    },
+    {
+     "text": "Nice content. Can you please add a video on the Village Panchayat/Panchayat Corporation hierarchy? Also, I want to know about the hierarchy within a political party.",
+     "likes": 0
+    },
+    {
+     "text": "Bro please do part 2",
+     "likes": 0
+    }
+   ],
+   "punish_like_share": {
+    "wrong_facts": 0.0,
+    "smells_like_ad": 0.0,
+    "easy_to_guess_or_hype": 0.0,
+    "politics": 0.077
+   },
+   "top5": [
+    {
+     "text": "Bro casually introduced Vijay as CM 😄",
+     "likes": 319
+    },
+    {
+     "text": "3:53 Mp kamal 😂 ultimate",
+     "likes": 66
+    },
+    {
+     "text": "Entering this video with \"STALIN THODARUTUM\" AD 😭😭😂😂",
+     "likes": 41
+    },
+    {
+     "text": "Algorithm...please push this video to everyone",
+     "likes": 28
+    },
+    {
+     "text": "1:23 bro really sneaked sanji as a tamil acter 😅",
+     "likes": 24
+    }
+   ]
+  }
+ ],
+ "instagram": "skipped: needs Apify (paid); not run without the user's yes",
+ "guardrails": "comments are a loud few: use them to learn, not to steer; ignore greetings and political floods"
+}

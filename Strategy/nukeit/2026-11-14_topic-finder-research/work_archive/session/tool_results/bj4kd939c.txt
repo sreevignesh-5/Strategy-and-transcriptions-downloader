@@ -1,0 +1,168 @@
+     list_index        date date_is_exact    views    likes  comments  duration_s promo_of_longform                                                                             title
+0             0  2026-11-10           yes     4648    248.0       2.0        38.0             IRCTC                          IRCTC vs Indian Railways: Are They Actually Different? 🤯
+1             1  2026-11-05           yes    99368   2208.0      27.0        53.0               NaN                                      Why Brands Change Your Clothing Size | Tamil
+2             2  2026-11-04           yes    25402    707.0      11.0        38.0               NaN                                     The Two Companies Behind Your Chicken | Tamil
+3             3  2026-11-03           yes    19211    925.0      13.0        56.0               NaN                     No More Fake Discounts? New Rules for Online Shopping | Tamil
+4             4  2026-11-02           yes     4829    269.0       2.0        37.0             IRCTC                                  How IRCTC Makes Money From Your Tickets! | Tamil
+5             5  2026-11-01           yes    11252    613.0       4.0        40.0             IRCTC                                       How IRCTC Makes ₹1,393 Crore Profit | Tamil
+6             6  2026-11-01           yes    13270    785.0      11.0        43.0             IRCTC                                             Railway Station Water Scam? 👀 | Tamil
+7             7  2026-10-30           yes    10711    693.0      11.0        53.0               NaN                                       👀How a Forgotten Birthday Built a Business!
+8             8  2026-10-28           yes    90452   1885.0     126.0        61.0               NaN                                            Why Is Singapore So Developed? | Tamil
+9             9  2026-10-27           yes     9684    651.0       8.0        46.0      Credit cards                                       Why Paying in INR Costs More Abroad | Tamil
+10           10  2026-10-26           yes    26887    860.0      21.0        61.0               NaN                                How Singapore Keeps Senior Citizens Active | Tamil
+11           11  2026-10-25           yes     3901    263.0       3.0        63.0      Credit cards                                How Do Banks Make Money From Credit Cards? | Tamil
+12           12  2026-10-24           yes     9076    455.0      10.0        26.0      Credit cards                                   Who Actually Pays for Your Credit Card Rewards?
+13           13  2026-10-17           yes    28802   1010.0       8.0        48.0               NaN                                 How a Failed Wallpaper Became Bubble Wrap | Tamil
+14           14  2026-10-14           yes    11813    740.0       7.0        78.0               NaN                               🤯It’s Not Just Tax: Why Money Flows to Dubai #tamil
+15           15  2026-10-13           yes    93079   1948.0      73.0        46.0               NaN                                         JioPC: A Computer for ₹11 a Day? 🤔 #tamil
+16           16  2026-10-12           yes     5492    199.0       3.0        35.0             Banks                                            What Banks Do With Your Money 🤔 #tamil
+17           17  2026-10-11           yes    65933    971.0      25.0        41.0             Banks                                            Where Does Your Bank Money Go? 🤔#tamil
+18           18  2026-10-10           yes     6484    342.0       8.0        49.0             Banks                                     🤔What Happens to Your Money in a Bank? #tamil
+19           19  2026-10-08           yes    35266   1489.0      32.0        55.0               NaN                                  🤯UPI Is Free… Then How Do They Make Money?#tamil
+20           20  2026-10-06           yes    45644   1310.0      26.0        42.0               NaN                                                  🤯Can AI Reverse Your Age? #tamil
+21           21  2026-10-04           yes   111828   3205.0      56.0        76.0               NaN                          The AI Boom's Secret Winner Is a Toilet Company 🤯 #tamil
+22           22  2026-10-02           yes    45419   1748.0      17.0        52.0               NaN                                  Your Clothes Can Make You Look Smarter? 🧠 #tamil
+23           23  2026-09-30           yes     2763    121.0       1.0        32.0             GTA 6                             How Rockstar Turned GTA Into a Money Machine 💰 #tamil
+24           24  2026-09-28           yes     4041    188.0       1.0        32.0             GTA 6                        Why Did Rockstar Make Us Wait 13 Years for GTA 6? 👀 #tamil
+25           25  2026-09-26           yes    11340    426.0       9.0        49.0             GTA 6                                  The Genius Business Strategy Behind GTA 6 #tamil
+26           26  2026-08-02           yes    16678    477.0       9.0        28.0               RTE                  What Happens When Rich & Poor Kids Study Together #shorts #viral
+27           27  2026-08-01           yes    20823    482.0       8.0        29.0               RTE                                What Happens When Rich & Poor Kids Study Together?
+28           28  2026-07-27           yes    80326   1469.0      29.0        47.0               NaN                             😳The Maternity Leave Debate Nobody Talks About #tamil
+29           29  2026-07-25           yes    71265   1453.0      33.0        39.0              NEET                                        Why Is Everyone Demanding #BanNEET? #tamil
+30           30  2026-07-23           yes    15259    546.0      12.0        29.0              NEET                            Why Are Students Protesting at Jantar Mantar? 😳 #tamil
+31           31  2026-07-22           yes   306053   7177.0      47.0        39.0      Jana Nayagan                      Will Vijay Create History With Jana Nayagan? 🔥 #tamil #vijay
+32           32  2026-07-21           yes    21239    563.0      40.0        21.0      Jana Nayagan                                      Will Jana Nayagan Hit ₹1,000 Crore? 😳 #tamil
+33           33  2026-07-21           yes    19022    818.0      44.0        40.0              NEET                                What's Really Happening at Jantar Mantar? 😳 #tamil
+34           34  2026-07-17           yes    48959   1748.0      25.0        43.0               NaN                          Are You Taller Than Your Parents? 😳 Reason behind #tamil
+35           35  2026-07-03           yes   167171   4779.0      28.0        46.0               NaN                                This Color Makes People Think About Death 😳 #tamil
+36           36  2026-07-01           yes    31454   1171.0      28.0        62.0               NaN                                    The Hidden Truth Behind Petrol Prices 🤯 #tamil
+37           37  2026-06-25           yes    23831   2817.0      32.0        64.0               NaN                                     Politician Spendings can be Tracked? 😳 #tamil
+38           38  2026-06-23           yes    28942   1388.0      21.0        46.0               NaN                              This $100 Billion Company Started Illegally 😳 #tamil
+39           39  2026-06-22           yes    62008   2520.0      49.0        49.0               NaN                        The Biggest Problem With Fines Nobody Talks About 👀 #tamil
+40           40  2026-06-20           yes    92909   2376.0      40.0        36.0               NaN                                   The Scariest AI Job in India Right Now 😳 #tamil
+41           41  2026-06-19           yes   933825  24893.0      68.0        46.0               NaN                                  Why Rich People Buy Expensive Paintings 😳 #tamil
+42           42  2026-06-18           yes   133498   4956.0      72.0        58.0               NaN                                        Your Bank Locker Is NOT 100% Safe 😳 #tamil
+43           43  2026-06-14           yes   182416   5754.0     238.0        45.0               NaN                                 83% of People in This Job Are Burned Out 😳 #tamil
+44           44  2026-06-12           yes   188604   5846.0      37.0        41.0               NaN                                    Stop Buying Gifts After Watching This 😳 #tamil
+45           45  2026-06-10           yes    60940   1922.0      25.0        49.0               NaN                              This Secret About Newspapers Will Shock You 😳 #tamil
+46           46  2026-06-09           yes    69106   1740.0     131.0        40.0               NaN             Money Game: Choose 2 Out of Car, ₹55K/Month, Job, Or No Taxes😳 #tamil
+47           47  2026-06-08           yes    77003   2598.0      17.0        55.0               NaN                               Expensive Cities: What You Actually Spend 😳💸 #tamil
+48           48  2026-06-06           yes   333589   5622.0      28.0        28.0               NaN                                  The Cheapest City in India to Buy a Car 😳 #tamil
+49           49  2026-06-05           yes   107811   3350.0      95.0        34.0               NaN                              Which Country Spends The Most On Education? 😳 #tamil
+50           50  2026-06-03           yes   229134   7363.0     190.0        72.0               NaN                                     Why Is Human Labour So Cheap In India? #tamil
+51           51  2026-05-31           yes   743026  13465.0     150.0        43.0               NaN                                        Why Is RBI Replacing Paper Notes? 😳 #tamil
+52           52  2026-05-30           yes   163047   4749.0      94.0        47.0               NaN                         Can Men’s Underwear Predict a Country’s Economy? 😳 #tamil
+53           53  2026-05-29           yes   964465  21731.0     342.0        52.0               NaN                           This Company Increased Prices… And Nobody Left 😳 #tamil
+54           54  2026-05-26           yes    73187   2734.0      61.0        83.0               NaN            He Sold Victoria’s Secret for $1 Million… Biggest Regret Ever 😳 #tamil
+55           55  2026-05-21           yes   591031  20258.0     184.0        64.0               NaN                This Burger Reveals How Weak India’s Currency Really Is 😳🍔  #tamil
+56           56  2026-05-19           yes   776235  22534.0     100.0        59.0               NaN                                   Why Campa Cola Is Suddenly Everywhere? 😳 #tamil
+57           57  2026-05-18           yes    29257   2152.0      54.0        68.0               NaN                           What If You Could Track Politicians’ Expenses? 😳 #tamil
+58           58  2026-05-16           yes    26531   1452.0      18.0        71.0               NaN                         How Domino’s Secretly Helped Tesla Make Billions 😳 #tamil
+59           59  2026-05-15           yes    32081   1192.0       7.0        49.0              Gold                               Why Modi Wants Indians To STOP Buying Gold 🤯 #tamil
+60           60  2026-05-14           yes    24095   1055.0      17.0        52.0              Gold                                           Why Modi Said “Don’t Buy Gold” 😳 #tamil
+61           61  2026-05-11           yes    28096   1357.0      53.0        58.0               NaN                                The Dark Truth Behind Government Freebies 😳 #tamil
+62           62  2026-05-10           yes    53599   2481.0      24.0        57.0               NaN                                      This App Gives You LAND for Running 😳 #tamil
+63           63  2026-05-09           yes    33791   1182.0      11.0        40.0               IPL                 IPL Is Bigger Than Indian Cinema 😳 ₹50,000 Crore Business! #tamil
+64           64  2026-05-08           yes    37280   1144.0      14.0        33.0               IPL                         RCB Lost for 17 Years… Still Worth ₹16,660 Crore 😳 #tamil
+65           65  2026-05-06           yes    27217   1408.0     130.0        57.0               NaN                      Meta Can Predict Your Mind 😳 (Before You Even React!) #tamil
+66           66  2026-05-04           yes   218991   4340.0      78.0        59.0    Who Runs India                3 Ways a Chief Minister Can Be Removed 😳 (Most Don’t Know!) #tamil
+67           67  2026-05-02           yes   500232  17427.0     149.0        55.0               NaN                         This Country Has NO Garbage 😳 (They Import Trash!) #tamil
+68           68  2026-05-01           yes   663318  23039.0     338.0        56.0               IPL                                     IPL vs La Liga: Which is Profitable? 🤯 #tamil
+69           69  2026-04-30           yes    33096   1462.0      20.0        86.0               NaN                                  This Country Earns ₹100 Cr from Just 2 Letters 😳
+70           70  2026-04-28           yes    16051    953.0      30.0        59.0               NaN                            QR Codes Were Actually Built for This 😳 #qrcode #tamil
+71           71  2026-04-27           yes    15815   1048.0      26.0        51.0               NaN                                        Is YouTube a Real Career in 2026? 😳 #tamil
+72           72  2026-04-25           yes   146271   3948.0      42.0        45.0               NaN                         Guess What People Buy in a Recession? 😳 (Shocking Answer)
+73           73  2026-04-24           yes    16257    811.0      19.0        68.0               NaN             What If Vijay Sold Ketchup for ₹3000? 😳 Airbnb Strategy #election2026
+74           74  2026-04-23           yes     5176    152.0       1.0        24.0    Who Runs India                                     😳What If Your MLA Isn’t Doing Their Real Job?
+75           75  2026-04-22           yes     5553    159.0       1.0        27.0    Who Runs India                          🤯You’ve been lied to about how your vote actually works!
+76           76  2026-04-22           yes     6493    241.0      11.0        31.0    Who Runs India          Councillor vs MLA vs MP vs PM 🤯 Salary, Power & Truth EXPOSED! #election
+77           77  2026-04-17           yes    46509   1416.0      62.0        38.0               NaN                                           USA-la Highest Paying Job… OnlyFans?! 😳
+78           78  2026-04-15           yes    19662    745.0      12.0        55.0               NaN  The Genius Trick Listerine Used to Dominate Markets 🥶 #marketinggenius #strategy
+79           79  2026-04-11           yes    13718    811.0      17.0        65.0               NaN              From Toxic Waste to a ₹1000 Cr Mango Empire 💸 (Ambani’s Genius Move)
+80           80  2026-04-09           yes   429833  12921.0     115.0        49.0               NaN                 Which Industry Creates the Most Billionaires? 💰 (Shocking Answer)
+81           81  2026-04-05           yes    45764   1964.0      26.0        48.0               NaN              How Swiggy Gets You to Buy More With ₹1 Coke #shorts #shopping #hack
+82           82  2026-03-28           yes    11876    436.0      23.0        47.0               NaN                          How Virat Kohli Earns ₹400 Crores Every Year 😳 #rcb #ipl
+83           83  2026-03-27           yes   166094   5688.0     114.0        54.0               NaN                           This Company Has No Owner… Still Makes ₹90,000 Crores 😳
+84           84  2025-09-06           yes    41811   1896.0      40.0        56.0               NaN                                  Don’t Book a Train Ticket Until You Know THIS! 🚉
+85           85  2025-09-04  interpolated    42000      NaN       NaN         NaN               NaN                     The Packaging Psychology Trick Brands Don’t Want You to Know!
+86           86  2025-09-01  interpolated    21000      NaN       NaN         NaN               NaN                                   The Secret LinkedIn Tool That Gets You ANY Job!
+87           87  2025-08-30  interpolated    55000      NaN       NaN         NaN               NaN                       McDonald’s Kiosk Trick EXPLAINED – Why You Order 2.5x More!
+88           88  2025-08-28  interpolated    40000      NaN       NaN         NaN               NaN                        The $700 Million Scam That Funded The Wolf of Wall Street!
+89           89  2025-08-25  interpolated    31000      NaN       NaN         NaN               NaN                     How to Eat for FREE at Airports ✈️ (Hidden Credit Card Trick)
+90           90  2025-08-23           yes    90334   2370.0      33.0        32.0               NaN                             The Hidden Trick Showrooms Use to Make You Buy More 🛒
+91           91  2025-08-21  interpolated   400000      NaN       NaN         NaN               NaN                          Claw Machine Secrets REVEALED! How to WIN BIG Every Time
+92           92  2025-08-20  interpolated   789000      NaN       NaN         NaN               NaN                                        Why Apple Stores Have No Billing Counter 🤯
+93           93  2025-08-18  interpolated   125000      NaN       NaN         NaN               NaN                           Get 15% Off Amazon Baby Products With This SIMPLE TRICK
+94           94  2025-08-16  interpolated    81000      NaN       NaN         NaN               NaN                       This Indian Town Controls the World’s Tiles 🌍 | Morbi Story
+95           95  2025-08-15  interpolated    22000      NaN       NaN         NaN               NaN                                      2 Steps to Rank Your Brand on ChatGPT (FREE)
+96           96  2025-08-13           yes    48021   2611.0     135.0        59.0               NaN                                      Snapchat Will PAY You for Videos?! EXPLAINED
+97           97  2025-08-11  interpolated    29000      NaN       NaN         NaN               NaN                                               The App That Said NO to $10 Billion
+98           98  2025-08-10  interpolated   460000      NaN       NaN         NaN               NaN                                           Why Hotels Don’t Let You Stay Past Noon
+99           99  2025-08-08  interpolated    82000      NaN       NaN         NaN               NaN                                                      You're RICHER Than You Think
+100         100  2025-08-06  interpolated   185000      NaN       NaN         NaN               NaN                                               Sony’s Yellow Walkman TRUTH EXPOSED
+101         101  2025-08-05  interpolated    24000      NaN       NaN         NaN               NaN                                                  Your Smart TV Is Spying On You 😳
+102         102  2025-08-03           yes    25492   1785.0      47.0        78.0               NaN                       The Billion-Dollar Empire Built By One Indian Man 🇮🇳 #motel
+103         103  2025-07-31  interpolated    19000      NaN       NaN         NaN               NaN                                    This 10-Digit Code Will Replace Your PIN Code!
+104         104  2025-07-29  interpolated    16000      NaN       NaN         NaN               NaN                           AI Agent Deleted 1000+ Company Records — Real Incident!
+105         105  2025-07-26  interpolated    32000      NaN       NaN         NaN               NaN                                               Get Paid ₹10 Lakhs to Just Sleep! 😴
+106         106  2025-07-23  interpolated    22000      NaN       NaN         NaN        Brand quiz                                                Can You Guess the FAMOUS BRANDS? 😂
+107         107  2025-07-21  interpolated    30000      NaN       NaN         NaN               NaN                          Pepsi Just Got Healthier? Gen Z’s Soda Revolution #pepsi
+108         108  2025-07-18           yes    24285   1127.0      24.0        39.0        Brand quiz                                  How Many Brands Can You Guess Right? 🧠 #NUKEGAME
+109         109  2025-07-17  interpolated   100000      NaN       NaN         NaN               NaN                                                      Is VEO3 REALLY FREE Forever?
+110         110  2025-07-15  interpolated  1400000      NaN       NaN         NaN               NaN                                Men Should Watch This Ad – The Truth About Whisper
+111         111  2025-07-14  interpolated    60000      NaN       NaN         NaN               NaN                           One of the Best Ads We’ve Seen | Rate this Ad #thailand
+112         112  2025-07-13  interpolated    51000      NaN       NaN         NaN              Land                     The #1 Land Buying Mistake You're Making Without Realizing It
+113         113  2025-07-11  interpolated    96000      NaN       NaN         NaN               NaN                               Fake Restaurant Became #1 in London?! Here’s How 🍽️
+114         114  2025-07-10           yes    83520   2551.0     100.0        32.0               NaN                                 YouTube Monetization Ban 2025 – Are You Affected?
+115         115  2025-07-09  interpolated    92000      NaN       NaN         NaN               NaN                                     Squid Game Earned ₹7400 CRORE Without ADS?! 🤯
+116         116  2025-07-08  interpolated    90000      NaN       NaN         NaN               NaN                                       9 to 5 Is a Lie Now. Microsoft Proves It! 😱
+117         117  2025-07-06  interpolated    21000      NaN       NaN         NaN        Kinder Joy                      Kinder Joy Was BANNED in the US… But Made ₹150 Cr in India?!
+118         118  2025-07-05  interpolated  2600000      NaN       NaN         NaN               NaN                      Best Ad We’ve Seen This Year — But What’s It Really About? 😲
+119         119  2025-07-04  interpolated    56000      NaN       NaN         NaN        Kinder Joy                                     Kinder Joy is BANNED in the USA?! Here's Why!
+120         120  2025-07-03           yes    61226   2980.0      57.0        84.0               NaN           This Viral Billboard Launched a ₹1000 Cr Clothing Brand! #tommyhilfiger
+121         121  2025-07-02  interpolated    68000      NaN       NaN         NaN               NaN                          Who Makes Center Fresh, Alpenliebe & Happydent? 🤯 #candy
+122         122  2025-07-01  interpolated    30000      NaN       NaN         NaN               NaN                  10 Legal Documents Every Startup MUST Have (Avoid Big Mistakes!)
+123         123  2025-06-30  interpolated   598000      NaN       NaN         NaN               NaN                                  Is Phoenix Mall's Food Court a GIANT Lie? #malls
+124         124  2025-06-29  interpolated    36000      NaN       NaN         NaN     Shrinkflation                          Hidden Inflation EXPLAINED in 30 Seconds! #shrinkflation
+125         125  2025-06-28  interpolated   223000      NaN       NaN         NaN               NaN                What’s the Costliest Thing Ever Made by Humans? #3 Will Shock You!
+126         126  2025-06-27           yes   661750  16486.0     134.0        51.0     Shrinkflation                                This ₹1 Trick Is Fooling All of Us! #shrinkflation
+127         127  2025-06-26  interpolated    77000      NaN       NaN         NaN               NaN                    The Real Reason Your FLIGHT Is at 9:13, Not 9:00! 🚨 #precision
+128         128  2025-06-25  interpolated    50000      NaN       NaN         NaN               NaN                      Apple’s SECRET Trick to Make You Buy More! 🧠💸 #dideroteffect
+129         129  2025-06-24  interpolated   195000      NaN       NaN         NaN               NaN                 You’ve Been Eating This “Candy” Wrong Your Whole Life! 😳 #hajmola
+130         130  2025-06-23  interpolated    47000      NaN       NaN         NaN               NaN                         Amul Isn’t a Company – It’s Owned by 36 LAKH Farmers! 🥛🇮🇳
+131         131  2025-06-22  interpolated   436000      NaN       NaN         NaN               NaN                            WhatsApp Will Show ADS in Chats?! Full Truth Explained
+132         132  2025-06-21           yes    60439   2603.0      85.0        67.0               NaN               Volkswagen Sells More Sausages Than Cars?! 😮 | Real Story Explained
+133         133  2025-06-20  interpolated   139000      NaN       NaN         NaN               NaN                                      Why Your Netflix Thumbnails Are So Addictive
+134         134  2025-06-19  interpolated   371000      NaN       NaN         NaN               NaN                              You’ll Never See THIS in Amusement Parks—Here’s Why!
+135         135  2025-06-18  interpolated    20000      NaN       NaN         NaN               NaN                              Lotteries Are Not About Luck – It’s Smart Marketing!
+136         136  2025-06-17  interpolated   742000      NaN       NaN         NaN               NaN                                                  How to book CHEAP flight Tickets
+137         137  2025-06-16  interpolated   104000      NaN       NaN         NaN               NaN             Why 80% Users LEFT Threads App in 30 Days! | Customer CHURN Explained
+138         138  2025-06-15           yes    82269   2955.0      59.0        62.0               NaN             Why Your Phone’s CAMERA Icon Never Changes – Skeuomorphism Explained!
+139         139  2025-06-14  interpolated    38000      NaN       NaN         NaN               NaN               Is Your Shampoo REALLY Working for You? #marketingpsychology #tamil
+140         140  2025-06-13           yes    91455   3999.0     140.0        65.0               NaN             Why You Overvalue Your Own Things – Endowment Effect Explained #tamil
+141         141  2025-02-11           yes   107549   6428.0     104.0        67.0               NaN                             Can You Really Get FREE Beans at Starbucks Every Day?
+142         142  2025-02-08           yes    32780   3470.0      40.0        59.0               NaN                        The Smart Strategy Behind India’s Biggest Startups! #tamil
+143         143  2025-02-05           yes    25520   2324.0      76.0        47.0               NaN                           You Won't Believe The POWER of Personal Branding #tamil
+144         144  2025-02-02           yes    36019   3197.0     151.0        64.0               NaN                     KTM’s Rise and Fall: From Market Leader to ₹267 Billion Debt!
+145         145  2025-01-31  interpolated   304000      NaN       NaN         NaN               NaN                              Secret Trick to Get 50% OFF on Zomato – Must Try! 🍕🔥
+146         146  2025-01-30  interpolated    53000      NaN       NaN         NaN               NaN                           90% of Your Mall Spending Goes to These 4 Giants #tamil
+147         147  2025-01-28           yes   741638  26247.0      93.0        50.0               NaN                    Rebranding Like a Pro: The Fair & Lovely Transformation #tamil
+148         148  2025-01-27  interpolated    98000      NaN       NaN         NaN               NaN                 Top Ad Experts REVEAL The ONE Thing That Makes Ads UNFORGETTABLE!
+149         149  2025-01-26  interpolated    48000      NaN       NaN         NaN               NaN                               Starbucks Marketing Secret EXPLAINED! ☕  #marketing
+150         150  2025-01-25           yes    73954   4271.0      54.0        49.0      Pepsi family                            This One Family Controls Pepsi, KFC, Pizza Hut & More!
+151         151  2025-01-24  interpolated   150000      NaN       NaN         NaN               NaN                    The Decoy Effect: How Businesses Trick You Into Spending More!
+152         152  2025-01-23  interpolated   176000      NaN       NaN         NaN               NaN                           Exam Pad Business EXPOSED: Which One Do You Use? #tamil
+153         153  2025-01-22  interpolated   132000      NaN       NaN         NaN               NaN                   2025’s #1 Brand by Outlets: The Winner Will Shock You! 🤯 #tamil
+154         154  2025-01-21  interpolated   252000      NaN       NaN         NaN               NaN                           Sound Branding SECRETS You Need to Know in 2025! #tamil
+155         155  2025-01-20  interpolated   244000      NaN       NaN         NaN               NaN                 Soap Color Secrets Revealed! | Lifebuoy, Hamam, Lux & Dove #tamil
+156         156  2025-01-19           yes  1100395  55956.0    1300.0        50.0               NaN             Shrinkflation vs ₹1: How Boomers Kept the Price Constant for Decades!
+157         157  2025-01-18  interpolated   786000      NaN       NaN         NaN               NaN                     Why Kinder Joy is a Marketing Masterpiece | Explained! #tamil
+158         158  2025-01-17  interpolated    98000      NaN       NaN         NaN               NaN                      This Small Change Made a ₹2.5 Crore! 🤯 | The Power of a Logo
+159         159  2025-01-16  interpolated    91000      NaN       NaN         NaN               NaN                                         Shocking Pencil Secrets You Won't Believe
+160         160  2025-01-15  interpolated   224000      NaN       NaN         NaN               NaN                                        VGP's Secret Strategy Revealed! #marketing
+161         161  2025-01-14  interpolated    13000      NaN       NaN         NaN               NaN                     Deceptive Marketing EXPOSED: What You Need to Know! #business
+162         162  2025-01-13           yes   169262   6130.0     135.0        30.0               NaN                                       How to boost your sales by branding? #tamil
+163         163  2025-01-11  interpolated    41000      NaN       NaN         NaN               NaN           Secret Tips To Increase Your Revenue!!! 🤑 Price Anchor #tamil #business
+164         164  2025-01-10  interpolated    20000      NaN       NaN         NaN               NaN                                 Want to skyrocket your sales? Price Anchor #tamil
+165         165  2025-01-09  interpolated    24000      NaN       NaN         NaN               NaN                             Exposure Effect in Business Explained | Tamil #shorts
+166         166  2025-01-07           yes   261617   8812.0     469.0        57.0               NaN                                      How much profit can we make from Tea Shop? 💰

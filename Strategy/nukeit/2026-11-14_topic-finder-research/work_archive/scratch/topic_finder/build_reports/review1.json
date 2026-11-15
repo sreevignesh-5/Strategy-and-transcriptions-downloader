@@ -1,0 +1,243 @@
+{
+ "verdict": "fix",
+ "asks": [
+  {
+   "ask": "One skill that works in both Claude Code and Claude chat",
+   "met": "partly",
+   "where": "SKILL.md section 1, scripts/env_check.py. Code mode was tested live. Chat was only simulated with a Linux shim. The real claude.ai sandbox and upload are untested."
+  },
+  {
+   "ask": "Topics built on our niche and 4 pillars, after reading our HTMLs, chats and transcripts, with what is missing",
+   "met": "yes",
+   "where": "references/channel_card.md, references/past_videos_snapshot.md, Strategy/nukeit/2026-11-14_topic-finder-research/research/01_our_videos.md"
+  },
+  {
+   "ask": "All 3 routes: Tamil Nadu direct, India to Tamil, World to Tamil",
+   "met": "partly",
+   "where": "SKILL.md rule 3 and A5, candidates routes_checked, make_page.py routes_line. All 3 were searched, but the page wrongly says Tamil Nadu had nothing, and a Tamil Nadu GO was cut for a third India card."
+  },
+  {
+   "ask": "An ML prediction that a topic will trend and get views, in Code and Chat",
+   "met": "partly",
+   "where": "model/weights.json v1.2, scripts/tf_model.py, references/model_card.md. The model is honest and weak, and it runs offline in Chat. But the page's psychology-score 'top fifth' claim is used on scores that are on a different, uncalibrated scale."
+  },
+  {
+   "ask": "Learn from the user's own data later (retrain)",
+   "met": "yes",
+   "where": "scripts/retrain.py, references/retrain_guide.md. Tested only on the SAMPLE file. Needs 12 logged long videos before any term changes."
+  },
+  {
+   "ask": "Predict whether a trending topic is still wanted after the 1 to 2 week lead time",
+   "met": "partly",
+   "where": "tf_model.py timing_call, references/timing_rules.md. The line shows the 10%-of-peak chance under the heading 'Still hot' and contradicts itself under the size floor. A film or release peg that is past forces 11%. Chat news-count curves disagree with Code."
+  },
+  {
+   "ask": "For timeless topics: audience psychology, why people watch, what they get",
+   "met": "yes",
+   "where": "references/scoring_rubric.md (12 drivers, values V1 to V11), card line 'What viewers get'"
+  },
+  {
+   "ask": "Each topic shows its name, why it will work, the curiosity point and why it works for viewers",
+   "met": "yes",
+   "where": "make_page.py card() and card_lines(). Small issue: the 'Why it will work' points run together as one paragraph."
+  },
+  {
+   "ask": "Check there is enough for a long script and to hold viewers; otherwise it becomes a Short",
+   "met": "yes",
+   "where": "tf_model.py value_scope_step (sit test, 14 of 21 or more), card line 'Enough for a long video?'"
+  },
+  {
+   "ask": "Something of value for the viewer: will they enjoy it and spend time on it",
+   "met": "yes",
+   "where": "Step 6 values and viewer_gets, scoring_rubric.md section 6"
+  },
+  {
+   "ask": "Check whether a topic is already saturated",
+   "met": "partly",
+   "where": "scripts/youtube_supply.py, references/saturation_check.md. Counts include auto-translated English-channel titles and off-topic videos, and the Chat rough verdict is unreliable."
+  },
+  {
+   "ask": "Use Reddit to see if people really want it",
+   "met": "partly",
+   "where": "collect_signals.py. Today 1 of 4 feeds was read (HTTP 429). Code mode has no web-search fallback."
+  },
+  {
+   "ask": "Use Instagram Tamil comments",
+   "met": "partly",
+   "where": "collect_comments.py --instagram-plan, SKILL.md rule 8. It asks before any paid run (correct), but the printed question misstates the cost. Skipped by default."
+  },
+  {
+   "ask": "Use YouTube comments from Tamil and international channels, from real long-term viewers",
+   "met": "partly",
+   "where": "collect_comments.py, references/audience_themes.md. 987 comments from 12 videos of 7 Tamil channels. No international channels and no filter for real long-term users. Chat relies on the stored 25 themes."
+  },
+  {
+   "ask": "Analyse views, likes, shares and comments to see viewing patterns",
+   "met": "partly",
+   "where": "youtube_supply.py (views and supply), outlier proof in Step 5, collect_comments.py (comment likes). There are no share data, and likes or comments on videos are not used in scoring."
+  },
+  {
+   "ask": "A multi-step test and ranking system with a reason for each result",
+   "met": "yes",
+   "where": "tf_model.py 7 steps plus verdict_from_steps and order_key, the Details box, the 'Also checked' footer"
+  },
+  {
+   "ask": "Do the research on psychology, the algorithm, production and how to choose topics",
+   "met": "yes",
+   "where": "Strategy/nukeit/2026-11-14_topic-finder-research/research/01 to 05 and model/m3 to m5"
+  },
+  {
+   "ask": "A very short, simple page (HTML or PDF) that a 5 to 10 year old understands, in Indian English",
+   "met": "partly",
+   "where": "make_page.py, references/plain_words.md. The card face is short. Jargon ('Sit test 18 of 21', '5 turns', 'HOOK ONLY') and analyst text ('centred score -0.061', 'row k 7, >=50%, n 20', 'agent 3', file paths) leak through. The PDF path is untested."
+  },
+  {
+   "ask": "All sources at the end of the page",
+   "met": "yes",
+   "where": "make_page.py Cites and Sources list. 44 external links plus repo files, cited as [n] on the cards."
+  },
+  {
+   "ask": "Test the skill",
+   "met": "partly",
+   "where": "scripts/selftest.py 76 of 76, a live Job A, evals 3, 4, 5 and 9. Not tested: real claude.ai, Job E and follow-ups, --pdf, a real Python 3.11"
+  },
+  {
+   "ask": "No padding: say 'No topic for today' when nothing passes",
+   "met": "yes",
+   "where": "make_page.py render() empty branch, SKILL.md rule 2, eval 3"
+  },
+  {
+   "ask": "Default to the 1 to 2 week production lead",
+   "met": "yes",
+   "where": "SKILL.md section 2 (publish date = run_date + 14), RULES lead_days_default 14"
+  },
+  {
+   "ask": "Save work as it goes and continue after interruptions",
+   "met": "yes",
+   "where": "SKILL.md rule 12, A-checklist saves each file, caches on every network call"
+  }
+ ],
+ "issues": [
+  {
+   "severity": "high",
+   "issue": "The page's routes line is false: it says Tamil Nadu had nothing, but a Tamil Nadu GO was only cut by the page limit and 2 Tamil Nadu ideas were MAYBE. Job B pages print the same 3-route 'nothing today' line.",
+   "evidence": "Page line: 'Routes: Tamil Nadu: nothing today (nothing passed today)'. The same run's score output shows 'T1 GO ... A2B' (R1, placed under 'Page limit') and T5 and T6 MAYBE (R1). tf_model.py run() lines 991-995 count only shown cards ('picks = [t for t in ordered if t[\"route\"] == r and t[\"id\"] in shown]'). make_page.py routes_line lines 219-230 falls back to 'nothing passed today'.",
+   "fix": "In tf_model.run(), store per route the counts of go, maybe and shown. In routes_line, write '<route> <shown>' plus ', 1 more GO and 2 MAYBE below the 3-card limit (see Also checked)'. Write 'nothing today (<note>)' only when go + maybe is 0. Print the routes line only when job == 'A'. Add a selftest case: an R1 GO cut by the limit must not read 'nothing today'."
+  },
+  {
+   "severity": "high",
+   "issue": "Following SKILL.md step A7 wipes the A3 signals of the same day: collect_signals.py always rewrites signals.json from scratch, so a wiki-only call deletes the Trends, News and Reddit data.",
+   "evidence": "SKILL.md line 101: 'collect_signals.py --skip trends,news,reddit --wiki ...'. collect_signals.py line 203 builds a fresh 'sig = {... \"trends\": {}, \"news\": {}, \"reddit\": {} ...}' and line 269 runs 'tc.write_json(out, sig)' to run_dir/signals.json. Step 4 avoided the loss only because the clock passed midnight (signals_wiki_a7.json was moved by hand).",
+   "fix": "In collect_signals.main: when --skip is not empty and run_dir/signals.json exists, load it first and replace only the sections fetched in this call (merge status and log). Or write wiki-only runs to wiki.json and point SKILL.md A7 there. Add a selftest that runs --skip trends,news,reddit --wiki X --offline on a signals.json with trends and checks that trends survive."
+  },
+  {
+   "severity": "medium",
+   "issue": "The psychology score P is used on a scale it was not validated on. Claude scores its own researched ideas, while P's '34 in 100 top-fifth hits' and the 55 bar came from blind, title-only labels. So nearly every idea lands in the 'top fifth', and the Details claim is not supported.",
+   "evidence": "prediction_log.csv: p_top_fifth is True for 8 of 10 candidates (P 70 to 80). Blind NukeIt P scores (model/data/nukeit_predictions.csv prior_score) top out at 71.7 (IRCTC). The blind labellers' anchor means are 34 to 36 (weights.json scorer_calibration.labeller_prior_totals_on_anchors). The calibration procedure ('once per new scorer ... pass scorer_offsets to predict()') is never run: score_topics.py line 181 calls tm.run() with no offsets. m5_v12.md section 7: after-the-fact scores 0.98 against blind 0.40. The page says 'Top fifth for us: yes ... 34 in 100 of its top ideas became big hits'.",
+   "fix": "(a) In SKILL.md A10, score D1 to D12 first from the working title and one-line angle only (a blind pass, as in training), save those as drivers, and keep research notes in 'why'. (b) Run the 45-anchor calibration once per Claude model and pass scorer_offsets through score_topics.py (--scorer-offsets file). (c) Until then, remove 'Top fifth for us' from the page. Write instead: 'P sorts today's ideas; its test result came from blind title scores, so treat it as a rough guide'. Add the same caveat to model_card.md section 3."
+  },
+  {
+   "severity": "medium",
+   "issue": "The 'Still hot on publish day?' line overstates and contradicts itself. It shows the chance of keeping 10% of the peak (the weights call this 'warm'; 'hot' is 25% or more) and reads 'Partly. Nearly all ... still wanted' when the size floor caps the call. Day 15 after the peak quietly uses the day-7 row.",
+   "evidence": "weights.json timing.definitions: warm '>= 10% of the trend's peak', hot '>= 25% of peak'. tf_model.py line 646 pkey = 'p14_ge10'. Tata card: 'Partly. Nearly all trends like this were still wanted 2 weeks later' (k=7, >=50% row: p14_ge10 1.0, p14_ge25 0.55, n 20). Tata Sons Wikipedia peak 1,275 (under the 5,000 floor). Details: '15 day(s) after the peak ... (row k 7 ...)'.",
+   "fix": "In timing_call, build the plain line as '<p14_ge10 in 10> trends like this still had a tenth of their peak interest 2 weeks later; <p14_ge25 in 10> still had a quarter'. When the floor caps the call, write 'Partly. A small trend (Wikipedia peak 1,275 a day, under 5,000), so we use the news only as the hook'. When days_since_peak > 7, add 'outside our tables (they stop at day 7), so this is an upper bound'. Define 'still wanted' once in the page footer."
+  },
+  {
+   "severity": "medium",
+   "issue": "A film or release peg that has passed by publish day is forced onto the 'scheduled' row (11%, SKIP NEWS ANGLE). Report 03 says releases last (85% at +14), and peg_calendar.md tells us to publish GTA 6 about 21 to 28 Nov.",
+   "evidence": "tf_model.py lines 662-663: 'p = 0.0 if ptype == \"yearly\" else tim[\"rising_by_type\"][\"scheduled\"][\"p_still_10pct_at_14d\"]' (0.114). weights.json rising_by_type.film p_still_10pct_at_14d 0.852 (n 54). prediction_log T8 GTA: p_still_publish 0.114286, SKIP NEWS ANGLE. peg_calendar.md line 13: 'publish about 21 to 28 Nov'. timing_rules.md line 31 allows peg_type film for scheduled pegs.",
+   "fix": "In timing_call: if status == 'scheduled_past' and ptype == 'film', use rising_by_type['film'] at the horizon (or require a measured past_peak curve via --wiki) and decide by the usual thresholds. Keep the hard SKIP rule for 'scheduled' and 'yearly'. Update timing_rules.md rule 2 and add a selftest (film released 9 days before publish gives not SKIP)."
+  },
+  {
+   "severity": "medium",
+   "issue": "The Instagram cost question misstates the plan's cost. The default plan (10 reels x 50) is over the 0.50 USD cap, but the printed question says 'about 0.50 USD'.",
+   "evidence": "collect_comments.py line 212: 'cost about {min(cost, APIFY_CAP_USD):.2f} USD'. Defaults at lines 230-231: --reels 10, --comments-per-reel 50. At 2.30 USD per 1,000 that is 1.15 USD (step 4, web-checked actor price). The same default appears in SKILL.md line 92 and signal_recipes.md line 58.",
+   "fix": "When cost > cap, compute the capped plan (reels = floor(cap * 1000 / price / per_reel), e.g. 4 x 50 = 200 comments, about 0.46 USD). Print the question with that plan and its own cost. Change the defaults to --reels 4. In SKILL.md A4 and signal_recipes.md section 4, tell Claude to set the actor's result limit (and max charge if the connector offers it) to the approved plan."
+  },
+  {
+   "severity": "medium",
+   "issue": "The Tamil YouTube supply counts behind the saturation verdict are polluted. Auto-translated titles from English channels count as Tamil, Latin-only entity words miss Tamil-script titles, and the top-video list is not filtered to the topic.",
+   "evidence": "supply.json T6 Tata top_tamil: Business Casual 21.6 lakh, Think School 14.1 lakh, NDTV Profit, Business Today, all in Tamil script ('\u0b9f\u0bbe\u0b9f\u0bbe') but from English channels. T4 bank: 'Simplilearn ... CRM' 11.1 lakh. T5 theatre: Sun Music 'Oruvan Oruvan' 2.9 crore. youtube_supply.py line 36 TAMIL matches any Tamil script. Line 192 builds top from rel without the entity filter. Entities default to Latin words of the query.",
+   "fix": "Pass '--extractor-args youtube:lang=en' to yt-dlp (titles come back in their own language). Accept Tamil-script aliases in --entity / queries.json and tell SKILL.md A8 to give them (e.g. 'tata,\u0b9f\u0bbe\u0b9f\u0bbe'). Build top_tamil from the on-topic list. Keep a short list of known English channels (Think School, Business Casual, Simplilearn, Mint, NDTV Profit, Business Today) that never count as Tamil supply."
+  },
+  {
+   "severity": "medium",
+   "issue": "A run that crosses midnight breaks. Every script takes today's date from the clock, so later steps write to a new date folder, and score_topics.py with no path cannot find candidates.json.",
+   "evidence": "tf_common.py lines 51-52 today_str(); Paths(date=None) uses it (line ~78). None of collect_signals, collect_comments, youtube_supply, score_topics or make_page has a --run-date flag (argparse lists). Step 4: the A7 output went to 2026-11-15/ and score_topics exited 1 ('no candidates file ... 2026-11-15').",
+   "fix": "Let Paths read the date from TF_RUN_DATE (env) or a new --run-date flag on every script. In SKILL.md A1, set the run date once and pass it to every later step."
+  },
+  {
+   "severity": "medium",
+   "issue": "The page does not mix routes. All 3 cards were India to Tamil while a Tamil Nadu GO with strong outlier proof was cut. This works against the user's Tamil Nadu emphasis and CLAUDE.md's 'every pick is a different subject area'.",
+   "evidence": "tf_model.py select_for_page lines 967-982 fill cards by order only. Today: T4, T2 and T3 are all R2. T1 A2B (R1, GO, P 70, KING 24x7 about 19x its usual) went to 'Page limit'.",
+   "fix": "In select_for_page, if the 3 chosen long cards share one route and a GO from another route exists, swap the third card for the best GO from an unshown route. Note 'swapped for route mix' on the dropped card's 'Also checked' line. Document the rule in scoring_rubric.md section 2 and add a selftest."
+  },
+  {
+   "severity": "medium",
+   "issue": "The theatre GO card states a wrong fact on its face: \u20b9153 is food spend per viewer, not the popcorn price. The 'food pays, not films' flip has no absolute numbers behind it. The A12 check compares values only, not their meaning. (Also, the Tata title's 66% is of Tata Sons, not 'Tata'.)",
+   "evidence": "Card: 'Curiosity point: Ticket \u20b9298, popcorn \u20b9153.' The page's own sources [17], [18] and [20] say 'food spend per head \u20b9153'. script_scope: 'flip: food pays, not films'. No listed source gives ticket revenue against food margin. Tata D8 says 'charity trusts own 66% of Tata Sons', but the title says 'Charity Trusts Own 66%' of Tata.",
+   "fix": "Page: change the curiosity point to 'Ticket \u20b9298, and each viewer spends \u20b9153 on snacks. Which one really keeps the theatre alive?'. Before keeping 'food pays, not films', check the absolute ticket and food margins in the PVR INOX Q2 FY27 filing. Use 'Tata Sons' in the Tata title or curiosity point. SKILL.md A12: add 'check that the words around each headline number match the source's definition (what is counted, per what), not only the value'."
+  },
+  {
+   "severity": "medium",
+   "issue": "Reddit, which the user asked for by name, collapses to 1 subreddit in Code mode, with no fallback.",
+   "evidence": "candidates.json listening.reddit: 'r/Chennai read; r/TamilNadu gave HTTP 429, so Reddit stopped (2 of 4 feeds not read)'. SKILL.md A4: 'Reddit came with A3' (no fallback). signal_recipes.md line 35 gives site:reddit.com recipes for Chat only.",
+   "fix": "SKILL.md A4 (CODE_LIVE): if signals.json status has reddit_stopped, or fewer than 2 Reddit feeds are ok, run the site:reddit.com recipes with the WebSearch tool for the top 6 ideas. Record them as 'reddit' evidence with the thread URL and date. Say 'Reddit via web search' in listening.reddit."
+  },
+  {
+   "severity": "medium",
+   "issue": "Chat mode gives a different verdict from Code mode on the same topic. A rough saturation search with no visible YouTube results becomes OPEN GAP, and news-count curves are read through tables learned on Wikipedia views.",
+   "evidence": "saturation_check.md line 33: 'choose the verdict by the rules above as best you can' (no rule for zero visible results). Chat sim: theatre OPEN GAP, but CODE_LIVE found HOT with a 10.5 lakh video. timing_rules.md line 81: news counts used as the curve. A2B: Chat SKIP NEWS ANGLE ('fewer than 1 in 10') against Code HOOK ONLY (about 5 in 10).",
+   "fix": "saturation_check.md section 3: if web search shows fewer than 5 YouTube results for the topic, use verdict NOT CHECKED (weak), never OPEN GAP. timing_rules.md and tf_model.timing_call: when measured is false, cap the decision at HOOK ONLY in both directions (a news-count curve alone can never give GO NEWS or SKIP NEWS ANGLE). Put 'web search only (rough)' on the card face in Chat."
+  },
+  {
+   "severity": "low",
+   "issue": "Plain-words leaks and run-on text on the page, which a 10 year old would not follow.",
+   "evidence": "Card face: 'Sit test 18 of 21', '5 turns'. 'Why it will work' renders as '...our Pepsi map got 13x [1] Tata products sit...' (make_page.py card() joins points with spaces; a point ending in a citation gets no full stop). Details: 'centred score -0.061', '(row k 7, >=50%, n 20; 03 lookup_spot_day)'. Source [3]: 'research (agent 3)'. Sources also show bare file paths and very long Google News redirect URLs.",
+   "fix": "Render why_it_works as <ul><li>. Change the scope line to 'Yes: <scope>. Story strength 18 of 21.'. In Details, drop the centred score and the table row codes, or move them into a single 'for the analyst' line. Rename source M2 to 'Trend timing study (report 03)'. Shorten news.google.com redirect links to the publisher name plus the title."
+  },
+  {
+   "severity": "low",
+   "issue": "The day-2 cross-check is shown for a trend already past its day-14 horizon.",
+   "evidence": "Tata Details: 'Day-2 table: about 7 in 10 still wanted 14 days after the peak (n 72)'. The peak was 29 Oct, so day 14 had passed before the run date. timing_call adds day2_table whenever day2_share is given.",
+   "fix": "In timing_call, add the day2_table cross-check only when days_since_peak <= 3."
+  },
+  {
+   "severity": "low",
+   "issue": "The Fetcher keeps calling a host that refuses connections, so a blocked network costs about 100 s per run.",
+   "evidence": "tf_common.py line 227: a generic 'except Exception as e:' sets err and breaks, but never sets self.blocked[h]. Only 429 and Reddit 403 stop a host (lines 220-225). Step 4 proxy test: all 12 calls tried.",
+   "fix": "In Fetcher.get, on URLError, timeout or ConnectionError, set self.blocked[h] = 'no connection' after the first failure."
+  },
+  {
+   "severity": "low",
+   "issue": "The 'snapshot over 30 days old' warning uses the file's modified time, which resets on every git clone or zip upload, so it never fires.",
+   "evidence": "env_check.py lines 65-70 use p.stat().st_mtime. Both snapshots carry their real date in line 1: '# NukeIt past videos snapshot (2026-11-14)'.",
+   "fix": "Parse the '(YYYY-MM-DD)' date from line 1 of each snapshot and fall back to mtime only if it is missing."
+  },
+  {
+   "severity": "low",
+   "issue": "The comments are not very fresh: the script takes the most-viewed of each channel's last 15 uploads with top-sorted comments, so our own videos read were from Apr and May 2026, and Mr.Tamilan was never reached. The theme word lists also mis-tag comments.",
+   "evidence": "comments.json: NukeIt videos uploaded 20260508 and 20260422. collect_comments.py picks with sorted(... -views)[:per_channel] and uses comment_sort=top. Mr.Tamilan is last in CHANNELS and the 12-video cap cut it. The 'price rise' best quote is about forex classes and 'brand ownership' is about ITC stock trading.",
+   "fix": "Pick the newest 2 uploads within 60 days per channel (fall back to the most viewed). Read half of each video's comments with comment_sort=new. Put NukeIt and Mr.Tamilan inside the cap. Tighten the THEMES regexes for 'price rise' and 'brand ownership', for example by excluding stock and forex words."
+  },
+  {
+   "severity": "low",
+   "issue": "Chat runs never feed the learning loop: the prediction log stays in that chat's outputs folder, so Chat picks cannot reach a retrain.",
+   "evidence": "SKILL.md section 6 and retrain_guide.md section 1 assume prediction_log.csv lives in the repo run folder. Paths in Chat use /mnt/user-data/outputs/nukeit_topic_finder/.",
+   "fix": "SKILL.md A14 (Chat modes): tell the user to download prediction_log.csv and add its rows to channels/nukeit/research/topic_finder/prediction_log.csv in the repo (log_tool.py can merge with an --import flag)."
+  },
+  {
+   "severity": "low",
+   "issue": "Smaller gaps from step 4 are still open: no outlier helper script, eval 3 wording, no SAMPLE-file warning in retrain.py, a generic 'No topic for today' reason, and SKILL.md names build_snapshots.py without its path.",
+   "evidence": "Step 4 report items 12, 18 and 19. SKILL.md line 164: 'rebuild (`build_snapshots.py`)', which lives at docs/skill_build_log/master_v2/build_snapshots.py and is not in the skill. make_page.py line ~254: 'No topic passed every check today'.",
+   "fix": "Add youtube_supply.py --outlier VIDEO_ID (one request against the same daily cap). Change eval 3 to 'drops at Step 1 or Step 2 G2'. Have retrain.py print 'WARNING: SAMPLE file' when line 1 starts with '# SAMPLE'. Build the 'No topic for today' reason from the most common drop step. Give the full repo path for build_snapshots.py."
+  },
+  {
+   "severity": "low",
+   "issue": "Outside this skill: the new validator finds that 6 other skills in the same master zip break claude.ai upload rules, and build_zip.py only warns.",
+   "evidence": "validate_skills.py output: kallaway-research description 1,284 characters and kallaway-script 1,116 (limit 1,024). 'frontmatter is not valid YAML (ScannerError)' for epaphra-script, kallaway-script, nukeit-script, thinkschool-research and thinkschool-script. The script exits 0 without --strict.",
+   "fix": "The lead should decide whether to fix those frontmatters in a separate step (quote the description values, shorten the 2 long ones) and then build with --strict. This is not a topic-finder change."
+  }
+ ],
+ "summary": "Verdict: fix. The skill is close and largely honest, but 2 high and 10 medium issues remain.\n\nWHAT I DID\n- Read the user request, SKILL.md, model_card.md, m5_v12.md, the key parts of tf_model.py, make_page.py, collect_signals.py, collect_comments.py, youtube_supply.py, tf_common.py and env_check.py, signal_recipes.md, saturation_check.md, retrain_guide.md, today's page, candidates.json, supply.json, comments.json and prediction_log.csv, plus the repo diffs.\n- I changed no skill or repo files and ran no git command that changes anything.\n\nCHECKS RUN (all outputs are in <work folder>/tests/review1/)\n- selftest.py: 76 of 76 passed, exit 0.\n- validate_skills.py: nukeit-topic-finder OK (description 1,006 characters, allowed keys only). 6 other repo skills FAIL with older problems; the script exits 0 unless --strict.\n- Upload zip (claude_ai_upload/nukeit-topic-finder.zip): 34 files under one top folder, byte-identical to disk, no __pycache__.\n- Python syntax: ast.parse passes at feature_version (3, 10) and (3, 11) for all 11 scripts. fstring311_check: clean. No third-party import outside a try block.\n- Relative markdown links in the skill, dossier, Strategy/README, MASTER_GUIDE and CLAUDE.md: 0 broken. Every repo-file source on the page exists.\n- House style scan: 0 em or en dashes and 0 emojis in the skill and the page. 'sure' appears only inside rule text.\n- Rerun of score_topics and make_page on today's candidates into a scratch folder: exit 0, and the page is identical to the repo page.\n\nSTEP 4 FINDINGS I CONFIRMED (with lines)\n- #1 routes line false: high.\n- #2 A7 overwrites signals.json: high (written at line 269).\n- #3 midnight crossing, #4 no route mix, #5 still-hot contradiction, #6 film peg past forced to 11%, #7 Instagram cost ask, #8 polluted supply: all medium. In #8 the Tata 'Tamil' supply was Business Casual, Think School, NDTV Profit and Business Today.\n- #9 and #10 (Chat disagrees with Code): medium, merged into one issue.\n- The low items are also confirmed.\n\nNEW FINDINGS\n- The P scale is not calibrated (medium). Claude's advocate scores put 8 of 10 ideas in P's 'top fifth'. The blind NukeIt P maximum is 71.7, and the 45-anchor scorer calibration is never run. So the page's '34 in 100 top-fifth hits' claim does not carry over to today's scores.\n- The 'Still hot' line uses the 10%-of-peak 'warm' chance, while the weights define hot as 25% or more of the peak (medium).\n- The theatre card says 'popcorn \u20b9153', but \u20b9153 is food spend per viewer (medium content error). The 'food pays' flip has no absolute numbers behind it.\n- Reddit in Code mode has no web-search fallback (raised from low to medium, because the user asked for Reddit).\n- Low: the snapshot age check uses file times; the day-2 cross-check is shown past its horizon; Chat prediction logs never reach the repo.\n\nML CLAIMS\n- model_card.md matches m5_v12.md: S2 picks the better idea 53 times in 100, P's top fifth 34 against 23 in 100, timing AUC 0.84, all long ideas Low. The page never says 'likely hit'.\n- The one unsupported claim is P's top-fifth flag applied to scores that were not made blind.\n\nREGISTRATION\n- skills_registry.json extra_skills, the build_zip.py registry, the Strategy/README row, the MASTER_GUIDE line, the CLAUDE.md line, the .gitignore cache rule, the nukeit-research handoff and the dossier (6.1 MB) are all present.\n- The dossier reports still hold scratchpad paths; the dossier README explains how to map them.\n\nSTILL OPEN (not tested by anyone)\n- A real claude.ai upload and run.\n- A real Python 3.11 interpreter.\n- --pdf.\n- Job E and log_tool --followup, --views and --report.\n- Any Apify run.\n- Dark mode.\n\nFILES I CREATED (scratch only, in the tests/review1/ folder above)\n- progress.txt, selftest_out.txt, validate_out.txt\n- zipcheck.py, pagetext.py, page_text.txt, codecheck.py, linkcheck.py, stylecheck.py\n- rerun/ (scored.json, page.html, score.txt, page.txt)"
+}

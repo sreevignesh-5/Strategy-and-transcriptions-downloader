@@ -1,0 +1,10 @@
+verify2 started 2026-11-15. Steps: 1 claims, 2 runs, 3 completeness, 4 privacy, 5 facts
+step2: selftest 119/119 exit0; validate OK; syntax 12/12 ok; rerun page identical, scored differs only candidates_file, log identical
+step2b: zip 36 identical, offline example exit 0, MODE CODE_OFFLINE (Windows), example page vs dossier compared
+step2 done; page text extracted to page_text.txt; now step1 claims
+step1 claims 1-4 checked (hold); found days_since_peak off-by-one in before-peg note (30 vs 29 Oct). Now step4 privacy
+step4 privacy: dossier 10 files carry <home>/AppData scratch paths (audit1/2.json, m3,m4,m5, research 01-05); CLAUDE.md user folder + owner lines pre-existing in HEAD; run files clean; no emails/tokens/50MB
+measure: 375x812 3.00, 390x844 2.82, 360x800 3.09 (matches fixer). M2 text says 'right about 84 times in 100' (AUC misread)
+step5 facts: started; source URLs listed
+step5 facts: tata 66% primary ok (tata.com), Federal/BT ok, Upstox dated 17 Apr 2026 not 14 Nov; bank 28% only S45+S46, 45% S45+S22, IRDAI paper not found; A2B 'Hollywood family' + 'bought A2B' overstated (Reuters: media veterans, majority stake), [19] Reuters has no rupee figure, 'in a day' unverified
+all steps done; verdict fix (3 medium: unread placeholder primaries on 2 GO cards, A2B title overstated, dossier scratch paths in 10 files)

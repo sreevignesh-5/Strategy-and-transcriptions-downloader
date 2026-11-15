@@ -1,0 +1,2072 @@
+{
+ "schema": "nukeit-topic-finder/scored v1",
+ "run_date": "2026-11-14",
+ "job": "A",
+ "mode": "CODE_LIVE",
+ "example": true,
+ "model_version": "v1.2",
+ "model_id": "tf_long_S2_v1.2",
+ "lead_days": 14,
+ "rules": {
+  "p_go": 55.0,
+  "p_floor": 40.0,
+  "demand_go": 1,
+  "sit_long_min": 14,
+  "value_long_min": 3,
+  "value_core": [
+   "V1",
+   "V2"
+  ],
+  "value_short_min": 1,
+  "timing_go_news": 0.6,
+  "timing_hook_only": 0.2,
+  "max_long_cards": 3,
+  "max_short_lines": 4,
+  "lead_days_default": 14,
+  "outlier_min_multiple": 2.0,
+  "outlier_strong_multiple": 3.0,
+  "outlier_max_age_days": 365
+ },
+ "routes": {
+  "R1": {
+   "name": "Tamil Nadu",
+   "picks": 1,
+   "ideas_checked": 6,
+   "note": ""
+  },
+  "R2": {
+   "name": "India to Tamil",
+   "picks": 1,
+   "ideas_checked": 7,
+   "note": ""
+  },
+  "R3": {
+   "name": "World to Tamil",
+   "picks": 1,
+   "ideas_checked": 4,
+   "note": ""
+  }
+ },
+ "listening": {
+  "youtube_comments": "from the 14 Nov 2026 listening study (39 videos)",
+  "reddit": "from the same study (12 feeds)",
+  "instagram": "skipped (Apify is paid; not asked in this example)",
+  "trends_news": "Google Trends and Google News, 14 Nov 2026"
+ },
+ "next_peg": {
+  "date": "2026-12-16",
+  "name": "IPL 2027 mini-auction, Goa",
+  "source_ids": [
+   "S9"
+  ]
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Tamil news search for gold (தங்கம்), last 7 days: gold fell below ₹13,000 a gram on 12 to 13 Nov",
+   "publisher": "Google News RSS",
+   "date": "2026-11-14",
+   "url": "https://news.google.com/rss/search?q=%E0%AE%A4%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%AE%E0%AF%8D+when:7d&hl=ta&gl=IN&ceid=IN:ta"
+  },
+  {
+   "id": "S2",
+   "title": "Listening study: 4,008 viewer comments on 39 Tamil YouTube videos, plus Reddit and Google News; the 25 themes Tamil viewers want explained",
+   "publisher": "NukeIt topic finder research (report 04)",
+   "date": "2026-11-14",
+   "file": "topic_finder research, 04_listening.md"
+  },
+  {
+   "id": "S3",
+   "title": "Biznez Stories, '1 பவுன் வித்தா, ஓனருக்கு உண்மையான லாபம் எவ்வளவு?': 22 lakh views, 11.5x the median of the channel's 20 nearest uploads (counted 11 Nov 2026)",
+   "publisher": "YouTube",
+   "date": "2026-11-11",
+   "url": "https://www.youtube.com/watch?v=GuZs2XY1omo"
+  },
+  {
+   "id": "S4",
+   "title": "ET Tamil, Airtel's new calls-only recharge plans: 18,000 views, 2.8x the channel's usual (counted 11 Nov 2026)",
+   "publisher": "YouTube",
+   "date": "2026-11-11",
+   "url": "https://www.youtube.com/watch?v=HY3pgYPPluA"
+  },
+  {
+   "id": "S5",
+   "title": "Boss Wallah (Tamil), 'Amazon Flipkart Sale, Don't Buy Before Watching! 10 Shopping Mistakes': 2.45 lakh views, 7.2x the channel's usual (counted 11 Nov 2026)",
+   "publisher": "YouTube",
+   "date": "2026-11-11",
+   "url": "https://www.youtube.com/watch?v=aw2BxNGZvRQ"
+  },
+  {
+   "id": "S6",
+   "title": "Madan Gowri, 'Real or Fake? Amazon Flipkart Great Online Sale': 15 lakh views, 2.4x the channel's usual (counted 11 Nov 2026)",
+   "publisher": "YouTube",
+   "date": "2026-11-11",
+   "url": "https://www.youtube.com/watch?v=ekTKWgilPw4"
+  },
+  {
+   "id": "S7",
+   "title": "Madurai Veeran Money Coach, 'JIO IPO, apply seyyalaama?': 2.6 lakh views, 2.6x the channel's usual (counted 11 Nov 2026)",
+   "publisher": "YouTube",
+   "date": "2026-11-11",
+   "url": "https://www.youtube.com/watch?v=_m-p85J8Eu4"
+  },
+  {
+   "id": "S8",
+   "title": "YouTube search 'gold jewellery wastage tamil': 22 Tamil long videos (median 14,526 views); this year 23 (median 30,038; 3 over 1 lakh)",
+   "publisher": "youtube_supply.py",
+   "date": "2026-11-14",
+   "url": "https://www.youtube.com/results?search_query=gold+jewellery+wastage+tamil"
+  },
+  {
+   "id": "S9",
+   "title": "IPL 2027 mini-auction date and venue: Goa, 16 Dec 2026 (citing Cricinfo)",
+   "publisher": "Outlook India",
+   "date": "2026-10-26",
+   "url": "https://www.outlookindia.com/sports/cricket/ipl-2027-mini-auction-date-venue-announced-goa-retention-deadline-report"
+  },
+  {
+   "id": "S10",
+   "title": "Google Trends daily trending searches, Tamil Nadu",
+   "publisher": "Google Trends RSS",
+   "date": "2026-11-14",
+   "url": "https://trends.google.com/trending/rss?geo=IN-TN"
+  },
+  {
+   "id": "S11",
+   "title": "Hallmarking rules for gold jewellery (primary source for the parts of a jewellery bill), to read during research",
+   "publisher": "Bureau of Indian Standards",
+   "date": "2026-11-14",
+   "url": "https://www.bis.gov.in"
+  },
+  {
+   "id": "S12",
+   "title": "Company filings: quarterly results of listed companies (Bharti Airtel's revenue per user, Sun TV Network), to read during research",
+   "publisher": "BSE India",
+   "date": "2026-11-14",
+   "url": "https://www.bseindia.com"
+  },
+  {
+   "id": "S13",
+   "title": "Scheduled pegs, 14 Nov 2026 to 14 Feb 2027: Black Friday on 27 Nov 2026 by calendar maths; Indian e-commerce joining is estimated",
+   "publisher": "NukeIt topic finder research (report 03)",
+   "date": "2026-11-14",
+   "file": "topic_finder research, 03_trend_timing.md"
+  },
+  {
+   "id": "S14",
+   "title": "GST rates on gold and on making charges (primary source), to read during research",
+   "publisher": "CBIC GST portal",
+   "date": "2026-11-14",
+   "url": "https://cbic-gst.gov.in"
+  },
+  {
+   "id": "S15",
+   "title": "Offer documents filed for public issues (a draft prospectus is the primary source for any IPO numbers)",
+   "publisher": "SEBI",
+   "date": "2026-11-14",
+   "url": "https://www.sebi.gov.in"
+  }
+ ],
+ "model_sources": [
+  {
+   "id": "M1",
+   "title": "NukeIt topic model v1.2: back-test on 845 Tamil long videos from 28 channels; picks the better of two ideas 53 times in 100 on business channels (a coin gets 50); our usual long video 14,906 views (median of our 15 long videos) and usual Short 45,419 views",
+   "publisher": "nukeit-topic-finder model/weights.json",
+   "date": "2026-11-14",
+   "file": "model/weights.json"
+  },
+  {
+   "id": "M2",
+   "title": "Trend timing study: 223 random India Wikipedia spikes, Apr to Oct 2026; on later months, the day-2 share put a lasting trend above a fading one about 84 times in 100",
+   "publisher": "nukeit-topic-finder research (agent 3)",
+   "date": "2026-11-14",
+   "file": "model/weights.json (timing)"
+  }
+ ],
+ "topics": [
+  {
+   "id": "T1",
+   "title": "Gold Fell ₹5,000. So Why Didn't Your Jewellery Bill Fall? | In Tamil",
+   "angle": "When gold falls, the jewellery bill barely moves: wastage, making charge and GST on top keep the shop's cut safe.",
+   "route": "R1",
+   "route_name": "Tamil Nadu",
+   "model_route": "R1",
+   "pillar": "P3",
+   "pillar_name": "Money system",
+   "vein": "money_systems",
+   "format_asked": "long",
+   "format": "long",
+   "routed_to_short": false,
+   "routed_by": null,
+   "kind": "NOW",
+   "publish_by": "2026-11-28",
+   "peg": "Gold fell by more than ₹5,000 in 5 days (12 to 14 Nov 2026)",
+   "peg_date": "2026-11-12",
+   "timing_inputs": {
+    "kind": "NOW",
+    "peg": "Gold fell by more than ₹5,000 in 5 days (12 to 14 Nov 2026)",
+    "peg_date": "2026-11-12",
+    "publish_by": "2026-11-28",
+    "peg_type": "business",
+    "status": "past_peak",
+    "days_since_peak": 3,
+    "share_of_peak_today": 0.6,
+    "day2_share": 0.62,
+    "rise_days": 2,
+    "peak_over_baseline": 3.0,
+    "trends_traffic": 5000,
+    "measured": false,
+    "signal": "example values (not measured)",
+    "source_ids": [
+     "S1",
+     "S10"
+    ]
+   },
+   "verdict": "GO",
+   "decided_at_step": null,
+   "decided_at": null,
+   "reason": "",
+   "steps": [
+    {
+     "step": 1,
+     "status": "pass",
+     "reason": "A money system behind something Tamils buy for every wedding",
+     "label": "JUDGMENT"
+    },
+    {
+     "step": 2,
+     "status": "pass",
+     "gates": {
+      "G1_fit": "pass",
+      "G2_safety": "pass",
+      "G3_data": "pass",
+      "G4_format": "Long"
+     },
+     "all": [],
+     "short": "",
+     "reason": "all 4 gates pass",
+     "label": "JUDGMENT (scores) and EVIDENCE (G3 sources)"
+    },
+    {
+     "step": 3,
+     "status": "pass",
+     "reason": "GO NEWS: Yes. About 6 in 10 trends like this were still wanted 2 weeks later",
+     "short": "",
+     "label": "EVIDENCE (03 tables); inputs estimated, so JUDGMENT"
+    },
+    {
+     "step": 4,
+     "status": "pass",
+     "reason": "HOT: our angle is fresh; Fresh Tamil gold videos still pull 1 lakh plus; they ask how much the shop earns, we ask why your bill did not fall [S8]",
+     "short": "",
+     "label": "EVIDENCE (YouTube search counts)",
+     "verdict": "HOT",
+     "computed": "HOT"
+    },
+    {
+     "step": 5,
+     "status": "pass",
+     "reason": "level 3: audience theme, fresh comments; outlier: 1 பவுன் வித்தா, ஓனருக்கு உண்மையான லாபம் எவ்வளவு? (Biznez Stories) at 11.5x its channel's usual",
+     "short": "",
+     "label": "EVIDENCE",
+     "level": 3,
+     "level_computed": 3,
+     "kinds": [
+      "audience_theme",
+      "fresh_comments"
+     ],
+     "outlier": true,
+     "outlier_strong": true
+    },
+    {
+     "step": 6,
+     "status": "pass",
+     "reason": "viewers get: Next time they buy gold, they can read the bill and ask for the wastage in rupees; sit test 18 of 21",
+     "short": "",
+     "label": "JUDGMENT",
+     "sit_total": 18,
+     "values": [
+      "V1",
+      "V2",
+      "V3",
+      "V11"
+     ]
+    },
+    {
+     "step": 7,
+     "status": "pass",
+     "label": "JUDGMENT (rubric scores by Claude)",
+     "short": "",
+     "reason": "psychology score 80 of 100 (55+ passes, 40 to 54 is weak, under 40 drops)"
+    }
+   ],
+   "p_score": 79.66666666666667,
+   "p_format": "long",
+   "p_centred": 29.200000000000003,
+   "p_top_fifth": true,
+   "s2_centred": 0.01756755496969184,
+   "s2_leans_low": false,
+   "demand_level": 3,
+   "timing": {
+    "decision": "GO NEWS",
+    "p_publish": 0.628,
+    "horizon_days": 14,
+    "days_to_publish": 14,
+    "method": "lookup table: 3 day(s) after the peak, today at 60% of the peak (row k 3, >=50%, n 43; 03 lookup_spot_day)",
+    "plain": "Yes. About 6 in 10 trends like this were still wanted 2 weeks later",
+    "notes": [],
+    "floor_ok": true,
+    "cross_checks": {
+     "day2_table": {
+      "day2_share": 0.62,
+      "bin": ">=50%",
+      "p14_after_peak": 0.653,
+      "n": 72,
+      "note": "03: on later months the day-2 share put a lasting trend above a fading one about 84 times in 100"
+     },
+     "points_rule": {
+      "points": 6,
+      "p7": 0.98,
+      "p14": 0.796,
+      "n": 49
+     }
+    },
+    "label": "EVIDENCE (03 tables); inputs estimated, so JUDGMENT"
+   },
+   "saturation_verdict": "HOT",
+   "model": {
+    "format": "long",
+    "model_version": "v1.2",
+    "pred_lr": 0.21003981250237852,
+    "centred_lr": 0.01756755496969184,
+    "multiple": 1.0845479506354456,
+    "multiple_range": [
+     0.26219891372395165,
+     7.076996264432711
+    ],
+    "range_widen_factor": 1.3901555425345062,
+    "usual_views": 14906.0,
+    "usual_definition": "median views of the 20 most recent NukeIt long uploads (all 15 so far): the same definition as the target (median of the channel's 20 nearest uploads)",
+    "views_mid": 16166.271752171953,
+    "views_range": [
+     3908.3370079692236,
+     105489.70631763399
+    ],
+    "p_2x": 0.24423981307121234,
+    "p_flop": 0.19183402804092461,
+    "rank_score": 0.21003981250237852,
+    "prior_score_long": 79.66666666666667,
+    "pushed_up": [
+     {
+      "what": "D5 a mass passion or familiar object (scored 3)",
+      "push": 0.18437590246688682
+     },
+     {
+      "what": "D1 a clear curiosity question (scored 3)",
+      "push": 0.03178903923705351
+     },
+     {
+      "what": "D4 a hidden money system (who profits) (scored 3)",
+      "push": 0.03175883913712457
+     }
+    ],
+    "held_down": [
+     {
+      "what": "tied to one dated news event (yes)",
+      "push": -0.05158263981376964
+     },
+     {
+      "what": "vein: banking, tax and money systems",
+      "push": -0.030267268060443105
+     }
+    ],
+    "confidence": "Low",
+    "confidence_reason": "an ordinary idea for the model: thumbnail, title, timing and luck will decide",
+    "leans_low": false,
+    "gates": {
+     "gate_fit_fail": 0.0,
+     "gate_safety_fail": 0.0,
+     "gate_format_short": 0.0
+    },
+    "challenger": {
+     "model": "P",
+     "pred_lr": 0.31103788954254263,
+     "p_score": 79.66666666666667,
+     "p_centred": 29.200000000000003,
+     "p_top_fifth": true
+    },
+    "log": {
+     "model_version": "v1.2",
+     "format": "long",
+     "s2_pred_lr": 0.21003981250237852,
+     "s2_centred_lr": 0.01756755496969184,
+     "s2_leans_low": false,
+     "p_score": 79.66666666666667,
+     "p_centred": 29.200000000000003,
+     "p_top_fifth": true,
+     "confidence": "Low",
+     "p_2x": 0.24423981307121234,
+     "views_low": 3908.3370079692236,
+     "views_mid": 16166.271752171953,
+     "views_high": 105489.70631763399
+    },
+    "warnings": []
+   },
+   "long_model_log": {
+    "model_version": "v1.2",
+    "format": "long",
+    "s2_pred_lr": 0.21003981250237852,
+    "s2_centred_lr": 0.01756755496969184,
+    "s2_leans_low": false,
+    "p_score": 79.66666666666667,
+    "p_centred": 29.200000000000003,
+    "p_top_fifth": true,
+    "confidence": "Low",
+    "p_2x": 0.24423981307121234,
+    "views_low": 3908.3370079692236,
+    "views_mid": 16166.271752171953,
+    "views_high": 105489.70631763399
+   },
+   "rubric": {
+    "D1": 3,
+    "D2": 3,
+    "D3": 3,
+    "D4": 3,
+    "D5": 3,
+    "D6": 2,
+    "D7": 2,
+    "D8": 2,
+    "D9": 0,
+    "D10": 1,
+    "D11": 2,
+    "D12": 2,
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 1,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0,
+    "pillar": "P3",
+    "route": "R1",
+    "vein": "money_systems"
+   },
+   "drivers": {
+    "D1": {
+     "score": 3,
+     "why": "Everyone asks: gold fell, so why did my bill not fall?"
+    },
+    "D2": {
+     "score": 3,
+     "why": "Almost every Tamil family buys gold for weddings"
+    },
+    "D3": {
+     "score": 3,
+     "why": "Wastage and making charges are money people pay without seeing it"
+    },
+    "D4": {
+     "score": 3,
+     "why": "Jeweller, refiner, hallmark centre, GST, gold loan banks and you"
+    },
+    "D5": {
+     "score": 3,
+     "why": "Gold in wedding season is a mass passion"
+    },
+    "D6": {
+     "score": 2,
+     "why": "The flip: a price fall does not mean a cheaper bill"
+    },
+    "D7": {
+     "score": 2,
+     "why": "Fairness anger: who keeps the difference?"
+    },
+    "D8": {
+     "score": 2,
+     "why": "A one-line fact people can forward"
+    },
+    "D9": {
+     "score": 0,
+     "why": "No pride angle"
+    },
+    "D10": {
+     "score": 1,
+     "why": "Shops and families, no single hero"
+    },
+    "D11": {
+     "score": 2,
+     "why": "One clear action: read the bill line by line"
+    },
+    "D12": {
+     "score": 2,
+     "why": "Gold stays in the news through the wedding season"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 1,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0
+   },
+   "value": {
+    "viewer_gets": "Next time they buy gold, they can read the bill and ask for the wastage in rupees",
+    "values": [
+     "V1",
+     "V2",
+     "V3",
+     "V11"
+    ],
+    "curiosity_point": "Gold fell ₹5,000. Then why is your bill almost the same?",
+    "why_it_works": [
+     "Gold is the top thing Tamil viewers ask us to explain [S2]",
+     "A shop-profit video on gold made 11.5x its channel's usual [S3]",
+     "Wedding season keeps gold in the news"
+    ],
+    "who_profits": "The jeweller's wastage and making charge, plus GST on both, sit on top of the gold price",
+    "careful": "We never say where gold goes next, and we check wastage numbers against real bills."
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 3,
+     "system_size": 3,
+     "stake_moments": 3,
+     "twist": 2,
+     "characters": 1,
+     "data_density": 3,
+     "personal_payoff": 3
+    },
+    "script_scope": "Story of one bill, line by line; 8 or more checkable numbers; our flip is the bill, not the price; 5 turns."
+   },
+   "demand": {
+    "level": 3,
+    "evidence": [
+     {
+      "kind": "audience_theme",
+      "text": "Gold and the jewellery bill is the top theme: 205 comments with 2,272 likes across 9 of 10 channel groups",
+      "source_ids": [
+       "S2"
+      ]
+     },
+     {
+      "kind": "fresh_comments",
+      "text": "On Biznez, about 12 viewer questions on wastage %, hallmark charge and GST on wastage",
+      "source_ids": [
+       "S2"
+      ]
+     },
+     {
+      "kind": "news_volume",
+      "text": "100 Tamil news items on gold in the last 7 days",
+      "source_ids": [
+       "S1"
+      ]
+     }
+    ],
+    "outlier": {
+     "multiple": 11.5,
+     "title": "1 பவுன் வித்தா, ஓனருக்கு உண்மையான லாபம் எவ்வளவு?",
+     "channel": "Biznez Stories",
+     "date": "2026-10-21",
+     "source_ids": [
+      "S3"
+     ]
+    },
+    "why": "Viewers ask about the bill itself, and a jewellery-profit video made 11.5x its channel's usual"
+   },
+   "saturation": {
+    "verdict": "HOT",
+    "method": "youtube_supply",
+    "angle_fresh": true,
+    "angle_clearly_new": false,
+    "numbers": {
+     "relevance": {
+      "n_tamil": 22,
+      "median_views_tamil": 14526,
+      "max_views_tamil": 447771,
+      "n_tamil_100k": 3
+     },
+     "this_year": {
+      "n_tamil": 23,
+      "median_views_tamil": 30038,
+      "max_views_tamil": 2440693,
+      "n_tamil_100k": 3
+     }
+    },
+    "angle_overlap_max": 0.36,
+    "why": "Fresh Tamil gold videos still pull 1 lakh plus; they ask how much the shop earns, we ask why your bill did not fall [S8]",
+    "source_ids": [
+     "S8"
+    ]
+   },
+   "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S8",
+    "S11",
+    "S14"
+   ],
+   "card": {
+    "why_it_works": [
+     "Gold is the top thing Tamil viewers ask us to explain [S2]",
+     "A shop-profit video on gold made 11.5x its channel's usual [S3]",
+     "Wedding season keeps gold in the news"
+    ],
+    "curiosity": "Gold fell ₹5,000. Then why is your bill almost the same?",
+    "viewer_gets": "Next time they buy gold, they can read the bill and ask for the wastage in rupees",
+    "careful": "We never say where gold goes next, and we check wastage numbers against real bills.",
+    "who_profits": "The jeweller's wastage and making charge, plus GST on both, sit on top of the gold price",
+    "still_hot": "Yes. About 6 in 10 trends like this were still wanted 2 weeks later [M2]",
+    "long_enough": "Yes: Story of one bill, line by line; 8 or more checkable numbers; our flip is the bill, not the price; 5 turns. Sit test 18 of 21.",
+    "likely_views": "About 3,900 to 1.1 lakh (our usual 15,000) [M1]. Confidence: Low.",
+    "confidence_why": "no idea score picks hits reliably yet",
+    "likely_short": "About 3,900 to 1.1 lakh views [M1].",
+    "p2x_plain": "about 2 in 10 ideas like this became big hits (2x our usual) in testing [M1]"
+   }
+  },
+  {
+   "id": "T2",
+   "title": "The Truth About Your Recharge Price Nobody Explains | In Tamil",
+   "angle": "Cheap data was not a gift. It was step one of a plan: free first, pay later.",
+   "route": "R2",
+   "route_name": "India to Tamil",
+   "model_route": "R2",
+   "pillar": "P1",
+   "pillar_name": "Business story",
+   "vein": "other",
+   "format_asked": "long",
+   "format": "long",
+   "routed_to_short": false,
+   "routed_by": null,
+   "kind": "TIMELESS",
+   "publish_by": null,
+   "peg": null,
+   "peg_date": null,
+   "timing_inputs": {
+    "kind": "TIMELESS",
+    "daily_trigger": "Every family recharges every month, and every tariff story brings it back"
+   },
+   "verdict": "GO",
+   "decided_at_step": null,
+   "decided_at": null,
+   "reason": "",
+   "steps": [
+    {
+     "step": 1,
+     "status": "pass",
+     "reason": "A business model behind a bill every family pays",
+     "label": "JUDGMENT"
+    },
+    {
+     "step": 2,
+     "status": "pass",
+     "gates": {
+      "G1_fit": "pass",
+      "G2_safety": "pass",
+      "G3_data": "pass",
+      "G4_format": "Long"
+     },
+     "all": [],
+     "short": "",
+     "reason": "all 4 gates pass",
+     "label": "JUDGMENT (scores) and EVIDENCE (G3 sources)"
+    },
+    {
+     "step": 3,
+     "status": "skip",
+     "reason": "TIMELESS: Every family recharges every month, and every tariff story brings it back",
+     "label": "JUDGMENT"
+    },
+    {
+     "step": 4,
+     "status": "pass",
+     "reason": "CROWDED: our angle is fresh; Many Tamil videos list recharge plans; few explain the free-first, pay-later system (rough, from web search)",
+     "short": "",
+     "label": "JUDGMENT (rough: web search only)",
+     "verdict": "CROWDED",
+     "computed": null
+    },
+    {
+     "step": 5,
+     "status": "pass",
+     "reason": "level 3: audience theme, fresh comments; outlier: Airtel's new calls-only recharge plans (ET Tamil) at 2.8x its channel's usual",
+     "short": "",
+     "label": "EVIDENCE",
+     "level": 3,
+     "level_computed": 3,
+     "kinds": [
+      "audience_theme",
+      "fresh_comments"
+     ],
+     "outlier": true,
+     "outlier_strong": false
+    },
+    {
+     "step": 6,
+     "status": "pass",
+     "reason": "viewers get: They see the plan behind their monthly bill and spot it in the next app that starts free; sit test 17 of 21",
+     "short": "",
+     "label": "JUDGMENT",
+     "sit_total": 17,
+     "values": [
+      "V1",
+      "V2",
+      "V5",
+      "V7"
+     ]
+    },
+    {
+     "step": 7,
+     "status": "pass",
+     "label": "JUDGMENT (rubric scores by Claude)",
+     "short": "",
+     "reason": "psychology score 75 of 100 (55+ passes, 40 to 54 is weak, under 40 drops)"
+    }
+   ],
+   "p_score": 74.66666666666667,
+   "p_format": "long",
+   "p_centred": 24.200000000000003,
+   "p_top_fifth": true,
+   "s2_centred": 0.05597597358403747,
+   "s2_leans_low": false,
+   "demand_level": 3,
+   "timing": null,
+   "saturation_verdict": "CROWDED",
+   "model": {
+    "format": "long",
+    "model_version": "v1.2",
+    "pred_lr": 0.24844823111672415,
+    "centred_lr": 0.05597597358403747,
+    "multiple": 1.0845479506354456,
+    "multiple_range": [
+     0.26119889998540335,
+     5.233874578833303
+    ],
+    "range_widen_factor": 1.3901555425345062,
+    "usual_views": 14906.0,
+    "usual_definition": "median views of the 20 most recent NukeIt long uploads (all 15 so far): the same definition as the target (median of the channel's 20 nearest uploads)",
+    "views_mid": 16166.271752171953,
+    "views_range": [
+     3893.4308031824226,
+     78016.13447208922
+    ],
+    "p_2x": 0.24423981307121234,
+    "p_flop": 0.19183402804092461,
+    "rank_score": 0.24844823111672415,
+    "prior_score_long": 74.66666666666667,
+    "pushed_up": [
+     {
+      "what": "D5 a mass passion or familiar object (scored 2)",
+      "push": 0.08980904719011563
+     },
+     {
+      "what": "D1 a clear curiosity question (scored 3)",
+      "push": 0.03178903923705351
+     },
+     {
+      "what": "D4 a hidden money system (who profits) (scored 3)",
+      "push": 0.03175883913712457
+     }
+    ],
+    "held_down": [],
+    "confidence": "Low",
+    "confidence_reason": "an ordinary idea for the model: thumbnail, title, timing and luck will decide",
+    "leans_low": false,
+    "gates": {
+     "gate_fit_fail": 0.0,
+     "gate_safety_fail": 0.0,
+     "gate_format_short": 0.0
+    },
+    "challenger": {
+     "model": "P",
+     "pred_lr": 0.2864575822710238,
+     "p_score": 74.66666666666667,
+     "p_centred": 24.200000000000003,
+     "p_top_fifth": true
+    },
+    "log": {
+     "model_version": "v1.2",
+     "format": "long",
+     "s2_pred_lr": 0.24844823111672415,
+     "s2_centred_lr": 0.05597597358403747,
+     "s2_leans_low": false,
+     "p_score": 74.66666666666667,
+     "p_centred": 24.200000000000003,
+     "p_top_fifth": true,
+     "confidence": "Low",
+     "p_2x": 0.24423981307121234,
+     "views_low": 3893.4308031824226,
+     "views_mid": 16166.271752171953,
+     "views_high": 78016.13447208922
+    },
+    "warnings": []
+   },
+   "long_model_log": {
+    "model_version": "v1.2",
+    "format": "long",
+    "s2_pred_lr": 0.24844823111672415,
+    "s2_centred_lr": 0.05597597358403747,
+    "s2_leans_low": false,
+    "p_score": 74.66666666666667,
+    "p_centred": 24.200000000000003,
+    "p_top_fifth": true,
+    "confidence": "Low",
+    "p_2x": 0.24423981307121234,
+    "views_low": 3893.4308031824226,
+    "views_mid": 16166.271752171953,
+    "views_high": 78016.13447208922
+   },
+   "rubric": {
+    "D1": 3,
+    "D2": 3,
+    "D3": 2,
+    "D4": 3,
+    "D5": 2,
+    "D6": 2,
+    "D7": 2,
+    "D8": 2,
+    "D9": 0,
+    "D10": 2,
+    "D11": 1,
+    "D12": 2,
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 0,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0,
+    "pillar": "P1",
+    "route": "R2",
+    "vein": "other"
+   },
+   "drivers": {
+    "D1": {
+     "score": 3,
+     "why": "Why does my recharge keep going up after it was almost free?"
+    },
+    "D2": {
+     "score": 3,
+     "why": "Every phone user pays it every month"
+    },
+    "D3": {
+     "score": 2,
+     "why": "A known monthly cost that keeps rising"
+    },
+    "D4": {
+     "score": 3,
+     "why": "Telecom companies, investors, the regulator and you"
+    },
+    "D5": {
+     "score": 2,
+     "why": "A daily object, not a passion"
+    },
+    "D6": {
+     "score": 2,
+     "why": "The flip: free was the first step of the price rise"
+    },
+    "D7": {
+     "score": 2,
+     "why": "Mild anger at being trained to pay"
+    },
+    "D8": {
+     "score": 2,
+     "why": "A retellable line: free first, pay later"
+    },
+    "D9": {
+     "score": 0,
+     "why": "No pride angle"
+    },
+    "D10": {
+     "score": 2,
+     "why": "Rival companies and a price war"
+    },
+    "D11": {
+     "score": 1,
+     "why": "Mostly understanding, a little action"
+    },
+    "D12": {
+     "score": 2,
+     "why": "Stays true as long as tariffs rise"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 0,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0
+   },
+   "value": {
+    "viewer_gets": "They see the plan behind their monthly bill and spot it in the next app that starts free",
+    "values": [
+     "V1",
+     "V2",
+     "V5",
+     "V7"
+    ],
+    "curiosity_point": "Data was almost free 10 years ago. Who planned the price you pay today?",
+    "why_it_works": [
+     "Viewers already talk about this playbook in comments [S2]",
+     "A recharge video made 2.8x its channel's usual [S4]",
+     "Every viewer pays this bill every month"
+    ],
+    "who_profits": "Telecom companies after the price war, and their investors",
+    "careful": "We show filed numbers and never say any company cheated."
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 3,
+     "system_size": 2,
+     "stake_moments": 2,
+     "twist": 3,
+     "characters": 2,
+     "data_density": 3,
+     "personal_payoff": 2
+    },
+    "script_scope": "Price war story with named rivals; revenue per user over 10 years; our flip; 4 to 5 turns."
+   },
+   "demand": {
+    "level": 3,
+    "evidence": [
+     {
+      "kind": "audience_theme",
+      "text": "'Free first, pay later' is theme 6 of 25 in our listening study",
+      "source_ids": [
+       "S2"
+      ]
+     },
+     {
+      "kind": "fresh_comments",
+      "text": "A viewer comment on the Jio playbook got 177 likes",
+      "source_ids": [
+       "S2"
+      ]
+     }
+    ],
+    "outlier": {
+     "multiple": 2.8,
+     "title": "Airtel's new calls-only recharge plans",
+     "channel": "ET Tamil",
+     "date": "2026-10-21",
+     "source_ids": [
+      "S4"
+     ]
+    },
+    "why": "Viewers bring up the playbook themselves, and recharge videos beat their channel's usual"
+   },
+   "saturation": {
+    "verdict": "CROWDED",
+    "method": "web_search_rough",
+    "angle_fresh": true,
+    "angle_clearly_new": false,
+    "why": "Many Tamil videos list recharge plans; few explain the free-first, pay-later system (rough, from web search)",
+    "source_ids": [
+     "S4"
+    ]
+   },
+   "source_ids": [
+    "S2",
+    "S4",
+    "S12"
+   ],
+   "card": {
+    "why_it_works": [
+     "Viewers already talk about this playbook in comments [S2]",
+     "A recharge video made 2.8x its channel's usual [S4]",
+     "Every viewer pays this bill every month"
+    ],
+    "curiosity": "Data was almost free 10 years ago. Who planned the price you pay today?",
+    "viewer_gets": "They see the plan behind their monthly bill and spot it in the next app that starts free",
+    "careful": "We show filed numbers and never say any company cheated.",
+    "who_profits": "Telecom companies after the price war, and their investors",
+    "still_hot": null,
+    "long_enough": "Yes: Price war story with named rivals; revenue per user over 10 years; our flip; 4 to 5 turns. Sit test 17 of 21.",
+    "likely_views": "About 3,900 to 78,000 (our usual 15,000) [M1]. Confidence: Low.",
+    "confidence_why": "no idea score picks hits reliably yet",
+    "likely_short": "About 3,900 to 78,000 views [M1].",
+    "p2x_plain": "about 2 in 10 ideas like this became big hits (2x our usual) in testing [M1]"
+   }
+  },
+  {
+   "id": "T3",
+   "title": "Black Friday Is NOT a Sale. It's a Plan.",
+   "angle": "The 'sale price' is set months before the sale day, and Indian apps now copy the same calendar.",
+   "route": "R3",
+   "route_name": "World to Tamil",
+   "model_route": "R2",
+   "pillar": "P2",
+   "pillar_name": "Marketing psychology",
+   "vein": "fmcg_food_retail",
+   "format_asked": "short",
+   "format": "short",
+   "routed_to_short": false,
+   "routed_by": null,
+   "kind": "NOW",
+   "publish_by": "2026-11-25",
+   "peg": "Black Friday, 27 Nov 2026, and Indian app sales around it",
+   "peg_date": "2026-11-27",
+   "timing_inputs": {
+    "kind": "NOW",
+    "peg": "Black Friday, 27 Nov 2026, and Indian app sales around it",
+    "peg_date": "2026-11-27",
+    "publish_by": "2026-11-25",
+    "peg_type": "scheduled",
+    "status": "scheduled_ahead",
+    "measured": false,
+    "signal": "calendar date",
+    "source_ids": [
+     "S13"
+    ]
+   },
+   "verdict": "MAYBE",
+   "decided_at_step": 4,
+   "decided_at": "Step 4 Saturation",
+   "reason": "crowded on Tamil YouTube, and our angle is not new",
+   "steps": [
+    {
+     "step": 1,
+     "status": "pass",
+     "reason": "Buyer psychology on a sale our viewers shop in",
+     "label": "JUDGMENT"
+    },
+    {
+     "step": 2,
+     "status": "pass",
+     "gates": {
+      "G1_fit": "pass",
+      "G2_safety": "pass",
+      "G3_data": "pass",
+      "G4_format": "Short"
+     },
+     "all": [],
+     "short": "",
+     "reason": "all 4 gates pass",
+     "label": "JUDGMENT (scores) and EVIDENCE (G3 sources)"
+    },
+    {
+     "step": 3,
+     "status": "pass",
+     "reason": "GO NEWS: Yes. The date is 27 Nov, after we publish. For dated events, about 3 in 10 of the extra interest comes before the day, so we publish 0 to 3 days before 27 Nov",
+     "short": "",
+     "label": "EVIDENCE (03 tables); inputs estimated, so JUDGMENT"
+    },
+    {
+     "step": 4,
+     "status": "weak",
+     "reason": "CROWDED: our angle is the same as the others; Boss Wallah and Madan Gowri already did 'real or fake sale' and pulled big views [S5] [S6]",
+     "short": "crowded on Tamil YouTube, and our angle is not new",
+     "label": "JUDGMENT (rough: web search only)",
+     "verdict": "CROWDED",
+     "computed": null
+    },
+    {
+     "step": 5,
+     "status": "pass",
+     "reason": "level 2: audience theme; outlier: Amazon Flipkart Sale, Don't Buy Before Watching! 10 Shopping Mistakes (Boss Wallah (Tamil)) at 7.2x its channel's usual",
+     "short": "",
+     "label": "EVIDENCE",
+     "level": 2,
+     "level_computed": 2,
+     "kinds": [
+      "audience_theme"
+     ],
+     "outlier": true,
+     "outlier_strong": true
+    },
+    {
+     "step": 6,
+     "status": "pass",
+     "reason": "viewers get: They check the price history before they tap buy; sit test 8 of 21",
+     "short": "",
+     "label": "JUDGMENT",
+     "sit_total": 8,
+     "values": [
+      "V2",
+      "V5",
+      "V11"
+     ]
+    },
+    {
+     "step": 7,
+     "status": "pass",
+     "label": "JUDGMENT (rubric scores by Claude)",
+     "short": "",
+     "reason": "psychology score 56 of 100 (55+ passes, 40 to 54 is weak, under 40 drops)"
+    }
+   ],
+   "p_score": 56.0,
+   "p_format": "short",
+   "p_centred": 1.8666666666666671,
+   "p_top_fifth": false,
+   "s2_centred": 0.06527553152329477,
+   "s2_leans_low": false,
+   "demand_level": 2,
+   "timing": {
+    "decision": "GO NEWS",
+    "p_publish": null,
+    "horizon_days": 14,
+    "days_to_publish": 11,
+    "method": "hard rule: the date is still ahead, so publish 0 to 3 days before it (03 section C step 2)",
+    "plain": "Yes. The date is 27 Nov, after we publish. For dated events, about 3 in 10 of the extra interest comes before the day, so we publish 0 to 3 days before 27 Nov",
+    "notes": [],
+    "floor_ok": null,
+    "cross_checks": {},
+    "label": "EVIDENCE (03 tables); inputs estimated, so JUDGMENT"
+   },
+   "saturation_verdict": "CROWDED",
+   "model": {
+    "format": "short",
+    "model_version": "v1.2",
+    "pred_lr": -0.07192198841930963,
+    "multiple": 0.9306034908288584,
+    "multiple_range": [
+     0.32402245713122924,
+     7.026647187496427
+    ],
+    "usual_views": 45419.0,
+    "usual_definition": "median views of the 15 newest standalone Shorts at least 14 days old: the same definition as the Shorts target in shorts_table.csv",
+    "views_mid": 42267.07994995592,
+    "views_range": [
+     14716.7759804433,
+     319143.2886089002
+    ],
+    "p_2x": 0.24603174603174602,
+    "p_flop": 0.2857142857142857,
+    "prior_score_shorts": 56.0,
+    "pushed_up": [],
+    "held_down": [],
+    "confidence": "Low",
+    "leans_low": false,
+    "confidence_reason": "no idea score predicted NukeIt Shorts in testing, so these are our usual Shorts odds",
+    "gates": {
+     "gate_fit_fail": 1.0,
+     "gate_safety_fail": 0.0,
+     "gate_format_short": 1.0
+    },
+    "warnings": [],
+    "log": {
+     "model_version": "v1.2",
+     "format": "short",
+     "p_score_shorts": 56.0,
+     "confidence": "Low",
+     "p_2x": 0.24603174603174602,
+     "views_low": 14716.7759804433,
+     "views_mid": 42267.07994995592,
+     "views_high": 319143.2886089002
+    }
+   },
+   "long_model_log": {
+    "model_version": "v1.2",
+    "format": "long",
+    "s2_pred_lr": 0.25774778905598145,
+    "s2_centred_lr": 0.06527553152329477,
+    "s2_leans_low": false,
+    "p_score": 52.333333333333336,
+    "p_centred": 1.8666666666666671,
+    "p_top_fifth": false,
+    "confidence": "Low",
+    "p_2x": 0.24423981307121234,
+    "views_low": 3873.2080671038325,
+    "views_mid": 16166.271752171953,
+    "views_high": 78390.95770403053
+   },
+   "rubric": {
+    "D1": 2,
+    "D2": 2,
+    "D3": 2,
+    "D4": 1,
+    "D5": 2,
+    "D6": 2,
+    "D7": 1,
+    "D8": 2,
+    "D9": 0,
+    "D10": 0,
+    "D11": 2,
+    "D12": 3,
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 1,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 1,
+    "unclear": 0,
+    "pillar": "P2",
+    "route": "R2",
+    "vein": "fmcg_food_retail"
+   },
+   "drivers": {
+    "D1": {
+     "score": 2,
+     "why": "Is the sale price real?"
+    },
+    "D2": {
+     "score": 2,
+     "why": "Most young viewers shop on apps"
+    },
+    "D3": {
+     "score": 2,
+     "why": "Their own cart money"
+    },
+    "D4": {
+     "score": 1,
+     "why": "One trick: the planned price"
+    },
+    "D5": {
+     "score": 2,
+     "why": "Known sale season"
+    },
+    "D6": {
+     "score": 2,
+     "why": "The flip: the sale is planned"
+    },
+    "D7": {
+     "score": 1,
+     "why": "Mild surprise"
+    },
+    "D8": {
+     "score": 2,
+     "why": "Easy to forward"
+    },
+    "D9": {
+     "score": 0,
+     "why": "No pride"
+    },
+    "D10": {
+     "score": 0,
+     "why": "No people"
+    },
+    "D11": {
+     "score": 2,
+     "why": "Check the price history"
+    },
+    "D12": {
+     "score": 3,
+     "why": "Sale season peaks on the date"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 1,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 1,
+    "unclear": 0
+   },
+   "value": {
+    "viewer_gets": "They check the price history before they tap buy",
+    "values": [
+     "V2",
+     "V5",
+     "V11"
+    ],
+    "curiosity_point": "Why does the 'sale price' look the same every year?",
+    "why_it_works": [
+     "Sale videos made 7.2x their channel's usual [S5]",
+     "The date is fixed, so we can plan the publish day"
+    ],
+    "who_profits": "Apps and brands that move old stock at planned prices",
+    "careful": "Our angle overlaps two big Tamil videos, so we need a new question first."
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 1,
+     "system_size": 1,
+     "stake_moments": 1,
+     "twist": 1,
+     "characters": 0,
+     "data_density": 2,
+     "personal_payoff": 2
+    },
+    "script_scope": "One trick, one example; fits in 60 seconds."
+   },
+   "demand": {
+    "level": 2,
+    "evidence": [
+     {
+      "kind": "audience_theme",
+      "text": "Supermarket and sale psychology is theme 15 of 25",
+      "source_ids": [
+       "S2"
+      ]
+     }
+    ],
+    "outlier": {
+     "multiple": 7.2,
+     "title": "Amazon Flipkart Sale, Don't Buy Before Watching! 10 Shopping Mistakes",
+     "channel": "Boss Wallah (Tamil)",
+     "date": "2026-10-11",
+     "source_ids": [
+      "S5"
+     ]
+    },
+    "why": "Sale videos beat their channel's usual"
+   },
+   "saturation": {
+    "verdict": "CROWDED",
+    "method": "web_search_rough",
+    "angle_fresh": false,
+    "angle_clearly_new": false,
+    "why": "Boss Wallah and Madan Gowri already did 'real or fake sale' and pulled big views [S5] [S6]",
+    "source_ids": [
+     "S5",
+     "S6"
+    ]
+   },
+   "source_ids": [
+    "S5",
+    "S6",
+    "S13"
+   ],
+   "card": {
+    "why_it_works": [
+     "Sale videos made 7.2x their channel's usual [S5]",
+     "The date is fixed, so we can plan the publish day"
+    ],
+    "curiosity": "Why does the 'sale price' look the same every year?",
+    "viewer_gets": "They check the price history before they tap buy",
+    "careful": "Our angle overlaps two big Tamil videos, so we need a new question first. MAYBE because: crowded on Tamil YouTube, and our angle is not new.",
+    "who_profits": "Apps and brands that move old stock at planned prices",
+    "still_hot": "Yes. The date is 27 Nov, after we publish. For dated events, about 3 in 10 of the extra interest comes before the day, so we publish 0 to 3 days before 27 Nov [M2]",
+    "long_enough": "Short by design: one idea, told in under 60 seconds.",
+    "likely_views": "About 15,000 to 3.2 lakh (our usual 45,000) [M1]. Confidence: Low.",
+    "confidence_why": "no idea score picks hits reliably yet",
+    "likely_short": "About 15,000 to 3.2 lakh views [M1].",
+    "p2x_plain": "about 2 in 10 ideas like this became big hits (2x our usual) in testing [M1]"
+   }
+  },
+  {
+   "id": "T4",
+   "title": "Jio IPO: Should You Apply? | In Tamil",
+   "angle": "Should our viewers apply for the Jio IPO?",
+   "route": "R2",
+   "route_name": "India to Tamil",
+   "model_route": "R2",
+   "pillar": "P3",
+   "pillar_name": "Money system",
+   "vein": "money_systems",
+   "format_asked": "long",
+   "format": "short",
+   "routed_to_short": true,
+   "routed_by": "sit test",
+   "kind": "NOW",
+   "publish_by": "2026-11-28",
+   "peg": "Reliance Jio IPO talk",
+   "peg_date": "2026-11-09",
+   "timing_inputs": {
+    "kind": "NOW",
+    "peg": "Reliance Jio IPO talk",
+    "peg_date": "2026-11-09",
+    "publish_by": "2026-11-28",
+    "peg_type": "business",
+    "status": "past_peak",
+    "days_since_peak": 5,
+    "share_of_peak_today": 0.3,
+    "measured": false,
+    "signal": "example values (not measured)",
+    "source_ids": [
+     "S7"
+    ]
+   },
+   "verdict": "DROP",
+   "decided_at_step": 2,
+   "decided_at": "Step 2 Gates",
+   "reason": "G2 safety: it gives stock tips",
+   "steps": [
+    {
+     "step": 1,
+     "status": "pass",
+     "reason": "A money story about a brand our viewers use",
+     "label": "JUDGMENT"
+    },
+    {
+     "step": 2,
+     "status": "fail",
+     "gates": {
+      "G1_fit": "pass",
+      "G2_safety": "fail",
+      "G3_data": "pass",
+      "G4_format": "Long"
+     },
+     "all": [
+      "G2 safety: it gives stock tips"
+     ],
+     "short": "G2 safety: it gives stock tips",
+     "reason": "G2 safety: it gives stock tips",
+     "label": "JUDGMENT (scores) and EVIDENCE (G3 sources)"
+    },
+    {
+     "step": 3,
+     "status": "pass",
+     "reason": "HOOK ONLY: Partly. About 4 in 10 trends like this were still wanted 2 weeks later, so we use the news only as the hook",
+     "short": "",
+     "label": "EVIDENCE (03 tables); inputs estimated, so JUDGMENT"
+    },
+    {
+     "step": 4,
+     "status": "weak",
+     "reason": "saturation not checked (not checked, because the safety gate already drops it)",
+     "label": "not checked",
+     "short": "Tamil YouTube supply not checked",
+     "verdict": "NOT CHECKED",
+     "computed": null
+    },
+    {
+     "step": 5,
+     "status": "pass",
+     "reason": "level 2: audience theme; outlier: JIO IPO, apply seyyalaama? (Madurai Veeran Money Coach) at 2.6x its channel's usual",
+     "short": "",
+     "label": "EVIDENCE",
+     "level": 2,
+     "level_computed": 2,
+     "kinds": [
+      "audience_theme"
+     ],
+     "outlier": true,
+     "outlier_strong": false
+    },
+    {
+     "step": 6,
+     "status": "pass",
+     "reason": "viewers get: A yes or no on applying; sit test 13 of 21 (under 14, so it becomes a Short)",
+     "short": "",
+     "label": "JUDGMENT",
+     "sit_total": 13,
+     "values": [
+      "V4",
+      "V11"
+     ]
+    },
+    {
+     "step": 7,
+     "status": "pass",
+     "label": "JUDGMENT (rubric scores by Claude)",
+     "short": "",
+     "reason": "psychology score 60 of 100 (55+ passes, 40 to 54 is weak, under 40 drops)"
+    }
+   ],
+   "p_score": 59.666666666666664,
+   "p_format": "short",
+   "p_centred": 9.199999999999996,
+   "p_top_fifth": false,
+   "s2_centred": -0.23426188416557323,
+   "s2_leans_low": true,
+   "demand_level": 2,
+   "timing": {
+    "decision": "HOOK ONLY",
+    "p_publish": 0.382,
+    "horizon_days": 14,
+    "days_to_publish": 14,
+    "method": "lookup table: 5 day(s) after the peak, today at 30% of the peak (row k 5, 25-50%, n 55; 03 lookup_spot_day)",
+    "plain": "Partly. About 4 in 10 trends like this were still wanted 2 weeks later, so we use the news only as the hook",
+    "notes": [],
+    "floor_ok": null,
+    "cross_checks": {},
+    "label": "EVIDENCE (03 tables); inputs estimated, so JUDGMENT"
+   },
+   "saturation_verdict": "NOT CHECKED",
+   "model": {
+    "format": "short",
+    "model_version": "v1.2",
+    "pred_lr": -0.07192198841930963,
+    "multiple": 0.9306034908288584,
+    "multiple_range": [
+     0.32402245713122924,
+     7.026647187496427
+    ],
+    "usual_views": 45419.0,
+    "usual_definition": "median views of the 15 newest standalone Shorts at least 14 days old: the same definition as the Shorts target in shorts_table.csv",
+    "views_mid": 42267.07994995592,
+    "views_range": [
+     14716.7759804433,
+     319143.2886089002
+    ],
+    "p_2x": 0.24603174603174602,
+    "p_flop": 0.2857142857142857,
+    "prior_score_shorts": 59.666666666666664,
+    "pushed_up": [],
+    "held_down": [],
+    "confidence": "Low",
+    "leans_low": false,
+    "confidence_reason": "no idea score predicted NukeIt Shorts in testing, so these are our usual Shorts odds",
+    "gates": {
+     "gate_fit_fail": 0.0,
+     "gate_safety_fail": 0.0,
+     "gate_format_short": 0.0
+    },
+    "warnings": [],
+    "log": {
+     "model_version": "v1.2",
+     "format": "short",
+     "p_score_shorts": 59.666666666666664,
+     "confidence": "Low",
+     "p_2x": 0.24603174603174602,
+     "views_low": 14716.7759804433,
+     "views_mid": 42267.07994995592,
+     "views_high": 319143.2886089002
+    }
+   },
+   "long_model_log": {
+    "model_version": "v1.2",
+    "format": "long",
+    "s2_pred_lr": -0.041789626632886545,
+    "s2_centred_lr": -0.23426188416557323,
+    "s2_leans_low": true,
+    "p_score": 59.666666666666664,
+    "p_centred": 9.199999999999996,
+    "p_top_fifth": false,
+    "confidence": "Low",
+    "p_2x": 0.15723170780018222,
+    "views_low": 3798.992380446995,
+    "views_mid": 14589.714514406223,
+    "views_high": 62432.32996168481
+   },
+   "rubric": {
+    "D1": 2,
+    "D2": 2,
+    "D3": 3,
+    "D4": 2,
+    "D5": 2,
+    "D6": 1,
+    "D7": 2,
+    "D8": 1,
+    "D9": 1,
+    "D10": 1,
+    "D11": 3,
+    "D12": 1,
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 1,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0,
+    "pillar": "P3",
+    "route": "R2",
+    "vein": "money_systems"
+   },
+   "drivers": {
+    "D1": {
+     "score": 2,
+     "why": "Should I apply?"
+    },
+    "D2": {
+     "score": 2,
+     "why": "Many young investors"
+    },
+    "D3": {
+     "score": 3,
+     "why": "Their own money"
+    },
+    "D4": {
+     "score": 2,
+     "why": "Company, bankers, investors"
+    },
+    "D5": {
+     "score": 2,
+     "why": "Jio is a daily brand"
+    },
+    "D6": {
+     "score": 1,
+     "why": "No real flip"
+    },
+    "D7": {
+     "score": 2,
+     "why": "Excitement"
+    },
+    "D8": {
+     "score": 1,
+     "why": "Not very retellable"
+    },
+    "D9": {
+     "score": 1,
+     "why": "Indian company"
+    },
+    "D10": {
+     "score": 1,
+     "why": "Faceless"
+    },
+    "D11": {
+     "score": 3,
+     "why": "A money decision soon"
+    },
+    "D12": {
+     "score": 1,
+     "why": "Fades after listing"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 1,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0
+   },
+   "value": {
+    "viewer_gets": "A yes or no on applying",
+    "values": [
+     "V4",
+     "V11"
+    ],
+    "curiosity_point": "Should you apply for the Jio IPO?",
+    "why_it_works": [
+     "IPO videos beat their channel's usual [S7]"
+    ],
+    "who_profits": "The company and its bankers",
+    "careful": "This is a stock tip; we do not make these."
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 2,
+     "system_size": 2,
+     "stake_moments": 2,
+     "twist": 1,
+     "characters": 1,
+     "data_density": 3,
+     "personal_payoff": 2
+    },
+    "script_scope": "Numbers from the prospectus; no story."
+   },
+   "demand": {
+    "level": 2,
+    "evidence": [
+     {
+      "kind": "audience_theme",
+      "text": "First-time investing is theme 19 of 25",
+      "source_ids": [
+       "S2"
+      ]
+     }
+    ],
+    "outlier": {
+     "multiple": 2.6,
+     "title": "JIO IPO, apply seyyalaama?",
+     "channel": "Madurai Veeran Money Coach",
+     "date": "2026-10-21",
+     "source_ids": [
+      "S7"
+     ]
+    },
+    "why": "IPO videos beat their channel's usual"
+   },
+   "saturation": {
+    "verdict": "NOT CHECKED",
+    "method": "not_checked",
+    "angle_fresh": false,
+    "angle_clearly_new": false,
+    "why": "not checked, because the safety gate already drops it",
+    "source_ids": []
+   },
+   "source_ids": [
+    "S7",
+    "S15"
+   ],
+   "card": {
+    "why_it_works": [
+     "IPO videos beat their channel's usual [S7]"
+    ],
+    "curiosity": "Should you apply for the Jio IPO?",
+    "viewer_gets": "A yes or no on applying",
+    "careful": "This is a stock tip; we do not make these.",
+    "who_profits": "The company and its bankers",
+    "still_hot": "Partly. About 4 in 10 trends like this were still wanted 2 weeks later, so we use the news only as the hook [M2]",
+    "long_enough": "No, so it becomes a Short: sit test 13 of 21, under the 14 a 10 to 15 minute video needs.",
+    "likely_views": "About 15,000 to 3.2 lakh (our usual 45,000) [M1]. Confidence: Low.",
+    "confidence_why": "no idea score picks hits reliably yet",
+    "likely_short": "About 15,000 to 3.2 lakh views [M1].",
+    "p2x_plain": "about 2 in 10 ideas like this became big hits (2x our usual) in testing [M1]"
+   }
+  },
+  {
+   "id": "T5",
+   "title": "Who Really Profits From a Star Wedding? | In Tamil",
+   "angle": "Use the wedding news to show the Sun group's money map.",
+   "route": "R1",
+   "route_name": "Tamil Nadu",
+   "model_route": "R1",
+   "pillar": "P1",
+   "pillar_name": "Business story",
+   "vein": "cinema_celebrity",
+   "format_asked": "long",
+   "format": "short",
+   "routed_to_short": true,
+   "routed_by": "sit test",
+   "kind": "NOW",
+   "publish_by": "2026-11-28",
+   "peg": "Anirudh and Kavya Maran wedding cost stories (News18 Tamil, 14 Nov 2026)",
+   "peg_date": "2026-11-12",
+   "timing_inputs": {
+    "kind": "NOW",
+    "peg": "Anirudh and Kavya Maran wedding cost stories (News18 Tamil, 14 Nov 2026)",
+    "peg_date": "2026-11-12",
+    "publish_by": "2026-11-28",
+    "peg_type": "person",
+    "status": "past_peak",
+    "days_since_peak": 2,
+    "share_of_peak_today": 0.1,
+    "measured": false,
+    "signal": "example values (not measured)",
+    "source_ids": [
+     "S2"
+    ]
+   },
+   "verdict": "DROP",
+   "decided_at_step": 4,
+   "decided_at": "Step 4 Saturation",
+   "reason": "2 weak steps: the news will be old by publish day (fewer than 1 in 10 still wanted); and crowded on Tamil YouTube, and our angle is not new",
+   "steps": [
+    {
+     "step": 1,
+     "status": "pass",
+     "reason": "A Tamil media business behind a celebrity story",
+     "label": "JUDGMENT"
+    },
+    {
+     "step": 2,
+     "status": "pass",
+     "gates": {
+      "G1_fit": "pass",
+      "G2_safety": "pass",
+      "G3_data": "pass",
+      "G4_format": "Long"
+     },
+     "all": [],
+     "short": "",
+     "reason": "all 4 gates pass",
+     "label": "JUDGMENT (scores) and EVIDENCE (G3 sources)"
+    },
+    {
+     "step": 3,
+     "status": "weak",
+     "reason": "SKIP NEWS ANGLE: No. Fewer than 1 in 10 trends like this were still wanted 2 weeks later, so we skip the news angle",
+     "short": "the news will be old by publish day (fewer than 1 in 10 still wanted)",
+     "label": "EVIDENCE (03 tables); inputs estimated, so JUDGMENT"
+    },
+    {
+     "step": 4,
+     "status": "weak",
+     "reason": "CROWDED: our angle is the same as the others; Many Tamil channels already covered the wedding cost (rough, from web search)",
+     "short": "crowded on Tamil YouTube, and our angle is not new",
+     "label": "JUDGMENT (rough: web search only)",
+     "verdict": "CROWDED",
+     "computed": null
+    },
+    {
+     "step": 5,
+     "status": "pass",
+     "reason": "level 1: fresh comments; no outlier proof",
+     "short": "",
+     "label": "EVIDENCE",
+     "level": 1,
+     "level_computed": 1,
+     "kinds": [
+      "fresh_comments"
+     ],
+     "outlier": false,
+     "outlier_strong": false
+    },
+    {
+     "step": 6,
+     "status": "pass",
+     "reason": "viewers get: A map of who owns what in Tamil TV and cricket; sit test 13 of 21 (under 14, so it becomes a Short)",
+     "short": "",
+     "label": "JUDGMENT",
+     "sit_total": 13,
+     "values": [
+      "V2",
+      "V5",
+      "V9"
+     ]
+    },
+    {
+     "step": 7,
+     "status": "weak",
+     "label": "JUDGMENT (rubric scores by Claude)",
+     "short": "psychology score 53 (needs 55)",
+     "reason": "psychology score 53 of 100 (55+ passes, 40 to 54 is weak, under 40 drops)"
+    }
+   ],
+   "p_score": 53.333333333333336,
+   "p_format": "short",
+   "p_centred": 2.5333333333333314,
+   "p_top_fifth": false,
+   "s2_centred": 0.11489549844308986,
+   "s2_leans_low": false,
+   "demand_level": 1,
+   "timing": {
+    "decision": "SKIP NEWS ANGLE",
+    "p_publish": 0.058,
+    "horizon_days": 14,
+    "days_to_publish": 14,
+    "method": "lookup table: 2 day(s) after the peak, today at 10% of the peak (row k 2, 10-25%, n 69; 03 lookup_spot_day)",
+    "plain": "No. Fewer than 1 in 10 trends like this were still wanted 2 weeks later, so we skip the news angle",
+    "notes": [],
+    "floor_ok": null,
+    "cross_checks": {
+     "day2_table": {
+      "day2_share": 0.1,
+      "bin": "<15%",
+      "p14_after_peak": 0.063,
+      "n": 63,
+      "note": "03: on later months the day-2 share put a lasting trend above a fading one about 84 times in 100"
+     },
+     "points_rule": {
+      "points": -3,
+      "p7": 0.138,
+      "p14": 0.031,
+      "n": 65
+     }
+    },
+    "label": "EVIDENCE (03 tables); inputs estimated, so JUDGMENT"
+   },
+   "saturation_verdict": "CROWDED",
+   "model": {
+    "format": "short",
+    "model_version": "v1.2",
+    "pred_lr": -0.07192198841930963,
+    "multiple": 0.9306034908288584,
+    "multiple_range": [
+     0.32402245713122924,
+     7.026647187496427
+    ],
+    "usual_views": 45419.0,
+    "usual_definition": "median views of the 15 newest standalone Shorts at least 14 days old: the same definition as the Shorts target in shorts_table.csv",
+    "views_mid": 42267.07994995592,
+    "views_range": [
+     14716.7759804433,
+     319143.2886089002
+    ],
+    "p_2x": 0.24603174603174602,
+    "p_flop": 0.2857142857142857,
+    "prior_score_shorts": 53.333333333333336,
+    "pushed_up": [],
+    "held_down": [],
+    "confidence": "Low",
+    "leans_low": false,
+    "confidence_reason": "no idea score predicted NukeIt Shorts in testing, so these are our usual Shorts odds",
+    "gates": {
+     "gate_fit_fail": 0.0,
+     "gate_safety_fail": 0.0,
+     "gate_format_short": 0.0
+    },
+    "warnings": [],
+    "log": {
+     "model_version": "v1.2",
+     "format": "short",
+     "p_score_shorts": 53.333333333333336,
+     "confidence": "Low",
+     "p_2x": 0.24603174603174602,
+     "views_low": 14716.7759804433,
+     "views_mid": 42267.07994995592,
+     "views_high": 319143.2886089002
+    }
+   },
+   "long_model_log": {
+    "model_version": "v1.2",
+    "format": "long",
+    "s2_pred_lr": 0.30736775597577654,
+    "s2_centred_lr": 0.11489549844308986,
+    "s2_leans_low": false,
+    "p_score": 53.0,
+    "p_centred": 2.5333333333333314,
+    "p_top_fifth": false,
+    "confidence": "Low",
+    "p_2x": 0.24423981307121234,
+    "views_low": 3719.5457918908396,
+    "views_mid": 16166.271752171953,
+    "views_high": 100132.67856414038
+   },
+   "rubric": {
+    "D1": 2,
+    "D2": 2,
+    "D3": 0,
+    "D4": 2,
+    "D5": 3,
+    "D6": 1,
+    "D7": 1,
+    "D8": 2,
+    "D9": 1,
+    "D10": 2,
+    "D11": 0,
+    "D12": 0,
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 1,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0,
+    "pillar": "P1",
+    "route": "R1",
+    "vein": "cinema_celebrity"
+   },
+   "drivers": {
+    "D1": {
+     "score": 2,
+     "why": "Who pays for a star wedding?"
+    },
+    "D2": {
+     "score": 2,
+     "why": "Most adults watch Sun TV"
+    },
+    "D3": {
+     "score": 0,
+     "why": "Not the viewer's money"
+    },
+    "D4": {
+     "score": 2,
+     "why": "Sun TV, SRH, Sun Pictures, music labels"
+    },
+    "D5": {
+     "score": 3,
+     "why": "Cinema and cricket stars"
+    },
+    "D6": {
+     "score": 1,
+     "why": "Mild surprise"
+    },
+    "D7": {
+     "score": 1,
+     "why": "Mild"
+    },
+    "D8": {
+     "score": 2,
+     "why": "Gossip people forward"
+    },
+    "D9": {
+     "score": 1,
+     "why": "Tamil stars"
+    },
+    "D10": {
+     "score": 2,
+     "why": "Named people"
+    },
+    "D11": {
+     "score": 0,
+     "why": "No action"
+    },
+    "D12": {
+     "score": 0,
+     "why": "A one-week celebrity spike"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 1,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0
+   },
+   "value": {
+    "viewer_gets": "A map of who owns what in Tamil TV and cricket",
+    "values": [
+     "V2",
+     "V5",
+     "V9"
+    ],
+    "curiosity_point": "Who earns when a star gets married?",
+    "why_it_works": [
+     "Viewers already ask about the family's businesses [S2]"
+    ],
+    "who_profits": "The Sun group's TV, film and cricket businesses",
+    "careful": "Celebrity spikes fade in days; never guess private spending."
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 2,
+     "system_size": 2,
+     "stake_moments": 1,
+     "twist": 2,
+     "characters": 3,
+     "data_density": 2,
+     "personal_payoff": 1
+    },
+    "script_scope": "A family business map; enough for 10 minutes only with a bigger system."
+   },
+   "demand": {
+    "level": 1,
+    "evidence": [
+     {
+      "kind": "fresh_comments",
+      "text": "'SRH Kalaignar family' got 72 likes on our Painting Short",
+      "source_ids": [
+       "S2"
+      ]
+     }
+    ],
+    "outlier": null,
+    "why": "Some interest in the family's businesses"
+   },
+   "saturation": {
+    "verdict": "CROWDED",
+    "method": "web_search_rough",
+    "angle_fresh": false,
+    "angle_clearly_new": false,
+    "why": "Many Tamil channels already covered the wedding cost (rough, from web search)",
+    "source_ids": [
+     "S2"
+    ]
+   },
+   "source_ids": [
+    "S2",
+    "S12"
+   ],
+   "card": {
+    "why_it_works": [
+     "Viewers already ask about the family's businesses [S2]"
+    ],
+    "curiosity": "Who earns when a star gets married?",
+    "viewer_gets": "A map of who owns what in Tamil TV and cricket",
+    "careful": "Celebrity spikes fade in days; never guess private spending.",
+    "who_profits": "The Sun group's TV, film and cricket businesses",
+    "still_hot": "No. Fewer than 1 in 10 trends like this were still wanted 2 weeks later, so we skip the news angle [M2]",
+    "long_enough": "No, so it becomes a Short: sit test 13 of 21, under the 14 a 10 to 15 minute video needs.",
+    "likely_views": "About 15,000 to 3.2 lakh (our usual 45,000) [M1]. Confidence: Low.",
+    "confidence_why": "no idea score picks hits reliably yet",
+    "likely_short": "About 15,000 to 3.2 lakh views [M1].",
+    "p2x_plain": "about 2 in 10 ideas like this became big hits (2x our usual) in testing [M1]"
+   }
+  }
+ ],
+ "page": {
+  "cards": [
+   "T1",
+   "T2"
+  ],
+  "shorts": [
+   "T3"
+  ],
+  "also_checked": [
+   {
+    "id": "T4",
+    "title": "Jio IPO: Should You Apply? | In Tamil",
+    "step": "Step 2 Gates",
+    "reason": "G2 safety: it gives stock tips"
+   },
+   {
+    "id": "T5",
+    "title": "Who Really Profits From a Star Wedding? | In Tamil",
+    "step": "Step 4 Saturation",
+    "reason": "2 weak steps: the news will be old by publish day (fewer than 1 in 10 still wanted); and crowded on Tamil YouTube, and our angle is not new"
+   }
+  ]
+ },
+ "summary": {
+  "shown_go": 2,
+  "shown_maybe": 1,
+  "shown_now": 2,
+  "shown_timeless": 1,
+  "checked": 5,
+  "dropped": 2
+ },
+ "candidates_file": "<work folder>\\tests\\step3\\skillmd_run\\2026-11-14\\candidates.json"
+}

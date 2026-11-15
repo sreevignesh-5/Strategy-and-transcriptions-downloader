@@ -1,0 +1,6 @@
+SKIP NEWS ANGLE
+No. Fewer than 1 in 10 trends like this were still wanted 2 weeks later, so we skip the news angle
+lookup table: 2 day(s) after the peak, today at 14% of the peak (row k 2, 10-25%, n 69; 03 lookup_spot_day)
+EVIDENCE (03 tables); inputs estimated, so JUDGMENT
+[]
+{"day2_table": {"day2_share": 0.14, "bin": "<15%", "p14_after_peak": 0.063, "n": 63, "note": "03: on later months the day-2 share put a lasting trend above a fading one about 84 times in 100"}, "points_rule": {"points": -2, "p7": 0.265, "p14": 0.122, "n": 49}}

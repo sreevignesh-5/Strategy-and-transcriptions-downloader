@@ -1,0 +1,42 @@
+0 {'ok': 1}
+rate 429 wait 48
+rate 429 wait 53
+rate 429 wait 54
+25 {'ok': 26}
+rate 429 wait 53
+rate 429 wait 50
+rate 429 wait 51
+50 {'ok': 51}
+rate 429 wait 51
+rate 429 wait 51
+75 {'ok': 76}
+rate 429 wait 49
+rate 429 wait 51
+rate 429 wait 51
+100 {'ok': 101}
+rate 429 wait 50
+rate 429 wait 51
+125 {'ok': 126}
+rate 429 wait 51
+rate 429 wait 51
+rate 429 wait 51
+150 {'ok': 151}
+rate 429 wait 50
+rate 429 wait 51
+175 {'ok': 176}
+rate 429 wait 50
+rate 429 wait 51
+rate 429 wait 51
+200 {'ok': 201}
+rate 429 wait 51
+rate 429 wait 50
+225 {'ok': 226}
+rate 429 wait 51
+rate 429 wait 50
+rate 429 wait 49
+250 {'ok': 251}
+rate 429 wait 50
+rate 429 wait 50
+275 {'ok': 276}
+rate 429 wait 50
+done {'ok': 282}

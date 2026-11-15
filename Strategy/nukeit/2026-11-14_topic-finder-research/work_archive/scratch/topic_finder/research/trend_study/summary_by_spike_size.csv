@@ -1,0 +1,4 @@
+size,n,r7_med,r14_med,share_r14_ge10,e14_med
+peak <10x baseline (big standing interest),30,0.192,0.149,0.667,0.011
+10-50x,104,0.117,0.066,0.375,0.018
+>50x (came from nothing),116,0.051,0.02,0.155,0.012

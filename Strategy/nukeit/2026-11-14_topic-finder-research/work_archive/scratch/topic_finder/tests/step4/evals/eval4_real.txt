@@ -1,0 +1,7 @@
+Studio rows: 20 (16 long, 4 Shorts). Views column used: Engaged views.
+Logged long videos usable: 0 (need 12 to change the coefficients).
+Usual views now: long 10,448, Shorts 39,164 (Engaged views).
+Fewer than 12 logged long videos: the coefficients stay; only the usual views (and the range widen factor from 5 videos up) were updated.
+wrote <work folder>\tests\step4\evals\retrain_work\nukeit_topic_finder_output\weights_2026-11-14.json
+wrote <work folder>\tests\step4\evals\retrain_work\nukeit_topic_finder_output\retrain_report_2026-11-14.html
+Claude chat cannot change the installed skill: download this file and use score_topics.py --weights, or bring it to Claude Code and replace model/weights.json there.

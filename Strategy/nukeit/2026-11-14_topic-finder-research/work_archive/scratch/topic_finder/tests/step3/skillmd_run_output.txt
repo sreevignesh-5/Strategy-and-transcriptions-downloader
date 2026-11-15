@@ -1,0 +1,43 @@
+== env_check --no-probe
+}
+WARN: TF_CONTACT is not set (Wikimedia asks for a contact; the user sets a team contact; never invent one)
+MODE=CODE_OFFLINE
+== score_topics (run folder default)
+wrote <work folder>\tests\step3\skillmd_run\2026-11-14\scored.json
+prediction log: <work folder>\tests\step3\skillmd_run\prediction_log.csv (5 rows)
+model v1.2; 5 checked; page: 2 long, 1 Shorts, 2 also checked
+  T1   GO   : Gold Fell ₹5,000. So Why Didn't Your Jewellery Bill Fall? |  | long | P 80 | demand 3 | views 3,900 to 1.1 lakh
+  T2   GO   : The Truth About Your Recharge Price Nobody Explains | In Tam | long | P 75 | demand 3 | views 3,900 to 78,000
+  T3   MAYBE at Step 4 Saturation: Black Friday Is NOT a Sale. It's a Plan. | short | P 56 | demand 2 | views 15,000 to 3.2 lakh
+        why: crowded on Tamil YouTube, and our angle is not new
+  T4   DROP  at Step 2 Gates: Jio IPO: Should You Apply? | In Tamil | short | P 60 | demand 2 | views 15,000 to 3.2 lakh
+        why: G2 safety: it gives stock tips
+  T5   DROP  at Step 4 Saturation: Who Really Profits From a Star Wedding? | In Tamil | short | P 53 | demand 1 | views 15,000 to 3.2 lakh
+        why: 2 weak steps: the news will be old by publish day (fewer than 1 in 10 still wanted); and crowded on Tamil YouTube, and our angle is not new
+exit 0
+== make_page
+wrote <work folder>\tests\step3\skillmd_run\2026-11-14_topics.html
+exit 0
+== log_tool --list
+2026-11-14: 5 checked, 2 GO, 1 MAYBE
+   T1    GO    long  P 80 Gold Fell ₹5,000. So Why Didn't Your Jewellery Bill Fall? | 
+   T2    GO    long  P 75 The Truth About Your Recharge Price Nobody Explains | In Tam
+   T3    MAYBE short P 56 Black Friday Is NOT a Sale. It's a Plan.
+   T4    DROP  short P 60 Jio IPO: Should You Apply? | In Tamil
+   T5    DROP  short P 53 Who Really Profits From a Star Wedding? | In Tamil
+== instagram plan
+Instagram Tamil comments need Apify, which is paid. Nothing has been started.
+Plan: 10 reels x 50 comments = 500 comments. Cap: 0.50 USD.
+Estimated cost: 0.30 USD at 0.60 USD per 1,000 comments.
+Ask the user: 'Instagram comments cost about 0.30 USD on Apify. Shall we run it?' Run it only after a clear yes, and say on the page that it ran (or that it was skipped).
+== retrain dry run
+Studio rows: 20 (16 long, 4 Shorts). Views column used: Engaged views.
+Logged long videos usable: 0 (need 12 to change the coefficients).
+Usual views now: long 10,448, Shorts 39,164 (Engaged views).
+Fewer than 12 logged long videos: the coefficients stay; only the usual views (and the range widen factor from 5 videos up) were updated.
+dry run: nothing written
+exit 0
+== job C one-liner
+GO NEWS
+Yes. About 6 in 10 trends like this were still wanted 2 weeks later
+lookup table: 3 day(s) after the peak, today at 60% of the peak (row k 3, >=50%, n 43; 03 lookup_spot_day)

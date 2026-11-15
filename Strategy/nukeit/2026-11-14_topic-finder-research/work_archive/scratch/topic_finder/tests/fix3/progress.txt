@@ -1,0 +1,39 @@
+fix3 started Sun Nov 15 02:06:37 IST 2026
+PLAN (fix3):
+ M1 G3 unread-primary gate + T3 IRDAI search + T1 primary
+ M2 A2B title/curiosity/why_it_works
+ M3 dossier scratchpad paths (10 files)
+ L1 peak_date before-peg off by one
+ L2 M2 AUC wording
+ L3 too_small label TIMELESS news hook
+ L4 S48 date
+ L5 comments real-user filter
+ L6 jargon G1/wallet stake
+ L7 model_card 'worse than a coin' nit
+ then: rescore, page, example, selftest, validate, syntax, snapshots, zip
+FOUND (15 Nov): IRDAI consultation paper Part 1 web version at https://iib.gov.in/dr (linked from irdai.gov.in homepage "LEARN MORE"; IRDAI listing https://irdai.gov.in/web/guest/document-detail?documentId=9852848, press release documentId=9852267, 23.09.2026).
+ Read in browser pane: Sec 3 para 45: "effective pay-outs on Group Credit Life have risen to around 45%" (NBFC corporate agency channel, avg 42% of new business premium; 93% of it single-premium GCL at loan origination). Para 43: corporate agents' distributor remuneration nearly 27% of first-year premium; the paper's 28% = new business premium growth FY23-FY25 (NOT a commission). Sec 8 table B: life cover packaged with loan by lending institution: pure term single premium 2%, multi-year 2.5% first year, 1% renewal.
+ => T3: drop the 28% from card; headline 45% (IRDAI + PolicyCircle S45 + Outlook S22); cap 2% to 2.5%.
+ NOTE: WebFetch on the Part 1 PDF auto-saved the binary to the session tool-results folder (not opened, not used). Report it.
+ A2B: no press release found; Reuters (S5) confirms "joint statement", "media veterans James Murdoch, the younger son of Rupert Murdoch", majority stake, % not shared, $180m; sales ₹14.87 billion FY25.
+DECISION: G3 unread primary => fail (checker's fix).
+backups in before/ done
+patch_tf_model applied
+patch_make_page applied
+patch_selftest applied
+apply_cand_fixes applied
+patch_comments applied
+patch_selftest2 applied
+patch_docs applied
+rescored + page regenerated (T3 careful 2% to 2.5%)
+patch_trim applied
+patch_plain2 applied
+scrub_paths applied
+example page rebuilt
+docs counts + evals updated
+snapshots + zip built
+patch_g3label applied
+run_all done Sun Nov 15 02:30:13 IST 2026
+fixed S49/S50 mixup in T3 sources
+run_all done Sun Nov 15 02:31:25 IST 2026
+DONE: all fixes applied, run_all.sh passes (selftest 130/130). Report sent.

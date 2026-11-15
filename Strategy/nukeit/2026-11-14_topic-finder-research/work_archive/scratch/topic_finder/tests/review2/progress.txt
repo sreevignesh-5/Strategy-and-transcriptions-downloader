@@ -1,0 +1,13 @@
+review2 started Sun Nov 15 01:06:59 IST 2026
+- selftest 106/106 exit 0; validate topic-finder OK (desc 1006 warn); all-skills run 7 errors in 6 other skills, exit 0
+- page text in page_text.txt; model card read; timing_rules read
+- candidate issues so far: (M?) model_card omits P below-coin on newest (pairs 0.462, LCO-time biz 0.452) and S2 newer top-fifth 1.98/1.83 vs P 1.25; (L) source [3] cites day-2 AUC 0.84 but calls used spot-day (untested OOT) and rising table; (M?) today's P not blind (A10 violated on sample page)
+- zip: inner 36 files, identical to disk, top folder ok; yaml ok desc 1006, compat 306
+- py311/stdlib/fstring: all 12 ok; chat sim (zip extract, proxy-blocked) env_check ok (CODE_OFFLINE on Windows), score_topics+make_page offline ok
+- page measure: true 390x844 2.92 screens; 375x812 3.10; 360x800 3.27 (fixer's 2.98 was 375 content / 844 height due to scrollbar)
+- broken refs: page sources [3],[4] "File in our repo: model/weights.json" (wrong path)
+- MEDIUM candidates: (1) model_card/rubric selective P evidence; (2) Tata still-hot from non-spike curve predating peg (measured true); (3) today's P not blind, calibration not run, 55 gate on wrong scale; (4) dossier example page stale with 'Top fifth for us: yes ... beat chance'
+- LOW: no Shorts considered/mentioned; A12 primary not read for Tata 66% & theatre Q2; outlier no cache; log stores raw drivers w/o offset values; intl YouTube/shares not covered; jargon on card face; A2B 'in a day'
+- rerun in temp: score exit 0, page byte-identical; scored.json differs only by absolute candidates_file path (holds Windows username)
+- extra LOW: OPEN GAP checked on relevance only (Tata 2 over 1 lakh this year); validator exits 0 with 7 errors
+- verdict: fix (4 medium). Writing StructuredOutput now.

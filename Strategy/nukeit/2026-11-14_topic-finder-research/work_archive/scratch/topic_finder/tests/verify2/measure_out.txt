@@ -1,0 +1,4 @@
+375x812: content width 375, cards 3, screens to end of cards 2.46, to 'Also checked' 2.49, to Sources 3.00, total 8.69, scrollW 375
+390x844: content width 390, cards 3, screens to end of cards 2.32, to 'Also checked' 2.35, to Sources 2.82, total 8.10, scrollW 390
+360x800: content width 360, cards 3, screens to end of cards 2.50, to 'Also checked' 2.52, to Sources 3.09, total 9.23, scrollW 360
+412x915: content width 412, cards 3, screens to end of cards 2.06, to 'Also checked' 2.09, to Sources 2.50, total 7.13, scrollW 412

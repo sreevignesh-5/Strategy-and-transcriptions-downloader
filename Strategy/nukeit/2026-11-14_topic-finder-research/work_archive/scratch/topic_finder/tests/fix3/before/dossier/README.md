@@ -1,0 +1,73 @@
+# NukeIt topic finder research (2026-11-14)
+
+- **Scope:** nukeit
+- **Status:** Current
+- **Asked by / for:** the user (content strategist), for the NukeIt team. Built as the `nukeit-topic-finder` skill for Claude Code and Claude chat.
+
+## The question
+
+How do we pick NukeIt topics that Tamil viewers will really watch, on all 3 routes (Tamil Nadu, India to Tamil, World to Tamil), and know whether a trending topic will still be wanted when our video comes out 1 to 2 weeks later? Can a prediction model help, and how honest can we be about it?
+
+## The answer in short
+
+- **What we built:** the skill [`nukeit-topic-finder`](../../../.claude/skills/nukeit-topic-finder/SKILL.md). Every idea goes through 7 ranking steps: fit, gates (fit, safety, data, format), timing, saturation on Tamil YouTube, demand proof, value and scope, and a psychology score. The result is a very short page: at most 3 long cards and 4 Shorts, each with why it will work, the curiosity point, what viewers get, whether it is still hot on publish day, whether there is enough for a 10 to 15 minute video, likely views and one careful line. All sources sit at the end. If nothing passes, the page says "No topic for today". See [`example_topics_page_2026-11-14.html`](example_topics_page_2026-11-14.html) (made-up example data, marked EXAMPLE).
+- **Why it is built this way:** our own videos show that a "who profits" story on a thing Tamils buy, use or love, not a debate or a forecast, is what hits (median 82,778 views against 10,520 for the rest; report 01). The psychology research gives the 12 drivers, gates and viewer values (report 02). The timing study shows most news dies within days, so news is a hook, not the video (report 03). The listening study shows what Tamil viewers ask for and punish (report 04). Report 05 is the build plan for Claude Code and Claude chat.
+- **The honest model result, in plain words:**
+  - Judging a topic idea predicts views only a little. Thumbnail, title, timing, the host's telling and luck decide most of it.
+  - **Timing is the strong piece.** How much interest is left 2 days after a trend's peak told a lasting trend from a fading one about 84 times in 100, on months the study never saw.
+  - **The psychology score sorts the good topics, but the evidence is mixed.** On business channels its top fifth passed our pre-set upside rule: 34 in 100 of its top-fifth ideas became big hits (2x their channel's usual), against 23 in 100 overall. On the newest videos it ranked ideas worse than a coin (46 in 100 pairs), and the views model's top fifth did better there, though none of that is significant. Our own logged videos will decide.
+  - **The views model barely beats a coin.** It picks the better of two ideas 53 times in 100 (a coin gets 50). It only gives a likely-views range, never "likely hit", and every long idea gets confidence Low for now.
+  - It cannot spot flops: every idea gets about 19 in 100.
+  - **Our own videos will settle it.** Every scored topic is logged before we publish; after 12 logged long videos, a retrain checks which score did better. That rule was fixed on 14 Nov 2026, before any result came in.
+
+## Files
+
+| File | What it is |
+|---|---|
+| [`example_topics_page_2026-11-14.html`](example_topics_page_2026-11-14.html) | What the user gets: the skill's page on its bundled example (2 GO, 1 MAYBE, 2 dropped; made-up timing inputs, marked EXAMPLE; rebuilt 15 Nov 2026 with the current `make_page.py`) |
+| [`../../../channels/nukeit/briefs/topic_finder/2026-11-14_topics.html`](../../../channels/nukeit/briefs/topic_finder/2026-11-14_topics.html) | The first real run's page (14 Nov 2026 run, re-scored blind with scorer offsets on 15 Nov 2026) |
+| [`research/01_our_videos.md`](research/01_our_videos.md) | Report 01: every NukeIt long video and Short decoded for topic choice; scope test; DO NOT PITCH; gaps |
+| [`research/02_psychology_algorithm.md`](research/02_psychology_algorithm.md) | Report 02: why people click, watch and share; 12 drivers, 4 gates, 12 viewer values, saturation, sit test |
+| [`research/03_trend_timing.md`](research/03_trend_timing.md) | Report 03: will a trend still be wanted 1 to 2 weeks later; tables and dated pegs |
+| [`research/04_listening.md`](research/04_listening.md) | Report 04: 4,008 Tamil YouTube comments, Reddit and news; the 25 themes; what viewers reward and punish |
+| [`research/05_packaging.md`](research/05_packaging.md) | Report 05: one skill for Claude Code and Claude chat; the build spec (section 4.6 carries an update note) |
+| [`model/m3_backtest.md`](model/m3_backtest.md) | Model report v1.0 (first back-test) |
+| [`model/m4_after_audit.md`](model/m4_after_audit.md) | Model report v1.1 (after audit 1) |
+| [`model/m5_v12.md`](model/m5_v12.md) | Model report v1.2 (after audit 2): the shipped model |
+| [`model/audit1.json`](model/audit1.json), [`model/audit2.json`](model/audit2.json) | The two independent audits of the model |
+| [`model/kit/`](model/kit/) | Everything to rebuild the model: `train.py`, `tf_model_proto.py`, `weights_v1.json`, `backtest_results.json`, `code/build_tables.py`, `code/check_tables.py`, `data/` (train and blind tables, labels merged, predictions, retrain reference), `labels/` (3 labeller batches), `blind/` (the blind batches and the rubric) |
+| [`model/inputs/`](model/inputs/), [`model/research/trend_study/`](model/research/trend_study/) | The files `train.py` reads from outside `kit/`: our long-video and Shorts counts of 11 Nov 2026 (copies of the growth-strategy data) and report 03's timing tables |
+| [`data/nukeit_shorts_codes_2026-11-11.tsv`](data/nukeit_shorts_codes_2026-11-11.tsv) | Report 01's hand codes for all 167 Shorts (place, pillar, value type, mass object, theme), keyed by video id |
+| [`data/nukeit_longform_decode_2026-11-14.csv`](data/nukeit_longform_decode_2026-11-14.csv) | Report 01's decode of every long video (route, pillar, value, curiosity engine), keyed by video id |
+
+The skill itself: [`.claude/skills/nukeit-topic-finder/`](../../../.claude/skills/nukeit-topic-finder/). Its plain-words model card is [`references/model_card.md`](../../../.claude/skills/nukeit-topic-finder/references/model_card.md). The two data files above feed `references/past_videos_snapshot.md` through `docs/skill_build_log/master_v2/build_snapshots.py`.
+
+## How it was made
+
+- **Data pulled 11 Nov 2026** (yt-dlp): NukeIt's 15 long videos and 167 Shorts; 8,183 long videos from 30 Tamil channels (the competitor pool). Fresh numbers for some videos on 14 Nov 2026.
+- **Research, 14 Nov 2026,** one agent at a time: report 01 (our videos), 02 (psychology and the algorithm, with a keyword scan of 8,183 videos and a YouTube saturation test), 03 (223 random India Wikipedia spikes, Apr to Oct 2026, plus Tamil and business events and a Tamil YouTube lag check), 04 (39 videos, 4,008 comments, 12 Reddit feeds, 6 news feeds), 05 (official skill docs and tests).
+- **Model, 14 Nov 2026:** 845 competitor long videos from 28 channels, scored blind from titles by 3 labellers; three honest tests (leave-channel-out, time split, both); two independent audits; v1.2 shipped. `train.py` was run twice with byte-identical outputs.
+- **Skill, 14 Nov 2026:** 10 scripts plus a shared helper, Python 3.11 syntax and standard library only; `selftest.py` passed 76 of 76 checks; live smoke tests of signals, comments and supply ran with polite caps. Two review and fix rounds on 15 Nov 2026 (`selftest.py` now 119 checks; scorer calibration for Claude Opus 5.5).
+
+## How to rerun
+
+- **The skill's checks:** `python -X utf8 .claude/skills/nukeit-topic-finder/scripts/selftest.py` (offline, a few seconds).
+- **The model's self-check:** in `model/kit/`, `python -X utf8 tf_model_proto.py --selfcheck` (standard library only).
+- **The full model:** run `python -X utf8 train.py` in `model/kit/`. It reads `../inputs/` and `../research/trend_study/` (both kept here), needs numpy, pandas, scipy and scikit-learn, takes about 2 minutes, and rewrites `weights_v1.json`, `backtest_results.json` and the files in `data/`. Run it on a copy of the `model/` folder if you only want to check. Checked on 14 Nov 2026: a copy of this folder ran in 94 seconds and gave byte-identical `weights_v1.json`, `backtest_results.json` and data files.
+- **The tables before training:** `code/build_tables.py` also needs the competitor pool `tamil_longform_all.csv` and report 02's `driver_scan.py`, which stayed in the build session's work folder and are not kept here. Its outputs (`data/train_table.csv`, `data/shorts_table.csv`, `data/blind_key.csv`, `blind/`) are kept.
+- **Paths inside the reports** point to the build session's temporary work folder (`.../scratchpad/topic_finder/`). Read `research/reports/` there as `research/` here, `model/reports/` as `model/`, and `model/` files as `model/kit/`.
+
+## Limits
+
+- Small samples: business-channel results rest on 417 videos from 14 channels; newest-video tests on 93; our own checks on 15 long videos.
+- Labels come from titles, scored by Claude models; the rubric is reliable, not proven valid.
+- Wikipedia measures people looking things up, not YouTube demand, and decays slower than social media buzz.
+- Instagram Tamil comments were not read (Apify is paid; it was not available). The skill asks the user before any paid run.
+- Python 3.11 has not been run for real; the syntax checks pass and every script ran on Python 3.14.
+- The saturation thresholds and the DEAD rule are first guesses; the timing tables are not retrained automatically yet.
+
+## Next
+
+- Use the skill for the next topic runs, and mark every video we make with `log_tool.py --pick`, so the prediction log fills up.
+- After 12 logged long videos: retrain with YouTube Studio exports (the skill's `references/retrain_guide.md`) and settle the psychology score against the views model by the rule fixed on 14 Nov 2026.
+- Automations backlog #7 (the daily trend scan) can use this skill as its engine; the scheduled task is not built ([`../../../Automations/BACKLOG.md`](../../../Automations/BACKLOG.md)).

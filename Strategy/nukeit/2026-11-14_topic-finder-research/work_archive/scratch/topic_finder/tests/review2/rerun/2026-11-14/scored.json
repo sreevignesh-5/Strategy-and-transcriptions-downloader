@@ -1,0 +1,4471 @@
+{
+ "schema": "nukeit-topic-finder/scored v1",
+ "run_date": "2026-11-14",
+ "job": "A",
+ "mode": "CODE_LIVE",
+ "example": false,
+ "model_version": "v1.2",
+ "model_id": "tf_long_S2_v1.2",
+ "lead_days": 14,
+ "rules": {
+  "p_go": 55.0,
+  "p_floor": 40.0,
+  "demand_go": 1,
+  "sit_long_min": 14,
+  "value_long_min": 3,
+  "value_core": [
+   "V1",
+   "V2"
+  ],
+  "value_short_min": 1,
+  "timing_go_news": 0.6,
+  "timing_hook_only": 0.2,
+  "max_long_cards": 3,
+  "max_short_lines": 4,
+  "lead_days_default": 14,
+  "outlier_min_multiple": 2.0,
+  "outlier_strong_multiple": 3.0,
+  "outlier_max_age_days": 365
+ },
+ "scorer_offsets": null,
+ "routes": {
+  "R1": {
+   "name": "Tamil Nadu",
+   "picks": 1,
+   "go": 1,
+   "maybe": 2,
+   "hidden_go": 0,
+   "hidden_maybe": 2,
+   "dropped": 1,
+   "candidates": 4,
+   "ideas_checked": 8,
+   "note": ""
+  },
+  "R2": {
+   "name": "India to Tamil",
+   "picks": 2,
+   "go": 3,
+   "maybe": 1,
+   "hidden_go": 1,
+   "hidden_maybe": 1,
+   "dropped": 0,
+   "candidates": 4,
+   "ideas_checked": 10,
+   "note": ""
+  },
+  "R3": {
+   "name": "World to Tamil",
+   "picks": 0,
+   "go": 0,
+   "maybe": 0,
+   "hidden_go": 0,
+   "hidden_maybe": 0,
+   "dropped": 2,
+   "candidates": 2,
+   "ideas_checked": 6,
+   "note": "World stories this week (Nvidia CEO, Microsoft outage, US rates) had no Tamil wallet stake except GTA 6"
+  }
+ },
+ "listening": {
+  "youtube_comments": "987 comments on 12 recent videos of 7 Tamil channels, 14 Nov 2026; Mr.Tamilan not reached",
+  "reddit": "1 of 4 feeds read (r/Chennai); stopped at HTTP 429 on r/TamilNadu",
+  "instagram": "skipped: needs Apify (paid); the user was not asked in this test run",
+  "trends_news": "Google Trends (India, Tamil Nadu), Google News (6 feeds), Wikipedia (4 articles), 14 Nov 2026"
+ },
+ "next_peg": {
+  "date": "2026-12-04",
+  "name": "RBI policy decision (EMIs), 4 Dec 2026",
+  "source_ids": [
+   "S41"
+  ]
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Google Trends daily trending searches, India and Tamil Nadu (no idea on our 4 pillars in the top 10)",
+   "publisher": "Google Trends RSS",
+   "date": "2026-11-14",
+   "url": "https://trends.google.com/trending/rss?geo=IN-TN"
+  },
+  {
+   "id": "S2",
+   "title": "Listening study: 4,008 viewer comments on 39 Tamil YouTube videos, about 1,000 Reddit posts and 372 news items; the 25 themes Tamil viewers want explained",
+   "publisher": "NukeIt topic finder research (report 04)",
+   "date": "2026-11-14",
+   "file": "Strategy/nukeit/2026-11-14_topic-finder-research/research/04_listening.md"
+  },
+  {
+   "id": "S3",
+   "title": "Fresh YouTube comments read this run: 987 comments on 12 recent videos of NukeIt and 6 Tamil money and business channels",
+   "publisher": "collect_comments.py (comments.json)",
+   "date": "2026-11-14",
+   "file": "channels/nukeit/research/topic_finder/2026-11-14/comments.json"
+  },
+  {
+   "id": "S4",
+   "title": "DinaMani: A2B shares bought for ₹1,600 crore by James Murdoch",
+   "publisher": "DinaMani via Google News",
+   "date": "2026-11-13",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMGhIeUM4SE9fR0lzV2VSTWVBWGlFLXR3N0V5UG12dkpqQjhOakZLVmpHN04tTGFLSk1KZjQ0bi1hOVdTdUpkdzJmVHhWd1Jsc1V2X1V3cmFZOHpPbzlVdlJWSXVadnZFd0hhVk5LcmJOdXVTOEpVWU11RF9OcjJJNVc4cnJMZHRIYnVGcW1LSVlaTXhVQ0tFazVZWTFaLUhiRmVocGh3R2Y3NzBPbEdraGh6anNEdk4wTzlUR2tKWWtEQmJj0gHSAUFVX3lxTE5mVVBBQV9TNHptRlhXQnpYcl84OTlyRndIM1Zka2lvVGowT2k3VndGSjZVQ3N4OXBoNWdOT2xtaUpOZXpwR2FmUFF3SXhra3UwdUlKU2JYaEwzNkotV18xSkwweHh2TUg3bFRQcXE4MFdwRTd3c3JpeldVTWpGXzdIOUQ0bWlZNGpGNW1md2ZUUUtuSGlzZEpGNjA0dWZMTkJwUnJic3pqVm5ORGhTSktiT1NtbnVIeXcwM19SaWtFLV9ERFVjMU9Ta3c1WlBhdkdhdw?oc=5"
+  },
+  {
+   "id": "S5",
+   "title": "Reuters: Murdoch, Shankar firm to take majority stake in south Indian food chain for $180 million (joint statement)",
+   "publisher": "Reuters (MarketScreener copy)",
+   "date": "2026-11-12",
+   "url": "https://www.marketscreener.com/news/murdoch-shankar-firm-to-take-majority-stake-in-south-indian-food-chain-for-180-million-ce785ed8dc8bf423"
+  },
+  {
+   "id": "S6",
+   "title": "A2B cedes majority stake to Bodhi Tree in $180 million deal; valuation about $350 million; about 160 outlets in India and 32 abroad",
+   "publisher": "Storyboard18",
+   "date": "2026-11-13",
+   "url": "https://www.storyboard18.com/brand-marketing/bodhi-tree-systems-acquires-majority-stake-in-adyar-ananda-bhavan-ws-l-114689.htm"
+  },
+  {
+   "id": "S7",
+   "title": "Adyar Ananda Bhavan sells majority stake to Bodhi Tree for $180 million",
+   "publisher": "Business Standard",
+   "date": "2026-11-12",
+   "url": "https://www.business-standard.com/companies/news/adyar-ananda-bhavan-sells-majority-stake-to-bodhi-tree-for-180-million-126111201795_1.html"
+  },
+  {
+   "id": "S8",
+   "title": "Adyar Ananda Bhavan sells majority stake to Bodhi Tree Systems for $180M; Uday Shankar to chair the board",
+   "publisher": "YourStory",
+   "date": "2026-11-12",
+   "url": "https://yourstory.com/2026/11/bodhi-tree-systems-acquires-majority-stake-in-adyar-ananda-bhavan"
+  },
+  {
+   "id": "S9",
+   "title": "KING 24x7, A2B deal video (uploaded 13 Nov 2026): 1,59,598 views, about 19x the median (8,250) of the channel's 20 nearest uploads (counted 15 Nov 2026, 00:20 IST)",
+   "publisher": "YouTube",
+   "date": "2026-11-15",
+   "url": "https://www.youtube.com/watch?v=yXayADtkFMs"
+  },
+  {
+   "id": "S10",
+   "title": "Wikipedia daily views, 45 days to 13 Nov 2026: Adyar Ananda Bhavan (peak 2,266 on 13 Nov), Tata Sons (peak 1,275 on 29 Oct), Grand Theft Auto VI (74,974 on 13 Nov)",
+   "publisher": "Wikimedia pageviews API (collect_signals.py)",
+   "date": "2026-11-15",
+   "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Adyar_Ananda_Bhavan/daily/20260930/20261114"
+  },
+  {
+   "id": "S11",
+   "title": "YouTube search 'adyar ananda bhavan business tamil': 19 Tamil long videos (median 94,409 views); this year 16 (median 31,996; 4 over 1 lakh). Recounted 15 Nov 2026 from the same search results, leaving out English channels shown in Tamil",
+   "publisher": "youtube_supply.py",
+   "date": "2026-11-14",
+   "url": "https://www.youtube.com/results?search_query=adyar+ananda+bhavan+business+tamil"
+  },
+  {
+   "id": "S12",
+   "title": "Company filings of Adyar Ananda Bhavan Sweets India Pvt Ltd (primary source for revenue and profit), to read during research",
+   "publisher": "Ministry of Corporate Affairs (MCA)",
+   "date": "2026-11-14",
+   "url": "https://www.mca.gov.in"
+  },
+  {
+   "id": "S13",
+   "title": "YouTube search 'cinema theatre business tamil': 16 Tamil long videos (median 43,394 views); this year 6 (median 2,837; 2 over 1 lakh). Recounted 15 Nov 2026 from the same search results, leaving out English channels shown in Tamil",
+   "publisher": "youtube_supply.py",
+   "date": "2026-11-14",
+   "url": "https://www.youtube.com/results?search_query=cinema+theatre+business+tamil"
+  },
+  {
+   "id": "S14",
+   "title": "YouTube search 'bank insurance mis selling tamil': 4 Tamil long videos (median 9,135 views); this year 5 (median 3,069; 0 over 1 lakh). Recounted 15 Nov 2026 from the same search results, leaving out English channels shown in Tamil",
+   "publisher": "youtube_supply.py",
+   "date": "2026-11-14",
+   "url": "https://www.youtube.com/results?search_query=bank+insurance+mis+selling+tamil"
+  },
+  {
+   "id": "S15",
+   "title": "YouTube search 'tata trust ownership tamil': 3 Tamil long videos (median 8,051 views); this year 5 (median 27,162; 2 over 1 lakh). Recounted 15 Nov 2026 from the same search results, leaving out English channels shown in Tamil",
+   "publisher": "youtube_supply.py",
+   "date": "2026-11-14",
+   "url": "https://www.youtube.com/results?search_query=tata+trust+ownership+tamil"
+  },
+  {
+   "id": "S16",
+   "title": "YouTube search 'TVS family history tamil': 26 Tamil long videos (median 12,423 views); this year 21 (median 40,857; 9 over 1 lakh). Recounted 15 Nov 2026 from the same search results, leaving out English channels shown in Tamil",
+   "publisher": "youtube_supply.py",
+   "date": "2026-11-14",
+   "url": "https://www.youtube.com/results?search_query=TVS+family+history+tamil"
+  },
+  {
+   "id": "S17",
+   "title": "PVR INOX investor presentation Q1 FY27 (filed 23 Jul 2026): average ticket ₹273, food spend per head ₹161, film hire 43.9% of ticket sales, food raw cost 21.2% of food sales",
+   "publisher": "PVR INOX on BSE (primary)",
+   "date": "2026-07-23",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0c38ab27-2bbe-426d-8cc4-a821561c5856.pdf"
+  },
+  {
+   "id": "S18",
+   "title": "PVR INOX Q2 FY27: average ticket ₹298, food spend per head ₹153, film hire 44.5%, food and drink sales ₹668 crore",
+   "publisher": "IndianTelevision.com",
+   "date": "2026-10-28",
+   "url": "https://indiantelevision.com/mam/pvr-inox-posts-its-biggest-quarter-ever-as-net-profit-more-than-doubles/"
+  },
+  {
+   "id": "S19",
+   "title": "PVR INOX Q2 FY27 slides: average ticket ₹298, food spend per head ₹153, film hire 44.5%, food raw cost 21.5%",
+   "publisher": "Investing.com",
+   "date": "2026-10-28",
+   "url": "https://ca.investing.com/news/stock-market-news/pvr-inox-q2-fy27-slides-profit-doubles-turns-net-cash-positive-93CH-4909054"
+  },
+  {
+   "id": "S20",
+   "title": "Business Ragasiyam, 'how much does a theatre owner earn a month' (uploaded 26 Oct 2026): 10,55,130 views, about 43x the median (24,500) of the channel's other 10 uploads (counted 15 Nov 2026)",
+   "publisher": "YouTube",
+   "date": "2026-11-15",
+   "url": "https://www.youtube.com/watch?v=P5wla0iZk4I"
+  },
+  {
+   "id": "S21",
+   "title": "PVR INOX Q2 FY27 earnings call transcript, 28 Oct 2026 (primary; the fetch timed out on 15 Nov, read it during research)",
+   "publisher": "PVR INOX on NSE (primary)",
+   "date": "2026-11-03",
+   "url": "https://nsearchives.nseindia.com/corporate/PVRINOXLTD_03112026181747_PVRINOXEarningsCallTranscript28102026.pdf"
+  },
+  {
+   "id": "S22",
+   "title": "IRDAI commission reset: distributor payouts on loan-linked credit life cover capped at 2% to 2.5%, down from up to 45%; comments due 25 Oct 2026; a proposal",
+   "publisher": "Outlook Money",
+   "date": "2026-10-02",
+   "url": "https://www.outlookmoney.com/invest/small-fees-massive-margins-how-irdais-commission-reset-could-halve-bank-insurance-income-for-these-lenders"
+  },
+  {
+   "id": "S23",
+   "title": "IRDAI consultation paper 'Recalibrating Economics of Insurance Distribution', 23 Sep 2026 (primary), to read during research",
+   "publisher": "IRDAI",
+   "date": "2026-09-23",
+   "url": "https://irdai.gov.in"
+  },
+  {
+   "id": "S24",
+   "title": "Sunil Mittal bats for mobile tariff hikes; says ₹10 to ₹12 a day is affordable",
+   "publisher": "ETV Bharat",
+   "date": "2026-11-12",
+   "url": "https://www.etvbharat.com/en/business/bharti-airtel-founder-sunil-mittal-bats-for-mobile-tariff-hikes-says-rs-10-12-a-day-affordable-enn26111207944"
+  },
+  {
+   "id": "S25",
+   "title": "Airtel chief says mobile tariffs need to be ₹350 a month per user; Airtel's revenue per user was ₹271 in the Sep quarter",
+   "publisher": "TelecomTalk",
+   "date": "2026-11-12",
+   "url": "https://telecomtalk.info/airtel-chief-says-mobile-tariffs-need-to-be-rs-350-a-month-per-user/1013908/"
+  },
+  {
+   "id": "S26",
+   "title": "Bharti Airtel quarterly results (primary for revenue per user), to read during research",
+   "publisher": "Bharti Airtel",
+   "date": "2026-11-14",
+   "url": "https://www.airtel.in/about-bharti/equity/results"
+  },
+  {
+   "id": "S27",
+   "title": "TVS succession: a question of who gets what",
+   "publisher": "Business Today",
+   "date": "2026-11-03",
+   "url": "https://www.businesstoday.in/latest/corporate/story/tvs-succession-a-question-of-who-gets-what-565459-2026-11-03"
+  },
+  {
+   "id": "S28",
+   "title": "Tamil competitor outliers, last 12 months: 'TVS Motor Success Story' (The Leader mindset), 3.91 lakh views, 71x its channel's 12-month median, about 31 days old on 11 Nov 2026",
+   "publisher": "NukeIt growth strategy data (outliers_12m.tsv)",
+   "date": "2026-11-11",
+   "file": "Strategy/nukeit/2026-11-11_growth-strategy/data/tamil_competitors/outliers_12m.tsv"
+  },
+  {
+   "id": "S29",
+   "title": "TVS Motor Company shareholding and annual reports (primary), to read during research",
+   "publisher": "TVS Motor Company",
+   "date": "2026-11-14",
+   "url": "https://www.tvsmotor.com/investors"
+  },
+  {
+   "id": "S30",
+   "title": "Why Noel Tata fears listing could change the 'Tata way' (Tata Trusts hold 66% of Tata Sons)",
+   "publisher": "The Federal",
+   "date": "2026-11-14",
+   "url": "https://thefederal.com/category/business/noel-tata-sons-philanthropy-rbi-public-listing-262907"
+  },
+  {
+   "id": "S31",
+   "title": "Titan success story: how TIDCO turned ₹10 crore into nearly ₹1 lakh crore (TIDCO about 27.88% of Titan)",
+   "publisher": "Business Today",
+   "date": "2026-06-14",
+   "url": "https://www.businesstoday.in/latest/corporate/story/titan-success-story-how-tidco-turned-rs10-crore-into-nearly-rs1-lakh-crore-536724-2026-06-14"
+  },
+  {
+   "id": "S32",
+   "title": "Titan Company shareholding pattern (primary)",
+   "publisher": "Titan Company",
+   "date": "2026-07-24",
+   "url": "https://www.titancompany.in/investors/shareholding-pattern"
+  },
+  {
+   "id": "S33",
+   "title": "Chennai: as LPG prices rise, tea goes from about ₹12 to ₹15 and coffee from ₹15 to ₹20; about 20% of tea shops closed (association president)",
+   "publisher": "DT Next",
+   "date": "2026-03-20",
+   "url": "https://www.dtnext.in/news/chennai/chennai-as-lpg-prices-rise-humble-tea-gets-pricey"
+  },
+  {
+   "id": "S34",
+   "title": "Amul hikes milk prices by ₹2 to ₹4 a litre from 12 Nov 2026",
+   "publisher": "Rediff MoneyWiz via Google News",
+   "date": "2026-11-11",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV095QWhyN2owVmVBUW50ODRnRjVCdnVEcGRvZThyc2htaTZ3Qy00RXJpWXpmS2NwU0h1bHk0UGJVQ21nMnR6bmdyMHM4TTY0SVBHSXRXRHZ2WmRzSjhRdUs3MEx5TVhzT25IY2NHZktJdng0SXgyY18wOG5QRWJnY2E2Y0hKNmNjLWpVZlpsVmNDcU5YT0hpT1p2YzlpLWFPVmpuTGhQT0NyN0Zx0gGyAUFVX3lxTE9IZEtlLUZfOUNPbFZ0ODhRTFJNWlVva0xsNnB6SkZiSS1Cd08zSVhHMWxRTG14MGZMMWZoX3BZdTJyOWVPRzR0dHkyOHZiYkVlYmRBSEpRRkV4cnVpUFVJUExWVERnRHlDY2llWDBxZFNnREdpdUMzSnRFWEIxRmlVWWQ4bUlQVUlxNzJFdGhHRlJ4al9CdVVfR3VsMWpMOU9FaEZwMEVaLVZnZzNWdjd0UkE?oc=5"
+  },
+  {
+   "id": "S35",
+   "title": "Aavin milk prices and Indian Oil commercial LPG prices (primary sources for the tea money map), to read during research",
+   "publisher": "Aavin, Tamil Nadu",
+   "date": "2026-11-14",
+   "url": "https://aavin.tn.gov.in"
+  },
+  {
+   "id": "S36",
+   "title": "NukeIt channel card: our long and Short results to 11 Nov 2026 (Pepsi family map 13.3x our usual; tea-shop Short 2,61,617 views; GTA video 58,694)",
+   "publisher": "nukeit-topic-finder references",
+   "date": "2026-11-14",
+   "file": ".claude/skills/nukeit-topic-finder/references/channel_card.md"
+  },
+  {
+   "id": "S37",
+   "title": "GTA 6 arrives at midnight on 19 November: India price ₹5,999 Standard, ₹7,499 Ultimate",
+   "publisher": "Business Today",
+   "date": "2026-11-04",
+   "url": "https://www.businesstoday.in/latest/trends/photo/gta-6-arrives-at-midnight-on-19-november-india-price-preload-and-editions-565630-2026-11-04"
+  },
+  {
+   "id": "S38",
+   "title": "Hindu Tamil Thisai: gold fell more than ₹5,000 in 5 days",
+   "publisher": "Hindu Tamil Thisai via Google News",
+   "date": "2026-11-14",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sNzRqQ0lTM0Z0MTMtTE9selZtTENXWEh2YW9EV3B1WlA1MlNhNUotUi1tSG40aGNXblJGUWZhel9IZElRVnMwU3FzTU1IblJZMnpXRXZSTDR0Y3c5OWViZUlYRTBiOHY1cG1PeDYwdEROUQ?oc=5"
+  },
+  {
+   "id": "S39",
+   "title": "Reels pipeline: Reel 3, 'The wastage line on your jewellery bill' (script not written yet)",
+   "publisher": "NukeIt research README",
+   "date": "2026-11-11",
+   "file": "channels/nukeit/research/README.md"
+  },
+  {
+   "id": "S40",
+   "title": "Polimer News: Elon Musk backs the Nvidia CEO who stepped down",
+   "publisher": "Polimer News via Google News",
+   "date": "2026-11-14",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUDVQSF9yb3NuZ3Q3dUhZLTBhVXNCczlVM1hmNW5mYnk0UUsyZWRuVEtINVhBUzNJQ0pqbm1sdk81RWhwamJ1RDhvOV9BYmM5WHJjUlE0Q0tIVFotWjlnUWpseUdMZkNXenFfZW53UzlkeEtCdXJaYnEwek1nNXZkdzdqMl8tLTNlWGUxOVNhU3BtbGR3WDA0cHNPV1dOMnRVZUE?oc=5"
+  },
+  {
+   "id": "S41",
+   "title": "RBI monetary policy meeting 2 to 4 Dec 2026 (decision 4 Dec), schedule for 2026-27",
+   "publisher": "Reserve Bank of India",
+   "date": "2026-03-23",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62422"
+  },
+  {
+   "id": "S42",
+   "title": "Biznez Stories, '1 பவுன் வித்தா, ஓனருக்கு உண்மையான லாபம் எவ்வளவு?': 24.4 lakh views on 14 Nov 2026, 11.5x the median of the channel's 20 nearest uploads (counted 11 Nov 2026)",
+   "publisher": "YouTube",
+   "date": "2026-11-14",
+   "url": "https://www.youtube.com/watch?v=GuZs2XY1omo"
+  },
+  {
+   "id": "S43",
+   "title": "Tata Trusts (primary source for the trusts' holding in Tata Sons), to read during research",
+   "publisher": "Tata Trusts",
+   "date": "2026-11-14",
+   "url": "https://www.tatatrusts.org"
+  },
+  {
+   "id": "S44",
+   "title": "YouTube search 'tea shop business tamil': 32 Tamil long videos (median 16,473 views); this year 26 (median 4,355; 6 over 1 lakh). Recounted 15 Nov 2026 from the same search results, leaving out English channels shown in Tamil",
+   "publisher": "youtube_supply.py",
+   "date": "2026-11-14",
+   "url": "https://www.youtube.com/results?search_query=tea+shop+business+tamil"
+  },
+  {
+   "id": "S45",
+   "title": "IRDAI's commission caps: commission on loan-linked credit life rose from 5% to 28% in two years, about 45% with other payouts; proposed cap as low as 2%",
+   "publisher": "PolicyCircle",
+   "date": "2026-09-28",
+   "url": "https://www.policycircle.org/industry/irdais-commission-caps-insurance/"
+  },
+  {
+   "id": "S46",
+   "title": "Irdai's draft distribution norms could put insurance volumes at risk (credit life: 2% proposed against 28% now)",
+   "publisher": "Business Standard",
+   "date": "2026-09-24",
+   "url": "https://www.business-standard.com/finance/insurance/irdai-s-draft-distribution-norms-could-put-insurance-volumes-at-risk-126092401304_1.html"
+  },
+  {
+   "id": "S47",
+   "title": "Who controls Tata Sons: why Tata Trusts' 66% stake does not tell the whole story",
+   "publisher": "Business Today",
+   "date": "2026-09-22",
+   "url": "https://businesstoday.in/latest/corporate/story/who-controls-tata-sons-why-tata-trusts-66-stake-does-not-tell-the-whole-story-557097-2026-09-22"
+  },
+  {
+   "id": "S48",
+   "title": "Tata Trusts vs shareholders: who really controls the Tata Group (Trusts about 66%, SP Group about 18.4%)",
+   "publisher": "Upstox",
+   "date": "2026-11-14",
+   "url": "https://upstox.com/learning-center/ipo/tata-trusts-vs-shareholders-who-really-controls-the-tata-group/article-1552/"
+  },
+  {
+   "id": "S49",
+   "title": "PVR INOX Q2 ad revenue up 4.3% to ₹131 crore; average ticket ₹298, food spend per head ₹153",
+   "publisher": "BestMediaInfo",
+   "date": "2026-10-29",
+   "url": "https://bestmediainfo.com/mediainfo/mediainfo-marketing/pvr-inox-q2-ad-revenue-up-43-to-rs-131-crore-12763825"
+  }
+ ],
+ "model_sources": [
+  {
+   "id": "M1",
+   "title": "NukeIt topic model v1.2: back-test on 845 Tamil long videos from 28 channels; picks the better of two ideas 53 times in 100 on business channels (a coin gets 50); our usual long video 15,000 views and usual Short 45,000 views",
+   "publisher": "NukeIt topic finder, views model",
+   "date": "2026-11-14",
+   "file": "model/weights.json"
+  },
+  {
+   "id": "M2",
+   "title": "Trend timing study: 223 random India Wikipedia spikes, Apr to Oct 2026; on later months, the day-2 share put a lasting trend above a fading one about 84 times in 100",
+   "publisher": "Trend timing study (research report 03)",
+   "date": "2026-11-14",
+   "file": "model/weights.json (timing)"
+  }
+ ],
+ "topics": [
+  {
+   "id": "T4",
+   "title": "Tata Is NOT Owned by a Billionaire. Charity Trusts Own 66% of Tata Sons | In Tamil",
+   "angle": "Every Tata salt, tea and Tanishq rupee feeds Tata Sons, 66% owned by charity trusts. Listing it may change who profits; Tamil Nadu owns a slice of Titan.",
+   "route": "R2",
+   "route_name": "India to Tamil",
+   "model_route": "R2",
+   "pillar": "P1",
+   "pillar_name": "Business story",
+   "vein": "other",
+   "format_asked": "long",
+   "format": "long",
+   "routed_to_short": false,
+   "routed_by": null,
+   "kind": "NOW",
+   "publish_by": "2026-11-28",
+   "peg": "Noel Tata says listing Tata Sons may put profit before charity",
+   "peg_date": "2026-11-14",
+   "timing_inputs": {
+    "kind": "NOW",
+    "peg": "Noel Tata says listing Tata Sons may put profit before charity",
+    "peg_date": "2026-11-14",
+    "publish_by": "2026-11-28",
+    "peg_type": "business",
+    "status": "past_peak",
+    "days_since_peak": 15,
+    "share_of_peak_today": 0.51,
+    "day2_share": 0.54,
+    "rise_days": 1,
+    "peak_over_baseline": 1.88,
+    "wiki_peak_views": 1275,
+    "wiki_article": "en:Tata_Sons",
+    "measured": true,
+    "signal": "Wikipedia peak 29 Oct; data runs to 13 Nov, so the 14 Nov remark is not in the curve yet",
+    "source_ids": [
+     "S10",
+     "S30"
+    ]
+   },
+   "verdict": "GO",
+   "decided_at_step": null,
+   "decided_at": null,
+   "reason": "",
+   "steps": [
+    {
+     "step": 1,
+     "status": "pass",
+     "reason": "A hidden owner behind brands Tamils use daily, with a Tamil Nadu twist",
+     "label": "JUDGMENT"
+    },
+    {
+     "step": 2,
+     "status": "pass",
+     "gates": {
+      "G1_fit": "pass",
+      "G2_safety": "pass",
+      "G3_data": "pass",
+      "G4_format": "Long"
+     },
+     "all": [],
+     "short": "",
+     "reason": "all 4 gates pass",
+     "label": "JUDGMENT (scores) and EVIDENCE (G3 sources)"
+    },
+    {
+     "step": 3,
+     "status": "pass",
+     "reason": "HOOK ONLY: Partly. Nearly all trends like this still had a tenth of their peak interest 2 weeks later, but this trend is small (Wikipedia peak 1,275 a day, under 5,000), so the news is only our hook. Rough: day 15 is outside our tables.",
+     "short": "",
+     "label": "EVIDENCE (03 tables)"
+    },
+    {
+     "step": 4,
+     "status": "pass",
+     "reason": "few Tamil long videos on this; Only 3 Tamil long videos on Tata's owners (best 27,162 views); none follows a Tata rupee to the trusts and TIDCO [S15]",
+     "short": "",
+     "label": "EVIDENCE (YouTube search counts)",
+     "verdict": "OPEN GAP",
+     "computed": "OPEN GAP"
+    },
+    {
+     "step": 5,
+     "status": "pass",
+     "reason": "level 1: audience theme; no outlier proof",
+     "short": "",
+     "label": "EVIDENCE",
+     "level": 1,
+     "level_computed": 1,
+     "kinds": [
+      "audience_theme"
+     ],
+     "outlier": false,
+     "outlier_strong": false
+    },
+    {
+     "step": 6,
+     "status": "pass",
+     "reason": "viewers get: They learn who really earns when they buy Tata products, and why Tamil Nadu owns part of Titan; story strength (sit test) 18 of 21",
+     "short": "",
+     "label": "JUDGMENT",
+     "sit_total": 18,
+     "values": [
+      "V1",
+      "V2",
+      "V5",
+      "V6",
+      "V8"
+     ]
+    },
+    {
+     "step": 7,
+     "status": "pass",
+     "label": "JUDGMENT (rubric scores by Claude)",
+     "short": "",
+     "reason": "psychology score 80 of 100 (55+ passes, 40 to 54 is weak, under 40 drops)"
+    }
+   ],
+   "p_score": 79.66666666666667,
+   "p_score_raw": 79.66666666666667,
+   "scorer_offsets_used": false,
+   "p_format": "long",
+   "p_centred": 29.200000000000003,
+   "p_top_fifth": true,
+   "s2_centred": -0.060971579476695764,
+   "s2_leans_low": false,
+   "demand_level": 1,
+   "timing": {
+    "decision": "HOOK ONLY",
+    "p_publish": 1.0,
+    "p_quarter": 0.55,
+    "horizon_days": 14,
+    "days_to_publish": 14,
+    "method": "table of past trends: 15 days after the peak, today at 51% of the peak (20 past trends like this, 03)",
+    "analyst": "lookup_spot_day row k 7, c >=50%, n 20, p14_ge10 1.000, p14_ge25 0.550",
+    "plain": "Partly. Nearly all trends like this still had a tenth of their peak interest 2 weeks later, but this trend is small (Wikipedia peak 1,275 a day, under 5,000), so the news is only our hook. Rough: day 15 is outside our tables.",
+    "notes": [
+     "based on only 20 past trends, so it is thin",
+     "15 days after the peak is outside our tables (they stop at day 7), so we read the day-7 row and treat the chance as rough",
+     "the trend's size is under the floor (Trends 2,000+ or Wikipedia 5,000+ a day), so at most HOOK ONLY"
+    ],
+    "floor_ok": false,
+    "floor_capped": true,
+    "held_by_rough_curve": false,
+    "rough": false,
+    "cross_checks": {},
+    "label": "EVIDENCE (03 tables)"
+   },
+   "saturation_verdict": "OPEN GAP",
+   "model": {
+    "format": "long",
+    "model_version": "v1.2",
+    "pred_lr": 0.13150067805599092,
+    "centred_lr": -0.060971579476695764,
+    "multiple": 0.9787813306323778,
+    "multiple_range": [
+     0.1969485644263831,
+     9.42869447900467
+    ],
+    "range_widen_factor": 1.3901555425345062,
+    "usual_views": 14906.0,
+    "usual_definition": "median views of the 20 most recent NukeIt long uploads (all 15 so far): the same definition as the target (median of the channel's 20 nearest uploads)",
+    "views_mid": 14589.714514406223,
+    "views_range": [
+     2935.7153013396664,
+     140544.11990404362
+    ],
+    "p_2x": 0.24423981307121234,
+    "p_flop": 0.19183402804092461,
+    "rank_score": 0.13150067805599092,
+    "prior_score_long": 79.66666666666667,
+    "pushed_up": [
+     {
+      "what": "D5 a mass passion or familiar object (scored 2)",
+      "push": 0.08980904719011563
+     },
+     {
+      "what": "D8 a fact people love to share (scored 3)",
+      "push": 0.04858820676670234
+     },
+     {
+      "what": "D1 a clear curiosity question (scored 3)",
+      "push": 0.03178903923705351
+     }
+    ],
+    "held_down": [
+     {
+      "what": "tied to one dated news event (yes)",
+      "push": -0.05158263981376964
+     },
+     {
+      "what": "D9 Tamil or Indian pride (scored 2)",
+      "push": -0.04363289580668954
+     }
+    ],
+    "confidence": "Low",
+    "confidence_reason": "an ordinary idea for the model: thumbnail, title, timing and luck will decide",
+    "leans_low": false,
+    "gates": {
+     "gate_fit_fail": 0.0,
+     "gate_safety_fail": 0.0,
+     "gate_format_short": 0.0
+    },
+    "challenger": {
+     "model": "P",
+     "pred_lr": 0.31103788954254263,
+     "p_score": 79.66666666666667,
+     "p_centred": 29.200000000000003,
+     "p_top_fifth": true
+    },
+    "log": {
+     "model_version": "v1.2",
+     "format": "long",
+     "s2_pred_lr": 0.13150067805599092,
+     "s2_centred_lr": -0.060971579476695764,
+     "s2_leans_low": false,
+     "p_score": 79.66666666666667,
+     "p_centred": 29.200000000000003,
+     "p_top_fifth": true,
+     "confidence": "Low",
+     "p_2x": 0.24423981307121234,
+     "views_low": 2935.7153013396664,
+     "views_mid": 14589.714514406223,
+     "views_high": 140544.11990404362
+    },
+    "warnings": []
+   },
+   "long_model_log": {
+    "model_version": "v1.2",
+    "format": "long",
+    "s2_pred_lr": 0.13150067805599092,
+    "s2_centred_lr": -0.060971579476695764,
+    "s2_leans_low": false,
+    "p_score": 79.66666666666667,
+    "p_centred": 29.200000000000003,
+    "p_top_fifth": true,
+    "confidence": "Low",
+    "p_2x": 0.24423981307121234,
+    "views_low": 2935.7153013396664,
+    "views_mid": 14589.714514406223,
+    "views_high": 140544.11990404362
+   },
+   "rubric": {
+    "D1": 3,
+    "D2": 3,
+    "D3": 1,
+    "D4": 3,
+    "D5": 2,
+    "D6": 3,
+    "D7": 1,
+    "D8": 3,
+    "D9": 2,
+    "D10": 3,
+    "D11": 0,
+    "D12": 2,
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 1,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0,
+    "pillar": "P1",
+    "route": "R2",
+    "vein": "other"
+   },
+   "rough": [],
+   "drivers": {
+    "D1": {
+     "score": 3,
+     "why": "Who owns Tata? Most guess the Tata family; the answer is charity trusts"
+    },
+    "D2": {
+     "score": 3,
+     "why": "Tata salt, tea, Tanishq, Titan watches: almost every Tamil home"
+    },
+    "D3": {
+     "score": 1,
+     "why": "Macro money; no hidden fee on the viewer"
+    },
+    "D4": {
+     "score": 3,
+     "why": "Trusts, Tata Sons, listed firms, the Mistry family, Tamil Nadu's TIDCO and you"
+    },
+    "D5": {
+     "score": 2,
+     "why": "Widely known daily brands"
+    },
+    "D6": {
+     "score": 3,
+     "why": "Provable flip: charity trusts, not a billionaire, own most of Tata Sons"
+    },
+    "D7": {
+     "score": 1,
+     "why": "Mild interest"
+    },
+    "D8": {
+     "score": 3,
+     "why": "One breath: charity trusts own 66% of Tata Sons"
+    },
+    "D9": {
+     "score": 2,
+     "why": "Tamil angle: Tamil Nadu's TIDCO built Titan with Tata"
+    },
+    "D10": {
+     "score": 3,
+     "why": "Noel Tata, the chairman and the old Mistry fight: named people and conflict"
+    },
+    "D11": {
+     "score": 0,
+     "why": "No action for the viewer"
+    },
+    "D12": {
+     "score": 2,
+     "why": "The listing fight stays in the news"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 1,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0
+   },
+   "value": {
+    "viewer_gets": "They learn who really earns when they buy Tata products, and why Tamil Nadu owns part of Titan",
+    "values": [
+     "V1",
+     "V2",
+     "V5",
+     "V6",
+     "V8"
+    ],
+    "curiosity_point": "You buy Tata salt every month. Who actually gets the profit?",
+    "why_it_works": [
+     "'Who owns what' maps are a top Tamil theme; our Pepsi map got 13x [S36]",
+     "Tata products sit in almost every Tamil home",
+     "The listing fight is live news this week [S30]"
+    ],
+    "who_profits": "Profits flow from Tata firms to Tata Sons; about 66% of its dividends go to Tata Trusts; TIDCO gets Titan dividends for Tamil Nadu",
+    "careful": "TIDCO's 27.88% is from one report; we check Titan's filing and take no side in the fight."
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 3,
+     "system_size": 3,
+     "stake_moments": 1,
+     "twist": 3,
+     "characters": 3,
+     "data_density": 3,
+     "personal_payoff": 2
+    },
+    "script_scope": "One Tata salt packet to the trusts; 10+ filed numbers; twist: TN's slice of Titan; 5 chapters."
+   },
+   "demand": {
+    "level": 1,
+    "evidence": [
+     {
+      "kind": "audience_theme",
+      "text": "Who owns what (brand family maps) is theme 11; our Pepsi family map got 13.3x our usual",
+      "source_ids": [
+       "S2",
+       "S36"
+      ]
+     },
+     {
+      "kind": "news_volume",
+      "text": "Listing news on 14 Nov",
+      "source_ids": [
+       "S30"
+      ]
+     }
+    ],
+    "outlier": null,
+    "why": "One ask kind; no Tamil outlier found (a big Tata video was a dubbed English channel)"
+   },
+   "saturation": {
+    "verdict": "OPEN GAP",
+    "method": "youtube_supply",
+    "angle_fresh": true,
+    "angle_clearly_new": false,
+    "numbers": {
+     "relevance": {
+      "n_longform_on_topic": 31,
+      "n_tamil": 3,
+      "tamil_channels": 3,
+      "median_views_tamil": 8051,
+      "max_views_tamil": 27162,
+      "n_tamil_100k": 0
+     },
+     "this_year": {
+      "n_longform_on_topic": 26,
+      "n_tamil": 5,
+      "tamil_channels": 5,
+      "median_views_tamil": 27162,
+      "max_views_tamil": 226615,
+      "n_tamil_100k": 2
+     }
+    },
+    "angle_overlap_max": 0.5,
+    "why": "Only 3 Tamil long videos on Tata's owners (best 27,162 views); none follows a Tata rupee to the trusts and TIDCO [S15]",
+    "source_ids": [
+     "S15"
+    ]
+   },
+   "source_ids": [
+    "S2",
+    "S10",
+    "S15",
+    "S30",
+    "S31",
+    "S32",
+    "S36",
+    "S43",
+    "S47",
+    "S48"
+   ],
+   "card": {
+    "why_it_works": [
+     "'Who owns what' maps are a top Tamil theme; our Pepsi map got 13x [S36]",
+     "Tata products sit in almost every Tamil home",
+     "The listing fight is live news this week [S30]"
+    ],
+    "curiosity": "You buy Tata salt every month. Who actually gets the profit?",
+    "viewer_gets": "They learn who really earns when they buy Tata products, and why Tamil Nadu owns part of Titan",
+    "careful": "TIDCO's 27.88% is from one report; we check Titan's filing and take no side in the fight.",
+    "who_profits": "Profits flow from Tata firms to Tata Sons; about 66% of its dividends go to Tata Trusts; TIDCO gets Titan dividends for Tamil Nadu",
+    "still_hot": "Partly. Nearly all trends like this still had a tenth of their peak interest 2 weeks later, but this trend is small (Wikipedia peak 1,275 a day, under 5,000), so the news is only our hook. Rough: day 15 is outside our tables. [M2]",
+    "long_enough": "Yes: One Tata salt packet to the trusts; 10+ filed numbers; twist: TN's slice of Titan; 5 chapters. Story strength 18 of 21.",
+    "likely_views": "About 2,900 to 1.4 lakh (our usual 15,000) [M1]. Confidence: Low.",
+    "confidence_why": "no idea score picks hits reliably yet",
+    "likely_short": "About 2,900 to 1.4 lakh views [M1].",
+    "p2x_plain": "about 2 in 10 ideas like this became big hits (2x our usual) in testing [M1]",
+    "rough": ""
+   }
+  },
+  {
+   "id": "T2",
+   "title": "Why Your Theatre Loves Your Popcorn More Than Your Ticket | In Tamil",
+   "angle": "Of every ₹100 of ticket money, the theatre keeps about ₹56; of every ₹100 of snacks, about ₹78 before rent. Theatres live on food, ads and fees.",
+   "route": "R2",
+   "route_name": "India to Tamil",
+   "model_route": "R2",
+   "pillar": "P3",
+   "pillar_name": "Money system",
+   "vein": "cinema_celebrity",
+   "format_asked": "long",
+   "format": "long",
+   "routed_to_short": false,
+   "routed_by": null,
+   "kind": "TIMELESS",
+   "publish_by": null,
+   "peg": null,
+   "peg_date": null,
+   "timing_inputs": {
+    "kind": "TIMELESS",
+    "daily_trigger": "Tamil families go to theatres every weekend and grumble about snack prices; Pongal releases come in January"
+   },
+   "verdict": "GO",
+   "decided_at_step": null,
+   "decided_at": null,
+   "reason": "",
+   "steps": [
+    {
+     "step": 1,
+     "status": "pass",
+     "reason": "A who-profits system behind something Tamils pay for every month",
+     "label": "JUDGMENT"
+    },
+    {
+     "step": 2,
+     "status": "pass",
+     "gates": {
+      "G1_fit": "pass",
+      "G2_safety": "pass",
+      "G3_data": "pass",
+      "G4_format": "Long"
+     },
+     "all": [],
+     "short": "",
+     "reason": "all 4 gates pass",
+     "label": "JUDGMENT (scores) and EVIDENCE (G3 sources)"
+    },
+    {
+     "step": 3,
+     "status": "skip",
+     "reason": "TIMELESS: Tamil families go to theatres every weekend and grumble about snack prices; Pongal releases come in January",
+     "label": "JUDGMENT"
+    },
+    {
+     "step": 4,
+     "status": "pass",
+     "reason": "HOT: our angle is fresh; Tamil theatre videos ask what an owner earns; we follow the viewer's rupee across 6 players, a bigger system [S13]",
+     "short": "",
+     "label": "EVIDENCE (YouTube search counts)",
+     "verdict": "HOT",
+     "computed": "HOT"
+    },
+    {
+     "step": 5,
+     "status": "pass",
+     "reason": "level 3: audience theme, fresh comments; outlier: ஒரு Theatre ஓனர் மாதம் எவ்வளவு சம்பாதிக்கிறார்? (Business Ragasiyam) at 43.1x its channel's usual",
+     "short": "",
+     "label": "EVIDENCE",
+     "level": 3,
+     "level_computed": 3,
+     "kinds": [
+      "audience_theme",
+      "fresh_comments"
+     ],
+     "outlier": true,
+     "outlier_strong": true
+    },
+    {
+     "step": 6,
+     "status": "pass",
+     "reason": "viewers get: Next time they buy popcorn, they know who keeps the money and why the theatre prices snacks so high; story strength (sit test) 17 of 21",
+     "short": "",
+     "label": "JUDGMENT",
+     "sit_total": 17,
+     "values": [
+      "V1",
+      "V2",
+      "V5",
+      "V7"
+     ]
+    },
+    {
+     "step": 7,
+     "status": "pass",
+     "label": "JUDGMENT (rubric scores by Claude)",
+     "short": "",
+     "reason": "psychology score 77 of 100 (55+ passes, 40 to 54 is weak, under 40 drops)"
+    }
+   ],
+   "p_score": 77.0,
+   "p_score_raw": 77.0,
+   "scorer_offsets_used": false,
+   "p_format": "long",
+   "p_centred": 26.53333333333333,
+   "p_top_fifth": true,
+   "s2_centred": 0.23860143526014263,
+   "s2_leans_low": false,
+   "demand_level": 3,
+   "timing": null,
+   "saturation_verdict": "HOT",
+   "model": {
+    "format": "long",
+    "model_version": "v1.2",
+    "pred_lr": 0.4310736927928293,
+    "centred_lr": 0.23860143526014263,
+    "multiple": 1.0845479506354456,
+    "multiple_range": [
+     0.23771215895288608,
+     8.530037809433907
+    ],
+    "range_widen_factor": 1.3901555425345062,
+    "usual_views": 14906.0,
+    "usual_definition": "median views of the 20 most recent NukeIt long uploads (all 15 so far): the same definition as the target (median of the channel's 20 nearest uploads)",
+    "views_mid": 16166.271752171953,
+    "views_range": [
+     3543.33744135172,
+     127148.7435874218
+    ],
+    "p_2x": 0.24423981307121234,
+    "p_flop": 0.19183402804092461,
+    "rank_score": 0.4310736927928293,
+    "prior_score_long": 77.0,
+    "pushed_up": [
+     {
+      "what": "vein: cinema and celebrities",
+      "push": 0.24109863716459196
+     },
+     {
+      "what": "D5 a mass passion or familiar object (scored 2)",
+      "push": 0.08980904719011563
+     },
+     {
+      "what": "D8 a fact people love to share (scored 3)",
+      "push": 0.04858820676670234
+     }
+    ],
+    "held_down": [
+     {
+      "what": "pillar: a money system or industry deep dive",
+      "push": -0.02591816895076659
+     }
+    ],
+    "confidence": "Low",
+    "confidence_reason": "the model leans hit, but within a channel its top-fifth calls did not clearly beat chance in testing; on our own 15 long videos, 0 of the 4 top-fifth ideas became big hits, against 6 of the other 11",
+    "leans_low": false,
+    "gates": {
+     "gate_fit_fail": 0.0,
+     "gate_safety_fail": 0.0,
+     "gate_format_short": 0.0
+    },
+    "challenger": {
+     "model": "P",
+     "pred_lr": 0.29792839233106594,
+     "p_score": 77.0,
+     "p_centred": 26.53333333333333,
+     "p_top_fifth": true
+    },
+    "log": {
+     "model_version": "v1.2",
+     "format": "long",
+     "s2_pred_lr": 0.4310736927928293,
+     "s2_centred_lr": 0.23860143526014263,
+     "s2_leans_low": false,
+     "p_score": 77.0,
+     "p_centred": 26.53333333333333,
+     "p_top_fifth": true,
+     "confidence": "Low",
+     "p_2x": 0.24423981307121234,
+     "views_low": 3543.33744135172,
+     "views_mid": 16166.271752171953,
+     "views_high": 127148.7435874218
+    },
+    "warnings": []
+   },
+   "long_model_log": {
+    "model_version": "v1.2",
+    "format": "long",
+    "s2_pred_lr": 0.4310736927928293,
+    "s2_centred_lr": 0.23860143526014263,
+    "s2_leans_low": false,
+    "p_score": 77.0,
+    "p_centred": 26.53333333333333,
+    "p_top_fifth": true,
+    "confidence": "Low",
+    "p_2x": 0.24423981307121234,
+    "views_low": 3543.33744135172,
+    "views_mid": 16166.271752171953,
+    "views_high": 127148.7435874218
+   },
+   "rubric": {
+    "D1": 3,
+    "D2": 2,
+    "D3": 2,
+    "D4": 3,
+    "D5": 2,
+    "D6": 3,
+    "D7": 2,
+    "D8": 3,
+    "D9": 1,
+    "D10": 2,
+    "D11": 1,
+    "D12": 2,
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 0,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0,
+    "pillar": "P3",
+    "route": "R2",
+    "vein": "cinema_celebrity"
+   },
+   "rough": [],
+   "drivers": {
+    "D1": {
+     "score": 3,
+     "why": "Ticket ₹298, snacks ₹153 a head: most guess the theatre earns on tickets; per rupee, snacks earn far more"
+    },
+    "D2": {
+     "score": 2,
+     "why": "Most adults go to a theatre sometimes"
+    },
+    "D3": {
+     "score": 2,
+     "why": "A cost they pay knowingly, with a hidden split behind it"
+    },
+    "D4": {
+     "score": 3,
+     "why": "Producer, distributor, theatre, GST, advertisers, snack suppliers and you: a big money map"
+    },
+    "D5": {
+     "score": 2,
+     "why": "Tamil cinema is a mass passion, though no big release falls in our window"
+    },
+    "D6": {
+     "score": 3,
+     "why": "Provable flip: per rupee, the theatre keeps more from food than from films"
+    },
+    "D7": {
+     "score": 2,
+     "why": "Fair anger at ₹300 popcorn, softened by the reason"
+    },
+    "D8": {
+     "score": 3,
+     "why": "One breath: the theatre keeps ₹78 of your ₹100 popcorn, ₹56 of your ticket"
+    },
+    "D9": {
+     "score": 1,
+     "why": "An Indian angle; Chennai's Sathyam is now part of PVR INOX"
+    },
+    "D10": {
+     "score": 2,
+     "why": "Theatre owners and the single screens that closed"
+    },
+    "D11": {
+     "score": 1,
+     "why": "General awareness"
+    },
+    "D12": {
+     "score": 2,
+     "why": "Timeless with a weekly trigger"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 0,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0
+   },
+   "value": {
+    "viewer_gets": "Next time they buy popcorn, they know who keeps the money and why the theatre prices snacks so high",
+    "values": [
+     "V1",
+     "V2",
+     "V5",
+     "V7"
+    ],
+    "curiosity_point": "Ticket ₹298, and each viewer spends ₹153 on snacks. Which one really keeps the theatre alive?",
+    "why_it_works": [
+     "A theatre-money video got about 43x its channel's usual [S20]",
+     "Tamil viewers keep asking for a theatre video [S3]",
+     "PVR INOX filings give the full money split [S17]"
+    ],
+    "who_profits": "Film hire takes about 44 of every ₹100 of ticket money; snack raw cost about 21 of every ₹100 of snacks; the rest pays rent, staff and profit",
+    "careful": "These are PVR INOX numbers; single-screen Tamil Nadu theatres differ, and we say so."
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 3,
+     "system_size": 3,
+     "stake_moments": 2,
+     "twist": 3,
+     "characters": 1,
+     "data_density": 3,
+     "personal_payoff": 2
+    },
+    "script_scope": "One ticket and one snack bill, rupee by rupee; 10+ filed numbers; flip: snacks keep ₹78 in ₹100; 5 chapters."
+   },
+   "demand": {
+    "level": 3,
+    "evidence": [
+     {
+      "kind": "fresh_comments",
+      "text": "On Biznez, 'சினிமா தியேட்டர் பத்தி சொல்லுங்க' (54 likes) and a second theatre request this month",
+      "source_ids": [
+       "S3"
+      ]
+     },
+     {
+      "kind": "audience_theme",
+      "text": "How much a local business earns is theme 4; theatres are named in the requests",
+      "source_ids": [
+       "S2"
+      ]
+     }
+    ],
+    "outlier": {
+     "multiple": 43.1,
+     "title": "ஒரு Theatre ஓனர் மாதம் எவ்வளவு சம்பாதிக்கிறார்?",
+     "channel": "Business Ragasiyam",
+     "date": "2026-10-26",
+     "source_ids": [
+      "S20"
+     ]
+    },
+    "why": "Viewers ask for it, and a theatre-money video got about 43x its channel's usual"
+   },
+   "saturation": {
+    "verdict": "HOT",
+    "method": "youtube_supply",
+    "angle_fresh": true,
+    "angle_clearly_new": false,
+    "numbers": {
+     "relevance": {
+      "n_longform_on_topic": 25,
+      "n_tamil": 16,
+      "tamil_channels": 16,
+      "median_views_tamil": 43394,
+      "max_views_tamil": 1055130,
+      "n_tamil_100k": 5
+     },
+     "this_year": {
+      "n_longform_on_topic": 8,
+      "n_tamil": 6,
+      "tamil_channels": 6,
+      "median_views_tamil": 2837,
+      "max_views_tamil": 1055130,
+      "n_tamil_100k": 2
+     }
+    },
+    "angle_overlap_max": 0.33,
+    "why": "Tamil theatre videos ask what an owner earns; we follow the viewer's rupee across 6 players, a bigger system [S13]",
+    "source_ids": [
+     "S13"
+    ]
+   },
+   "source_ids": [
+    "S2",
+    "S3",
+    "S13",
+    "S17",
+    "S18",
+    "S19",
+    "S20",
+    "S21",
+    "S49"
+   ],
+   "card": {
+    "why_it_works": [
+     "A theatre-money video got about 43x its channel's usual [S20]",
+     "Tamil viewers keep asking for a theatre video [S3]",
+     "PVR INOX filings give the full money split [S17]"
+    ],
+    "curiosity": "Ticket ₹298, and each viewer spends ₹153 on snacks. Which one really keeps the theatre alive?",
+    "viewer_gets": "Next time they buy popcorn, they know who keeps the money and why the theatre prices snacks so high",
+    "careful": "These are PVR INOX numbers; single-screen Tamil Nadu theatres differ, and we say so.",
+    "who_profits": "Film hire takes about 44 of every ₹100 of ticket money; snack raw cost about 21 of every ₹100 of snacks; the rest pays rent, staff and profit",
+    "still_hot": null,
+    "long_enough": "Yes: One ticket and one snack bill, rupee by rupee; 10+ filed numbers; flip: snacks keep ₹78 in ₹100; 5 chapters. Story strength 17 of 21.",
+    "likely_views": "About 3,500 to 1.3 lakh (our usual 15,000) [M1]. Confidence: Low.",
+    "confidence_why": "no idea score picks hits reliably yet",
+    "likely_short": "About 3,500 to 1.3 lakh views [M1].",
+    "p2x_plain": "about 2 in 10 ideas like this became big hits (2x our usual) in testing [M1]",
+    "rough": ""
+   }
+  },
+  {
+   "id": "T3",
+   "title": "Your Bank Is NOT Just a Bank. It's an Insurance Shop | In Tamil",
+   "angle": "Lenders push life cover with loans because they earn a cut: about 28% commission, about 45% with other payouts. IRDAI plans a cap near 2%.",
+   "route": "R2",
+   "route_name": "India to Tamil",
+   "model_route": "R2",
+   "pillar": "P3",
+   "pillar_name": "Money system",
+   "vein": "money_systems",
+   "format_asked": "long",
+   "format": "long",
+   "routed_to_short": false,
+   "routed_by": null,
+   "kind": "TIMELESS",
+   "publish_by": null,
+   "peg": null,
+   "peg_date": null,
+   "timing_inputs": {
+    "kind": "TIMELESS",
+    "daily_trigger": "People take loans and get pushed policies at the bank every week; IRDAI's cap plan is the hook"
+   },
+   "verdict": "GO",
+   "decided_at_step": null,
+   "decided_at": null,
+   "reason": "",
+   "steps": [
+    {
+     "step": 1,
+     "status": "pass",
+     "reason": "A hidden who-profits system inside a daily wallet object",
+     "label": "JUDGMENT"
+    },
+    {
+     "step": 2,
+     "status": "pass",
+     "gates": {
+      "G1_fit": "pass",
+      "G2_safety": "pass",
+      "G3_data": "pass",
+      "G4_format": "Long"
+     },
+     "all": [],
+     "short": "",
+     "reason": "all 4 gates pass",
+     "label": "JUDGMENT (scores) and EVIDENCE (G3 sources)"
+    },
+    {
+     "step": 3,
+     "status": "skip",
+     "reason": "TIMELESS: People take loans and get pushed policies at the bank every week; IRDAI's cap plan is the hook",
+     "label": "JUDGMENT"
+    },
+    {
+     "step": 4,
+     "status": "pass",
+     "reason": "CROWDED: our angle is fresh; Few Tamil videos and none over 1 lakh; they warn or review products, none maps the commission [S14]",
+     "short": "",
+     "label": "EVIDENCE (YouTube search counts)",
+     "verdict": "CROWDED",
+     "computed": "CROWDED"
+    },
+    {
+     "step": 5,
+     "status": "pass",
+     "reason": "level 2: audience theme, reddit; no outlier proof",
+     "short": "",
+     "label": "EVIDENCE",
+     "level": 2,
+     "level_computed": 2,
+     "kinds": [
+      "audience_theme",
+      "reddit"
+     ],
+     "outlier": false,
+     "outlier_strong": false
+    },
+    {
+     "step": 6,
+     "status": "pass",
+     "reason": "viewers get: Next time a bank pushes a policy with a loan, they know the cut and can ask the right question; story strength (sit test) 18 of 21",
+     "short": "",
+     "label": "JUDGMENT",
+     "sit_total": 18,
+     "values": [
+      "V1",
+      "V2",
+      "V3",
+      "V7",
+      "V11"
+     ]
+    },
+    {
+     "step": 7,
+     "status": "pass",
+     "label": "JUDGMENT (rubric scores by Claude)",
+     "short": "",
+     "reason": "psychology score 75 of 100 (55+ passes, 40 to 54 is weak, under 40 drops)"
+    }
+   ],
+   "p_score": 74.66666666666667,
+   "p_score_raw": 74.66666666666667,
+   "scorer_offsets_used": false,
+   "p_format": "long",
+   "p_centred": 24.200000000000003,
+   "p_top_fifth": true,
+   "s2_centred": -0.008799522934523435,
+   "s2_leans_low": false,
+   "demand_level": 2,
+   "timing": null,
+   "saturation_verdict": "CROWDED",
+   "model": {
+    "format": "long",
+    "model_version": "v1.2",
+    "pred_lr": 0.18367273459816325,
+    "centred_lr": -0.008799522934523435,
+    "multiple": 1.055691682436185,
+    "multiple_range": [
+     0.24280519794229713,
+     8.272434974909286
+    ],
+    "range_widen_factor": 1.3901555425345062,
+    "usual_views": 14906.0,
+    "usual_definition": "median views of the 20 most recent NukeIt long uploads (all 15 so far): the same definition as the target (median of the channel's 20 nearest uploads)",
+    "views_mid": 15736.140218393775,
+    "views_range": [
+     3619.254280527881,
+     123308.91573599783
+    ],
+    "p_2x": 0.24423981307121234,
+    "p_flop": 0.19183402804092461,
+    "rank_score": 0.18367273459816325,
+    "prior_score_long": 74.66666666666667,
+    "pushed_up": [
+     {
+      "what": "D5 a mass passion or familiar object (scored 2)",
+      "push": 0.08980904719011563
+     },
+     {
+      "what": "D1 a clear curiosity question (scored 3)",
+      "push": 0.03178903923705351
+     },
+     {
+      "what": "D4 a hidden money system (who profits) (scored 3)",
+      "push": 0.03175883913712457
+     }
+    ],
+    "held_down": [
+     {
+      "what": "vein: banking, tax and money systems",
+      "push": -0.030267268060443105
+     },
+     {
+      "what": "pillar: a money system or industry deep dive",
+      "push": -0.02591816895076659
+     }
+    ],
+    "confidence": "Low",
+    "confidence_reason": "an ordinary idea for the model: thumbnail, title, timing and luck will decide",
+    "leans_low": false,
+    "gates": {
+     "gate_fit_fail": 0.0,
+     "gate_safety_fail": 0.0,
+     "gate_format_short": 0.0
+    },
+    "challenger": {
+     "model": "P",
+     "pred_lr": 0.2864575822710238,
+     "p_score": 74.66666666666667,
+     "p_centred": 24.200000000000003,
+     "p_top_fifth": true
+    },
+    "log": {
+     "model_version": "v1.2",
+     "format": "long",
+     "s2_pred_lr": 0.18367273459816325,
+     "s2_centred_lr": -0.008799522934523435,
+     "s2_leans_low": false,
+     "p_score": 74.66666666666667,
+     "p_centred": 24.200000000000003,
+     "p_top_fifth": true,
+     "confidence": "Low",
+     "p_2x": 0.24423981307121234,
+     "views_low": 3619.254280527881,
+     "views_mid": 15736.140218393775,
+     "views_high": 123308.91573599783
+    },
+    "warnings": []
+   },
+   "long_model_log": {
+    "model_version": "v1.2",
+    "format": "long",
+    "s2_pred_lr": 0.18367273459816325,
+    "s2_centred_lr": -0.008799522934523435,
+    "s2_leans_low": false,
+    "p_score": 74.66666666666667,
+    "p_centred": 24.200000000000003,
+    "p_top_fifth": true,
+    "confidence": "Low",
+    "p_2x": 0.24423981307121234,
+    "views_low": 3619.254280527881,
+    "views_mid": 15736.140218393775,
+    "views_high": 123308.91573599783
+   },
+   "rubric": {
+    "D1": 3,
+    "D2": 2,
+    "D3": 3,
+    "D4": 3,
+    "D5": 2,
+    "D6": 2,
+    "D7": 3,
+    "D8": 2,
+    "D9": 0,
+    "D10": 1,
+    "D11": 3,
+    "D12": 2,
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 0,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0,
+    "pillar": "P3",
+    "route": "R2",
+    "vein": "money_systems"
+   },
+   "rough": [],
+   "drivers": {
+    "D1": {
+     "score": 3,
+     "why": "Why is the bank so keen to sell me insurance? Most guess 'targets'; few know the cut"
+    },
+    "D2": {
+     "score": 2,
+     "why": "Most adults with a bank account or a loan meet this"
+    },
+    "D3": {
+     "score": 3,
+     "why": "A cost they pay without knowing, plus who pockets it"
+    },
+    "D4": {
+     "score": 3,
+     "why": "Bank, insurer, staff targets, regulator and you: a multi-player machine"
+    },
+    "D5": {
+     "score": 2,
+     "why": "Banks are a familiar daily service"
+    },
+    "D6": {
+     "score": 2,
+     "why": "Clear flip: the friendly advice is a sale with a big commission"
+    },
+    "D7": {
+     "score": 3,
+     "why": "Fair anger the regulator's own paper supports"
+    },
+    "D8": {
+     "score": 2,
+     "why": "About 28% commission on loan cover (45% with extras) is a fact people forward"
+    },
+    "D9": {
+     "score": 0,
+     "why": "No pride angle"
+    },
+    "D10": {
+     "score": 1,
+     "why": "A faceless institution"
+    },
+    "D11": {
+     "score": 3,
+     "why": "A rupee decision soon: the next loan with bundled cover"
+    },
+    "D12": {
+     "score": 2,
+     "why": "Timeless; the IRDAI cap keeps it in the news"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 0,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0
+   },
+   "value": {
+    "viewer_gets": "Next time a bank pushes a policy with a loan, they know the cut and can ask the right question",
+    "values": [
+     "V1",
+     "V2",
+     "V3",
+     "V7",
+     "V11"
+    ],
+    "curiosity_point": "Why is your bank manager so eager to sell you insurance with your loan?",
+    "why_it_works": [
+     "Lenders got about 28% commission on loan cover, 45% with extras [S45]",
+     "Bank mis-selling is a Tamil viewer theme [S2]",
+     "Few Tamil videos explain it, and none passed 1 lakh views [S14]"
+    ],
+    "who_profits": "The bank earns a commission from the insurer, staff earn target rewards, the insurer gets the premium; the borrower pays for cover chosen for them",
+    "careful": "Caps are a proposal; the 45% includes extras and NBFCs; we say both and give no advice."
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 3,
+     "system_size": 3,
+     "stake_moments": 3,
+     "twist": 2,
+     "characters": 1,
+     "data_density": 3,
+     "personal_payoff": 3
+    },
+    "script_scope": "One loan with bundled cover, rupee by rupee; bank-wise numbers; flip: advice is a sale; 5 chapters."
+   },
+   "demand": {
+    "level": 2,
+    "evidence": [
+     {
+      "kind": "audience_theme",
+      "text": "Banks and mis-selling (theme 7) and insurance commissions (theme 20) are Tamil viewer themes",
+      "source_ids": [
+       "S2"
+      ]
+     },
+     {
+      "kind": "reddit",
+      "text": "r/personalfinanceindia threads on bank mis-selling, Oct 2026, from the listening study",
+      "source_ids": [
+       "S2"
+      ]
+     }
+    ],
+    "outlier": null,
+    "why": "Two kinds of asks; no Tamil outlier found"
+   },
+   "saturation": {
+    "verdict": "CROWDED",
+    "method": "youtube_supply",
+    "angle_fresh": true,
+    "angle_clearly_new": false,
+    "numbers": {
+     "relevance": {
+      "n_longform_on_topic": 17,
+      "n_tamil": 4,
+      "tamil_channels": 4,
+      "median_views_tamil": 9135,
+      "max_views_tamil": 33838,
+      "n_tamil_100k": 0
+     },
+     "this_year": {
+      "n_longform_on_topic": 13,
+      "n_tamil": 5,
+      "tamil_channels": 5,
+      "median_views_tamil": 3069,
+      "max_views_tamil": 15202,
+      "n_tamil_100k": 0
+     }
+    },
+    "angle_overlap_max": 0.4,
+    "why": "Few Tamil videos and none over 1 lakh; they warn or review products, none maps the commission [S14]",
+    "source_ids": [
+     "S14"
+    ]
+   },
+   "source_ids": [
+    "S2",
+    "S14",
+    "S22",
+    "S23",
+    "S45",
+    "S46"
+   ],
+   "card": {
+    "why_it_works": [
+     "Lenders got about 28% commission on loan cover, 45% with extras [S45]",
+     "Bank mis-selling is a Tamil viewer theme [S2]",
+     "Few Tamil videos explain it, and none passed 1 lakh views [S14]"
+    ],
+    "curiosity": "Why is your bank manager so eager to sell you insurance with your loan?",
+    "viewer_gets": "Next time a bank pushes a policy with a loan, they know the cut and can ask the right question",
+    "careful": "Caps are a proposal; the 45% includes extras and NBFCs; we say both and give no advice.",
+    "who_profits": "The bank earns a commission from the insurer, staff earn target rewards, the insurer gets the premium; the borrower pays for cover chosen for them",
+    "still_hot": null,
+    "long_enough": "Yes: One loan with bundled cover, rupee by rupee; bank-wise numbers; flip: advice is a sale; 5 chapters. Story strength 18 of 21.",
+    "likely_views": "About 3,600 to 1.2 lakh (our usual 15,000) [M1]. Confidence: Low.",
+    "confidence_why": "no idea score picks hits reliably yet",
+    "likely_short": "About 3,600 to 1.2 lakh views [M1].",
+    "p2x_plain": "about 2 in 10 ideas like this became big hits (2x our usual) in testing [M1]",
+    "rough": ""
+   }
+  },
+  {
+   "id": "T1",
+   "title": "A Hollywood Family Just Bought A2B. Why Pay ₹1,600 Crore for Sweets? | In Tamil",
+   "angle": "Why a Murdoch-backed fund paid about ₹1,600 crore for a Chennai sweet shop: the money inside your sweet box, and who owns it now.",
+   "route": "R1",
+   "route_name": "Tamil Nadu",
+   "model_route": "R1",
+   "pillar": "P1",
+   "pillar_name": "Business story",
+   "vein": "fmcg_food_retail",
+   "format_asked": "long",
+   "format": "long",
+   "routed_to_short": false,
+   "routed_by": null,
+   "kind": "NOW",
+   "publish_by": "2026-11-28",
+   "peg": "Bodhi Tree (James Murdoch and Uday Shankar) takes a majority stake in A2B for $180 million",
+   "peg_date": "2026-11-12",
+   "timing_inputs": {
+    "kind": "NOW",
+    "peg": "Bodhi Tree (James Murdoch and Uday Shankar) takes a majority stake in A2B for $180 million",
+    "peg_date": "2026-11-12",
+    "publish_by": "2026-11-28",
+    "peg_type": "business",
+    "status": "rising",
+    "rise_days": 1,
+    "peak_over_baseline": 26.98,
+    "wiki_peak_views": 2266,
+    "wiki_article": "en:Adyar_Ananda_Bhavan",
+    "measured": true,
+    "signal": "Wikipedia views 71 on 11 Nov, 440 on 12 Nov, 2,266 on 13 Nov",
+    "source_ids": [
+     "S5",
+     "S10"
+    ]
+   },
+   "verdict": "GO",
+   "decided_at_step": null,
+   "decided_at": null,
+   "reason": "",
+   "steps": [
+    {
+     "step": 1,
+     "status": "pass",
+     "reason": "A Tamil brand everyone knows, with a who-profits deal behind it",
+     "label": "JUDGMENT"
+    },
+    {
+     "step": 2,
+     "status": "pass",
+     "gates": {
+      "G1_fit": "pass",
+      "G2_safety": "pass",
+      "G3_data": "pass",
+      "G4_format": "Long"
+     },
+     "all": [],
+     "short": "",
+     "reason": "all 4 gates pass",
+     "label": "JUDGMENT (scores) and EVIDENCE (G3 sources)"
+    },
+    {
+     "step": 3,
+     "status": "pass",
+     "reason": "HOOK ONLY: Partly. About 5 in 10 business trends that were still rising still had a tenth of their peak interest 2 weeks later, so we use the news only as the hook.",
+     "short": "",
+     "label": "EVIDENCE (03 tables)"
+    },
+    {
+     "step": 4,
+     "status": "pass",
+     "reason": "HOT: our angle is fresh; Top Tamil A2B videos are owner interviews and one news video; none maps why an investor pays ₹1,600 crore [S11]",
+     "short": "",
+     "label": "EVIDENCE (YouTube search counts)",
+     "verdict": "HOT",
+     "computed": "HOT"
+    },
+    {
+     "step": 5,
+     "status": "pass",
+     "reason": "level 2: audience theme; outlier: ஆபத்தில் A2B கைமாறிய ரூ.1600 கோடி? Adyar Ananda Bhavan's Journey (KING 24x7) at 19.3x its channel's usual",
+     "short": "",
+     "label": "EVIDENCE",
+     "level": 2,
+     "level_computed": 2,
+     "kinds": [
+      "audience_theme"
+     ],
+     "outlier": true,
+     "outlier_strong": true
+    },
+    {
+     "step": 6,
+     "status": "pass",
+     "reason": "viewers get: They learn why big money buys Tamil food brands, and what may change in the sweets they buy; story strength (sit test) 14 of 21",
+     "short": "",
+     "label": "JUDGMENT",
+     "sit_total": 14,
+     "values": [
+      "V1",
+      "V5",
+      "V6",
+      "V8",
+      "V9"
+     ]
+    },
+    {
+     "step": 7,
+     "status": "pass",
+     "label": "JUDGMENT (rubric scores by Claude)",
+     "short": "",
+     "reason": "psychology score 70 of 100 (55+ passes, 40 to 54 is weak, under 40 drops)"
+    }
+   ],
+   "p_score": 70.33333333333333,
+   "p_score_raw": 70.33333333333333,
+   "scorer_offsets_used": false,
+   "p_format": "long",
+   "p_centred": 19.86666666666666,
+   "p_top_fifth": true,
+   "s2_centred": -0.057170626077405445,
+   "s2_leans_low": false,
+   "demand_level": 2,
+   "timing": {
+    "decision": "HOOK ONLY",
+    "p_publish": 0.5416666666666666,
+    "p_quarter": null,
+    "horizon_days": 14,
+    "days_to_publish": 14,
+    "method": "table of past rising 'business' trends (24 of them, 03)",
+    "analyst": "rising_by_type business, n 24, column +14 days",
+    "plain": "Partly. About 5 in 10 business trends that were still rising still had a tenth of their peak interest 2 weeks later, so we use the news only as the hook.",
+    "notes": [
+     "based on only 24 past trends, so it is thin"
+    ],
+    "floor_ok": false,
+    "floor_capped": false,
+    "held_by_rough_curve": false,
+    "rough": false,
+    "cross_checks": {},
+    "label": "EVIDENCE (03 tables)"
+   },
+   "saturation_verdict": "HOT",
+   "model": {
+    "format": "long",
+    "model_version": "v1.2",
+    "pred_lr": 0.13530163145528123,
+    "centred_lr": -0.057170626077405445,
+    "multiple": 0.9787813306323778,
+    "multiple_range": [
+     0.1952684736445127,
+     9.60391533707089
+    ],
+    "range_widen_factor": 1.3901555425345062,
+    "usual_views": 14906.0,
+    "usual_definition": "median views of the 20 most recent NukeIt long uploads (all 15 so far): the same definition as the target (median of the channel's 20 nearest uploads)",
+    "views_mid": 14589.714514406223,
+    "views_range": [
+     2910.671868145106,
+     143155.96201437866
+    ],
+    "p_2x": 0.24423981307121234,
+    "p_flop": 0.19183402804092461,
+    "rank_score": 0.13530163145528123,
+    "prior_score_long": 70.33333333333333,
+    "pushed_up": [
+     {
+      "what": "D5 a mass passion or familiar object (scored 2)",
+      "push": 0.08980904719011563
+     },
+     {
+      "what": "D8 a fact people love to share (scored 3)",
+      "push": 0.04858820676670234
+     },
+     {
+      "what": "D1 a clear curiosity question (scored 3)",
+      "push": 0.03178903923705351
+     }
+    ],
+    "held_down": [
+     {
+      "what": "tied to one dated news event (yes)",
+      "push": -0.05158263981376964
+     },
+     {
+      "what": "D9 Tamil or Indian pride (scored 2)",
+      "push": -0.04363289580668954
+     }
+    ],
+    "confidence": "Low",
+    "confidence_reason": "an ordinary idea for the model: thumbnail, title, timing and luck will decide",
+    "leans_low": false,
+    "gates": {
+     "gate_fit_fail": 0.0,
+     "gate_safety_fail": 0.0,
+     "gate_format_short": 0.0
+    },
+    "challenger": {
+     "model": "P",
+     "pred_lr": 0.26515464930237415,
+     "p_score": 70.33333333333333,
+     "p_centred": 19.86666666666666,
+     "p_top_fifth": true
+    },
+    "log": {
+     "model_version": "v1.2",
+     "format": "long",
+     "s2_pred_lr": 0.13530163145528123,
+     "s2_centred_lr": -0.057170626077405445,
+     "s2_leans_low": false,
+     "p_score": 70.33333333333333,
+     "p_centred": 19.86666666666666,
+     "p_top_fifth": true,
+     "confidence": "Low",
+     "p_2x": 0.24423981307121234,
+     "views_low": 2910.671868145106,
+     "views_mid": 14589.714514406223,
+     "views_high": 143155.96201437866
+    },
+    "warnings": []
+   },
+   "long_model_log": {
+    "model_version": "v1.2",
+    "format": "long",
+    "s2_pred_lr": 0.13530163145528123,
+    "s2_centred_lr": -0.057170626077405445,
+    "s2_leans_low": false,
+    "p_score": 70.33333333333333,
+    "p_centred": 19.86666666666666,
+    "p_top_fifth": true,
+    "confidence": "Low",
+    "p_2x": 0.24423981307121234,
+    "views_low": 2910.671868145106,
+    "views_mid": 14589.714514406223,
+    "views_high": 143155.96201437866
+   },
+   "rubric": {
+    "D1": 3,
+    "D2": 2,
+    "D3": 1,
+    "D4": 2,
+    "D5": 2,
+    "D6": 2,
+    "D7": 2,
+    "D8": 3,
+    "D9": 2,
+    "D10": 3,
+    "D11": 0,
+    "D12": 2,
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 1,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0,
+    "pillar": "P1",
+    "route": "R1",
+    "vein": "fmcg_food_retail"
+   },
+   "rough": [],
+   "drivers": {
+    "D1": {
+     "score": 3,
+     "why": "Everyone asks: why would Rupert Murdoch's son buy a Chennai sweet shop?"
+    },
+    "D2": {
+     "score": 2,
+     "why": "Many Tamil families buy A2B sweets at festivals or eat there on highway trips"
+    },
+    "D3": {
+     "score": 1,
+     "why": "Macro money: the viewer's stake is the sweet box price, not a hidden fee"
+    },
+    "D4": {
+     "score": 2,
+     "why": "Founding family, Bodhi Tree, a new board, future share buyers and you: a few players"
+    },
+    "D5": {
+     "score": 2,
+     "why": "A widely known Tamil food brand"
+    },
+    "D6": {
+     "score": 2,
+     "why": "Clear flip: your sweet shop is now a media family's investment"
+    },
+    "D7": {
+     "score": 2,
+     "why": "Pride and worry: is our Tamil brand going out?"
+    },
+    "D8": {
+     "score": 3,
+     "why": "One breath: Murdoch's son now controls A2B"
+    },
+    "D9": {
+     "score": 2,
+     "why": "A Tamil family brand that grew from one sweet shop"
+    },
+    "D10": {
+     "score": 3,
+     "why": "Founders' story plus Murdoch and Uday Shankar: named people and a turn"
+    },
+    "D11": {
+     "score": 0,
+     "why": "No action for the viewer"
+    },
+    "D12": {
+     "score": 2,
+     "why": "The deal and a later listing plan keep it in the news"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 1,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0
+   },
+   "value": {
+    "viewer_gets": "They learn why big money buys Tamil food brands, and what may change in the sweets they buy",
+    "values": [
+     "V1",
+     "V5",
+     "V6",
+     "V8",
+     "V9"
+    ],
+    "curiosity_point": "Why would Rupert Murdoch's son pay ₹1,600 crore for a Chennai sweet shop?",
+    "why_it_works": [
+     "A Tamil video on this deal got about 19x its channel's usual in a day [S9]",
+     "Local Tamil brands against big money is a top viewer theme [S2]",
+     "Big names, a Tamil founder's story and a ₹1,600 crore number [S5]"
+    ],
+    "who_profits": "The founding family sells part of its stake; Bodhi Tree bets the brand grows and lists; future share buyers pay for that growth",
+    "careful": "The stake % is not public and revenue needs MCA filings; we never guess either."
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 3,
+     "system_size": 2,
+     "stake_moments": 1,
+     "twist": 2,
+     "characters": 3,
+     "data_density": 2,
+     "personal_payoff": 1
+    },
+    "script_scope": "Founders' journey to a ₹3,000 crore value; why investors buy food brands; few public numbers; 4 chapters."
+   },
+   "demand": {
+    "level": 2,
+    "evidence": [
+     {
+      "kind": "audience_theme",
+      "text": "Local Tamil brands vs national giants is theme 5; the A2B stake sale was on the Tamil agenda on 14 Nov",
+      "source_ids": [
+       "S2"
+      ]
+     },
+     {
+      "kind": "news_volume",
+      "text": "Tamil and English business news on 12 to 13 Nov",
+      "source_ids": [
+       "S4",
+       "S6"
+      ]
+     }
+    ],
+    "outlier": {
+     "multiple": 19.3,
+     "title": "ஆபத்தில் A2B கைமாறிய ரூ.1600 கோடி? Adyar Ananda Bhavan's Journey",
+     "channel": "KING 24x7",
+     "date": "2026-11-13",
+     "source_ids": [
+      "S9"
+     ]
+    },
+    "why": "A Tamil news video on the deal got about 19x its channel's usual in one day"
+   },
+   "saturation": {
+    "verdict": "HOT",
+    "method": "youtube_supply",
+    "angle_fresh": true,
+    "angle_clearly_new": false,
+    "numbers": {
+     "relevance": {
+      "n_longform_on_topic": 26,
+      "n_tamil": 19,
+      "tamil_channels": 16,
+      "median_views_tamil": 94409,
+      "max_views_tamil": 431544,
+      "n_tamil_100k": 9
+     },
+     "this_year": {
+      "n_longform_on_topic": 20,
+      "n_tamil": 16,
+      "tamil_channels": 13,
+      "median_views_tamil": 31996,
+      "max_views_tamil": 159295,
+      "n_tamil_100k": 4
+     }
+    },
+    "angle_overlap_max": 0.57,
+    "why": "Top Tamil A2B videos are owner interviews and one news video; none maps why an investor pays ₹1,600 crore [S11]",
+    "source_ids": [
+     "S11"
+    ]
+   },
+   "source_ids": [
+    "S2",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11",
+    "S12"
+   ],
+   "card": {
+    "why_it_works": [
+     "A Tamil video on this deal got about 19x its channel's usual in a day [S9]",
+     "Local Tamil brands against big money is a top viewer theme [S2]",
+     "Big names, a Tamil founder's story and a ₹1,600 crore number [S5]"
+    ],
+    "curiosity": "Why would Rupert Murdoch's son pay ₹1,600 crore for a Chennai sweet shop?",
+    "viewer_gets": "They learn why big money buys Tamil food brands, and what may change in the sweets they buy",
+    "careful": "The stake % is not public and revenue needs MCA filings; we never guess either.",
+    "who_profits": "The founding family sells part of its stake; Bodhi Tree bets the brand grows and lists; future share buyers pay for that growth",
+    "still_hot": "Partly. About 5 in 10 business trends that were still rising still had a tenth of their peak interest 2 weeks later, so we use the news only as the hook. [M2]",
+    "long_enough": "Yes: Founders' journey to a ₹3,000 crore value; why investors buy food brands; few public numbers; 4 chapters. Story strength 14 of 21.",
+    "likely_views": "About 2,900 to 1.4 lakh (our usual 15,000) [M1]. Confidence: Low.",
+    "confidence_why": "no idea score picks hits reliably yet",
+    "likely_short": "About 2,900 to 1.4 lakh views [M1].",
+    "p2x_plain": "about 2 in 10 ideas like this became big hits (2x our usual) in testing [M1]",
+    "rough": ""
+   }
+  },
+  {
+   "id": "T5",
+   "title": "Milk Went Up Again. So Who Really Earns From Your ₹15 Tea? | In Tamil",
+   "angle": "Follow ₹15 of Chennai tea: the milk company, the gas cylinder, the tea brand, sugar, rent and the tea master. Why about 1 in 5 shops shut when LPG rose.",
+   "route": "R1",
+   "route_name": "Tamil Nadu",
+   "model_route": "R1",
+   "pillar": "P3",
+   "pillar_name": "Money system",
+   "vein": "local_business_earnings",
+   "format_asked": "long",
+   "format": "long",
+   "routed_to_short": false,
+   "routed_by": null,
+   "kind": "TIMELESS",
+   "publish_by": null,
+   "peg": null,
+   "peg_date": null,
+   "timing_inputs": {
+    "kind": "TIMELESS",
+    "daily_trigger": "Tamil Nadu drinks tea every day; milk and LPG prices keep moving"
+   },
+   "verdict": "MAYBE",
+   "decided_at_step": 4,
+   "decided_at": "Step 4 Saturation",
+   "reason": "saturated on Tamil YouTube, and our angle is not new",
+   "steps": [
+    {
+     "step": 1,
+     "status": "pass",
+     "reason": "A money map behind the most common thing Tamils buy",
+     "label": "JUDGMENT"
+    },
+    {
+     "step": 2,
+     "status": "pass",
+     "gates": {
+      "G1_fit": "pass",
+      "G2_safety": "pass",
+      "G3_data": "pass",
+      "G4_format": "Long"
+     },
+     "all": [],
+     "short": "",
+     "reason": "all 4 gates pass",
+     "label": "JUDGMENT (scores) and EVIDENCE (G3 sources)"
+    },
+    {
+     "step": 3,
+     "status": "skip",
+     "reason": "TIMELESS: Tamil Nadu drinks tea every day; milk and LPG prices keep moving",
+     "label": "JUDGMENT"
+    },
+    {
+     "step": 4,
+     "status": "weak",
+     "reason": "SATURATED: and our angle is not clearly new; Many 'start a tea shop' videos this year; a 'tea shop hidden truths' video may overlap, so not clearly new [S44]",
+     "short": "saturated on Tamil YouTube, and our angle is not new",
+     "label": "EVIDENCE (YouTube search counts)",
+     "verdict": "SATURATED",
+     "computed": "SATURATED"
+    },
+    {
+     "step": 5,
+     "status": "pass",
+     "reason": "level 1: audience theme; no outlier proof",
+     "short": "",
+     "label": "EVIDENCE",
+     "level": 1,
+     "level_computed": 1,
+     "kinds": [
+      "audience_theme"
+     ],
+     "outlier": false,
+     "outlier_strong": false
+    },
+    {
+     "step": 6,
+     "status": "pass",
+     "reason": "viewers get: They see where each rupee of their tea goes, and why prices jump after milk and gas hikes; story strength (sit test) 15 of 21",
+     "short": "",
+     "label": "JUDGMENT",
+     "sit_total": 15,
+     "values": [
+      "V1",
+      "V2",
+      "V5",
+      "V9"
+     ]
+    },
+    {
+     "step": 7,
+     "status": "pass",
+     "label": "JUDGMENT (rubric scores by Claude)",
+     "short": "",
+     "reason": "psychology score 74 of 100 (55+ passes, 40 to 54 is weak, under 40 drops)"
+    }
+   ],
+   "p_score": 74.33333333333333,
+   "p_score_raw": 74.33333333333333,
+   "scorer_offsets_used": false,
+   "p_format": "long",
+   "p_centred": 23.86666666666666,
+   "p_top_fifth": true,
+   "s2_centred": 0.045949343962341155,
+   "s2_leans_low": false,
+   "demand_level": 1,
+   "timing": null,
+   "saturation_verdict": "SATURATED",
+   "model": {
+    "format": "long",
+    "model_version": "v1.2",
+    "pred_lr": 0.23842160149502784,
+    "centred_lr": 0.045949343962341155,
+    "multiple": 1.0845479506354456,
+    "multiple_range": [
+     0.261459853030665,
+     5.699850403474732
+    ],
+    "range_widen_factor": 1.3901555425345062,
+    "usual_views": 14906.0,
+    "usual_definition": "median views of the 20 most recent NukeIt long uploads (all 15 so far): the same definition as the target (median of the channel's 20 nearest uploads)",
+    "views_mid": 16166.271752171953,
+    "views_range": [
+     3897.3205692750926,
+     84961.97011419437
+    ],
+    "p_2x": 0.24423981307121234,
+    "p_flop": 0.19183402804092461,
+    "rank_score": 0.23842160149502784,
+    "prior_score_long": 74.33333333333333,
+    "pushed_up": [
+     {
+      "what": "vein: what a local business earns",
+      "push": 0.09672271551775641
+     },
+     {
+      "what": "D5 a mass passion or familiar object (scored 2)",
+      "push": 0.08980904719011563
+     },
+     {
+      "what": "D4 a hidden money system (who profits) (scored 3)",
+      "push": 0.03175883913712457
+     }
+    ],
+    "held_down": [
+     {
+      "what": "D9 Tamil or Indian pride (scored 2)",
+      "push": -0.04363289580668954
+     },
+     {
+      "what": "pillar: a money system or industry deep dive",
+      "push": -0.02591816895076659
+     }
+    ],
+    "confidence": "Low",
+    "confidence_reason": "an ordinary idea for the model: thumbnail, title, timing and luck will decide",
+    "leans_low": false,
+    "gates": {
+     "gate_fit_fail": 0.0,
+     "gate_safety_fail": 0.0,
+     "gate_format_short": 0.0
+    },
+    "challenger": {
+     "model": "P",
+     "pred_lr": 0.2848188951195892,
+     "p_score": 74.33333333333333,
+     "p_centred": 23.86666666666666,
+     "p_top_fifth": true
+    },
+    "log": {
+     "model_version": "v1.2",
+     "format": "long",
+     "s2_pred_lr": 0.23842160149502784,
+     "s2_centred_lr": 0.045949343962341155,
+     "s2_leans_low": false,
+     "p_score": 74.33333333333333,
+     "p_centred": 23.86666666666666,
+     "p_top_fifth": true,
+     "confidence": "Low",
+     "p_2x": 0.24423981307121234,
+     "views_low": 3897.3205692750926,
+     "views_mid": 16166.271752171953,
+     "views_high": 84961.97011419437
+    },
+    "warnings": []
+   },
+   "long_model_log": {
+    "model_version": "v1.2",
+    "format": "long",
+    "s2_pred_lr": 0.23842160149502784,
+    "s2_centred_lr": 0.045949343962341155,
+    "s2_leans_low": false,
+    "p_score": 74.33333333333333,
+    "p_centred": 23.86666666666666,
+    "p_top_fifth": true,
+    "confidence": "Low",
+    "p_2x": 0.24423981307121234,
+    "views_low": 3897.3205692750926,
+    "views_mid": 16166.271752171953,
+    "views_high": 84961.97011419437
+   },
+   "rubric": {
+    "D1": 2,
+    "D2": 3,
+    "D3": 2,
+    "D4": 3,
+    "D5": 2,
+    "D6": 2,
+    "D7": 2,
+    "D8": 2,
+    "D9": 2,
+    "D10": 2,
+    "D11": 1,
+    "D12": 2,
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 0,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0,
+    "pillar": "P3",
+    "route": "R1",
+    "vein": "local_business_earnings"
+   },
+   "rough": [],
+   "drivers": {
+    "D1": {
+     "score": 2,
+     "why": "A clear question viewers can guess at"
+    },
+    "D2": {
+     "score": 3,
+     "why": "Almost everyone, every day"
+    },
+    "D3": {
+     "score": 2,
+     "why": "A cost they pay knowingly"
+    },
+    "D4": {
+     "score": 3,
+     "why": "Milk firm, gas company, tea brand, sugar mill, landlord, shop: 6 players"
+    },
+    "D5": {
+     "score": 2,
+     "why": "A daily object, not a passion peak"
+    },
+    "D6": {
+     "score": 2,
+     "why": "Clear flip: the shop earns little; suppliers earn more"
+    },
+    "D7": {
+     "score": 2,
+     "why": "Sympathy for the tea master, fair anger at costs"
+    },
+    "D8": {
+     "score": 2,
+     "why": "A good fact to retell"
+    },
+    "D9": {
+     "score": 2,
+     "why": "Tamil tea kadai culture"
+    },
+    "D10": {
+     "score": 2,
+     "why": "A named tea shop owner and his day"
+    },
+    "D11": {
+     "score": 1,
+     "why": "General awareness"
+    },
+    "D12": {
+     "score": 2,
+     "why": "Timeless with a daily trigger"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 0,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0
+   },
+   "value": {
+    "viewer_gets": "They see where each rupee of their tea goes, and why prices jump after milk and gas hikes",
+    "values": [
+     "V1",
+     "V2",
+     "V5",
+     "V9"
+    ],
+    "curiosity_point": "Your tea went from ₹12 to ₹15. So why did 1 in 5 tea shops still shut?",
+    "why_it_works": [
+     "Price rise from milk to cylinder is a top Tamil theme [S2]",
+     "Our tea-shop Short got 2.6 lakh views [S36]",
+     "Milk rose up to ₹4 a litre on 12 Nov [S34]"
+    ],
+    "who_profits": "Milk, gas and tea powder firms take most of the ₹15; rent and wages take the rest; the shop keeps a thin slice",
+    "careful": "Costs vary by street; we show one real shop's bill and say it is one example."
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 2,
+     "system_size": 3,
+     "stake_moments": 2,
+     "twist": 2,
+     "characters": 2,
+     "data_density": 2,
+     "personal_payoff": 2
+    },
+    "script_scope": "One Chennai tea shop's day, cup by cup; 8 checkable costs; flip: suppliers earn more; 4 chapters."
+   },
+   "demand": {
+    "level": 1,
+    "evidence": [
+     {
+      "kind": "audience_theme",
+      "text": "Price rise from milk to cylinder (theme 2) and shop earnings (theme 4)",
+      "source_ids": [
+       "S2"
+      ]
+     },
+     {
+      "kind": "news_volume",
+      "text": "Milk up ₹2 to ₹4 a litre from 12 Nov",
+      "source_ids": [
+       "S34"
+      ]
+     }
+    ],
+    "outlier": null,
+    "why": "One ask kind; no outlier checked"
+   },
+   "saturation": {
+    "verdict": "SATURATED",
+    "method": "youtube_supply",
+    "angle_fresh": true,
+    "angle_clearly_new": false,
+    "numbers": {
+     "relevance": {
+      "n_longform_on_topic": 38,
+      "n_tamil": 32,
+      "tamil_channels": 27,
+      "median_views_tamil": 16473,
+      "max_views_tamil": 759682,
+      "n_tamil_100k": 9
+     },
+     "this_year": {
+      "n_longform_on_topic": 30,
+      "n_tamil": 26,
+      "tamil_channels": 21,
+      "median_views_tamil": 4355,
+      "max_views_tamil": 637222,
+      "n_tamil_100k": 6
+     }
+    },
+    "angle_overlap_max": 0.11,
+    "why": "Many 'start a tea shop' videos this year; a 'tea shop hidden truths' video may overlap, so not clearly new [S44]",
+    "source_ids": [
+     "S44"
+    ]
+   },
+   "source_ids": [
+    "S2",
+    "S33",
+    "S34",
+    "S35",
+    "S36",
+    "S44"
+   ],
+   "card": {
+    "why_it_works": [
+     "Price rise from milk to cylinder is a top Tamil theme [S2]",
+     "Our tea-shop Short got 2.6 lakh views [S36]",
+     "Milk rose up to ₹4 a litre on 12 Nov [S34]"
+    ],
+    "curiosity": "Your tea went from ₹12 to ₹15. So why did 1 in 5 tea shops still shut?",
+    "viewer_gets": "They see where each rupee of their tea goes, and why prices jump after milk and gas hikes",
+    "careful": "Costs vary by street; we show one real shop's bill and say it is one example. MAYBE because: saturated on Tamil YouTube, and our angle is not new.",
+    "who_profits": "Milk, gas and tea powder firms take most of the ₹15; rent and wages take the rest; the shop keeps a thin slice",
+    "still_hot": null,
+    "long_enough": "Yes: One Chennai tea shop's day, cup by cup; 8 checkable costs; flip: suppliers earn more; 4 chapters. Story strength 15 of 21.",
+    "likely_views": "About 3,900 to 85,000 (our usual 15,000) [M1]. Confidence: Low.",
+    "confidence_why": "no idea score picks hits reliably yet",
+    "likely_short": "About 3,900 to 85,000 views [M1].",
+    "p2x_plain": "about 2 in 10 ideas like this became big hits (2x our usual) in testing [M1]",
+    "rough": ""
+   }
+  },
+  {
+   "id": "T6",
+   "title": "This One Family Controls Your Bike, Its Loan and Its Tyres | In Tamil",
+   "angle": "TVS bikes, TVS Credit loans, TVS tyres, Sundaram brakes, TAFE tractors: one Tamil family's map, now split by a father-daughter dispute.",
+   "route": "R1",
+   "route_name": "Tamil Nadu",
+   "model_route": "R1",
+   "pillar": "P1",
+   "pillar_name": "Business story",
+   "vein": "autos",
+   "format_asked": "long",
+   "format": "long",
+   "routed_to_short": false,
+   "routed_by": null,
+   "kind": "TIMELESS",
+   "publish_by": null,
+   "peg": null,
+   "peg_date": null,
+   "timing_inputs": {
+    "kind": "TIMELESS",
+    "daily_trigger": "TVS bikes are on every Tamil street; the family dispute keeps coming back to the news"
+   },
+   "verdict": "MAYBE",
+   "decided_at_step": 4,
+   "decided_at": "Step 4 Saturation",
+   "reason": "hot on Tamil YouTube, and our angle is not new",
+   "steps": [
+    {
+     "step": 1,
+     "status": "pass",
+     "reason": "A Tamil Nadu 'one family controls' map, the mould that gave us 13x",
+     "label": "JUDGMENT"
+    },
+    {
+     "step": 2,
+     "status": "pass",
+     "gates": {
+      "G1_fit": "pass",
+      "G2_safety": "pass",
+      "G3_data": "pass",
+      "G4_format": "Long"
+     },
+     "all": [],
+     "short": "",
+     "reason": "all 4 gates pass",
+     "label": "JUDGMENT (scores) and EVIDENCE (G3 sources)"
+    },
+    {
+     "step": 3,
+     "status": "skip",
+     "reason": "TIMELESS: TVS bikes are on every Tamil street; the family dispute keeps coming back to the news",
+     "label": "JUDGMENT"
+    },
+    {
+     "step": 4,
+     "status": "weak",
+     "reason": "HOT: our angle is the same as the others; 9 Tamil videos over 1 lakh this year; Polimer (9 lakh) and Bisbo (7.7 lakh) already told the empire and the feud",
+     "short": "hot on Tamil YouTube, and our angle is not new",
+     "label": "EVIDENCE (YouTube search counts)",
+     "verdict": "HOT",
+     "computed": "HOT"
+    },
+    {
+     "step": 5,
+     "status": "pass",
+     "reason": "level 2: audience theme; outlier: TVS Motor Success Story | How TVS Built a Global Two-Wheeler Empire (The Leader mindset) at 71.1x its channel's usual",
+     "short": "",
+     "label": "EVIDENCE",
+     "level": 2,
+     "level_computed": 2,
+     "kinds": [
+      "audience_theme"
+     ],
+     "outlier": true,
+     "outlier_strong": true
+    },
+    {
+     "step": 6,
+     "status": "pass",
+     "reason": "viewers get: They see one Tamil family behind the bike, the loan and the tyres they pay for; story strength (sit test) 18 of 21",
+     "short": "",
+     "label": "JUDGMENT",
+     "sit_total": 18,
+     "values": [
+      "V1",
+      "V2",
+      "V5",
+      "V6",
+      "V9"
+     ]
+    },
+    {
+     "step": 7,
+     "status": "pass",
+     "label": "JUDGMENT (rubric scores by Claude)",
+     "short": "",
+     "reason": "psychology score 74 of 100 (55+ passes, 40 to 54 is weak, under 40 drops)"
+    }
+   ],
+   "p_score": 74.0,
+   "p_score_raw": 74.0,
+   "scorer_offsets_used": false,
+   "p_format": "long",
+   "p_centred": 23.53333333333333,
+   "p_top_fifth": true,
+   "s2_centred": -0.029415150457824807,
+   "s2_leans_low": false,
+   "demand_level": 2,
+   "timing": null,
+   "saturation_verdict": "HOT",
+   "model": {
+    "format": "long",
+    "model_version": "v1.2",
+    "pred_lr": 0.16305710707486187,
+    "centred_lr": -0.029415150457824807,
+    "multiple": 1.0154581607674338,
+    "multiple_range": [
+     0.21567380826279361,
+     9.16412728214451
+    ],
+    "range_widen_factor": 1.3901555425345062,
+    "usual_views": 14906.0,
+    "usual_definition": "median views of the 20 most recent NukeIt long uploads (all 15 so far): the same definition as the target (median of the channel's 20 nearest uploads)",
+    "views_mid": 15136.419344399368,
+    "views_range": [
+     3214.8337859652015,
+     136600.48126764604
+    ],
+    "p_2x": 0.24423981307121234,
+    "p_flop": 0.19183402804092461,
+    "rank_score": 0.16305710707486187,
+    "prior_score_long": 74.0,
+    "pushed_up": [
+     {
+      "what": "D5 a mass passion or familiar object (scored 2)",
+      "push": 0.08980904719011563
+     },
+     {
+      "what": "D8 a fact people love to share (scored 3)",
+      "push": 0.04858820676670234
+     },
+     {
+      "what": "D4 a hidden money system (who profits) (scored 3)",
+      "push": 0.03175883913712457
+     }
+    ],
+    "held_down": [
+     {
+      "what": "D9 Tamil or Indian pride (scored 3)",
+      "push": -0.06902930112539106
+     }
+    ],
+    "confidence": "Low",
+    "confidence_reason": "an ordinary idea for the model: thumbnail, title, timing and luck will decide",
+    "leans_low": false,
+    "gates": {
+     "gate_fit_fail": 0.0,
+     "gate_safety_fail": 0.0,
+     "gate_format_short": 0.0
+    },
+    "challenger": {
+     "model": "P",
+     "pred_lr": 0.28318020796815463,
+     "p_score": 74.0,
+     "p_centred": 23.53333333333333,
+     "p_top_fifth": true
+    },
+    "log": {
+     "model_version": "v1.2",
+     "format": "long",
+     "s2_pred_lr": 0.16305710707486187,
+     "s2_centred_lr": -0.029415150457824807,
+     "s2_leans_low": false,
+     "p_score": 74.0,
+     "p_centred": 23.53333333333333,
+     "p_top_fifth": true,
+     "confidence": "Low",
+     "p_2x": 0.24423981307121234,
+     "views_low": 3214.8337859652015,
+     "views_mid": 15136.419344399368,
+     "views_high": 136600.48126764604
+    },
+    "warnings": []
+   },
+   "long_model_log": {
+    "model_version": "v1.2",
+    "format": "long",
+    "s2_pred_lr": 0.16305710707486187,
+    "s2_centred_lr": -0.029415150457824807,
+    "s2_leans_low": false,
+    "p_score": 74.0,
+    "p_centred": 23.53333333333333,
+    "p_top_fifth": true,
+    "confidence": "Low",
+    "p_2x": 0.24423981307121234,
+    "views_low": 3214.8337859652015,
+    "views_mid": 15136.419344399368,
+    "views_high": 136600.48126764604
+   },
+   "rubric": {
+    "D1": 2,
+    "D2": 2,
+    "D3": 2,
+    "D4": 3,
+    "D5": 2,
+    "D6": 2,
+    "D7": 1,
+    "D8": 3,
+    "D9": 3,
+    "D10": 3,
+    "D11": 0,
+    "D12": 2,
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 0,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0,
+    "pillar": "P1",
+    "route": "R1",
+    "vein": "autos"
+   },
+   "rough": [],
+   "drivers": {
+    "D1": {
+     "score": 2,
+     "why": "A clear question: is one family behind my bike and my loan?"
+    },
+    "D2": {
+     "score": 2,
+     "why": "Most adults ride or own a two-wheeler"
+    },
+    "D3": {
+     "score": 2,
+     "why": "Loan interest and spares: costs they pay knowingly"
+    },
+    "D4": {
+     "score": 3,
+     "why": "Bike maker, finance arm, tyre and brake firms, tractor firm: a family machine"
+    },
+    "D5": {
+     "score": 2,
+     "why": "A widely known daily brand"
+    },
+    "D6": {
+     "score": 2,
+     "why": "Clear flip: one family, many bills"
+    },
+    "D7": {
+     "score": 1,
+     "why": "Mild interest"
+    },
+    "D8": {
+     "score": 3,
+     "why": "One breath: one Tamil family earns from your bike, its loan and its tyres"
+    },
+    "D9": {
+     "score": 3,
+     "why": "Tamil pride: a Madurai bus service to a global bike maker"
+    },
+    "D10": {
+     "score": 3,
+     "why": "Named family members and a live dispute"
+    },
+    "D11": {
+     "score": 0,
+     "why": "No action for the viewer"
+    },
+    "D12": {
+     "score": 2,
+     "why": "Timeless with a news trigger"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 0,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0
+   },
+   "value": {
+    "viewer_gets": "They see one Tamil family behind the bike, the loan and the tyres they pay for",
+    "values": [
+     "V1",
+     "V2",
+     "V5",
+     "V6",
+     "V9"
+    ],
+    "curiosity_point": "You bought a TVS bike on a loan. Did the same family earn twice?",
+    "why_it_works": [
+     "'This one family controls' made our Pepsi video 13x our usual [S36]",
+     "A TVS story got 71x its channel's usual this year [S28]",
+     "TVS bikes are on every Tamil street"
+    ],
+    "who_profits": "The bike maker, its finance arm and the group's parts makers each take a cut of one purchase",
+    "careful": "The family dispute is live; we take no side and use only filings and public statements."
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 3,
+     "system_size": 3,
+     "stake_moments": 2,
+     "twist": 2,
+     "characters": 3,
+     "data_density": 3,
+     "personal_payoff": 2
+    },
+    "script_scope": "TVS empire map, firm by firm; 10+ filed numbers; twist: one family, many bills; 5 chapters."
+   },
+   "demand": {
+    "level": 2,
+    "evidence": [
+     {
+      "kind": "audience_theme",
+      "text": "Who owns what (brand family maps) is theme 11",
+      "source_ids": [
+       "S2"
+      ]
+     }
+    ],
+    "outlier": {
+     "multiple": 71.09,
+     "title": "TVS Motor Success Story | How TVS Built a Global Two-Wheeler Empire",
+     "channel": "The Leader mindset",
+     "date": "2026-10-11",
+     "source_ids": [
+      "S28"
+     ]
+    },
+    "why": "A TVS story got 71x its channel's usual; family maps are a viewer theme"
+   },
+   "saturation": {
+    "verdict": "HOT",
+    "method": "youtube_supply",
+    "angle_fresh": false,
+    "angle_clearly_new": false,
+    "numbers": {
+     "relevance": {
+      "n_longform_on_topic": 36,
+      "n_tamil": 26,
+      "tamil_channels": 25,
+      "median_views_tamil": 12423,
+      "max_views_tamil": 2466037,
+      "n_tamil_100k": 10
+     },
+     "this_year": {
+      "n_longform_on_topic": 31,
+      "n_tamil": 21,
+      "tamil_channels": 20,
+      "median_views_tamil": 40857,
+      "max_views_tamil": 900150,
+      "n_tamil_100k": 9
+     }
+    },
+    "angle_overlap_max": 0.33,
+    "why": "9 Tamil videos over 1 lakh this year; Polimer (9 lakh) and Bisbo (7.7 lakh) already told the empire and the feud",
+    "source_ids": [
+     "S16"
+    ]
+   },
+   "source_ids": [
+    "S2",
+    "S16",
+    "S27",
+    "S28",
+    "S29",
+    "S36"
+   ],
+   "card": {
+    "why_it_works": [
+     "'This one family controls' made our Pepsi video 13x our usual [S36]",
+     "A TVS story got 71x its channel's usual this year [S28]",
+     "TVS bikes are on every Tamil street"
+    ],
+    "curiosity": "You bought a TVS bike on a loan. Did the same family earn twice?",
+    "viewer_gets": "They see one Tamil family behind the bike, the loan and the tyres they pay for",
+    "careful": "The family dispute is live; we take no side and use only filings and public statements. MAYBE because: hot on Tamil YouTube, and our angle is not new.",
+    "who_profits": "The bike maker, its finance arm and the group's parts makers each take a cut of one purchase",
+    "still_hot": null,
+    "long_enough": "Yes: TVS empire map, firm by firm; 10+ filed numbers; twist: one family, many bills; 5 chapters. Story strength 18 of 21.",
+    "likely_views": "About 3,200 to 1.4 lakh (our usual 15,000) [M1]. Confidence: Low.",
+    "confidence_why": "no idea score picks hits reliably yet",
+    "likely_short": "About 3,200 to 1.4 lakh views [M1].",
+    "p2x_plain": "about 2 in 10 ideas like this became big hits (2x our usual) in testing [M1]",
+    "rough": ""
+   }
+  },
+  {
+   "id": "T7",
+   "title": "Your ₹299 Recharge Is NOT All Airtel's Money | In Tamil",
+   "angle": "Follow ₹299 of a recharge: GST, licence fee, spectrum payments, tower rent and the company. Why Airtel's founder says ₹350 a month is fair.",
+   "route": "R2",
+   "route_name": "India to Tamil",
+   "model_route": "R2",
+   "pillar": "P3",
+   "pillar_name": "Money system",
+   "vein": "money_systems",
+   "format_asked": "long",
+   "format": "long",
+   "routed_to_short": false,
+   "routed_by": null,
+   "kind": "TIMELESS",
+   "publish_by": null,
+   "peg": null,
+   "peg_date": null,
+   "timing_inputs": {
+    "kind": "TIMELESS",
+    "daily_trigger": "Every phone user recharges every month; tariff hike talk is back (12 Nov)"
+   },
+   "verdict": "MAYBE",
+   "decided_at_step": 4,
+   "decided_at": "Step 4 Saturation",
+   "reason": "Tamil YouTube supply not checked",
+   "steps": [
+    {
+     "step": 1,
+     "status": "pass",
+     "reason": "A who-profits split inside a monthly wallet object",
+     "label": "JUDGMENT"
+    },
+    {
+     "step": 2,
+     "status": "pass",
+     "gates": {
+      "G1_fit": "pass",
+      "G2_safety": "pass",
+      "G3_data": "pass",
+      "G4_format": "Long"
+     },
+     "all": [],
+     "short": "",
+     "reason": "all 4 gates pass",
+     "label": "JUDGMENT (scores) and EVIDENCE (G3 sources)"
+    },
+    {
+     "step": 3,
+     "status": "skip",
+     "reason": "TIMELESS: Every phone user recharges every month; tariff hike talk is back (12 Nov)",
+     "label": "JUDGMENT"
+    },
+    {
+     "step": 4,
+     "status": "weak",
+     "reason": "saturation not checked (Not checked: the 12 YouTube searches a day were used on 6 other ideas)",
+     "label": "not checked",
+     "short": "Tamil YouTube supply not checked",
+     "verdict": "NOT CHECKED",
+     "computed": null
+    },
+    {
+     "step": 5,
+     "status": "pass",
+     "reason": "level 1: audience theme; no outlier proof",
+     "short": "",
+     "label": "EVIDENCE",
+     "level": 1,
+     "level_computed": 1,
+     "kinds": [
+      "audience_theme"
+     ],
+     "outlier": false,
+     "outlier_strong": false
+    },
+    {
+     "step": 6,
+     "status": "pass",
+     "reason": "viewers get: They see how much of each recharge goes to the government and towers, before any hike; story strength (sit test) 15 of 21",
+     "short": "",
+     "label": "JUDGMENT",
+     "sit_total": 15,
+     "values": [
+      "V1",
+      "V2",
+      "V5",
+      "V11"
+     ]
+    },
+    {
+     "step": 7,
+     "status": "pass",
+     "label": "JUDGMENT (rubric scores by Claude)",
+     "short": "",
+     "reason": "psychology score 72 of 100 (55+ passes, 40 to 54 is weak, under 40 drops)"
+    }
+   ],
+   "p_score": 72.0,
+   "p_score_raw": 72.0,
+   "scorer_offsets_used": false,
+   "p_format": "long",
+   "p_centred": 21.53333333333333,
+   "p_top_fifth": true,
+   "s2_centred": -0.03887201522071673,
+   "s2_leans_low": false,
+   "demand_level": 1,
+   "timing": null,
+   "saturation_verdict": "NOT CHECKED",
+   "model": {
+    "format": "long",
+    "model_version": "v1.2",
+    "pred_lr": 0.15360024231196995,
+    "centred_lr": -0.03887201522071673,
+    "multiple": 0.9970021145992438,
+    "multiple_range": [
+     0.20337120832452144,
+     9.589774199241905
+    ],
+    "range_widen_factor": 1.3901555425345062,
+    "usual_views": 14906.0,
+    "usual_definition": "median views of the 20 most recent NukeIt long uploads (all 15 so far): the same definition as the target (median of the channel's 20 nearest uploads)",
+    "views_mid": 14861.313520216328,
+    "views_range": [
+     3031.4512312853167,
+     142945.17421389982
+    ],
+    "p_2x": 0.24423981307121234,
+    "p_flop": 0.19183402804092461,
+    "rank_score": 0.15360024231196995,
+    "prior_score_long": 72.0,
+    "pushed_up": [
+     {
+      "what": "D5 a mass passion or familiar object (scored 2)",
+      "push": 0.08980904719011563
+     },
+     {
+      "what": "D4 a hidden money system (who profits) (scored 3)",
+      "push": 0.03175883913712457
+     },
+     {
+      "what": "D2 it touches viewers' own life (scored 3)",
+      "push": 0.028054914649513582
+     }
+    ],
+    "held_down": [
+     {
+      "what": "vein: banking, tax and money systems",
+      "push": -0.030267268060443105
+     },
+     {
+      "what": "pillar: a money system or industry deep dive",
+      "push": -0.02591816895076659
+     }
+    ],
+    "confidence": "Low",
+    "confidence_reason": "an ordinary idea for the model: thumbnail, title, timing and luck will decide",
+    "leans_low": false,
+    "gates": {
+     "gate_fit_fail": 0.0,
+     "gate_safety_fail": 0.0,
+     "gate_format_short": 0.0
+    },
+    "challenger": {
+     "model": "P",
+     "pred_lr": 0.27334808505954705,
+     "p_score": 72.0,
+     "p_centred": 21.53333333333333,
+     "p_top_fifth": true
+    },
+    "log": {
+     "model_version": "v1.2",
+     "format": "long",
+     "s2_pred_lr": 0.15360024231196995,
+     "s2_centred_lr": -0.03887201522071673,
+     "s2_leans_low": false,
+     "p_score": 72.0,
+     "p_centred": 21.53333333333333,
+     "p_top_fifth": true,
+     "confidence": "Low",
+     "p_2x": 0.24423981307121234,
+     "views_low": 3031.4512312853167,
+     "views_mid": 14861.313520216328,
+     "views_high": 142945.17421389982
+    },
+    "warnings": []
+   },
+   "long_model_log": {
+    "model_version": "v1.2",
+    "format": "long",
+    "s2_pred_lr": 0.15360024231196995,
+    "s2_centred_lr": -0.03887201522071673,
+    "s2_leans_low": false,
+    "p_score": 72.0,
+    "p_centred": 21.53333333333333,
+    "p_top_fifth": true,
+    "confidence": "Low",
+    "p_2x": 0.24423981307121234,
+    "views_low": 3031.4512312853167,
+    "views_mid": 14861.313520216328,
+    "views_high": 142945.17421389982
+   },
+   "rubric": {
+    "D1": 2,
+    "D2": 3,
+    "D3": 3,
+    "D4": 3,
+    "D5": 2,
+    "D6": 2,
+    "D7": 2,
+    "D8": 2,
+    "D9": 0,
+    "D10": 1,
+    "D11": 2,
+    "D12": 2,
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 0,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0,
+    "pillar": "P3",
+    "route": "R2",
+    "vein": "money_systems"
+   },
+   "rough": [],
+   "drivers": {
+    "D1": {
+     "score": 2,
+     "why": "A clear question viewers can guess at"
+    },
+    "D2": {
+     "score": 3,
+     "why": "Almost everyone, every month"
+    },
+    "D3": {
+     "score": 3,
+     "why": "A cost they pay without knowing the split, plus who pockets it"
+    },
+    "D4": {
+     "score": 3,
+     "why": "Government, telecom firm, tower firms, spectrum, you"
+    },
+    "D5": {
+     "score": 2,
+     "why": "A daily service"
+    },
+    "D6": {
+     "score": 2,
+     "why": "Clear flip: a big slice goes to the state, not the company"
+    },
+    "D7": {
+     "score": 2,
+     "why": "Worry about the next hike"
+    },
+    "D8": {
+     "score": 2,
+     "why": "A good fact to retell"
+    },
+    "D9": {
+     "score": 0,
+     "why": "No pride angle"
+    },
+    "D10": {
+     "score": 1,
+     "why": "A faceless company"
+    },
+    "D11": {
+     "score": 2,
+     "why": "One clear action: pick the plan you use"
+    },
+    "D12": {
+     "score": 2,
+     "why": "Timeless; hike talk keeps it alive"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 0,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0
+   },
+   "value": {
+    "viewer_gets": "They see how much of each recharge goes to the government and towers, before any hike",
+    "values": [
+     "V1",
+     "V2",
+     "V5",
+     "V11"
+    ],
+    "curiosity_point": "You pay ₹299. How much of it does Airtel actually keep?",
+    "why_it_works": [
+     "Airtel's founder says ₹10 to ₹12 a day is affordable [S24]",
+     "'Free first, pay later' is a top Tamil comment theme [S2]",
+     "Everyone recharges every month"
+    ],
+    "who_profits": "GST and licence fees go to the government, tower firms take rent, the telecom firm keeps the rest",
+    "careful": "No hike is announced; we never predict one and use filed numbers only."
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 2,
+     "system_size": 3,
+     "stake_moments": 2,
+     "twist": 2,
+     "characters": 1,
+     "data_density": 3,
+     "personal_payoff": 2
+    },
+    "script_scope": "One ₹299 recharge split 6 ways; filed numbers; flip: the state's share; 4 chapters."
+   },
+   "demand": {
+    "level": 1,
+    "evidence": [
+     {
+      "kind": "audience_theme",
+      "text": "'Free first, pay later' (theme 6) and telecom prices (theme 21)",
+      "source_ids": [
+       "S2"
+      ]
+     },
+     {
+      "kind": "news_volume",
+      "text": "Airtel founder's tariff remarks, 12 to 13 Nov",
+      "source_ids": [
+       "S24"
+      ]
+     }
+    ],
+    "outlier": null,
+    "why": "One ask kind; no outlier checked"
+   },
+   "saturation": {
+    "verdict": "NOT CHECKED",
+    "method": "not_checked",
+    "angle_fresh": true,
+    "angle_clearly_new": false,
+    "why": "Not checked: the 12 YouTube searches a day were used on 6 other ideas"
+   },
+   "source_ids": [
+    "S2",
+    "S24",
+    "S25",
+    "S26"
+   ],
+   "card": {
+    "why_it_works": [
+     "Airtel's founder says ₹10 to ₹12 a day is affordable [S24]",
+     "'Free first, pay later' is a top Tamil comment theme [S2]",
+     "Everyone recharges every month"
+    ],
+    "curiosity": "You pay ₹299. How much of it does Airtel actually keep?",
+    "viewer_gets": "They see how much of each recharge goes to the government and towers, before any hike",
+    "careful": "No hike is announced; we never predict one and use filed numbers only. MAYBE because: Tamil YouTube supply not checked.",
+    "who_profits": "GST and licence fees go to the government, tower firms take rent, the telecom firm keeps the rest",
+    "still_hot": null,
+    "long_enough": "Yes: One ₹299 recharge split 6 ways; filed numbers; flip: the state's share; 4 chapters. Story strength 15 of 21.",
+    "likely_views": "About 3,000 to 1.4 lakh (our usual 15,000) [M1]. Confidence: Low.",
+    "confidence_why": "no idea score picks hits reliably yet",
+    "likely_short": "About 3,000 to 1.4 lakh views [M1].",
+    "p2x_plain": "about 2 in 10 ideas like this became big hits (2x our usual) in testing [M1]",
+    "rough": ""
+   }
+  },
+  {
+   "id": "T9",
+   "title": "Gold Fell ₹5,000. So Why Didn't Your Jewellery Bill Fall? | In Tamil",
+   "angle": "When gold falls, the jewellery bill barely moves: wastage, making charge and GST keep the shop's cut safe.",
+   "route": "R1",
+   "route_name": "Tamil Nadu",
+   "model_route": "R1",
+   "pillar": "P3",
+   "pillar_name": "Money system",
+   "vein": "money_systems",
+   "format_asked": "long",
+   "format": "long",
+   "routed_to_short": false,
+   "routed_by": null,
+   "kind": "NOW",
+   "publish_by": "2026-11-28",
+   "peg": "Gold fell by more than ₹5,000 in 5 days",
+   "peg_date": "2026-11-14",
+   "timing_inputs": {
+    "kind": "NOW",
+    "peg": "Gold fell by more than ₹5,000 in 5 days",
+    "peg_date": "2026-11-14",
+    "publish_by": "2026-11-28",
+    "peg_type": "business",
+    "status": "rising",
+    "measured": false,
+    "signal": "Tamil news count only; no curve measured",
+    "source_ids": [
+     "S38"
+    ]
+   },
+   "verdict": "DROP",
+   "decided_at_step": 1,
+   "decided_at": "Step 1 Fit",
+   "reason": "topic filter 'new angle' is no (Reel 3 in our pipeline already tells the wastage line [S39])",
+   "steps": [
+    {
+     "step": 1,
+     "status": "fail",
+     "reason": "topic filter 'new angle' is no (Reel 3 in our pipeline already tells the wastage line [S39])",
+     "short": "topic filter 'new angle' is no (Reel 3 in our pipeline already tells the wastage line [S39])",
+     "all": [
+      "topic filter 'new angle' is no (Reel 3 in our pipeline already tells the wastage line [S39])",
+      "we already made 'Reel 3 in our pipeline: the 'wastage' line on your jewellery bill' and there is no new angle"
+     ],
+     "label": "JUDGMENT"
+    },
+    {
+     "step": 2,
+     "status": "pass",
+     "gates": {
+      "G1_fit": "pass",
+      "G2_safety": "pass",
+      "G3_data": "pass",
+      "G4_format": "Long"
+     },
+     "all": [],
+     "short": "",
+     "reason": "all 4 gates pass",
+     "label": "JUDGMENT (scores) and EVIDENCE (G3 sources)"
+    },
+    {
+     "step": 3,
+     "status": "pass",
+     "reason": "HOOK ONLY: Partly. About 5 in 10 business trends that were still rising still had a tenth of their peak interest 2 weeks later, so we use the news only as the hook.",
+     "short": "",
+     "label": "EVIDENCE (03 tables); inputs estimated from news counts, so JUDGMENT (rough)"
+    },
+    {
+     "step": 4,
+     "status": "weak",
+     "reason": "saturation not checked (Not checked: it fails Step 1)",
+     "label": "not checked",
+     "short": "Tamil YouTube supply not checked",
+     "verdict": "NOT CHECKED",
+     "computed": null
+    },
+    {
+     "step": 5,
+     "status": "pass",
+     "reason": "level 3: audience theme, fresh comments; outlier: 1 பவுன் வித்தா, ஓனருக்கு உண்மையான லாபம் எவ்வளவு? (Biznez Stories) at 11.5x its channel's usual",
+     "short": "",
+     "label": "EVIDENCE",
+     "level": 3,
+     "level_computed": 3,
+     "kinds": [
+      "audience_theme",
+      "fresh_comments"
+     ],
+     "outlier": true,
+     "outlier_strong": true
+    },
+    {
+     "step": 6,
+     "status": "pass",
+     "reason": "viewers get: They can read the jewellery bill and ask for wastage in rupees; story strength (sit test) 18 of 21",
+     "short": "",
+     "label": "JUDGMENT",
+     "sit_total": 18,
+     "values": [
+      "V1",
+      "V2",
+      "V3",
+      "V11"
+     ]
+    },
+    {
+     "step": 7,
+     "status": "pass",
+     "label": "JUDGMENT (rubric scores by Claude)",
+     "short": "",
+     "reason": "psychology score 80 of 100 (55+ passes, 40 to 54 is weak, under 40 drops)"
+    }
+   ],
+   "p_score": 79.66666666666667,
+   "p_score_raw": 79.66666666666667,
+   "scorer_offsets_used": false,
+   "p_format": "long",
+   "p_centred": 29.200000000000003,
+   "p_top_fifth": true,
+   "s2_centred": 0.01756755496969184,
+   "s2_leans_low": false,
+   "demand_level": 3,
+   "timing": {
+    "decision": "HOOK ONLY",
+    "p_publish": 0.5416666666666666,
+    "p_quarter": null,
+    "horizon_days": 14,
+    "days_to_publish": 14,
+    "method": "table of past rising 'business' trends (24 of them, 03)",
+    "analyst": "rising_by_type business, n 24, column +14 days",
+    "plain": "Partly. About 5 in 10 business trends that were still rising still had a tenth of their peak interest 2 weeks later, so we use the news only as the hook.",
+    "notes": [
+     "based on only 24 past trends, so it is thin"
+    ],
+    "floor_ok": null,
+    "floor_capped": false,
+    "held_by_rough_curve": false,
+    "rough": true,
+    "cross_checks": {},
+    "label": "EVIDENCE (03 tables); inputs estimated from news counts, so JUDGMENT (rough)"
+   },
+   "saturation_verdict": "NOT CHECKED",
+   "model": {
+    "format": "long",
+    "model_version": "v1.2",
+    "pred_lr": 0.21003981250237852,
+    "centred_lr": 0.01756755496969184,
+    "multiple": 1.0845479506354456,
+    "multiple_range": [
+     0.26219891372395165,
+     7.076996264432711
+    ],
+    "range_widen_factor": 1.3901555425345062,
+    "usual_views": 14906.0,
+    "usual_definition": "median views of the 20 most recent NukeIt long uploads (all 15 so far): the same definition as the target (median of the channel's 20 nearest uploads)",
+    "views_mid": 16166.271752171953,
+    "views_range": [
+     3908.3370079692236,
+     105489.70631763399
+    ],
+    "p_2x": 0.24423981307121234,
+    "p_flop": 0.19183402804092461,
+    "rank_score": 0.21003981250237852,
+    "prior_score_long": 79.66666666666667,
+    "pushed_up": [
+     {
+      "what": "D5 a mass passion or familiar object (scored 3)",
+      "push": 0.18437590246688682
+     },
+     {
+      "what": "D1 a clear curiosity question (scored 3)",
+      "push": 0.03178903923705351
+     },
+     {
+      "what": "D4 a hidden money system (who profits) (scored 3)",
+      "push": 0.03175883913712457
+     }
+    ],
+    "held_down": [
+     {
+      "what": "tied to one dated news event (yes)",
+      "push": -0.05158263981376964
+     },
+     {
+      "what": "vein: banking, tax and money systems",
+      "push": -0.030267268060443105
+     }
+    ],
+    "confidence": "Low",
+    "confidence_reason": "an ordinary idea for the model: thumbnail, title, timing and luck will decide",
+    "leans_low": false,
+    "gates": {
+     "gate_fit_fail": 0.0,
+     "gate_safety_fail": 0.0,
+     "gate_format_short": 0.0
+    },
+    "challenger": {
+     "model": "P",
+     "pred_lr": 0.31103788954254263,
+     "p_score": 79.66666666666667,
+     "p_centred": 29.200000000000003,
+     "p_top_fifth": true
+    },
+    "log": {
+     "model_version": "v1.2",
+     "format": "long",
+     "s2_pred_lr": 0.21003981250237852,
+     "s2_centred_lr": 0.01756755496969184,
+     "s2_leans_low": false,
+     "p_score": 79.66666666666667,
+     "p_centred": 29.200000000000003,
+     "p_top_fifth": true,
+     "confidence": "Low",
+     "p_2x": 0.24423981307121234,
+     "views_low": 3908.3370079692236,
+     "views_mid": 16166.271752171953,
+     "views_high": 105489.70631763399
+    },
+    "warnings": []
+   },
+   "long_model_log": {
+    "model_version": "v1.2",
+    "format": "long",
+    "s2_pred_lr": 0.21003981250237852,
+    "s2_centred_lr": 0.01756755496969184,
+    "s2_leans_low": false,
+    "p_score": 79.66666666666667,
+    "p_centred": 29.200000000000003,
+    "p_top_fifth": true,
+    "confidence": "Low",
+    "p_2x": 0.24423981307121234,
+    "views_low": 3908.3370079692236,
+    "views_mid": 16166.271752171953,
+    "views_high": 105489.70631763399
+   },
+   "rubric": {
+    "D1": 3,
+    "D2": 3,
+    "D3": 3,
+    "D4": 3,
+    "D5": 3,
+    "D6": 2,
+    "D7": 2,
+    "D8": 2,
+    "D9": 0,
+    "D10": 1,
+    "D11": 2,
+    "D12": 2,
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 1,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0,
+    "pillar": "P3",
+    "route": "R1",
+    "vein": "money_systems"
+   },
+   "rough": [
+    "timing from news counts"
+   ],
+   "drivers": {
+    "D1": {
+     "score": 3,
+     "why": "Gold fell; why did my bill not fall?"
+    },
+    "D2": {
+     "score": 3,
+     "why": "Almost every Tamil family buys gold"
+    },
+    "D3": {
+     "score": 3,
+     "why": "Wastage and making charges paid without seeing them"
+    },
+    "D4": {
+     "score": 3,
+     "why": "Jeweller, refiner, hallmark centre, GST, you"
+    },
+    "D5": {
+     "score": 3,
+     "why": "Gold in wedding season"
+    },
+    "D6": {
+     "score": 2,
+     "why": "A price fall is not a cheaper bill"
+    },
+    "D7": {
+     "score": 2,
+     "why": "Fair anger"
+    },
+    "D8": {
+     "score": 2,
+     "why": "A forwardable fact"
+    },
+    "D9": {
+     "score": 0,
+     "why": "No pride angle"
+    },
+    "D10": {
+     "score": 1,
+     "why": "No single hero"
+    },
+    "D11": {
+     "score": 2,
+     "why": "Read the bill line by line"
+    },
+    "D12": {
+     "score": 2,
+     "why": "Gold stays in the news"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 1,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0
+   },
+   "value": {
+    "viewer_gets": "They can read the jewellery bill and ask for wastage in rupees",
+    "values": [
+     "V1",
+     "V2",
+     "V3",
+     "V11"
+    ],
+    "curiosity_point": "Gold fell ₹5,000. Then why is your bill almost the same?",
+    "why_it_works": [
+     "Gold is the top thing Tamil viewers ask about [S2]"
+    ],
+    "who_profits": "The jeweller's wastage and making charge, plus GST on both, sit on top of the gold price",
+    "careful": "Make Reel 3 now while gold is in the news; do not repeat it as a long video."
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 3,
+     "system_size": 3,
+     "stake_moments": 3,
+     "twist": 2,
+     "characters": 1,
+     "data_density": 3,
+     "personal_payoff": 3
+    },
+    "script_scope": "Story of one bill, line by line; checkable numbers; 5 chapters."
+   },
+   "demand": {
+    "level": 3,
+    "evidence": [
+     {
+      "kind": "audience_theme",
+      "text": "Gold and the jewellery bill is the top theme (205 comments, 2,272 likes)",
+      "source_ids": [
+       "S2"
+      ]
+     },
+     {
+      "kind": "fresh_comments",
+      "text": "Gold bill questions on Biznez and Boss Wallah this run (100 comments, 435 likes)",
+      "source_ids": [
+       "S3"
+      ]
+     }
+    ],
+    "outlier": {
+     "multiple": 11.5,
+     "title": "1 பவுன் வித்தா, ஓனருக்கு உண்மையான லாபம் எவ்வளவு?",
+     "channel": "Biznez Stories",
+     "date": "2026-10-20",
+     "source_ids": [
+      "S42"
+     ]
+    },
+    "why": "The biggest demand of the week"
+   },
+   "saturation": {
+    "verdict": "NOT CHECKED",
+    "method": "not_checked",
+    "angle_fresh": false,
+    "angle_clearly_new": false,
+    "why": "Not checked: it fails Step 1"
+   },
+   "source_ids": [
+    "S2",
+    "S3",
+    "S38",
+    "S39",
+    "S42"
+   ],
+   "card": {
+    "why_it_works": [
+     "Gold is the top thing Tamil viewers ask about [S2]"
+    ],
+    "curiosity": "Gold fell ₹5,000. Then why is your bill almost the same?",
+    "viewer_gets": "They can read the jewellery bill and ask for wastage in rupees",
+    "careful": "Make Reel 3 now while gold is in the news; do not repeat it as a long video.",
+    "who_profits": "The jeweller's wastage and making charge, plus GST on both, sit on top of the gold price",
+    "still_hot": "Partly. About 5 in 10 business trends that were still rising still had a tenth of their peak interest 2 weeks later, so we use the news only as the hook. [M2]",
+    "long_enough": "Yes: Story of one bill, line by line; checkable numbers; 5 chapters. Story strength 18 of 21.",
+    "likely_views": "About 3,900 to 1.1 lakh (our usual 15,000) [M1]. Confidence: Low.",
+    "confidence_why": "no idea score picks hits reliably yet",
+    "likely_short": "About 3,900 to 1.1 lakh views [M1].",
+    "p2x_plain": "about 2 in 10 ideas like this became big hits (2x our usual) in testing [M1]",
+    "rough": "Rough: timing from news counts."
+   }
+  },
+  {
+   "id": "T8",
+   "title": "GTA 6 Costs About ₹76,000 to Play in India. Who Gets the Money? | In Tamil",
+   "angle": "A ₹5,999 game needs a console near ₹70,000: follow the money to Sony, Rockstar, the government's taxes and the shop, in launch month.",
+   "route": "R3",
+   "route_name": "World to Tamil",
+   "model_route": "R2",
+   "pillar": "P4",
+   "pillar_name": "Trending",
+   "vein": "other",
+   "format_asked": "long",
+   "format": "long",
+   "routed_to_short": false,
+   "routed_by": null,
+   "kind": "NOW",
+   "publish_by": "2026-11-28",
+   "peg": "GTA 6 launches worldwide on 19 Nov 2026",
+   "peg_date": "2026-11-19",
+   "timing_inputs": {
+    "kind": "NOW",
+    "peg": "GTA 6 launches worldwide on 19 Nov 2026",
+    "peg_date": "2026-11-19",
+    "publish_by": "2026-11-28",
+    "peg_type": "film",
+    "status": "scheduled_ahead",
+    "wiki_peak_views": 74974,
+    "rise_days": 2,
+    "wiki_article": "en:Grand_Theft_Auto_VI",
+    "measured": true,
+    "source_ids": [
+     "S37",
+     "S10"
+    ]
+   },
+   "verdict": "DROP",
+   "decided_at_step": 2,
+   "decided_at": "Step 2 Gates",
+   "reason": "G1 fit: D2 self-relevance is 1 (needs 2)",
+   "steps": [
+    {
+     "step": 1,
+     "status": "pass",
+     "reason": "A world launch with an Indian price tag",
+     "label": "JUDGMENT"
+    },
+    {
+     "step": 2,
+     "status": "fail",
+     "gates": {
+      "G1_fit": "fail",
+      "G2_safety": "pass",
+      "G3_data": "pass",
+      "G4_format": "Long"
+     },
+     "all": [
+      "G1 fit: D2 self-relevance is 1 (needs 2)"
+     ],
+     "short": "G1 fit: D2 self-relevance is 1 (needs 2)",
+     "reason": "G1 fit: D2 self-relevance is 1 (needs 2)",
+     "label": "JUDGMENT (scores) and EVIDENCE (G3 sources)"
+    },
+    {
+     "step": 3,
+     "status": "pass",
+     "reason": "GO NEWS: Yes. About 9 in 10 film and show releases still had a tenth of their peak interest 2 weeks later.",
+     "short": "",
+     "label": "EVIDENCE (03 tables)"
+    },
+    {
+     "step": 4,
+     "status": "weak",
+     "reason": "saturation not checked (Not checked: the daily YouTube search cap was used on 6 other ideas)",
+     "label": "not checked",
+     "short": "Tamil YouTube supply not checked",
+     "verdict": "NOT CHECKED",
+     "computed": null
+    },
+    {
+     "step": 5,
+     "status": "weak",
+     "reason": "level 0: no audience ask found; no outlier proof",
+     "short": "no proof viewers ask for it",
+     "label": "JUDGMENT",
+     "level": 0,
+     "level_computed": 0,
+     "kinds": [],
+     "outlier": false,
+     "outlier_strong": false
+    },
+    {
+     "step": 6,
+     "status": "pass",
+     "reason": "viewers get: They see the real cost of a game launch and who earns from it; story strength (sit test) 15 of 21",
+     "short": "",
+     "label": "JUDGMENT",
+     "sit_total": 15,
+     "values": [
+      "V1",
+      "V5",
+      "V11"
+     ]
+    },
+    {
+     "step": 7,
+     "status": "pass",
+     "label": "JUDGMENT (rubric scores by Claude)",
+     "short": "",
+     "reason": "psychology score 57 of 100 (55+ passes, 40 to 54 is weak, under 40 drops)"
+    }
+   ],
+   "p_score": 57.333333333333336,
+   "p_score_raw": 57.333333333333336,
+   "scorer_offsets_used": false,
+   "p_format": "long",
+   "p_centred": 6.866666666666667,
+   "p_top_fifth": false,
+   "s2_centred": -0.10914972348487631,
+   "s2_leans_low": true,
+   "demand_level": 0,
+   "timing": {
+    "decision": "GO NEWS",
+    "p_publish": 0.8518518518518519,
+    "p_quarter": null,
+    "horizon_days": 14,
+    "days_to_publish": 14,
+    "method": "film rule: releases last; we publish 9 days after the release on 19 Nov, read with the table of 54 past film and show releases (03)",
+    "analyst": "rising_by_type film, n 54, column +14 days",
+    "plain": "Yes. About 9 in 10 film and show releases still had a tenth of their peak interest 2 weeks later.",
+    "notes": [
+     "the peg date 19 Nov falls before our publish date, so it counts as past"
+    ],
+    "floor_ok": true,
+    "floor_capped": false,
+    "held_by_rough_curve": false,
+    "rough": false,
+    "cross_checks": {},
+    "label": "EVIDENCE (03 tables)"
+   },
+   "saturation_verdict": "NOT CHECKED",
+   "model": {
+    "format": "long",
+    "model_version": "v1.2",
+    "pred_lr": 0.08332253404781037,
+    "centred_lr": -0.10914972348487631,
+    "multiple": 0.9787813306323778,
+    "multiple_range": [
+     0.21858869939365128,
+     7.289199013021442
+    ],
+    "range_widen_factor": 1.3901555425345062,
+    "usual_views": 14906.0,
+    "usual_definition": "median views of the 20 most recent NukeIt long uploads (all 15 so far): the same definition as the target (median of the channel's 20 nearest uploads)",
+    "views_mid": 14589.714514406223,
+    "views_range": [
+     3258.2831531617658,
+     108652.80048809761
+    ],
+    "p_2x": 0.15723170780018222,
+    "p_flop": 0.19183402804092461,
+    "rank_score": -9.916677465952189,
+    "prior_score_long": 57.333333333333336,
+    "pushed_up": [
+     {
+      "what": "D5 a mass passion or familiar object (scored 2)",
+      "push": 0.08980904719011563
+     },
+     {
+      "what": "D4 a hidden money system (who profits) (scored 3)",
+      "push": 0.03175883913712457
+     },
+     {
+      "what": "D8 a fact people love to share (scored 2)",
+      "push": 0.02070469183929853
+     }
+    ],
+    "held_down": [
+     {
+      "what": "tied to one dated news event (yes)",
+      "push": -0.05158263981376964
+     },
+     {
+      "what": "pillar: a trending news story",
+      "push": -0.04241428672266542
+     }
+    ],
+    "confidence": "Low",
+    "confidence_reason": "fails the fit gate (D2 or D4 under 2): 02 says make it a Short or find the wallet angle first",
+    "leans_low": true,
+    "gates": {
+     "gate_fit_fail": 1.0,
+     "gate_safety_fail": 0.0,
+     "gate_format_short": 0.0
+    },
+    "challenger": {
+     "model": "P",
+     "pred_lr": 0.20124585039642512,
+     "p_score": 57.333333333333336,
+     "p_centred": 6.866666666666667,
+     "p_top_fifth": false
+    },
+    "log": {
+     "model_version": "v1.2",
+     "format": "long",
+     "s2_pred_lr": 0.08332253404781037,
+     "s2_centred_lr": -0.10914972348487631,
+     "s2_leans_low": true,
+     "p_score": 57.333333333333336,
+     "p_centred": 6.866666666666667,
+     "p_top_fifth": false,
+     "confidence": "Low",
+     "p_2x": 0.15723170780018222,
+     "views_low": 3258.2831531617658,
+     "views_mid": 14589.714514406223,
+     "views_high": 108652.80048809761
+    },
+    "warnings": []
+   },
+   "long_model_log": {
+    "model_version": "v1.2",
+    "format": "long",
+    "s2_pred_lr": 0.08332253404781037,
+    "s2_centred_lr": -0.10914972348487631,
+    "s2_leans_low": true,
+    "p_score": 57.333333333333336,
+    "p_centred": 6.866666666666667,
+    "p_top_fifth": false,
+    "confidence": "Low",
+    "p_2x": 0.15723170780018222,
+    "views_low": 3258.2831531617658,
+    "views_mid": 14589.714514406223,
+    "views_high": 108652.80048809761
+   },
+   "rubric": {
+    "D1": 2,
+    "D2": 1,
+    "D3": 2,
+    "D4": 3,
+    "D5": 2,
+    "D6": 2,
+    "D7": 1,
+    "D8": 2,
+    "D9": 0,
+    "D10": 1,
+    "D11": 2,
+    "D12": 1,
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 1,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0,
+    "pillar": "P4",
+    "route": "R2",
+    "vein": "other"
+   },
+   "rough": [],
+   "drivers": {
+    "D1": {
+     "score": 2,
+     "why": "A clear question gamers can guess at"
+    },
+    "D2": {
+     "score": 1,
+     "why": "One segment: gamers"
+    },
+    "D3": {
+     "score": 2,
+     "why": "A cost they pay knowingly"
+    },
+    "D4": {
+     "score": 3,
+     "why": "Sony, Rockstar, Take-Two, government taxes, the shop"
+    },
+    "D5": {
+     "score": 2,
+     "why": "A known launch with a big buzz"
+    },
+    "D6": {
+     "score": 2,
+     "why": "Clear flip: the console, not the game, is the real cost"
+    },
+    "D7": {
+     "score": 1,
+     "why": "Mild interest"
+    },
+    "D8": {
+     "score": 2,
+     "why": "A good fact to retell"
+    },
+    "D9": {
+     "score": 0,
+     "why": "No pride angle"
+    },
+    "D10": {
+     "score": 1,
+     "why": "Companies, no single hero"
+    },
+    "D11": {
+     "score": 2,
+     "why": "A buy-or-wait decision"
+    },
+    "D12": {
+     "score": 1,
+     "why": "The launch is 9 days before we publish"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 1,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0
+   },
+   "value": {
+    "viewer_gets": "They see the real cost of a game launch and who earns from it",
+    "values": [
+     "V1",
+     "V5",
+     "V11"
+    ],
+    "curiosity_point": "The game is ₹5,999. Why does playing it cost ₹76,000?",
+    "why_it_works": [
+     "Our GTA video got 3.9x our usual [S36]",
+     "Launch week buzz is huge [S10]"
+    ],
+    "who_profits": "Sony takes the console margin and a store cut; Rockstar and Take-Two get the game; the government takes GST and duty",
+    "careful": "Only gamers pay for this; a sequel must not repeat our pricing-trick video."
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 2,
+     "system_size": 3,
+     "stake_moments": 2,
+     "twist": 2,
+     "characters": 1,
+     "data_density": 3,
+     "personal_payoff": 2
+    },
+    "script_scope": "Console plus game, rupee by rupee; store prices; flip: the console is the cost; 4 chapters."
+   },
+   "demand": {
+    "level": 0,
+    "evidence": [],
+    "outlier": null,
+    "why": "No fresh asks found this run"
+   },
+   "saturation": {
+    "verdict": "NOT CHECKED",
+    "method": "not_checked",
+    "angle_fresh": false,
+    "angle_clearly_new": false,
+    "why": "Not checked: the daily YouTube search cap was used on 6 other ideas"
+   },
+   "source_ids": [
+    "S10",
+    "S36",
+    "S37"
+   ],
+   "card": {
+    "why_it_works": [
+     "Our GTA video got 3.9x our usual [S36]",
+     "Launch week buzz is huge [S10]"
+    ],
+    "curiosity": "The game is ₹5,999. Why does playing it cost ₹76,000?",
+    "viewer_gets": "They see the real cost of a game launch and who earns from it",
+    "careful": "Only gamers pay for this; a sequel must not repeat our pricing-trick video.",
+    "who_profits": "Sony takes the console margin and a store cut; Rockstar and Take-Two get the game; the government takes GST and duty",
+    "still_hot": "Yes. About 9 in 10 film and show releases still had a tenth of their peak interest 2 weeks later. [M2]",
+    "long_enough": "Yes: Console plus game, rupee by rupee; store prices; flip: the console is the cost; 4 chapters. Story strength 15 of 21.",
+    "likely_views": "About 3,300 to 1.1 lakh (our usual 15,000) [M1]. Confidence: Low. Leans low.",
+    "confidence_why": "no idea score picks hits reliably yet",
+    "likely_short": "About 3,300 to 1.1 lakh views [M1].",
+    "p2x_plain": "about 2 in 10 ideas like this became big hits (2x our usual) in testing [M1]",
+    "rough": ""
+   }
+  },
+  {
+   "id": "T10",
+   "title": "Why Did Nvidia's CEO Step Down? The AI Chip King's Story | In Tamil",
+   "angle": "The world's biggest chip company changes its boss amid a China spy row; no Indian or Tamil wallet stake.",
+   "route": "R3",
+   "route_name": "World to Tamil",
+   "model_route": "R3",
+   "pillar": "none",
+   "pillar_name": "No pillar",
+   "vein": "tech_startups",
+   "format_asked": "long",
+   "format": "short",
+   "routed_to_short": true,
+   "routed_by": "G4",
+   "kind": "NOW",
+   "publish_by": "2026-11-28",
+   "peg": "Nvidia's CEO steps down; successor talks reported",
+   "peg_date": "2026-11-14",
+   "timing_inputs": {
+    "kind": "NOW",
+    "peg": "Nvidia's CEO steps down; successor talks reported",
+    "peg_date": "2026-11-14",
+    "publish_by": "2026-11-28",
+    "peg_type": "person",
+    "status": "rising",
+    "measured": false,
+    "signal": "news count only",
+    "source_ids": [
+     "S40"
+    ]
+   },
+   "verdict": "DROP",
+   "decided_at_step": 1,
+   "decided_at": "Step 1 Fit",
+   "reason": "it fits none of our 4 pillars",
+   "steps": [
+    {
+     "step": 1,
+     "status": "fail",
+     "reason": "it fits none of our 4 pillars",
+     "short": "it fits none of our 4 pillars",
+     "all": [
+      "it fits none of our 4 pillars",
+      "topic filter 'buy use love fear' is no (Tamils do not buy Nvidia chips directly)",
+      "topic filter 'who profits 3 players' is no (No who-profits system for the viewer)",
+      "topic filter 'rupee or data shock' is no (No rupee shock)",
+      "a foreign or unknown subject with no Indian or Tamil wallet stake",
+      "pure tech (auto-reject)"
+     ],
+     "label": "JUDGMENT"
+    },
+    {
+     "step": 2,
+     "status": "fail",
+     "gates": {
+      "G1_fit": "fail",
+      "G2_safety": "pass",
+      "G3_data": "fail",
+      "G4_format": "Short (routed by G4)"
+     },
+     "all": [
+      "G1 fit: D2 self-relevance is 0 (needs 2)",
+      "G1 fit: a world story with no Indian or Tamil wallet stake",
+      "G3 data: the core numbers cannot be checked against primary sources"
+     ],
+     "short": "G1 fit: D2 self-relevance is 0 (needs 2)",
+     "reason": "G1 fit: D2 self-relevance is 0 (needs 2)",
+     "label": "JUDGMENT (scores) and EVIDENCE (G3 sources)"
+    },
+    {
+     "step": 3,
+     "status": "pass",
+     "reason": "HOOK ONLY: Partly. About 4 in 10 person trends that were still rising still had a tenth of their peak interest 2 weeks later, so we use the news only as the hook.",
+     "short": "",
+     "label": "EVIDENCE (03 tables); inputs estimated from news counts, so JUDGMENT (rough)"
+    },
+    {
+     "step": 4,
+     "status": "weak",
+     "reason": "saturation not checked (Not checked: it fails Step 1)",
+     "label": "not checked",
+     "short": "Tamil YouTube supply not checked",
+     "verdict": "NOT CHECKED",
+     "computed": null
+    },
+    {
+     "step": 5,
+     "status": "weak",
+     "reason": "level 0: no audience ask found; no outlier proof",
+     "short": "no proof viewers ask for it",
+     "label": "JUDGMENT",
+     "level": 0,
+     "level_computed": 0,
+     "kinds": [],
+     "outlier": false,
+     "outlier_strong": false
+    },
+    {
+     "step": 6,
+     "status": "pass",
+     "reason": "viewers get: Tech gossip with no use for their money; story strength (sit test) 8 of 21",
+     "short": "",
+     "label": "JUDGMENT",
+     "sit_total": 8,
+     "values": [
+      "V10"
+     ]
+    },
+    {
+     "step": 7,
+     "status": "fail",
+     "label": "JUDGMENT (rubric scores by Claude)",
+     "short": "psychology score 32 (needs 55)",
+     "reason": "psychology score 32 of 100 (55+ passes, 40 to 54 is weak, under 40 drops)"
+    }
+   ],
+   "p_score": 31.666666666666668,
+   "p_score_raw": 31.666666666666668,
+   "scorer_offsets_used": false,
+   "p_format": "short",
+   "p_centred": -18.8,
+   "p_top_fifth": false,
+   "s2_centred": -0.46551853125186193,
+   "s2_leans_low": true,
+   "demand_level": 0,
+   "timing": {
+    "decision": "HOOK ONLY",
+    "p_publish": 0.3875,
+    "p_quarter": null,
+    "horizon_days": 14,
+    "days_to_publish": 14,
+    "method": "table of past rising 'person' trends (80 of them, 03)",
+    "analyst": "rising_by_type person, n 80, column +14 days",
+    "plain": "Partly. About 4 in 10 person trends that were still rising still had a tenth of their peak interest 2 weeks later, so we use the news only as the hook.",
+    "notes": [],
+    "floor_ok": null,
+    "floor_capped": false,
+    "held_by_rough_curve": false,
+    "rough": true,
+    "cross_checks": {},
+    "label": "EVIDENCE (03 tables); inputs estimated from news counts, so JUDGMENT (rough)"
+   },
+   "saturation_verdict": "NOT CHECKED",
+   "model": {
+    "format": "short",
+    "model_version": "v1.2",
+    "pred_lr": -0.07192198841930963,
+    "multiple": 0.9306034908288584,
+    "multiple_range": [
+     0.32402245713122924,
+     7.026647187496427
+    ],
+    "usual_views": 45419.0,
+    "usual_definition": "median views of the 15 newest standalone Shorts at least 14 days old: the same definition as the Shorts target in shorts_table.csv",
+    "views_mid": 42267.07994995592,
+    "views_range": [
+     14716.7759804433,
+     319143.2886089002
+    ],
+    "p_2x": 0.24603174603174602,
+    "p_flop": 0.2857142857142857,
+    "prior_score_shorts": 31.666666666666668,
+    "pushed_up": [],
+    "held_down": [],
+    "confidence": "Low",
+    "leans_low": false,
+    "confidence_reason": "no idea score predicted NukeIt Shorts in testing, so these are our usual Shorts odds",
+    "gates": {
+     "gate_fit_fail": 1.0,
+     "gate_safety_fail": 0.0,
+     "gate_format_short": 1.0
+    },
+    "warnings": [],
+    "log": {
+     "model_version": "v1.2",
+     "format": "short",
+     "p_score_shorts": 31.666666666666668,
+     "confidence": "Low",
+     "p_2x": 0.24603174603174602,
+     "views_low": 14716.7759804433,
+     "views_mid": 42267.07994995592,
+     "views_high": 319143.2886089002
+    }
+   },
+   "long_model_log": {
+    "model_version": "v1.2",
+    "format": "long",
+    "s2_pred_lr": -0.2730462737191753,
+    "s2_centred_lr": -0.46551853125186193,
+    "s2_leans_low": true,
+    "p_score": 31.666666666666668,
+    "p_centred": -18.8,
+    "p_top_fifth": false,
+    "confidence": "Low",
+    "p_2x": 0.15723170780018222,
+    "views_low": 3798.992380446995,
+    "views_mid": 14589.714514406223,
+    "views_high": 62432.32996168481
+   },
+   "rubric": {
+    "D1": 2,
+    "D2": 0,
+    "D3": 0,
+    "D4": 1,
+    "D5": 1,
+    "D6": 1,
+    "D7": 1,
+    "D8": 1,
+    "D9": 0,
+    "D10": 3,
+    "D11": 0,
+    "D12": 0,
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 1,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0,
+    "pillar": "none",
+    "route": "R3",
+    "vein": "tech_startups"
+   },
+   "rough": [
+    "timing from news counts"
+   ],
+   "drivers": {
+    "D1": {
+     "score": 2,
+     "why": "Why did he quit?"
+    },
+    "D2": {
+     "score": 0,
+     "why": "Foreign and abstract for Tamil viewers"
+    },
+    "D3": {
+     "score": 0,
+     "why": "No viewer money"
+    },
+    "D4": {
+     "score": 1,
+     "why": "One company's board"
+    },
+    "D5": {
+     "score": 1,
+     "why": "Known to tech fans"
+    },
+    "D6": {
+     "score": 1,
+     "why": "Mild surprise"
+    },
+    "D7": {
+     "score": 1,
+     "why": "Mild interest"
+    },
+    "D8": {
+     "score": 1,
+     "why": "Specialist fact"
+    },
+    "D9": {
+     "score": 0,
+     "why": "No pride angle"
+    },
+    "D10": {
+     "score": 3,
+     "why": "A named person and a dramatic turn"
+    },
+    "D11": {
+     "score": 0,
+     "why": "No action"
+    },
+    "D12": {
+     "score": 0,
+     "why": "A one-week shock"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 1,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0
+   },
+   "value": {
+    "viewer_gets": "Tech gossip with no use for their money",
+    "values": [
+     "V10"
+    ],
+    "curiosity_point": "Why did the AI chip king step down?",
+    "why_it_works": [
+     "Big world news this week [S40]"
+    ],
+    "who_profits": "Nvidia's shareholders and its next CEO",
+    "careful": "Unproven allegations; no Tamil stake."
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 1,
+     "system_size": 1,
+     "stake_moments": 0,
+     "twist": 2,
+     "characters": 3,
+     "data_density": 1,
+     "personal_payoff": 0
+    },
+    "script_scope": "One CEO's exit; few checkable numbers; not enough for 10 minutes."
+   },
+   "demand": {
+    "level": 0,
+    "evidence": [],
+    "outlier": null,
+    "why": "No Tamil asks found"
+   },
+   "saturation": {
+    "verdict": "NOT CHECKED",
+    "method": "not_checked",
+    "angle_fresh": false,
+    "angle_clearly_new": false,
+    "why": "Not checked: it fails Step 1"
+   },
+   "source_ids": [
+    "S40"
+   ],
+   "card": {
+    "why_it_works": [
+     "Big world news this week [S40]"
+    ],
+    "curiosity": "Why did the AI chip king step down?",
+    "viewer_gets": "Tech gossip with no use for their money",
+    "careful": "Unproven allegations; no Tamil stake.",
+    "who_profits": "Nvidia's shareholders and its next CEO",
+    "still_hot": "Partly. About 4 in 10 person trends that were still rising still had a tenth of their peak interest 2 weeks later, so we use the news only as the hook. [M2]",
+    "long_enough": "No, so it becomes a Short: the whole answer fits in 60 seconds, or the money system is too small.",
+    "likely_views": "About 15,000 to 3.2 lakh (our usual 45,000) [M1]. Confidence: Low.",
+    "confidence_why": "no idea score picks hits reliably yet",
+    "likely_short": "About 15,000 to 3.2 lakh views [M1].",
+    "p2x_plain": "about 2 in 10 ideas like this became big hits (2x our usual) in testing [M1]",
+    "rough": "Rough: timing from news counts."
+   }
+  }
+ ],
+ "page": {
+  "cards": [
+   "T4",
+   "T2",
+   "T1"
+  ],
+  "shorts": [],
+  "also_checked": [
+   {
+    "id": "T3",
+    "title": "Your Bank Is NOT Just a Bank. It's an Insurance Shop | In Tamil",
+    "step": "Page limit",
+    "verdict": "GO",
+    "short": "GO, swapped out for route mix",
+    "reason": "GO, swapped out for route mix: the top 3 were all India to Tamil, so the best Tamil Nadu GO took the third card"
+   },
+   {
+    "id": "T5",
+    "title": "Milk Went Up Again. So Who Really Earns From Your ₹15 Tea? | In Tamil",
+    "step": "Page limit",
+    "verdict": "MAYBE",
+    "short": "MAYBE, weak at Step 4 Saturation",
+    "reason": "MAYBE, but ranked below the top 3 long ideas the page shows"
+   },
+   {
+    "id": "T6",
+    "title": "This One Family Controls Your Bike, Its Loan and Its Tyres | In Tamil",
+    "step": "Page limit",
+    "verdict": "MAYBE",
+    "short": "MAYBE, weak at Step 4 Saturation",
+    "reason": "MAYBE, but ranked below the top 3 long ideas the page shows"
+   },
+   {
+    "id": "T7",
+    "title": "Your ₹299 Recharge Is NOT All Airtel's Money | In Tamil",
+    "step": "Page limit",
+    "verdict": "MAYBE",
+    "short": "MAYBE, weak at Step 4 Saturation",
+    "reason": "MAYBE, but ranked below the top 3 long ideas the page shows"
+   },
+   {
+    "id": "T9",
+    "title": "Gold Fell ₹5,000. So Why Didn't Your Jewellery Bill Fall? | In Tamil",
+    "step": "Step 1 Fit",
+    "reason": "topic filter 'new angle' is no (Reel 3 in our pipeline already tells the wastage line [S39])"
+   },
+   {
+    "id": "T8",
+    "title": "GTA 6 Costs About ₹76,000 to Play in India. Who Gets the Money? | In Tamil",
+    "step": "Step 2 Gates",
+    "reason": "G1 fit: D2 self-relevance is 1 (needs 2)"
+   },
+   {
+    "id": "T10",
+    "title": "Why Did Nvidia's CEO Step Down? The AI Chip King's Story | In Tamil",
+    "step": "Step 1 Fit",
+    "reason": "it fits none of our 4 pillars"
+   }
+  ],
+  "route_mix_swap": {
+   "out": "T3",
+   "in": "T1"
+  }
+ },
+ "summary": {
+  "shown_go": 3,
+  "shown_maybe": 0,
+  "shown_now": 2,
+  "shown_timeless": 1,
+  "checked": 10,
+  "dropped": 3
+ },
+ "candidates_file": "<work folder>\\tests\\review2\\rerun\\2026-11-14\\candidates.json"
+}

@@ -1,0 +1,72 @@
+{
+ "checks": [
+  {
+   "id": "T1",
+   "query": "gold jewellery wastage tamil",
+   "entities": [
+    "gold",
+    "jewel",
+    "நகை",
+    "தங்க",
+    "சேதாரம்",
+    "wastage"
+   ],
+   "verdict": "HOT",
+   "method": "youtube_supply",
+   "numbers": {
+    "relevance": {
+     "n_longform_on_topic": 39,
+     "n_tamil": 22,
+     "tamil_channels": 18,
+     "median_views_tamil": 14526,
+     "max_views_tamil": 447771,
+     "n_tamil_100k": 3
+    },
+    "this_year": {
+     "n_longform_on_topic": 34,
+     "n_tamil": 23,
+     "tamil_channels": 17,
+     "median_views_tamil": 30038,
+     "max_views_tamil": 2440693,
+     "n_tamil_100k": 3
+    }
+   },
+   "angle_overlap_max": 0.36,
+   "angle_same_as_others": false,
+   "top_tamil": [
+    {
+     "channel": "Madan Gowri",
+     "views": 447771,
+     "title": "\"ஒரே ராத்திரி, 15 கிலோ தங்கம்.....\" மதுரை நகைக்கடைக்குள் வந்தது யார்? | Madan Gowri | MG S",
+     "url": "https://www.youtube.com/watch?v=8Pll8MkEaUw"
+    },
+    {
+     "channel": "MystiX Tamil",
+     "views": 134718,
+     "title": "ஒரு பவுன் தங்கம் விற்றால் நகைக்கடைக்கு எவ்வளவு லாபம் தெரியுமா?",
+     "url": "https://www.youtube.com/watch?v=7sWQcl9GfNE"
+    },
+    {
+     "channel": "Simply Sowmya",
+     "views": 115012,
+     "title": "பாதி விலையில் தங்கம் வாங்கலாமா? 😱🪙 916 Hallmark நகைகள் NO Wastage/Making Charge | Gold at ",
+     "url": "https://www.youtube.com/watch?v=EU78aGv-sjY"
+    },
+    {
+     "channel": "Golden girl channel",
+     "views": 47648,
+     "title": "Lalitha  Jewellery New Wastage full details | 6 மாதத்தில் நகை வாங்க முடியுமா?#lalitha #gol",
+     "url": "https://www.youtube.com/watch?v=KsK1LQcEyE4"
+    },
+    {
+     "channel": "homemaker creation~tamil",
+     "views": 38763,
+     "title": "🌼Must watch before buying bangles at GRT | GRT low wastage bangles | Gold savings",
+     "url": "https://www.youtube.com/watch?v=wpp57ucCmGA"
+    }
+   ],
+   "checked_on": "2026-11-14",
+   "source": "YouTube search via youtube_supply, 2026-11-14 (live, live)"
+  }
+ ]
+}

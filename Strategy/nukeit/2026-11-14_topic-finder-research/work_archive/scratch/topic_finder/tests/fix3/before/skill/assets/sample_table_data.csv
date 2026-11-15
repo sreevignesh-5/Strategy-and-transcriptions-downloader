@@ -1,0 +1,23 @@
+# SAMPLE: made-up numbers to test retrain.py. Not NukeIt data. Real files come from YouTube Studio > Insights > Advanced mode > Content > Export current view.
+Content,Video title,Video publish time,Duration,Views,Engaged views,Watch time (hours),Subscribers,Average view duration,Impressions,Impressions click-through rate (%)
+Total,,,,"586,912",,,,,,
+SAMPLELONG01,SAMPLE long video 1 (made up),"Feb 06, 2026",404,"11,914","8,491",468.0,279,0:1:33,"143,915",8.46
+SAMPLELONG02,SAMPLE long video 2 (made up),"Feb 20, 2026",418,"23,766","14,346",965.8,227,0:4:14,"230,165",6.31
+SAMPLELONG03,SAMPLE long video 3 (made up),"Mar 06, 2026",393,"44,287","34,847",1692.1,300,0:4:13,"656,943",3.28
+SAMPLELONG04,SAMPLE long video 4 (made up),"Mar 20, 2026",626,"22,867","17,484",1391.7,219,0:2:44,"201,790",4.85
+SAMPLELONG05,SAMPLE long video 5 (made up),"Apr 03, 2026",522,"18,866","13,119",957.4,195,0:1:45,"244,970",6.39
+SAMPLELONG06,SAMPLE long video 6 (made up),"Apr 17, 2026",838,"8,919","6,285",726.7,277,0:4:59,"90,965",6.51
+SAMPLELONG07,SAMPLE long video 7 (made up),"May 01, 2026",579,"7,249","5,426",408.1,46,0:3:43,"83,115",5.06
+SAMPLELONG08,SAMPLE long video 8 (made up),"May 15, 2026",404,"18,696","12,380",734.3,65,0:4:20,"248,656",3.91
+SAMPLELONG09,SAMPLE long video 9 (made up),"May 29, 2026",651,"11,636","8,343",736.5,179,0:3:48,"133,543",7.78
+SAMPLELONG10,SAMPLE long video 10 (made up),"Jun 12, 2026",425,"15,266","8,658",630.8,143,0:4:54,"193,100",3.36
+SAMPLELONG11,SAMPLE long video 11 (made up),"Jun 26, 2026",786,"10,158","8,108",776.2,150,0:4:52,"105,938",8.64
+SAMPLELONG12,SAMPLE long video 12 (made up),"Jul 10, 2026",449,"4,344","2,775",189.6,257,0:1:23,"58,112",3.78
+SAMPLELONG13,SAMPLE long video 13 (made up),"Jul 24, 2026",412,"15,202","11,672",608.9,90,0:4:35,"180,084",8.3
+SAMPLELONG14,SAMPLE long video 14 (made up),"Aug 07, 2026",893,"36,749","27,738",3190.5,147,0:4:32,"469,617",5.28
+SAMPLELONG15,SAMPLE long video 15 (made up),"Aug 21, 2026",568,"15,693","9,224",866.6,11,0:4:47,"145,574",4.69
+SAMPLELONG16,SAMPLE long video 16 (made up),"Sep 04, 2026",877,"21,756","12,758",1855.0,194,0:3:18,"279,204",6.09
+SAMPLESHORT01,SAMPLE Short 1 (made up),"Sep 01, 2026",28,"13,271","7,962",103.2,58,0:00:31,"17,252",5.6
+SAMPLESHORT02,SAMPLE Short 2 (made up),"Sep 13, 2026",50,"14,795","8,877",115.1,50,0:00:31,"19,233",3.6
+SAMPLESHORT03,SAMPLE Short 3 (made up),"Sep 25, 2026",28,"155,725","93,435",1211.2,24,0:00:31,"202,442",2.27
+SAMPLESHORT04,SAMPLE Short 4 (made up),"Oct 07, 2026",38,"115,753","69,451",900.3,56,0:00:31,"150,478",2.65

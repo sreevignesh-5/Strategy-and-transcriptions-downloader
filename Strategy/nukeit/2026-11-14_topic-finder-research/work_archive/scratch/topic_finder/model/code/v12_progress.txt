@@ -1,0 +1,10 @@
+v1.2 progress (step 1 of 6, model finalisation). A retry reads this first.
+- [done] v1.1 backups in code/: *_v1_1_backup.*, train_run_v1_1.log, v1_1_data_backup/, v1_1_blind_backup/
+- [done] build_tables.py v1.2 edit + rerun: only 15 NukeIt rows changed (lr, is_flop); blind batches byte-identical; 2x 6->6, flop 2->3
+- [in progress] train.py v1.2 edits written (selection count, P tail, P centring, leans_low, cap, Shorts 14d, coverage, gate CI, retrain block+reference, ranking_in_skill, push_rule); next: run train.py
+- [done] train.py v1.2 run 1 OK (143 s); outputs written
+- [done] tf_model_proto.py v1.2 written; --selfcheck PASSED; code/check_v12.py run OK (log code/check_v12.log)
+- [done] train.py rerun: all 7 outputs byte-identical (code/hashes_run1.txt)
+- [done] checks: ast 3.11 + fstring311 on proto/train/build_tables/check scripts OK; report_numbers_v12.log written; next: write reports/m5_v12.md
+- [done] reports/m5_v12.md written and style-scanned (no dashes, no banned words)
+- [done] step complete; report handed back

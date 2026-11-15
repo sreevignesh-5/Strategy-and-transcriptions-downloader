@@ -1,0 +1,445 @@
+{
+ "schema": "nukeit-topic-finder/scored v1",
+ "run_date": "2026-11-14",
+ "job": "B",
+ "mode": "CODE_LIVE",
+ "example": false,
+ "model_version": "v1.2",
+ "model_id": "tf_long_S2_v1.2",
+ "lead_days": 14,
+ "rules": {
+  "p_go": 55.0,
+  "p_floor": 40.0,
+  "demand_go": 1,
+  "sit_long_min": 14,
+  "value_long_min": 3,
+  "value_core": [
+   "V1",
+   "V2"
+  ],
+  "value_short_min": 1,
+  "timing_go_news": 0.6,
+  "timing_hook_only": 0.2,
+  "max_long_cards": 3,
+  "max_short_lines": 4,
+  "lead_days_default": 14,
+  "outlier_min_multiple": 2.0,
+  "outlier_strong_multiple": 3.0,
+  "outlier_max_age_days": 365
+ },
+ "routes": {
+  "R1": {
+   "name": "Tamil Nadu",
+   "picks": 0,
+   "ideas_checked": null,
+   "note": ""
+  },
+  "R2": {
+   "name": "India to Tamil",
+   "picks": 0,
+   "ideas_checked": null,
+   "note": ""
+  },
+  "R3": {
+   "name": "World to Tamil",
+   "picks": 0,
+   "ideas_checked": null,
+   "note": ""
+  }
+ },
+ "listening": {
+  "youtube_comments": "skipped: one-topic check",
+  "reddit": "skipped: one-topic check",
+  "instagram": "skipped: needs Apify (paid); not asked",
+  "trends_news": "not checked for this one topic"
+ },
+ "next_peg": {
+  "date": "2026-12-04",
+  "name": "RBI policy decision (EMIs), 4 Dec 2026",
+  "source_ids": [
+   "S2"
+  ]
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "title": "NukeIt long video: Why Are Students Protesting at Jantar Mantar? (NEET): 6,244 views (11 Nov 2026)",
+   "publisher": "nukeit-topic-finder channel card",
+   "date": "2026-11-14",
+   "file": ".claude/skills/nukeit-topic-finder/references/channel_card.md"
+  },
+  {
+   "id": "S2",
+   "title": "RBI monetary policy meeting 2 to 4 Dec 2026 (decision 4 Dec)",
+   "publisher": "Reserve Bank of India",
+   "date": "2026-03-23",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62422"
+  }
+ ],
+ "model_sources": [
+  {
+   "id": "M1",
+   "title": "NukeIt topic model v1.2: back-test on 845 Tamil long videos from 28 channels; picks the better of two ideas 53 times in 100 on business channels (a coin gets 50); our usual long video 14,906 views (median of our 15 long videos) and usual Short 45,419 views",
+   "publisher": "nukeit-topic-finder model/weights.json",
+   "date": "2026-11-14",
+   "file": "model/weights.json"
+  },
+  {
+   "id": "M2",
+   "title": "Trend timing study: 223 random India Wikipedia spikes, Apr to Oct 2026; on later months, the day-2 share put a lasting trend above a fading one about 84 times in 100",
+   "publisher": "nukeit-topic-finder research (agent 3)",
+   "date": "2026-11-14",
+   "file": "model/weights.json (timing)"
+  }
+ ],
+ "topics": [
+  {
+   "id": "N1",
+   "title": "Why Are Students Protesting About NEET Again? | In Tamil",
+   "angle": "Students protest NEET again; explain the protest and the policy debate.",
+   "route": "R1",
+   "route_name": "Tamil Nadu",
+   "model_route": "R1",
+   "pillar": "P4",
+   "pillar_name": "Trending",
+   "vein": "politics_policy",
+   "format_asked": "long",
+   "format": "short",
+   "routed_to_short": true,
+   "routed_by": "G4",
+   "kind": "NOW",
+   "publish_by": "2026-11-28",
+   "peg": "Fresh NEET protests (user said, not checked)",
+   "peg_date": "2026-11-14",
+   "timing_inputs": {
+    "kind": "NOW",
+    "peg": "Fresh NEET protests (user said, not checked)",
+    "peg_date": "2026-11-14",
+    "publish_by": "2026-11-28",
+    "peg_type": "policy",
+    "status": "rising",
+    "measured": false,
+    "source_ids": [
+     "S1"
+    ]
+   },
+   "verdict": "DROP",
+   "decided_at_step": 1,
+   "decided_at": "Step 1 Fit",
+   "reason": "topic filter 'who profits 3 players' is no (A policy debate, no money system)",
+   "steps": [
+    {
+     "step": 1,
+     "status": "fail",
+     "reason": "topic filter 'who profits 3 players' is no (A policy debate, no money system)",
+     "short": "topic filter 'who profits 3 players' is no (A policy debate, no money system)",
+     "all": [
+      "topic filter 'who profits 3 players' is no (A policy debate, no money system)",
+      "topic filter 'rupee or data shock' is no (No rupee shock)",
+      "topic filter 'new angle' is no (Our NEET video already did this (6,244 views))",
+      "we already made 'Why Are Students Protesting at Jantar Mantar? (NEET)' and there is no new angle"
+     ],
+     "label": "JUDGMENT"
+    },
+    {
+     "step": 2,
+     "status": "fail",
+     "gates": {
+      "G1_fit": "pass",
+      "G2_safety": "fail",
+      "G3_data": "pass",
+      "G4_format": "Short (routed by G4)"
+     },
+     "all": [
+      "G2 safety: a policy or politics debate with no money system behind it"
+     ],
+     "short": "G2 safety: a policy or politics debate with no money system behind it",
+     "reason": "G2 safety: a policy or politics debate with no money system behind it",
+     "label": "JUDGMENT (scores) and EVIDENCE (G3 sources)"
+    },
+    {
+     "step": 3,
+     "status": "weak",
+     "reason": "SKIP NEWS ANGLE: No. About 1 in 10 policy trends that were still rising were still wanted 2 weeks later, so we skip the news angle",
+     "short": "the news will be old by publish day (about 1 in 10 still wanted)",
+     "label": "EVIDENCE (03 tables); inputs estimated, so JUDGMENT"
+    },
+    {
+     "step": 4,
+     "status": "weak",
+     "reason": "saturation not checked (Not checked: the gates drop it)",
+     "label": "not checked",
+     "short": "Tamil YouTube supply not checked",
+     "verdict": "NOT CHECKED",
+     "computed": null
+    },
+    {
+     "step": 5,
+     "status": "weak",
+     "reason": "level 0: no audience ask found; no outlier proof",
+     "short": "no proof viewers ask for it",
+     "label": "JUDGMENT",
+     "level": 0,
+     "level_computed": 0,
+     "kinds": [],
+     "outlier": false,
+     "outlier_strong": false
+    },
+    {
+     "step": 6,
+     "status": "pass",
+     "reason": "viewers get: They hear both sides of a policy fight; sit test 6 of 21",
+     "short": "",
+     "label": "JUDGMENT",
+     "sit_total": 6,
+     "values": [
+      "V10"
+     ]
+    },
+    {
+     "step": 7,
+     "status": "weak",
+     "label": "JUDGMENT (rubric scores by Claude)",
+     "short": "psychology score 49 (needs 55)",
+     "reason": "psychology score 49 of 100 (55+ passes, 40 to 54 is weak, under 40 drops)"
+    }
+   ],
+   "p_score": 49.333333333333336,
+   "p_format": "short",
+   "p_centred": -1.4666666666666686,
+   "p_top_fifth": false,
+   "s2_centred": -0.19342486534376999,
+   "s2_leans_low": true,
+   "demand_level": 0,
+   "timing": {
+    "decision": "SKIP NEWS ANGLE",
+    "p_publish": 0.13333333333333333,
+    "horizon_days": 14,
+    "days_to_publish": 14,
+    "method": "rising table for 'policy' topics (n 15, 03 lookup_rising)",
+    "plain": "No. About 1 in 10 policy trends that were still rising were still wanted 2 weeks later, so we skip the news angle",
+    "notes": [],
+    "floor_ok": null,
+    "cross_checks": {},
+    "label": "EVIDENCE (03 tables); inputs estimated, so JUDGMENT"
+   },
+   "saturation_verdict": "NOT CHECKED",
+   "model": {
+    "format": "short",
+    "model_version": "v1.2",
+    "pred_lr": -0.07192198841930963,
+    "multiple": 0.9306034908288584,
+    "multiple_range": [
+     0.32402245713122924,
+     7.026647187496427
+    ],
+    "usual_views": 45419.0,
+    "usual_definition": "median views of the 15 newest standalone Shorts at least 14 days old: the same definition as the Shorts target in shorts_table.csv",
+    "views_mid": 42267.07994995592,
+    "views_range": [
+     14716.7759804433,
+     319143.2886089002
+    ],
+    "p_2x": 0.24603174603174602,
+    "p_flop": 0.2857142857142857,
+    "prior_score_shorts": 49.333333333333336,
+    "pushed_up": [],
+    "held_down": [],
+    "confidence": "Low",
+    "leans_low": false,
+    "confidence_reason": "no idea score predicted NukeIt Shorts in testing, so these are our usual Shorts odds",
+    "gates": {
+     "gate_fit_fail": 1.0,
+     "gate_safety_fail": 1.0,
+     "gate_format_short": 1.0
+    },
+    "warnings": [],
+    "log": {
+     "model_version": "v1.2",
+     "format": "short",
+     "p_score_shorts": 49.333333333333336,
+     "confidence": "Low",
+     "p_2x": 0.24603174603174602,
+     "views_low": 14716.7759804433,
+     "views_mid": 42267.07994995592,
+     "views_high": 319143.2886089002
+    }
+   },
+   "long_model_log": {
+    "model_version": "v1.2",
+    "format": "long",
+    "s2_pred_lr": -0.0009526078110833058,
+    "s2_centred_lr": -0.19342486534376999,
+    "s2_leans_low": true,
+    "p_score": 49.0,
+    "p_centred": -1.4666666666666686,
+    "p_top_fifth": false,
+    "confidence": "Low",
+    "p_2x": 0.15723170780018222,
+    "views_low": 3798.992380446995,
+    "views_mid": 14589.714514406223,
+    "views_high": 62432.32996168481
+   },
+   "rubric": {
+    "D1": 2,
+    "D2": 2,
+    "D3": 1,
+    "D4": 1,
+    "D5": 2,
+    "D6": 1,
+    "D7": 2,
+    "D8": 1,
+    "D9": 1,
+    "D10": 2,
+    "D11": 0,
+    "D12": 1,
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 1,
+    "news_peg": 1,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0,
+    "pillar": "P4",
+    "route": "R1",
+    "vein": "politics_policy"
+   },
+   "drivers": {
+    "D1": {
+     "score": 2,
+     "why": "Why again?"
+    },
+    "D2": {
+     "score": 2,
+     "why": "Many families have a NEET aspirant"
+    },
+    "D3": {
+     "score": 1,
+     "why": "Coaching fees, but the protest is about policy"
+    },
+    "D4": {
+     "score": 1,
+     "why": "A policy fight, no money machine in the angle"
+    },
+    "D5": {
+     "score": 2,
+     "why": "Known to most families"
+    },
+    "D6": {
+     "score": 1,
+     "why": "No flip"
+    },
+    "D7": {
+     "score": 2,
+     "why": "Anger, mostly political"
+    },
+    "D8": {
+     "score": 1,
+     "why": "Little to retell"
+    },
+    "D9": {
+     "score": 1,
+     "why": "State vs centre framing"
+    },
+    "D10": {
+     "score": 2,
+     "why": "Students and leaders"
+    },
+    "D11": {
+     "score": 0,
+     "why": "No action"
+    },
+    "D12": {
+     "score": 1,
+     "why": "Shock news"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 1,
+    "news_peg": 1,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0
+   },
+   "value": {
+    "viewer_gets": "They hear both sides of a policy fight",
+    "values": [
+     "V10"
+    ],
+    "curiosity_point": "Why are students protesting again?",
+    "why_it_works": [
+     "It is in the news [S1]"
+    ],
+    "who_profits": "No clear money machine in this angle",
+    "careful": "Policy debates with no money lose for us; never take a political side."
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 1,
+     "system_size": 1,
+     "stake_moments": 1,
+     "twist": 0,
+     "characters": 2,
+     "data_density": 1,
+     "personal_payoff": 0
+    },
+    "script_scope": "A protest explainer; few checkable numbers; no money flip."
+   },
+   "demand": {
+    "level": 0,
+    "evidence": [],
+    "outlier": null,
+    "why": "none"
+   },
+   "saturation": {
+    "verdict": "NOT CHECKED",
+    "method": "not_checked",
+    "angle_fresh": false,
+    "angle_clearly_new": false,
+    "why": "Not checked: the gates drop it"
+   },
+   "source_ids": [
+    "S1",
+    "S2"
+   ],
+   "card": {
+    "why_it_works": [
+     "It is in the news [S1]"
+    ],
+    "curiosity": "Why are students protesting again?",
+    "viewer_gets": "They hear both sides of a policy fight",
+    "careful": "Policy debates with no money lose for us; never take a political side.",
+    "who_profits": "No clear money machine in this angle",
+    "still_hot": "No. About 1 in 10 policy trends that were still rising were still wanted 2 weeks later, so we skip the news angle [M2]",
+    "long_enough": "No, so it becomes a Short: G4 says the answer fits in 60 seconds or the money system is too small.",
+    "likely_views": "About 15,000 to 3.2 lakh (our usual 45,000) [M1]. Confidence: Low.",
+    "confidence_why": "no idea score picks hits reliably yet",
+    "likely_short": "About 15,000 to 3.2 lakh views [M1].",
+    "p2x_plain": "about 2 in 10 ideas like this became big hits (2x our usual) in testing [M1]"
+   }
+  }
+ ],
+ "page": {
+  "cards": [],
+  "shorts": [],
+  "also_checked": [
+   {
+    "id": "N1",
+    "title": "Why Are Students Protesting About NEET Again? | In Tamil",
+    "step": "Step 1 Fit",
+    "reason": "topic filter 'who profits 3 players' is no (A policy debate, no money system)"
+   }
+  ]
+ },
+ "summary": {
+  "shown_go": 0,
+  "shown_maybe": 0,
+  "shown_now": 0,
+  "shown_timeless": 0,
+  "checked": 1,
+  "dropped": 1
+ },
+ "candidates_file": "<work folder>\\tests\\step4\\evals\\neet\\2026-11-14\\candidates.json"
+}

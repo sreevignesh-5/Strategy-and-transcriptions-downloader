@@ -1,0 +1,197 @@
+def points_rule(t, weights):
+    """03 section C step 4 (shown as a cross-check only; 03 says it was tuned on all the data). It reads the day-2 or
+    day-3 share, so it is used only up to 3 days after the peak."""
+    pr = weights["timing"]["points_rule"]
+    if t.get("status") != "past_peak" or not _is_number(t.get("days_since_peak")) or t["days_since_peak"] > 3:
+        return None
+    share = t.get("day2_share")
+    if share is None and t.get("days_since_peak") in (2, 3):
+        share = t.get("share_of_peak_today")
+    if share is None or t.get("peg_type") not in pr["type"]:
+        return None
+    pts = pr["type"][t["peg_type"]] + pr["day2_or_3_share"][_d2_bin(share)]
+    if (t.get("rise_days") or 0) >= 2:
+        pts += pr["climbed_2_plus_days_before_peak"]
+    if t.get("peak_over_baseline") is not None and t["peak_over_baseline"] < 10:
+        pts += pr["peak_under_10x_normal"]
+    cal = weights["timing"]["points_rule_calibration"]
+    if pts <= -3:
+        row = cal[0]
+    elif pts <= -1:
+        row = cal[1]
+    elif pts <= 1:
+        row = cal[2]
+    elif pts <= 3:
+        row = cal[3]
+    else:
+        row = cal[4]
+    return {"points": pts, "p7": row["share_r7_ge10"], "p14": row["share_r14_ge10"], "n": row["n"]}
+
+
+def _kept(p10, p25, horizon, who="trends like this"):
+    """'about 5 in 10 trends like this still had a tenth of their peak interest 2 weeks later, and about 1 in 10
+    still had a quarter'. 'Still wanted' on the page means a tenth of the peak or more (03's 'warm')."""
+    s = f"{in_10(p10)} {who} still had a tenth of their peak interest {horizon_words(horizon)}"
+    if p25 is not None:
+        s += f", and {in_10(p25)} still had a quarter"
+    return s
+
+
+def _size_words(t, floor, floor_ok):
+    tr, wk = t.get("trends_traffic"), t.get("wiki_peak_views")
+    if floor_ok is None:
+        return "its size is not measured (we need Google Trends 2,000+ or a Wikipedia peak of 5,000+ a day)"
+    if wk is not None:
+        return f"it is small (Wikipedia peak {views_words(wk)} a day, under {views_words(floor['wiki_peak_min'])})"
+    return f"it is small (Google Trends {views_words(tr)}+ searches, under {views_words(floor['trends_traffic_min'])})"
+
+
+def timing_call(t, run_date, weights):
+    """Step 3 for a NOW topic. Returns decision, the chance on the publish date, how it was found, and a plain line.
+
+    'Still wanted' = interest on publish day at a tenth (10%) of the trend's peak or more (03's 'warm'); where the
+    table has it, the card also says how many kept a quarter (25%, 03's 'hot'). Curve-based calls (rising,
+    past_peak) with measured false (news counts, not a real curve) are held at HOOK ONLY in both directions."""
+    tim = weights["timing"]
+    run_date = parse_date(run_date)
+    pub = parse_date(t["publish_by"])
+    L = (pub - run_date).days
+    horizon = 7 if L <= 7 else 14
+    pkey = "p7_ge10" if horizon == 7 else "p14_ge10"
+    qkey = "p7_ge25" if horizon == 7 else "p14_ge25"
+    status, ptype = t["status"], t["peg_type"]
+    measured = bool(t.get("measured"))
+    notes, card_tail, analyst = [], "", ""
+    if L > 14:
+        notes.append("we publish more than 14 days from now; our tables stop at 14 days, so this chance is an upper bound")
+    peg_date = parse_date(t["peg_date"]) if t.get("peg_date") else None
+    if status == "scheduled_ahead" and peg_date is not None and pub > peg_date:
+        status = "scheduled_past"
+        notes.append(f"the peg date {date_words(peg_date)} falls before our publish date, so it counts as past")
+    floor = tim.get("floor", {"trends_traffic_min": 2000, "wiki_peak_min": 5000})
+    tr, wk = t.get("trends_traffic"), t.get("wiki_peak_views")
+    if tr is None and wk is None:
+        floor_ok = None
+    else:
+        floor_ok = (tr is not None and tr >= floor["trends_traffic_min"]) or (wk is not None and wk >= floor["wiki_peak_min"])
+    p, p25, method, plain, decision = None, None, "", "", None
+    curve_based = status in ("rising", "past_peak")
+    if status == "scheduled_past" and ptype == "film":
+        # 03: film and series releases last (85 in 100 rising film trends still had a tenth of their peak at +14
+        # days). A release that is past by publish day is read with that table, counted from the release day.
+        days_after = (pub - peg_date).days if peg_date else L
+        row = tim["rising_by_type"]["film"]
+        col = 7 if days_after <= 7 else 14
+        p = row["p_still_10pct_at_7d" if col == 7 else "p_still_10pct_at_14d"]
+        method = (f"film rule: releases last; we publish {days_after} days after the release on "
+                  f"{date_words(peg_date) if peg_date else 'its date'}, read with the table of {row['n']} past film and "
+                  "show releases (03)")
+        analyst = f"rising_by_type film, n {row['n']}, column +{col} days"
+        if days_after > 14:
+            notes.append("we publish more than 14 days after the release; our film table stops at 14 days, so treat it as rough")
+        plain = _kept(p, None, col, "film and show releases")
+    elif status == "scheduled_past":
+        p = 0.0 if ptype == "yearly" else tim["rising_by_type"]["scheduled"]["p_still_10pct_at_14d"]
+        method = "hard rule: a dated event already past by publish day (03: 9% of matches and results, 0% of yearly days)"
+        analyst = "hard rule scheduled_past (rising_by_type scheduled or yearly)"
+        plain = (f"No. The date will be past when we publish; {in_10(p)} dated events like this still had a tenth of "
+                 "their peak interest 2 weeks after the day, so we skip the news angle")
+        decision = "SKIP NEWS ANGLE"
+    elif status == "scheduled_ahead":
+        tm_ = tim.get("type_map_prepeak", {}).get(ptype, "SCHED")
+        pre = next((r for r in tim.get("prepeak_by_type", []) if r["type"] == tm_), None)
+        share = pre["pre_share"] if pre else None
+        method = "hard rule: the date is still ahead, so publish 0 to 3 days before it (03 section C step 2)"
+        analyst = f"hard rule scheduled_ahead (prepeak_by_type {tm_})"
+        d_words = date_words(peg_date) if peg_date else "the date"
+        plain = (f"Yes. The date is {d_words}, after we publish. For dated events, "
+                 + (f"{in_10(share)} of the extra interest comes before the day" if share is not None else "interest builds before the day")
+                 + f", so we publish 0 to 3 days before {d_words}")
+        decision = "GO NEWS"
+        if peg_date and (peg_date - pub).days > 3:
+            notes.append(f"publish_by is {(peg_date - pub).days} days before the date; 03 says 0 to 3 days before is best")
+    elif status == "rising":
+        row = tim["rising_by_type"].get(ptype) or tim["rising_by_type"]["other"]
+        p = row["p_still_10pct_at_7d" if horizon == 7 else "p_still_10pct_at_14d"]
+        method = f"table of past rising '{ptype}' trends ({row['n']} of them, 03)"
+        analyst = f"rising_by_type {ptype}, n {row['n']}, column +{horizon} days"
+        if row["n"] < 30:
+            notes.append(f"based on only {row['n']} past trends, so it is thin")
+        plain = _kept(p, None, horizon, f"{ptype} trends that were still rising")
+    else:  # past_peak
+        k, c = t["days_since_peak"], t["share_of_peak_today"]
+        kk = _k_table(k)
+        if kk == 0:
+            kk = 1
+        cb = _c_bin(c)
+        row = next((r for r in tim["lookup_spot_day"] if r["k"] == kk and r["c_bin"] == cb), None)
+        if row is None:
+            row = next(r for r in tim["lookup_spot_day"] if r["k"] == kk)
+        p, p25 = row[pkey], row.get(qkey)
+        method = (f"table of past trends: {k} days after the peak, today at {round(c * 100)}% of the peak "
+                  f"({row['n']} past trends like this, 03)")
+        analyst = (f"lookup_spot_day row k {kk}, c {cb}, n {row['n']}, {pkey} {p:.3f}"
+                   + (f", {qkey} {p25:.3f}" if p25 is not None else ""))
+        if row["n"] < 30:
+            notes.append(f"based on only {row['n']} past trends, so it is thin")
+        if k == 1:
+            notes.append("only 1 day after the peak: day 1 separates trends poorly, so check again tomorrow (03)")
+        if k > 7:
+            notes.append(f"{k} days after the peak is outside our tables (they stop at day 7), so we read the day-7 row "
+                         "and treat the chance as rough")
+            card_tail = f" Rough: day {k} after the peak is outside our tables."
+        plain = _kept(p, p25, horizon)
+    floor_capped = False
+    held = False
+    if decision is None:
+        if p >= RULES["timing_go_news"]:
+            decision = "GO NEWS"
+        elif p >= RULES["timing_hook_only"]:
+            decision = "HOOK ONLY"
+        else:
+            decision = "SKIP NEWS ANGLE"
+        if decision == "GO NEWS" and floor_ok is not True:
+            decision = "HOOK ONLY"
+            floor_capped = True
+            notes.append("the trend's size is " + ("under the floor" if floor_ok is False else "not measured")
+                         + " (Trends 2,000+ or Wikipedia 5,000+ a day), so at most HOOK ONLY")
+        if curve_based and not measured and decision != "HOOK ONLY":
+            held = True
+            notes.append(f"the curve is estimated from news counts, not measured, so a {decision} call is held at "
+                         "HOOK ONLY (rough)")
+            decision = "HOOK ONLY"
+        lead = {"GO NEWS": "Yes. ", "HOOK ONLY": "Partly. ", "SKIP NEWS ANGLE": "No. "}[decision]
+        body = plain[0].upper() + plain[1:]
+        if floor_capped:
+            plain = (lead + body.split(", and ")[0] + ", but " + _size_words(t, floor, floor_ok)
+                     + ", so we use the news only as the hook")
+        elif held:
+            plain = lead + body + ". Rough: from news counts, not a measured curve, so we use the news only as the hook"
+        else:
+            tail = {"GO NEWS": "", "HOOK ONLY": ", so we use the news only as the hook",
+                    "SKIP NEWS ANGLE": ", so we skip the news angle"}[decision]
+            plain = lead + body + tail
+    elif curve_based and not measured:
+        notes.append("the curve is estimated from news counts, not measured (rough)")
+    plain = plain.rstrip(".") + "." + card_tail
+    cross = {}
+    if t.get("status") == "past_peak" and _is_number(t.get("days_since_peak")) and t["days_since_peak"] <= 3:
+        d2 = t.get("day2_share")
+        if d2 is None and t.get("days_since_peak") == 2:
+            d2 = t.get("share_of_peak_today")
+        if d2 is not None:
+            r = next((r for r in tim.get("early_signal_d2", []) if r["d2_bin"] == _d2_bin(d2)), None)
+            if r:
+                cross["day2_table"] = {"day2_share": d2, "bin": r["d2_bin"], "p14_after_peak": r["share_r14_ge10"],
+                                       "n": r["n"],
+                                       "note": "03: on later months the day-2 share put a lasting trend above a fading one about 84 times in 100"}
+    pts = points_rule(t, weights)
+    if pts:
+        cross["points_rule"] = pts
+    rough = curve_based and not measured
+    return {"decision": decision, "p_publish": p, "p_quarter": p25, "horizon_days": horizon, "days_to_publish": L,
+            "method": method, "analyst": analyst, "plain": plain, "notes": notes, "floor_ok": floor_ok,
+            "floor_capped": floor_capped, "held_by_rough_curve": held, "rough": rough, "cross_checks": cross,
+            "label": "EVIDENCE (03 tables)" + ("; inputs estimated from news counts, so JUDGMENT (rough)" if rough else "")}
+
+

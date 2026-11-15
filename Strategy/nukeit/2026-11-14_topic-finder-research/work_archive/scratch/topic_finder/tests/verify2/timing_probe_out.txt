@@ -1,0 +1,26 @@
+big past_peak before peg: decision=HOOK ONLY p=None too_small=False before_peg=True
+   plain: Partly. Our curve ends before this news, so it cannot show the new interest yet; the news is just our hook, and we check again in 2 days.
+   label: JUDGMENT (the curve ends before the news, so no table chance is used)
+big past_peak at peg: decision=HOOK ONLY p=None too_small=False before_peg=False
+   plain: Partly. About 6 in 10 trends like this still had a tenth of their peak interest 2 weeks later, and about 2 in 10 still had a quarter, so we use the news only as the hook.
+   label: EVIDENCE (03 tables)
+tata-like: decision=HOOK ONLY p=None too_small=True before_peg=True
+   plain: Partly. Too small to read as a trend (Wikipedia visits only about 2x usual), so it is timeless; the news is just our hook.
+   label: JUDGMENT (the curve is too small for the 03 tables, so no table chance is used)
+big near-normal: decision=HOOK ONLY p=None too_small=True before_peg=False
+   plain: Partly. Too small to read as a trend (Wikipedia visits only about 2x usual), so it is timeless; the news is just our hook.
+   label: JUDGMENT (the curve is too small for the 03 tables, so no table chance is used)
+scheduled small: decision=GO NEWS p=None too_small=False before_peg=False
+   plain: Yes. The date is 30 Nov, after we publish. For dated events, about 2 in 10 of the extra interest comes before the day, so we publish 0 to 3 days before 30 Nov.
+   label: EVIDENCE (03 tables)
+scheduled past small: decision=SKIP NEWS ANGLE p=None too_small=False before_peg=False
+   plain: No. The date will be past when we publish; about 1 in 10 dated events like this still had a tenth of their peak interest 2 weeks after the day, so we skip the news angle.
+   label: EVIDENCE (03 tables)
+no numbers: decision=HOOK ONLY p=None too_small=False before_peg=False
+   plain: Partly. About 5 in 10 business trends that were still rising still had a tenth of their peak interest 2 weeks later, so we use the news only as the hook.
+   label: EVIDENCE (03 tables)
+pob missing: decision=HOOK ONLY p=None too_small=False before_peg=False
+   plain: Partly. About 5 in 10 business trends that were still rising still had a tenth of their peak interest 2 weeks later, so we use the news only as the hook.
+   label: EVIDENCE (03 tables)
+sat rel3/yr5: HOT
+sat rel3/yr3: OPEN GAP

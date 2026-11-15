@@ -1,0 +1,1122 @@
+{
+ "schema": "nukeit-topic-finder/candidates v1",
+ "run_date": "2026-11-14",
+ "job": "A",
+ "mode": "CODE_LIVE",
+ "lead_days": 14,
+ "example": true,
+ "routes_checked": {
+  "R1": {
+   "ideas": 6,
+   "note": ""
+  },
+  "R2": {
+   "ideas": 7,
+   "note": ""
+  },
+  "R3": {
+   "ideas": 4,
+   "note": ""
+  }
+ },
+ "listening": {
+  "youtube_comments": "from the 14 Nov 2026 listening study (39 videos)",
+  "reddit": "from the same study (12 feeds)",
+  "instagram": "skipped (Apify is paid; not asked in this example)",
+  "trends_news": "Google Trends and Google News, 14 Nov 2026"
+ },
+ "next_peg": {
+  "date": "2026-12-16",
+  "name": "IPL 2027 mini-auction, Goa",
+  "source_ids": [
+   "S9"
+  ]
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Tamil news search for gold (தங்கம்), last 7 days: gold fell below ₹13,000 a gram on 12 to 13 Nov",
+   "publisher": "Google News RSS",
+   "date": "2026-11-14",
+   "url": "https://news.google.com/rss/search?q=%E0%AE%A4%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%AE%E0%AF%8D+when:7d&hl=ta&gl=IN&ceid=IN:ta"
+  },
+  {
+   "id": "S2",
+   "title": "Listening study: 4,008 viewer comments on 39 Tamil YouTube videos, plus Reddit and Google News; the 25 themes Tamil viewers want explained",
+   "publisher": "NukeIt topic finder research (report 04)",
+   "date": "2026-11-14",
+   "file": "topic_finder research, 04_listening.md"
+  },
+  {
+   "id": "S3",
+   "title": "Biznez Stories, '1 பவுன் வித்தா, ஓனருக்கு உண்மையான லாபம் எவ்வளவு?': 22 lakh views, 11.5x the median of the channel's 20 nearest uploads (counted 11 Nov 2026)",
+   "publisher": "YouTube",
+   "date": "2026-11-11",
+   "url": "https://www.youtube.com/watch?v=GuZs2XY1omo"
+  },
+  {
+   "id": "S4",
+   "title": "ET Tamil, Airtel's new calls-only recharge plans: 18,000 views, 2.8x the channel's usual (counted 11 Nov 2026)",
+   "publisher": "YouTube",
+   "date": "2026-11-11",
+   "url": "https://www.youtube.com/watch?v=HY3pgYPPluA"
+  },
+  {
+   "id": "S5",
+   "title": "Boss Wallah (Tamil), 'Amazon Flipkart Sale, Don't Buy Before Watching! 10 Shopping Mistakes': 2.45 lakh views, 7.2x the channel's usual (counted 11 Nov 2026)",
+   "publisher": "YouTube",
+   "date": "2026-11-11",
+   "url": "https://www.youtube.com/watch?v=aw2BxNGZvRQ"
+  },
+  {
+   "id": "S6",
+   "title": "Madan Gowri, 'Real or Fake? Amazon Flipkart Great Online Sale': 15 lakh views, 2.4x the channel's usual (counted 11 Nov 2026)",
+   "publisher": "YouTube",
+   "date": "2026-11-11",
+   "url": "https://www.youtube.com/watch?v=ekTKWgilPw4"
+  },
+  {
+   "id": "S7",
+   "title": "Madurai Veeran Money Coach, 'JIO IPO, apply seyyalaama?': 2.6 lakh views, 2.6x the channel's usual (counted 11 Nov 2026)",
+   "publisher": "YouTube",
+   "date": "2026-11-11",
+   "url": "https://www.youtube.com/watch?v=_m-p85J8Eu4"
+  },
+  {
+   "id": "S8",
+   "title": "YouTube search 'gold jewellery wastage tamil': 22 Tamil long videos (median 14,526 views); this year 23 (median 30,038; 3 over 1 lakh)",
+   "publisher": "youtube_supply.py",
+   "date": "2026-11-14",
+   "url": "https://www.youtube.com/results?search_query=gold+jewellery+wastage+tamil"
+  },
+  {
+   "id": "S9",
+   "title": "IPL 2027 mini-auction date and venue: Goa, 16 Dec 2026 (citing Cricinfo)",
+   "publisher": "Outlook India",
+   "date": "2026-10-26",
+   "url": "https://www.outlookindia.com/sports/cricket/ipl-2027-mini-auction-date-venue-announced-goa-retention-deadline-report"
+  },
+  {
+   "id": "S10",
+   "title": "Google Trends daily trending searches, Tamil Nadu",
+   "publisher": "Google Trends RSS",
+   "date": "2026-11-14",
+   "url": "https://trends.google.com/trending/rss?geo=IN-TN"
+  },
+  {
+   "id": "S11",
+   "title": "Hallmarking rules for gold jewellery (primary source for the parts of a jewellery bill), to read during research",
+   "publisher": "Bureau of Indian Standards",
+   "date": "2026-11-14",
+   "url": "https://www.bis.gov.in"
+  },
+  {
+   "id": "S12",
+   "title": "Company filings: quarterly results of listed companies (Bharti Airtel's revenue per user, Sun TV Network), to read during research",
+   "publisher": "BSE India",
+   "date": "2026-11-14",
+   "url": "https://www.bseindia.com"
+  },
+  {
+   "id": "S13",
+   "title": "Scheduled pegs, 14 Nov 2026 to 14 Feb 2027: Black Friday on 27 Nov 2026 by calendar maths; Indian e-commerce joining is estimated",
+   "publisher": "NukeIt topic finder research (report 03)",
+   "date": "2026-11-14",
+   "file": "topic_finder research, 03_trend_timing.md"
+  },
+  {
+   "id": "S14",
+   "title": "GST rates on gold and on making charges (primary source), to read during research",
+   "publisher": "CBIC GST portal",
+   "date": "2026-11-14",
+   "url": "https://cbic-gst.gov.in"
+  },
+  {
+   "id": "S15",
+   "title": "Offer documents filed for public issues (a draft prospectus is the primary source for any IPO numbers)",
+   "publisher": "SEBI",
+   "date": "2026-11-14",
+   "url": "https://www.sebi.gov.in"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "T1",
+   "title": "Gold Fell ₹5,000. So Why Didn't Your Jewellery Bill Fall? | In Tamil",
+   "angle": "When gold falls, the jewellery bill barely moves: wastage, making charge and GST on top keep the shop's cut safe.",
+   "route": "R1",
+   "wallet_stake": true,
+   "pillar": "P3",
+   "vein": "money_systems",
+   "format": "long",
+   "timing": {
+    "kind": "NOW",
+    "peg": "Gold fell by more than ₹5,000 in 5 days (12 to 14 Nov 2026)",
+    "peg_date": "2026-11-12",
+    "publish_by": "2026-11-28",
+    "peg_type": "business",
+    "status": "past_peak",
+    "days_since_peak": 3,
+    "share_of_peak_today": 0.6,
+    "day2_share": 0.62,
+    "rise_days": 2,
+    "peak_over_baseline": 3.0,
+    "trends_traffic": 5000,
+    "measured": true,
+    "signal": "example values (made up, as if read from a Wikipedia curve)",
+    "source_ids": [
+     "S1",
+     "S10"
+    ]
+   },
+   "drivers": {
+    "D1": {
+     "score": 3,
+     "why": "Everyone asks: gold fell, so why did my bill not fall?"
+    },
+    "D2": {
+     "score": 3,
+     "why": "Almost every Tamil family buys gold for weddings"
+    },
+    "D3": {
+     "score": 3,
+     "why": "Wastage and making charges are money people pay without seeing it"
+    },
+    "D4": {
+     "score": 3,
+     "why": "Jeweller, refiner, hallmark centre, GST, gold loan banks and you"
+    },
+    "D5": {
+     "score": 3,
+     "why": "Gold in wedding season is a mass passion"
+    },
+    "D6": {
+     "score": 2,
+     "why": "The flip: a price fall does not mean a cheaper bill"
+    },
+    "D7": {
+     "score": 2,
+     "why": "Fairness anger: who keeps the difference?"
+    },
+    "D8": {
+     "score": 2,
+     "why": "A one-line fact people can forward"
+    },
+    "D9": {
+     "score": 0,
+     "why": "No pride angle"
+    },
+    "D10": {
+     "score": 1,
+     "why": "Shops and families, no single hero"
+    },
+    "D11": {
+     "score": 2,
+     "why": "One clear action: read the bill line by line"
+    },
+    "D12": {
+     "score": 2,
+     "why": "Gold stays in the news through the wedding season"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 1,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0
+   },
+   "fit": {
+    "five_questions": {
+     "buy_use_love_fear": {
+      "yes": true,
+      "why": "Gold: every Tamil family buys it"
+     },
+     "who_profits_3_players": {
+      "yes": true,
+      "why": "Jeweller, refiner, GST, hallmark centre, gold loan bank"
+     },
+     "rupee_or_data_shock": {
+      "yes": true,
+      "why": "₹5,000 fall, bill barely moved"
+     },
+     "provable": {
+      "yes": true,
+      "why": "Bill parts are set by BIS and GST rules"
+     },
+     "new_angle": {
+      "yes": true,
+      "why": "Not 'buy now or not': who keeps the wastage"
+     }
+    },
+    "foreign_or_unknown": false,
+    "pure_tech": false,
+    "repeat_of": "our Gold long video (made 4 days after a price news, it missed)",
+    "new_angle_on_repeat": "the bill system, not the price news",
+    "why": "A money system behind something Tamils buy for every wedding"
+   },
+   "safety": {
+    "political_side": false,
+    "stock_tips": false,
+    "fan_war": false,
+    "defamation_risk": false,
+    "faith_or_tragedy_risk": false,
+    "why": "No forecast: we explain the bill, never where the price goes next"
+   },
+   "data": {
+    "core_numbers_checkable": true,
+    "primary_source_ids": [
+     "S11",
+     "S14"
+    ],
+    "why": "Bill parts come from BIS hallmark rules and GST rates"
+   },
+   "saturation": {
+    "verdict": "HOT",
+    "method": "youtube_supply",
+    "angle_fresh": true,
+    "angle_clearly_new": false,
+    "numbers": {
+     "relevance": {
+      "n_tamil": 22,
+      "median_views_tamil": 14526,
+      "max_views_tamil": 447771,
+      "n_tamil_100k": 3
+     },
+     "this_year": {
+      "n_tamil": 23,
+      "median_views_tamil": 30038,
+      "max_views_tamil": 2440693,
+      "n_tamil_100k": 3
+     }
+    },
+    "angle_overlap_max": 0.36,
+    "why": "Fresh Tamil gold videos still pull 1 lakh plus; they ask how much the shop earns, we ask why your bill did not fall [S8]",
+    "source_ids": [
+     "S8"
+    ]
+   },
+   "demand": {
+    "level": 3,
+    "evidence": [
+     {
+      "kind": "audience_theme",
+      "text": "Gold and the jewellery bill is the top theme: 205 comments with 2,272 likes across 9 of 10 channel groups",
+      "source_ids": [
+       "S2"
+      ]
+     },
+     {
+      "kind": "fresh_comments",
+      "text": "On Biznez, about 12 viewer questions on wastage %, hallmark charge and GST on wastage",
+      "source_ids": [
+       "S2"
+      ]
+     },
+     {
+      "kind": "news_volume",
+      "text": "100 Tamil news items on gold in the last 7 days",
+      "source_ids": [
+       "S1"
+      ]
+     }
+    ],
+    "outlier": {
+     "multiple": 11.5,
+     "title": "1 பவுன் வித்தா, ஓனருக்கு உண்மையான லாபம் எவ்வளவு?",
+     "channel": "Biznez Stories",
+     "date": "2026-10-21",
+     "source_ids": [
+      "S3"
+     ]
+    },
+    "why": "Viewers ask about the bill itself, and a jewellery-profit video made 11.5x its channel's usual"
+   },
+   "value": {
+    "viewer_gets": "Next time they buy gold, they can read the bill and ask for the wastage in rupees",
+    "values": [
+     "V1",
+     "V2",
+     "V3",
+     "V11"
+    ],
+    "curiosity_point": "Gold fell ₹5,000. Then why is your bill almost the same?",
+    "why_it_works": [
+     "Gold is the top thing Tamil viewers ask us to explain [S2]",
+     "A shop-profit video on gold made 11.5x its channel's usual [S3]",
+     "Wedding season keeps gold in the news"
+    ],
+    "who_profits": "The jeweller's wastage and making charge, plus GST on both, sit on top of the gold price",
+    "careful": "We never say where gold goes next, and we check wastage numbers against real bills."
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 3,
+     "system_size": 3,
+     "stake_moments": 3,
+     "twist": 2,
+     "characters": 1,
+     "data_density": 3,
+     "personal_payoff": 3
+    },
+    "script_scope": "Story of one bill, line by line; 8 or more checkable numbers; our flip is the bill, not the price; 5 turns."
+   },
+   "source_ids": [
+    "S1",
+    "S2",
+    "S3",
+    "S8",
+    "S11",
+    "S14"
+   ]
+  },
+  {
+   "id": "T2",
+   "title": "The Truth About Your Recharge Price Nobody Explains | In Tamil",
+   "angle": "Cheap data was not a gift. It was step one of a plan: free first, pay later.",
+   "route": "R2",
+   "wallet_stake": true,
+   "pillar": "P1",
+   "vein": "other",
+   "format": "long",
+   "timing": {
+    "kind": "TIMELESS",
+    "daily_trigger": "Every family recharges every month, and every tariff story brings it back"
+   },
+   "drivers": {
+    "D1": {
+     "score": 3,
+     "why": "Why does my recharge keep going up after it was almost free?"
+    },
+    "D2": {
+     "score": 3,
+     "why": "Every phone user pays it every month"
+    },
+    "D3": {
+     "score": 2,
+     "why": "A known monthly cost that keeps rising"
+    },
+    "D4": {
+     "score": 3,
+     "why": "Telecom companies, investors, the regulator and you"
+    },
+    "D5": {
+     "score": 2,
+     "why": "A daily object, not a passion"
+    },
+    "D6": {
+     "score": 2,
+     "why": "The flip: free was the first step of the price rise"
+    },
+    "D7": {
+     "score": 2,
+     "why": "Mild anger at being trained to pay"
+    },
+    "D8": {
+     "score": 2,
+     "why": "A retellable line: free first, pay later"
+    },
+    "D9": {
+     "score": 0,
+     "why": "No pride angle"
+    },
+    "D10": {
+     "score": 2,
+     "why": "Rival companies and a price war"
+    },
+    "D11": {
+     "score": 1,
+     "why": "Mostly understanding, a little action"
+    },
+    "D12": {
+     "score": 2,
+     "why": "Stays true as long as tariffs rise"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 0,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0
+   },
+   "fit": {
+    "five_questions": {
+     "buy_use_love_fear": {
+      "yes": true,
+      "why": "Every Tamil phone user recharges"
+     },
+     "who_profits_3_players": {
+      "yes": true,
+      "why": "Operators, investors, regulator, users"
+     },
+     "rupee_or_data_shock": {
+      "yes": true,
+      "why": "The monthly bill rose after the free years"
+     },
+     "provable": {
+      "yes": true,
+      "why": "Company filings give the revenue per user"
+     },
+     "new_angle": {
+      "yes": true,
+      "why": "A system story, not 'best plan to buy'"
+     }
+    },
+    "foreign_or_unknown": false,
+    "pure_tech": false,
+    "repeat_of": null,
+    "why": "A business model behind a bill every family pays"
+   },
+   "safety": {
+    "political_side": false,
+    "stock_tips": false,
+    "fan_war": false,
+    "defamation_risk": false,
+    "faith_or_tragedy_risk": false,
+    "why": "No company is accused; we explain a pricing pattern with company numbers"
+   },
+   "data": {
+    "core_numbers_checkable": true,
+    "primary_source_ids": [
+     "S12"
+    ],
+    "why": "Revenue per user is in the companies' quarterly filings"
+   },
+   "saturation": {
+    "verdict": "CROWDED",
+    "method": "web_search_rough",
+    "angle_fresh": true,
+    "angle_clearly_new": false,
+    "why": "Many Tamil videos list recharge plans; few explain the free-first, pay-later system (rough, from web search)",
+    "source_ids": [
+     "S4"
+    ]
+   },
+   "demand": {
+    "level": 3,
+    "evidence": [
+     {
+      "kind": "audience_theme",
+      "text": "'Free first, pay later' is theme 6 of 25 in our listening study",
+      "source_ids": [
+       "S2"
+      ]
+     },
+     {
+      "kind": "fresh_comments",
+      "text": "A viewer comment on the Jio playbook got 177 likes",
+      "source_ids": [
+       "S2"
+      ]
+     }
+    ],
+    "outlier": {
+     "multiple": 2.8,
+     "title": "Airtel's new calls-only recharge plans",
+     "channel": "ET Tamil",
+     "date": "2026-10-21",
+     "source_ids": [
+      "S4"
+     ]
+    },
+    "why": "Viewers bring up the playbook themselves, and recharge videos beat their channel's usual"
+   },
+   "value": {
+    "viewer_gets": "They see the plan behind their monthly bill and spot it in the next app that starts free",
+    "values": [
+     "V1",
+     "V2",
+     "V5",
+     "V7"
+    ],
+    "curiosity_point": "Data was almost free 10 years ago. Who planned the price you pay today?",
+    "why_it_works": [
+     "Viewers already talk about this playbook in comments [S2]",
+     "A recharge video made 2.8x its channel's usual [S4]",
+     "Every viewer pays this bill every month"
+    ],
+    "who_profits": "Telecom companies after the price war, and their investors",
+    "careful": "We show company numbers and never say any company cheated."
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 3,
+     "system_size": 2,
+     "stake_moments": 2,
+     "twist": 3,
+     "characters": 2,
+     "data_density": 3,
+     "personal_payoff": 2
+    },
+    "script_scope": "Price war story with named rivals; revenue per user over 10 years; our flip; 4 to 5 turns."
+   },
+   "source_ids": [
+    "S2",
+    "S4",
+    "S12"
+   ]
+  },
+  {
+   "id": "T3",
+   "title": "Black Friday Is NOT a Sale. It's a Plan.",
+   "angle": "The 'sale price' is set months before the sale day, and Indian apps now copy the same calendar.",
+   "route": "R3",
+   "wallet_stake": true,
+   "pillar": "P2",
+   "vein": "fmcg_food_retail",
+   "format": "short",
+   "timing": {
+    "kind": "NOW",
+    "peg": "Black Friday, 27 Nov 2026, and Indian app sales around it",
+    "peg_date": "2026-11-27",
+    "publish_by": "2026-11-25",
+    "peg_type": "scheduled",
+    "status": "scheduled_ahead",
+    "measured": false,
+    "signal": "calendar date",
+    "source_ids": [
+     "S13"
+    ]
+   },
+   "drivers": {
+    "D1": {
+     "score": 2,
+     "why": "Is the sale price real?"
+    },
+    "D2": {
+     "score": 2,
+     "why": "Most young viewers shop on apps"
+    },
+    "D3": {
+     "score": 2,
+     "why": "Their own cart money"
+    },
+    "D4": {
+     "score": 1,
+     "why": "One trick: the planned price"
+    },
+    "D5": {
+     "score": 2,
+     "why": "Known sale season"
+    },
+    "D6": {
+     "score": 2,
+     "why": "The flip: the sale is planned"
+    },
+    "D7": {
+     "score": 1,
+     "why": "Mild surprise"
+    },
+    "D8": {
+     "score": 2,
+     "why": "Easy to forward"
+    },
+    "D9": {
+     "score": 0,
+     "why": "No pride"
+    },
+    "D10": {
+     "score": 0,
+     "why": "No people"
+    },
+    "D11": {
+     "score": 2,
+     "why": "Check the price history"
+    },
+    "D12": {
+     "score": 3,
+     "why": "Sale season peaks on the date"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 1,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 1,
+    "unclear": 0
+   },
+   "fit": {
+    "five_questions": {
+     "buy_use_love_fear": {
+      "yes": true,
+      "why": "App sales: young Tamils buy here"
+     },
+     "who_profits_3_players": {
+      "yes": true,
+      "why": "Retailers, brands, apps, you"
+     },
+     "rupee_or_data_shock": {
+      "yes": true,
+      "why": "A 'discount' that is not one"
+     },
+     "provable": {
+      "yes": true,
+      "why": "Price history pages show it"
+     },
+     "new_angle": {
+      "yes": true,
+      "why": "A world habit copied in India"
+     }
+    },
+    "foreign_or_unknown": true,
+    "pure_tech": false,
+    "repeat_of": null,
+    "why": "Buyer psychology on a sale our viewers shop in"
+   },
+   "safety": {
+    "political_side": false,
+    "stock_tips": false,
+    "fan_war": false,
+    "defamation_risk": false,
+    "faith_or_tragedy_risk": false,
+    "why": "No brand is named as cheating"
+   },
+   "data": {
+    "core_numbers_checkable": true,
+    "primary_source_ids": [
+     "S13"
+    ],
+    "why": "The date is fixed; prices can be checked on the day"
+   },
+   "saturation": {
+    "verdict": "CROWDED",
+    "method": "web_search_rough",
+    "angle_fresh": false,
+    "angle_clearly_new": false,
+    "why": "Boss Wallah and Madan Gowri already did 'real or fake sale' and pulled big views [S5] [S6]",
+    "source_ids": [
+     "S5",
+     "S6"
+    ]
+   },
+   "demand": {
+    "level": 2,
+    "evidence": [
+     {
+      "kind": "audience_theme",
+      "text": "Supermarket and sale psychology is theme 15 of 25",
+      "source_ids": [
+       "S2"
+      ]
+     }
+    ],
+    "outlier": {
+     "multiple": 7.2,
+     "title": "Amazon Flipkart Sale, Don't Buy Before Watching! 10 Shopping Mistakes",
+     "channel": "Boss Wallah (Tamil)",
+     "date": "2026-10-11",
+     "source_ids": [
+      "S5"
+     ]
+    },
+    "why": "Sale videos beat their channel's usual"
+   },
+   "value": {
+    "viewer_gets": "They check the price history before they tap buy",
+    "values": [
+     "V2",
+     "V5",
+     "V11"
+    ],
+    "curiosity_point": "Why does the 'sale price' look the same every year?",
+    "why_it_works": [
+     "Sale videos made 7.2x their channel's usual [S5]",
+     "The date is fixed, so we can plan the publish day"
+    ],
+    "who_profits": "Apps and brands that move old stock at planned prices",
+    "careful": "Our angle overlaps two big Tamil videos, so we need a new question first."
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 1,
+     "system_size": 1,
+     "stake_moments": 1,
+     "twist": 1,
+     "characters": 0,
+     "data_density": 2,
+     "personal_payoff": 2
+    },
+    "script_scope": "One trick, one example; fits in 60 seconds."
+   },
+   "source_ids": [
+    "S5",
+    "S6",
+    "S13"
+   ]
+  },
+  {
+   "id": "T4",
+   "title": "Jio IPO: Should You Apply? | In Tamil",
+   "angle": "Should our viewers apply for the Jio IPO?",
+   "route": "R2",
+   "wallet_stake": true,
+   "pillar": "P3",
+   "vein": "money_systems",
+   "format": "long",
+   "timing": {
+    "kind": "NOW",
+    "peg": "Reliance Jio IPO talk",
+    "peg_date": "2026-11-09",
+    "publish_by": "2026-11-28",
+    "peg_type": "business",
+    "status": "past_peak",
+    "days_since_peak": 5,
+    "share_of_peak_today": 0.3,
+    "measured": false,
+    "signal": "example values (not measured)",
+    "source_ids": [
+     "S7"
+    ]
+   },
+   "drivers": {
+    "D1": {
+     "score": 2,
+     "why": "Should I apply?"
+    },
+    "D2": {
+     "score": 2,
+     "why": "Many young investors"
+    },
+    "D3": {
+     "score": 3,
+     "why": "Their own money"
+    },
+    "D4": {
+     "score": 2,
+     "why": "Company, bankers, investors"
+    },
+    "D5": {
+     "score": 2,
+     "why": "Jio is a daily brand"
+    },
+    "D6": {
+     "score": 1,
+     "why": "No real flip"
+    },
+    "D7": {
+     "score": 2,
+     "why": "Excitement"
+    },
+    "D8": {
+     "score": 1,
+     "why": "Not very retellable"
+    },
+    "D9": {
+     "score": 1,
+     "why": "Indian company"
+    },
+    "D10": {
+     "score": 1,
+     "why": "Faceless"
+    },
+    "D11": {
+     "score": 3,
+     "why": "A money decision soon"
+    },
+    "D12": {
+     "score": 1,
+     "why": "Fades after listing"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 1,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0
+   },
+   "fit": {
+    "five_questions": {
+     "buy_use_love_fear": {
+      "yes": true,
+      "why": "Jio is a daily brand"
+     },
+     "who_profits_3_players": {
+      "yes": true,
+      "why": "Company, bankers, anchor investors, you"
+     },
+     "rupee_or_data_shock": {
+      "yes": true,
+      "why": "IPO size"
+     },
+     "provable": {
+      "yes": true,
+      "why": "The draft prospectus"
+     },
+     "new_angle": {
+      "yes": true,
+      "why": "Not done on our channel"
+     }
+    },
+    "foreign_or_unknown": false,
+    "pure_tech": false,
+    "repeat_of": null,
+    "why": "A money story about a brand our viewers use"
+   },
+   "safety": {
+    "political_side": false,
+    "stock_tips": true,
+    "fan_war": false,
+    "defamation_risk": false,
+    "faith_or_tragedy_risk": false,
+    "why": "'Should you apply?' is a stock tip, which 02 and our viewers punish"
+   },
+   "data": {
+    "core_numbers_checkable": true,
+    "primary_source_ids": [
+     "S15"
+    ],
+    "why": "The draft prospectus is filed with SEBI"
+   },
+   "saturation": {
+    "verdict": "NOT CHECKED",
+    "method": "not_checked",
+    "angle_fresh": false,
+    "angle_clearly_new": false,
+    "why": "not checked, because the safety gate already drops it",
+    "source_ids": []
+   },
+   "demand": {
+    "level": 2,
+    "evidence": [
+     {
+      "kind": "audience_theme",
+      "text": "First-time investing is theme 19 of 25",
+      "source_ids": [
+       "S2"
+      ]
+     }
+    ],
+    "outlier": {
+     "multiple": 2.6,
+     "title": "JIO IPO, apply seyyalaama?",
+     "channel": "Madurai Veeran Money Coach",
+     "date": "2026-10-21",
+     "source_ids": [
+      "S7"
+     ]
+    },
+    "why": "IPO videos beat their channel's usual"
+   },
+   "value": {
+    "viewer_gets": "A yes or no on applying",
+    "values": [
+     "V4",
+     "V11"
+    ],
+    "curiosity_point": "Should you apply for the Jio IPO?",
+    "why_it_works": [
+     "IPO videos beat their channel's usual [S7]"
+    ],
+    "who_profits": "The company and its bankers",
+    "careful": "This is a stock tip; we do not make these."
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 2,
+     "system_size": 2,
+     "stake_moments": 2,
+     "twist": 1,
+     "characters": 1,
+     "data_density": 3,
+     "personal_payoff": 2
+    },
+    "script_scope": "Numbers from the prospectus; no story."
+   },
+   "source_ids": [
+    "S7",
+    "S15"
+   ]
+  },
+  {
+   "id": "T5",
+   "title": "Who Really Profits From a Star Wedding? | In Tamil",
+   "angle": "Use the wedding news to show the Sun group's money map.",
+   "route": "R1",
+   "wallet_stake": true,
+   "pillar": "P1",
+   "vein": "cinema_celebrity",
+   "format": "long",
+   "timing": {
+    "kind": "NOW",
+    "peg": "Anirudh and Kavya Maran wedding cost stories (News18 Tamil, 14 Nov 2026)",
+    "peg_date": "2026-11-12",
+    "publish_by": "2026-11-28",
+    "peg_type": "person",
+    "status": "past_peak",
+    "days_since_peak": 2,
+    "share_of_peak_today": 0.1,
+    "measured": true,
+    "signal": "example values (made up, as if read from a Wikipedia curve)",
+    "source_ids": [
+     "S2"
+    ]
+   },
+   "drivers": {
+    "D1": {
+     "score": 2,
+     "why": "Who pays for a star wedding?"
+    },
+    "D2": {
+     "score": 2,
+     "why": "Most adults watch Sun TV"
+    },
+    "D3": {
+     "score": 0,
+     "why": "Not the viewer's money"
+    },
+    "D4": {
+     "score": 2,
+     "why": "Sun TV, SRH, Sun Pictures, music labels"
+    },
+    "D5": {
+     "score": 3,
+     "why": "Cinema and cricket stars"
+    },
+    "D6": {
+     "score": 1,
+     "why": "Mild surprise"
+    },
+    "D7": {
+     "score": 1,
+     "why": "Mild"
+    },
+    "D8": {
+     "score": 2,
+     "why": "Gossip people forward"
+    },
+    "D9": {
+     "score": 1,
+     "why": "Tamil stars"
+    },
+    "D10": {
+     "score": 2,
+     "why": "Named people"
+    },
+    "D11": {
+     "score": 0,
+     "why": "No action"
+    },
+    "D12": {
+     "score": 0,
+     "why": "A one-week celebrity spike"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 1,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0
+   },
+   "fit": {
+    "five_questions": {
+     "buy_use_love_fear": {
+      "yes": true,
+      "why": "Sun TV is in most homes"
+     },
+     "who_profits_3_players": {
+      "yes": true,
+      "why": "Sun TV, SRH, Sun Pictures, labels"
+     },
+     "rupee_or_data_shock": {
+      "yes": true,
+      "why": "Wedding cost headlines"
+     },
+     "provable": {
+      "yes": true,
+      "why": "Sun TV Network files its results"
+     },
+     "new_angle": {
+      "yes": true,
+      "why": "Sun TV through the wedding is a fresh hook"
+     }
+    },
+    "foreign_or_unknown": false,
+    "pure_tech": false,
+    "repeat_of": null,
+    "why": "A Tamil media business behind a celebrity story"
+   },
+   "safety": {
+    "political_side": false,
+    "stock_tips": false,
+    "fan_war": false,
+    "defamation_risk": false,
+    "faith_or_tragedy_risk": false,
+    "why": "We stay with filed company numbers, never the couple's private spending"
+   },
+   "data": {
+    "core_numbers_checkable": true,
+    "primary_source_ids": [
+     "S12"
+    ],
+    "why": "Sun TV Network is a listed company"
+   },
+   "saturation": {
+    "verdict": "CROWDED",
+    "method": "web_search_rough",
+    "angle_fresh": false,
+    "angle_clearly_new": false,
+    "why": "Many Tamil channels already covered the wedding cost (rough, from web search)",
+    "source_ids": [
+     "S2"
+    ]
+   },
+   "demand": {
+    "level": 1,
+    "evidence": [
+     {
+      "kind": "fresh_comments",
+      "text": "'SRH Kalaignar family' got 72 likes on our Painting Short",
+      "source_ids": [
+       "S2"
+      ]
+     }
+    ],
+    "outlier": null,
+    "why": "Some interest in the family's businesses"
+   },
+   "value": {
+    "viewer_gets": "A map of who owns what in Tamil TV and cricket",
+    "values": [
+     "V2",
+     "V5",
+     "V9"
+    ],
+    "curiosity_point": "Who earns when a star gets married?",
+    "why_it_works": [
+     "Viewers already ask about the family's businesses [S2]"
+    ],
+    "who_profits": "The Sun group's TV, film and cricket businesses",
+    "careful": "Celebrity spikes fade in days; never guess private spending."
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 2,
+     "system_size": 2,
+     "stake_moments": 1,
+     "twist": 2,
+     "characters": 3,
+     "data_density": 2,
+     "personal_payoff": 1
+    },
+    "script_scope": "A family business map; enough for 10 minutes only with a bigger system."
+   },
+   "source_ids": [
+    "S2",
+    "S12"
+   ]
+  }
+ ]
+}

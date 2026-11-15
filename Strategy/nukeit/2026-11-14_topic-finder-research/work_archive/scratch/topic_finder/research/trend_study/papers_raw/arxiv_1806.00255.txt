@@ -1,0 +1,884 @@
+
+=== PAGE 1 ===
+Laser wakeﬁeld acceleration driven by few-cycle laser pulses in overdense plasmas
+N. Za¨ım,1,∗F. B¨ohle1, M. Bocoum1, A. Vernier1, S. Haessler1,
+X. Davoine2, L. Videau2, J. Faure1 and R. Lopez-Martens1
+1LOA, ENSTA ParisTech, CNRS, Ecole polytechnique, Universit´e Paris-Saclay, Palaiseau, France
+2CEA, DAM, DIF, F-91297 Arpajon, France
+We measure the emission of energetic electrons from the interaction between ultrashort laser pulses
+and a solid density plasma in the relativistic regime. We detect an electron beam that only appears
+with few-cycle pulses (< 10 fs) and large plasma scale lengths (L > λ0). Numerical simulations,
+in agreement with the experiments, reveal that these electrons are accelerated by a laser wakeﬁeld.
+Plasma waves are indeed resonantly excited by the few-cycle laser pulses in the near-critical-density
+region of the plasma. Electrons are then injected by ionization into the plasma waves and accelerated
+to relativistic energies. This study provides an unprecedented insight into the physics happening in
+the few-cycle regime.
+Since the recent advent of ultrahigh intensity lasers,
+bright particle and radiation sources with femtosecond
+duration have been developed from relativistic laser-
+plasma interactions.
+These new sources are expected
+to ﬁnd applications in various ﬁelds including medicine,
+imaging and ultrafast probing of matter [1, 2].
+Laser
+wakeﬁeld acceleration (LWA) is an eﬃcient process for
+driving relativistic electron beams with few femtosecond
+durations [3] and 100 MeV to multi-GeV energies [4–6].
+In this scheme, the laser pulse ponderomotive force drives
+a high amplitude plasma wave that is able to trap and
+accelerate electrons over very short distances [7]. This
+process usually takes place in mm-scale underdense plas-
+mas but is quite ineﬃcient in overdense plasmas. Indeed,
+for solid-density plasmas, the processes responsible for
+transferring the laser energy to particles and radiation
+are radically diﬀerent. Understanding the pathways and
+mechanisms of energy transfer to the plasma electrons is a
+complex and fundamental question that has implications
+for ion acceleration [8] and high harmonic generation [9].
+It is well known that the plasma density proﬁle at the
+front surface is a key parameter that can dramatically
+transform the nature of the interaction [10]. When the
+plasma scale length is short compared to the laser wave-
+length (L < λ0/10), the physics is now fairly well un-
+derstood.
+At moderate intensity, vacuum heating [11]
+is the dominant mechanism for energy transfer to the
+electrons. At relativistic intensities, the physics becomes
+more complex: the laser ﬁeld triggers a periodic push-pull
+motion of the front surface that follows the sign of the
+laser ﬁeld [12, 13]. This nonlinear periodic motion leads
+to high harmonic generation via the relativistic oscillat-
+ing mirror mechanism [14, 15] and also results in electron
+ejection from the front surface [13, 16, 17]. Ejected elec-
+trons are subsequently injected into the reﬂected laser
+pulse and can gain large amounts of energy directly from
+the reﬂected laser ﬁeld [16]. In this regime, electron emis-
+sion has been reported to be optimal when the gradient
+scale length is on the order of ∼λ0/10, with electron
+energies ranging from 100 keV to multi-MeV, depending
+on the laser intensity [16–20].
+For longer gradient scale lengths, there is no uniﬁed
+description of energy transfer and electron acceleration.
+There is a wide disparity of experimental results and var-
+ious mechanisms have been proposed, including resonant
+absorption [21, 22], J×B heating [23], ponderomotive ac-
+celeration [24], stochastic heating [25, 26], acceleration
+by surface quasistatic ﬁelds [27] or direct laser accelera-
+tion [28]. However, it is still unclear what mechanisms
+actually arise in experiments and the precise experimen-
+tal conditions under which they appear is not known.
+This may be due to the lack of control and measure-
+ment of the density gradients, which makes the interpre-
+tations diﬃcult. In this letter, we show that by precisely
+controlling the density gradient and using few-cycle laser
+pulses with durations as short as 3.5 fs, we clearly identify
+for the ﬁrst time a regime where LWA occurs in a near-
+critical density plasma. We ﬁnd that this regime, which
+results in the emission of a stable low-divergence electron
+beam, only occurs for few-cycle laser pulses, clearly show-
+ing that extremely short pulse durations provide access
+to new acceleration regimes.
+The experiments are performed with the Salle Noire
+laser system at the Laboratoire d’Optique Appliqu´ee
+(LOA). The laser delivers 2.6-mJ pulses at 1-kHz rep-
+etition rate with an extremely high temporal contrast
+>
+1010 [29].
+The 800 nm, 24 fs laser pulses are
+post-compressed in a helium-ﬁlled stretched hollow-core
+ﬁber [30, 31]. The pulse duration can be tuned by chang-
+ing the pressure in the ﬁber, thereby providing near
+Fourier transform limited pulses from 3.5 fs to 24 fs. The
+laser beam is focused down to a 1.75 µm FWHM spot re-
+sulting in peak intensities ranging from 2.3×1018 W/cm2
+(a0 ≃1) for 24 fs pulses to 1.6 × 1019 W/cm2 (a0 ≃2.7)
+for 3.5 fs pulses. Here, a0 is deﬁned as the normalized
+amplitude of the peak laser ﬁeld: a0 = EMAX/E0 with
+E0 = mecω0/e where ω0 is the laser frequency, c is the
+speed of light in vacuum and me and e are the electron
+mass and charge respectively.
+In this experiment, p-polarized pulses impinge on an
+arXiv:1806.00255v1  [physics.plasm-ph]  1 Jun 2018
+
+=== PAGE 2 ===
+2
+optically ﬂat fused silica target with an incidence angle
+θi = 55◦. A spatially overlapped prepulse, created by
+picking oﬀ≈4% of the main pulse through a holey mir-
+ror, is focused to a much larger 13 µm FWHM spot in or-
+der to generate a transversely homogeneous plasma that
+expands into vacuum. The plasma density proﬁle during
+the interaction is controlled by varying the delay, ∆t, be-
+tween the prepulse and the main pulse. The density scale
+length is estimated experimentally using spatial domain
+interferometry and assuming isothermal expansion [32].
+Backward electron emission is measured using a Lanex
+screen, protected by a 13 µm thick Al-foil, which detects
+electrons with energies > 150 keV. The Lanex screen was
+calibrated prior to the experiment using a 3-MeV RF
+accelerator. The absolute charge is estimated from the
+electron energy spectrum obtained from the PIC simula-
+tions described below combined with the known spectral
+response of the Lanex screen. The resulting uncertainty
+is on the order of 50%. The angular electron distribution
+in the backward direction is recorded for −3◦< θ < 75◦
+and −15◦< φ < 15◦where θ and φ are the angles with
+respect to target normal respectively in the incidence and
+transverse planes.
+Figures 1(a)-1(f) show the measured electron signal as
+a function of the delay between the prepulse and the main
+pulse for 5 diﬀerent laser pulse durations. We ﬁrst ﬁnd
+a strong electron emission for short delays (∆t < 20 ps),
+corresponding to a sharp plasma-vacuum interface. This
+emission, detected for every pulse duration, is optimal
+for a delay ∆t ≈9 ps, i.e. L < λ0/5. In this physical
+regime, the push-pull mechanism mentioned in the intro-
+duction is responsible for the ejection of electrons from
+the plasma [13, 16, 20]. A typical electron angular dis-
+tribution in this case is displayed in Fig. 1(g), showing a
+broad divergence angle of ≈50◦.
+As the delay is further increased, the detected charge
+drops (10 ps < ∆t < 30 ps), and then rises again for
+longer delays (∆t > 50 ps). This time however, electrons
+are only emitted when few-cycle pulses (≤10 fs) are used.
+Note that chirping a few-cycle pulse to increase its dura-
+tion results in a similar decline of the electron signal [33].
+This is thus a very distinct physical regime, in which the
+gradient length is much larger (L > λ0) and the dura-
+tion of the laser pulse plays a major role. In this case,
+the obtained electron beams have more charge and a nar-
+rower divergence angle of ≈25◦as is visible in Fig. 1(h).
+The electrons are emitted near the specular direction,
+with a slight shift towards the normal direction. The de-
+tected signal is very stable over a wide range of delays
+(50 ps< ∆t <200 ps), indicating that the electron ejec-
+tion mechanism is not highly sensitive to the exact shape
+of the plasma density proﬁle. This mechanism also ap-
+pears to be strongly nonlinear, as the electron signal at
+long delays drops much faster than the signal at short
+delays when reducing the laser intensity [33].
+To understand the origin of this new electron emission
+FIG. 1: (a)-(e) Electron angular distribution integrated over
+the φ angle as a function of the delay between the prepulse and
+the main pulse for respective pulse durations of 24, 10, 7.5, 5
+and 3.5 fs. (f) Total ejected charge as a function of the delay
+between prepulse and main pulse. (g), (h) Typical electron
+angular distribution respectively in the short (∆t = 9 ps) and
+long (∆t = 140 ps) plasma scale length regimes. The red lines
+and dots mark the specular direction.
+process, we turn to 2D Particle-In-Cell (PIC) simulations
+using the code WARP [38]. We use the same laser pa-
+rameters as in the experiments (more details are given
+in the Supplemental Material [33]). A moving window is
+started after the interaction in order to follow the accel-
+erated electrons far from the plasma. We took great care
+in providing a realistic description of the plasma density
+gradient. First, the plasma is initially partially ionized
+(up to Si4+ and O2+) in order to model ionization by the
+prepulse. The initial ionization states are estimated from
+the prepulse peak intensity (∼1015 W/cm2) and the in-
+
+=== PAGE 3 ===
+3
+0
+10
+20
+30
+40
+x/λ0
+10−3
+10−2
+10−1
+100
+101
+102
+ne/nc
+∆t = 9 ps
+∆t = 25 ps
+∆t = 80 ps
+∆t = 150 ps
+FIG. 2: Results from 1D hydrodynamical simulations. Nor-
+malized electron density ne/nc as a function of position x for
+diﬀerent delays after a prepulse with ﬂuence 50 J/cm2 ionizes
+a solid fused-silica target. x = 0 is the initial solid-vacuum
+interface position.
+nc = meϵ0ω2
+0/e2 is the critical density
+above which the laser cannot propagate. ϵ0 is the vacuum
+permittivity.
+tensity thresholds for barrier-suppression ionization [39]
+in silicon and oxygen. Further ionization by the main
+pulse is also taken into account in the simulations. Sec-
+ond, the plasma density proﬁle is obtained by perform-
+ing hydrodynamical 1D simulations with the code ES-
+THER [40]. Figure 2 shows the resulting proﬁles for 4
+diﬀerent values of the delay between the prepulse and the
+main pulse. Note that the density proﬁles are not always
+exponential in Fig. 2, contrary to results from models
+assuming isothermal expansion.
+The gradient appears
+to have an exponential shape only for short delays (i.e.
+for sharp plasma-vacuum interfaces) but not for longer
+delays. The isothermal hypothesis likely fails due to ra-
+diation and convection losses on these longer timescales.
+In our case, the electron beam appears for long delays ∆t
+and we therefore use the density proﬁles shown in Fig. 2
+as inputs for the PIC simulations.
+Snapshots from two diﬀerent PIC simulations are
+shown in Fig. 3. Both simulations use the plasma den-
+sity proﬁle obtained with a delay ∆t = 80 ps (i.e. the red
+curve in Fig. 2), a value for which the electron beam is de-
+tected in the experiments. The pulse duration is either 5
+fs or 24 fs, resulting in peak intensities of 1×1019 W/cm2
+(a0 = 2.15) and 2.1 × 1018 W/cm2 (a0 = 0.98) respec-
+tively.
+The ﬁrst striking feature is the formation of high am-
+plitude plasma waves in the wake of the 5-fs pulse. Their
+wavefront is bent by the density gradient, akin to the
+plasma waves generated by Brunel electrons in the co-
+herent wake emission mechanism of high-harmonic gen-
+eration [9].
+Even though these wakeﬁelds appear in
+the whole region where the 5-fs pulse propagates, inside
+which the density ranges from nc/1000 to nc cos2 θi ∼
+0.3nc [41], they are completely absent in the 24-fs pulse
+simulation. This can be easily explained by the fact that
+wakeﬁeld excitation is optimal at the resonance condi-
+tion, i.e. when the pulse duration is on the order of half
+the plasma wavelength: τ ≃λp/2c [7]. This gives a res-
+onant density of nc/14 for 5-fs pulses, versus nc/300 for
+24-fs pulses, explaining why large wakeﬁelds appear for
+the few-cycle pulse only (see also Supplemental Mate-
+rial [33]).
+Some electrons, represented in green in Fig. 3, are
+trapped and accelerated by the plasma waves in the
+PIC simulations. The angular and energy distribution
+of these LWA electrons is shown in the green curves of
+Fig. 4(a) and Fig. 4(c) respectively. Their energy spec-
+trum extends to ≈2.5 MeV and their total ejected charge
+is ≈7 pC/ µm.
+These electrons have the same angu-
+lar distribution as the electrons detected at long delays
+in experiments (see Fig. 1(d) for ∆t = 80 ps).
+More-
+over, as in experiments, these electrons only appear for
+few-cycle pulses.
+We therefore conclude that the elec-
+tron beam detected at long delays in experiments origi-
+nates from LWA. Even though this mechanism was pre-
+viously suggested for electron acceleration in overdense
+plasmas [22, 42], the evidence supporting these claims re-
+mained inconclusive. To our knowledge, this is the ﬁrst
+time that LWA from solid density plasmas is clearly iden-
+tiﬁed in experiments.
+In the simulations, the LWA electrons originate from
+the L-shell of silicon. They have high binding energies
+(from ≈150 eV to ≈500 eV) and can therefore only be
+ionized by the huge electric ﬁelds inside the main laser
+pulse. The fact that only electrons ionized in the cen-
+ter of the pulse are accelerated suggests that injection
+by ionization, a well-known mechanism in underdense
+plasmas [43, 44], is responsible for trapping the electrons
+into the wakeﬁelds. Taking ﬁeld ionization into account
+is therefore needed to properly describe the injection of
+electrons into the plasma waves and more generally to
+correctly model laser interactions with overdense plas-
+mas when the plasma scale length is large.
+Another family of electrons, shown in yellow in Fig. 3
+and labelled “reﬂection electrons”, is ejected from the
+plasma in the simulations. These electrons are acceler-
+ated at the reﬂection point of the laser, where the density
+is nc cos2 θi. Their angular and energy distributions are
+displayed in the yellow curves of Fig. 4. This family of
+electrons, which appears for both 5-fs and 24-fs pulses
+and has a very large angular divergence spreading across
+all directions, is not detected in experiments. This fact
+shows that our 2D PIC simulations do not accurately
+reproduce the ratio between the two populations. This
+second family of electrons would most likely be attenu-
+ated in more accurate but more costly 3D simulations.
+However, this is not a major concern because the simu-
+lations explain the main experimental observations, i.e.
+a well-deﬁned beam of LWA electrons that appears only
+for extremely short pulse duration.
+It is also worth noting that the same qualitative re-
+sults are found when the simulations are performed with
+an exponential density proﬁle with L = 3λ0, thus con-
+
+=== PAGE 4 ===
+4
+0
+10
+20
+x/λ0
+5 fs pulse
+t = 0
+(a)
+t = 14 T0
+(b)
+t = 28 T0
+(c)
+0
+10
+20
+30
+z/λ0
+0
+10
+20
+x/λ0
+24 fs pulse
+t = 0
+(d)
+0
+10
+20
+30
+z/λ0
+t = 14 T0
+(e)
+0
+10
+20
+30
+z/λ0
+t = 28 T0
+(f)
+−2
+−1
+0
+1
+2
+By/B0
+10−3
+10−2
+10−1
+1
+ne/nc
+FIG. 3: Laser magnetic ﬁeld and electron density from PIC simulations with a large plasma scale length (∆t = 80 ps) and a
+pulse duration of (a)-(c) 5 fs or (d)-(f) 24 fs. The green and yellow dots show a sample of ejected electrons. T0 is the laser optical
+oscillation period and B0 = E0/c with E0 deﬁned earlier. See also Supplemental Material movies for a more comprehensive
+view of the simulations. [33]
+−50
+0
+50
+Angle (degrees)
+0
+10
+20
+30
+dN/dθ (pC/μm/rad)
+(a)
+reflection
+electrons
+wakefield
+electrons
+−50
+0
+50
+Angle (degrees)
+0
+10
+20
+30
+dN/dθ (pC/μm/rad)
+(b)
+0
+1
+2
+3
+4
+5
+6
+Energy (MeV)
+0
+2
+4
+6
+8
+dN/dE (pC/μm/MeV)
+(c)
+5 fs pulse
+0
+1
+2
+3
+4
+5
+6
+Energy (MeV)
+0
+5
+10
+15
+20
+dN/dE (pC/μm/MeV)
+(d)
+24 fs pulse
+FIG. 4: (a),(b) Angular and (c),(d) energy distribution of the
+two families of electrons that are ejected in the (a),(c) 5 fs
+and (b),(d) 24 fs simulation. The distributions are obtained
+at the end of the simulation, long after the interaction.
+ﬁrming our previous observation that the electron ejec-
+tion mechanism is not highly sensitive to the exact shape
+of the plasma density proﬁle. Another interesting point
+is that a similar trend can be found when the intensi-
+ties are interchanged in the simulations (i.e. when the
+5-fs simulation is carried out with a peak intensity of
+2.1×1018 W/cm2, while the 24-fs simulation is performed
+with a 1×1019 W/cm2 peak intensity). In this case, even
+though the laser pulse energy is 25 times lower in the 5-
+fs simulation, a small amount of electrons remain laser
+wakeﬁeld accelerated while there is still no plasma wave
+formation in the 24-fs simulation [33]. This clearly shows
+that the generation of the electron beam is due to the
+decrease in pulse duration rather than to the associated
+increase in intensity.
+In conclusion, we detect an electron beam that only ap-
+pears for few-cycle pulses and large plasma scale lengths.
+Particle-In-Cell simulations successfully explain the ex-
+perimental results: the detected electrons are injected
+by ionization into wakeﬁelds formed behind the pulse.
+These plasma waves can only be eﬃciently excited by
+few-cycle pulses at these near-critical densities, explain-
+ing why this new electron emission mechanism is only
+observed with extremely short pulses. This work oﬀers a
+better understanding of the interaction between ultrain-
+tense laser pulses and overdense plasmas and conﬁrms
+that new physical phenomena happen in the few-cycle
+regime, most of which are still to be discovered and un-
+derstood.
+This work was funded by the European Research
+Council under Contract No.
+306708 (ERC Start-
+ing Grant No.
+FEMTOELEC), the R´egion ˆIle-de-
+France (under Contract No.
+SESAME-2012- AT-
+TOLITE), the Agence Nationale pour la Recherche
+(under Contracts No.
+ANR-11-EQPX-005-ATTOLAB
+and No.
+ANR-14-CE32-0011-03), the Extreme Light
+Infrastructure-Hungary Non-Proﬁt Ltd (under Contract
+No.
+NLO3.6LOA) and the LabEx PALM (ANR-10-
+LABX-0039). This work was granted access to the HPC
+resources of CINES under the allocation A0020506057
+made by GENCI.
+
+=== PAGE 5 ===
+5
+∗Electronic address: neil.zaim@ensta-paristech.fr
+[1] V. Malka,
+J. Faure,
+Y. A. Gauduel,
+E. Lefebvre,
+A. Rousse, and K. Ta Phuoc, Nature Physics 44, 447
+(2008).
+[2] F. Albert and A. G. R. Thomas, Plasma Physics and
+Controlled Fusion 58, 103001 (2016).
+[3] O. Lundh, J. Lim, C. Rechatin, L. Ammoura, A. Ben-
+Ismail, X. Davoine, G. Gallot, J.-P. Goddet, E. Lefebvre,
+V. Malka, et al., Nat. Phys. 7, 219 (2011).
+[4] J. Faure, Y. Glinec, A. Pukhov, S. Kiselev, S. Gordienko,
+E. Lefebvre, J.-P. Rousseau, F. Burgy, and V. Malka,
+Nature 431, 541 (2004).
+[5] X. Wang, R. Zgadzaj, N. Fazel, Z. Li, S. A. Yi, X. Zhang,
+W. Henderson, Y. Y. Chang, R. Korzekwa, H. E. Tsai,
+et al., Nat. Comm. 4 (2013).
+[6] W. P. Leemans, A. J. Gonsalves, H.-S. Mao, K. Naka-
+mura, C. Benedetti, C. B. Schroeder, C. T´oth, J. Daniels,
+D. E. Mittelberger, S. S. Bulanov, et al., Phys. Rev. Lett.
+113, 245002 (2014).
+[7] E. Esarey, C. B. Schroeder, and W. P. Leemans, Rev.
+Mod. Phys. 81, 1229 (2009).
+[8] A. Macchi, M. Borghesi, and M. Passoni, Rev. Mod.
+Phys. 85, 751 (2013).
+[9] C. Thaury and F. Qu´er´e, Journal of Physics B: Atomic,
+Molecular and Optical Physics 43, 213001 (2010).
+[10] S. Kahaly, S. Monchoc´e, H. Vincenti, T. Dzelzainis,
+B. Dromey, M. Zepf, P. Martin, and F. Qu´er´e, Phys.
+Rev. Lett. 110, 175001 (2013).
+[11] F. Brunel, Phys. Rev. Lett. 59, 52 (1987).
+[12] A. A. Gonoskov, A. V. Korzhimanov, A. V. Kim,
+M. Marklund, and A. M. Sergeev, Physical Review E
+84, 046403 (2011).
+[13] M. Th´evenet, H. Vincenti, and J. Faure, Phys. Plasmas
+23, 063119 (2016).
+[14] R. Lichters, A. Pukhov, and I. Introduction, 3 (1996).
+[15] T. Baeva, S. Gordienko, and A. Pukhov, pp. 1–11 (2006).
+[16] M. Th´evenet,
+A. Leblanc,
+S. Kahaly,
+H. Vincenti,
+A. Vernier, F. Qu´er´e, and J. Faure, Nat. Phys. 12, 355
+(2015).
+[17] L. Chopineau et al. (unpublished).
+[18] A. G. Mordovanakis, J. Easter, N. Naumova, K. Popov,
+P.-E. Masson-Laborde, B. Hou, I. Sokolov, G. Mourou,
+I. V. Glazyrin, W. Rozmus, et al., Phys. Rev. Lett. 103,
+235001 (2009).
+[19] Y. Tian, J. Liu, W. Wang, C. Wang, A. Deng, C. Xia,
+W. Li, L. Cao, H. Lu, H. Zhang, et al., Phys. Rev. Lett.
+109, 115002 (2012).
+[20] M. Bocoum, M. Th´evenet, F. B¨ohle, B. Beaurepaire,
+A. Vernier, A. Jullien, J. Faure, and R. Lopez-Martens,
+Phys. Rev. Lett. 116, 185001 (2016).
+[21] Y. T. Li, J. Zhang, L. M. Chen, Y. F. Mu, T. J. Liang,
+Z. Y. Wei, Q. L. Dong, Z. L. Chen, H. Teng, S. T. Chun-
+Yu, et al., Phys. Rev. E 64, 046407 (2001).
+[22] D. F. Cai, Y. Q. Gu, Z. J. Zheng, W. M. Zhou, X. D.
+Yang, C. Y. Jiao, H. Chen, T. S. Wen, and S. T. Chunyu,
+Phys. Rev. E 70, 066410 (2004).
+[23] G. Malka and J. L. Miquel, Phys. Rev. Lett. 77, 75
+(1996).
+[24] J. Zhang, J. Zhang, Z. M. Sheng, Y. T. Li, Y. Qiu, Z. Jin,
+and H. Teng, Phys. Rev. E 69, 046408 (2004).
+[25] R. Tommasini, E. Fill, R. Bruch, and G. Pretzler, Ap-
+plied Physics B 79, 923 (2004).
+[26] S. Feister, D. R. Austin, J. T. Morrison, K. D. Frische,
+C. Orban, G. Ngirmang, A. Handler, J. R. H. Smith,
+M. Schillaci, J. A. LaVerne, et al., Opt. Express 25, 18736
+(2017).
+[27] Y. T. Li, X. H. Yuan, M. H. Xu, Z. Y. Zheng, Z. M.
+Sheng, M. Chen, Y. Y. Ma, W. X. Liang, Q. Z. Yu,
+Y. Zhang, et al., Phys. Rev. Lett. 96, 165003 (2006).
+[28] Y. Ma,
+J. Zhao,
+Y. Li,
+D. Li,
+L. Chen,
+J. Liu,
+S. J. D. Dann, Y. Ma, X. Yang, Z. Ge, et al. (2017),
+arXiv:1704.01181.
+[29] A. Jullien, A. Ricci, F. B¨ohle, J.-P. Rousseau, S. Gra-
+bielle, N. Forget, H. Jacqmin, B. Mercier, and R. Lopez-
+Martens, Opt. Lett. 39, 3774 (2014).
+[30] F. B¨ohle, M. Kretschmar, A. Jullien, M. Kovacs, M. Mi-
+randa, R. Romero, H. Crespo, U. Morgner, P. Simon,
+R. Lopez-Martens, et al., Laser Physics Letters 11,
+095401 (2014).
+[31] M. Ouill´e, F. B¨ohle, A. Vernier, M. Bocoum, A. Jul-
+lien, M. Lozano, J.-P. Rousseau, D. Gustas, D. Gu´enot,
+M.
+Kovacs,
+A.
+Blumenstein,
+P.
+Simon,
+J.
+Faure,
+S. Haessler, T. Nagy, R. Lopez-Martens (unpublished).
+[32] M. Bocoum, F. B¨ohle, A. Vernier, A. Jullien, J. Faure,
+and R. Lopez-Martens, Optics Letters 40, 3009 (2015).
+[33] See Supplemental Material at [url],
+which includes
+Refs. [34–37], for more details.
+[34] C. F. R. Caron and R. M. Potvliege, Journal of Modern
+Optics 46, 1881 (1999).
+[35] A. April, Coherence and Ultrashort Pulse Laser Emis-
+sion (InTech, Rijeka, Croatia, 2010), pp. 355–382, F. J.
+Duarte (ed.).
+[36] V. I. Berezhiani and I. G. Murusidze, Physica Scripta 45,
+87 (1992).
+[37] E. Esarey, A. Ting, P. Sprangle, D. Umstadter, and
+X. Liu, IEEE Transactions on Plasma Science 21, 95
+(1993).
+[38] D. P. Grote, A. Friedman, J. Vay, and I. Haber, AIP
+Conference Proceedings 749, 55 (2005).
+[39] P. Gibbon, Short pulse laser interactions with matter
+(Imperial College Press, London, 2005).
+[40] J. P. Colombier, P. Combis, A. Rosenfeld, I. V. Hertel,
+E. Audouard, and R. Stoian, Phys. Rev. B 74, 224106
+(2006).
+[41] W. L. Kruer, The physics of laser plasma interactions
+(Addison-Wesley, Reading, MA, 1988).
+[42] J. Y. Mao, L. M. Chen, K. Huang, Y. Ma, J. R. Zhao,
+D. Z. Li, W. C. Yan, J. L. Ma, M. Aeschlimann, Z. Y.
+Wei, et al., Applied Physics Letters 106, 131105 (2015).
+[43] C. McGuﬀey, A. G. R. Thomas, W. Schumaker, T. Mat-
+suoka, V. Chvykov, F. J. Dollar, G. Kalintchenko,
+V. Yanovsky, A. Maksimchuk, K. Krushelnick, et al.,
+Phys. Rev. Lett. 104, 025004 (2010).
+[44] A. Pak, K. A. Marsh, S. F. Martins, W. Lu, W. B. Mori,
+and C. Joshi, Phys. Rev. Lett. 104, 025003 (2010).
+
+=== PAGE 6 ===
+Supplemental material for: Laser wakeﬁeld acceleration driven by
+few-cycle laser pulses in overdense plasmas
+N. Za¨ım,1,∗F. B¨ohle1, M. Bocoum1, A. Vernier1, S. Haessler1,
+X. Davoine2, L. Videau2, J. Faure1 and R. Lopez-Martens1
+1LOA, ENSTA ParisTech, CNRS, Ecole polytechnique,
+Universit´e Paris-Saclay, Palaiseau, France
+2CEA, DAM, DIF, F-91297 Arpajon, France
+1
+arXiv:1806.00255v1  [physics.plasm-ph]  1 Jun 2018
+
+=== PAGE 7 ===
+EXPERIMENTS WITH REDUCED INTENSITY
+Figure S1 shows the experimental results obtained when aperturing the laser beam, which
+resulted in an intensity reduced to 11% of its original value. The signal at long gradient
+(originating from LWA) drops much faster than the signal at short gradient (coming from
+the push-pull mechanism) when the intensity is decreased. This may be due to the nonlinear
+intensity dependence of the ﬁeld-ionization responsible for the injection of electrons into the
+plasma waves.
+EXPERIMENTS WITH CHIRPED PULSES
+The experimental integrated electron signal in the long gradient regime (∆t = 90 ps) is
+shown in Fig. S2 as a function of the pulse duration. Here, the pulse duration is tuned from
+3.5 fs up to 11.2 fs by chirping both positively and negatively the driving laser pulse. The
+results are fully consistent with the ones presented in the main text: the electron beam in
+the long gradient regime is only detected when extremely short laser pulses (< 10 fs) are
+used.
+MODELING 2D FEW-CYCLE LASER PULSES
+The laser ﬁeld used as an input in the PIC simulations is obtained from the paraxial 2D
+gaussian beam and assuming a Poisson-like spectrum, used to describe few-cycle pulses[1, 2].
+The expression of the non-zero components of the laser ﬁeld is then the following:
+Ex(r, t) = E0
+Z
+F(ω)
+s w0
+w(z) exp
+
+−
+ 
+x
+w(z)
+!2
+cos
+ 
+ωt −kz + 1
+2 arctan
+ z
+zR
+
+−
+kx2
+2R(z)
+!
+dω
+(1)
+By(r, t) = Ex(r, t)
+c
+(2)
+z is the direction of propagation of the laser, x is the direction of polarization, E0 is the
+amplitude of the ﬁeld, c is the speed of light in vacuum, ω is the laser frequency, k = ω/c
+is the laser wavenumber, w0 is the beam waist radius, zR =
+kw2
+0
+2
+is the Rayleigh length,
+2
+
+=== PAGE 8 ===
+FIG. S1: (a)-(e) Electron angular distribution integrated over the φ angle as a function of the delay
+between the prepulse and the main pulse for respective pulse durations of 24, 10, 7.5, 5 and 3.5
+fs and reduced intensity. (f) Total ejected charge as a function of the delay between prepulse and
+main pulse.
+3
+
+=== PAGE 9 ===
+FIG. S2: Total detected charge as a function of the pulse duration for a delay ∆t = 90 ps between
+the prepulse and the main pulse.
+w(z) = w0
+q
+1 + ( z
+zR)2 is the beam radius, R(z) = z +
+z2
+R
+z is the radius of curvature and F(ω)
+is the Poisson-like pulse spectrum F(ω), given by:
+F(ω) = eiφ0
+ s
+ω0
+s+1 ωse−s ω
+ω0
+Γ(s + 1)H(ω)
+(3)
+Where ω0 is the frequency with maximum spectral amplitude, φ0 is the absolute phase,
+Γ and H are respectively the gamma and the Heaviside functions and s is a parameter
+linked to the pulse duration in FWHM of intensity τ by the following relation: ω0τ =
+√
+2s[41/(s+1)−1]1/2 [1]. The integral in equation 1 is calculated in the complex space assuming
+that the pulse is isodiﬀracting, i.e. that every frequency has the same Rayleigh length zR.
+The resulting electric ﬁeld is the real part of the following expression:
+f
+Ex(r, t) = E0eiφ0
+s
+izR
+eq(z)
+ 
+1 −i
+s
+ 
+ω0t −k0z −k0x2
+2eq(z)
+!!−(s+1)
+(4)
+Where eq(z) = z + izR and k0 = ω0/c. Note that this expression is only used to inject the
+laser pulse at the edge of the simulation box. Higher order terms, such as the longitudinal
+4
+
+=== PAGE 10 ===
+electric ﬁeld, will naturally appear in the simulations as the laser propagates on the grid,
+even though they are not included in this expression.
+SIMULATIONS PARAMETERS
+This section gives details about the parameters used in the simulations presented in the
+main text.
+The numerical parameters are the following: space steps ∆x = ∆z = λ0/71 where λ0 =
+800 nm, timestep ∆t = T0/101 where T0 = λ0/c, box size Nx ×Nz = 4376×9579, 4 particles
+per cell per species (electrons, Si4+ ions and O2+ ions) initially. After further ionization by
+the main pulse, the number of electron per cell ranges from 4 to 60, depending on the ﬁnal
+degree of ionization. Increasing the resolution or the number of particles per cell does not
+change the simulation results.
+The laser parameters are the following: ω0 = 2π/T0, zR = 8, 84 µm (corresponding to
+w0 = 1, 5 µm), s = 50 or s = 1154 (corresponding to respective pulse durations at FWHM
+of intensity of τ = 5 fs and τ = 24 fs), a0 = 2.15 in the 5 fs simulation and a0 = 0.98 in the
+24 fs simulation. The laser focus point is located at the position of the initial solid-vacuum
+interface. The laser is thus reﬂected slightly before focus because of the plasma expansion.
+SIMULATIONS WITH INTENSITIES INTERCHANGED
+Figure S3 shows the simulation results with interchanged intensities, i.e. when the 5-fs
+laser pulse has a peak intensity of 2.1 × 1018 W/cm2 and the 24-fs laser pulse has a peak
+intensity of 1 × 1019 W/cm2. Interestingly, the main results stay the same: a small amount
+(≈300 fC/ µm) of electrons are laser wakeﬁeld accelerated in the 5-fs simulation while no
+plasma wave formation is observed in the 24-fs simulation.
+This clearly shows that the
+decrease in pulse duration, rather than the associated increase in intensity, is responsible for
+the appearance of the electron beam at long gradients.
+5
+
+=== PAGE 11 ===
+0
+10
+20
+x/λ0
+5 fs / a0 = 0.98
+t = 0
+(a)
+t = 12.6 T0
+(b)
+t = 25.2 T0
+(c)
+0
+10
+20
+30
+z/λ0
+0
+10
+20
+x/λ0
+24 fs / a0 = 2.15
+t = 0
+(d)
+0
+10
+20
+30
+z/λ0
+t = 12.6 T0
+(e)
+0
+10
+20
+30
+z/λ0
+t = 25.2 T0
+(f)
+−2
+−1
+0
+1
+2
+By/B0
+10−3
+10−2
+10−1
+1
+ne/nc
+FIG. S3: Laser magnetic ﬁeld and electron density from PIC simulations with a large plasma scale
+length (∆t = 80 ps), a pulse duration of (a)-(c) 5 fs or (d)-(f) 24 fs and a normalized ﬁeld amplitude
+a0 of (a)-(c) 0.98 or (d)-(f) 2.15. The green and yellow dots show a sample of ejected electrons
+that are originating from silicon ions.
+ESTIMATION OF WAKEFIELD AMPLITUDE FROM THEORY
+We can estimate the amplitude of the wakeﬁelds generated in our experiments from
+the 1D nonlinear theory of wakeﬁeld generation [3, 4]. In this framework, the normalized
+wakeﬁeld electric potential φ generated by a laser pulse in a plasma with uniform density
+ne is obtained by solving the following diﬀerential equation:
+∂2Φ
+∂ξ2 = k2
+pγ2
+p
+
+βp
+ 
+1 −1 + ˆa2/2
+γ2
+p(1 + φ)2
+!−1/2
+−1
+
+
+(5)
+Here, ξ = z −vgt, where z is the direction of propagation of the laser and vg is the laser
+group velocity in the plasma, kp = ωp/c, where ωp is the plasma frequency, βp = vg/c,
+γp = 1/
+q
+1 −β2
+p and ˆa2 is the averaged normalized intensity envelope of the laser, assumed
+in the following to be gaussian: ˆa2 = a2
+0 exp
+ 4 ln(2)ξ2
+c2τ 2
+!
+, where τ is the pulse duration
+(FWHM in intensity). φ is normalized by φ = eV/(mec2) where V is the wakeﬁeld electric
+potential.
+6
+
+=== PAGE 12 ===
+0
+5
+10
+15
+20
+25
+Pulse duration τ
+0
+1
+2
+3
+Wakefield potential ∆φ
+Experiment intensities
+Interchanged intensities
+FIG. S4: Normalized peak-to-peak amplitude ∆φ of the electric potential of a laser driven wakeﬁeld
+in a nc/50 density plasma as a function of the FWHM pulse duration τ obtained using the 1D
+nonlinear theory of wakeﬁeld generation and (blue curve) our laser parameters or (red markers)
+the laser parameters used in the simulations with interchanged intensities presented in Fig. S3.
+We solve equation 5 numerically using our laser parameters and assuming a plasma
+density of ne = nc/50, a typical value for which plasma waves are formed in our simulations.
+The resulting peak-to-peak amplitude of the generated wakeﬁelds is shown in the blue curve
+of Fig. S4 as a function of pulse duration.
+Unsurprisingly, only ultrashort laser pulses
+(τ < 10 fs) are able to excite high amplitude plasma waves. In particular, the wakeﬁeld
+potential amplitude is ≈100 times higher with 5-fs pulses than with 24-fs pulses. Note that
+the laser energy is kept constant in these calculations; the laser electric ﬁeld amplitude thus
+scales as a0 ∝1/√τ.
+The red markers in Fig. S4 show the wakeﬁeld amplitudes obtained when using the laser
+parameters used in the simulations with interchanged intensities presented in Fig. S3 (5 fs,
+a0 = 0.98 and 24 fs, a0 = 2.15). Altough the laser pulse energy is 25 times higher in the
+24-fs pulse, the generated wakeﬁeld amplitude is 3 times higher with the 5-fs pulse. This
+result clearly highlights the necessity of using few-cycle pulses in order to generate plasma
+waves in near-critical density plasmas.
+∗Electronic address: neil.zaim@ensta-paristech.fr
+7
+
+=== PAGE 13 ===
+[1] C. F. R. Caron and R. M. Potvliege, Journal of Modern Optics 46, 1881 (1999).
+[2] A. April, Coherence and Ultrashort Pulse Laser Emission (InTech, Rijeka, Croatia, 2010), pp.
+355–382, F. J. Duarte (ed.).
+[3] V. I. Berezhiani and I. G. Murusidze, Physica Scripta 45, 87 (1992), URL http://stacks.
+iop.org/1402-4896/45/i=2/a=007.
+[4] E. Esarey, A. Ting, P. Sprangle, D. Umstadter, and X. Liu, IEEE Transactions on Plasma
+Science 21, 95 (1993), ISSN 0093-3813.
+8

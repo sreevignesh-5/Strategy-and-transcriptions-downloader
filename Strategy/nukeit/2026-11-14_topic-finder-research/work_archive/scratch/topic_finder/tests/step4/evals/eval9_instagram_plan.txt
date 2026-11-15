@@ -1,0 +1,5 @@
+Instagram Tamil comments need Apify, which is paid. Nothing has been started.
+Plan: 10 reels x 50 comments = 500 comments. Cap: 0.50 USD.
+Estimated cost: 1.15 USD at 2.30 USD per 1,000 comments.
+Over the cap. At most 217 comments fit in 0.50 USD; plan fewer reels or comments.
+Ask the user: 'Instagram comments cost about 0.50 USD on Apify. Shall we run it?' Run it only after a clear yes, and say on the page that it ran (or that it was skipped).

@@ -1,0 +1,204 @@
+{
+ "schema": "nukeit-topic-finder/candidates v1",
+ "run_date": "2026-11-14",
+ "job": "B",
+ "mode": "CODE_LIVE",
+ "lead_days": 14,
+ "listening": {
+  "youtube_comments": "skipped: one-topic check",
+  "reddit": "skipped: one-topic check",
+  "instagram": "skipped: needs Apify (paid); not asked",
+  "trends_news": "not checked for this one topic"
+ },
+ "next_peg": {
+  "date": "2026-12-04",
+  "name": "RBI policy decision (EMIs), 4 Dec 2026",
+  "source_ids": [
+   "S2"
+  ]
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "title": "NukeIt long video: Why Are Students Protesting at Jantar Mantar? (NEET): 6,244 views (11 Nov 2026)",
+   "publisher": "nukeit-topic-finder channel card",
+   "date": "2026-11-14",
+   "file": ".claude/skills/nukeit-topic-finder/references/channel_card.md"
+  },
+  {
+   "id": "S2",
+   "title": "RBI monetary policy meeting 2 to 4 Dec 2026 (decision 4 Dec)",
+   "publisher": "Reserve Bank of India",
+   "date": "2026-03-23",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62422"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "N1",
+   "title": "Why Are Students Protesting About NEET Again? | In Tamil",
+   "angle": "Students protest NEET again; explain the protest and the policy debate.",
+   "route": "R1",
+   "wallet_stake": true,
+   "pillar": "P4",
+   "vein": "politics_policy",
+   "format": "long",
+   "timing": {
+    "kind": "NOW",
+    "peg": "Fresh NEET protests (user said, not checked)",
+    "peg_date": "2026-11-14",
+    "publish_by": "2026-11-28",
+    "peg_type": "policy",
+    "status": "rising",
+    "measured": false,
+    "source_ids": [
+     "S1"
+    ]
+   },
+   "drivers": {
+    "D1": {
+     "score": 2,
+     "why": "Why again?"
+    },
+    "D2": {
+     "score": 2,
+     "why": "Many families have a NEET aspirant"
+    },
+    "D3": {
+     "score": 1,
+     "why": "Coaching fees, but the protest is about policy"
+    },
+    "D4": {
+     "score": 1,
+     "why": "A policy fight, no money machine in the angle"
+    },
+    "D5": {
+     "score": 2,
+     "why": "Known to most families"
+    },
+    "D6": {
+     "score": 1,
+     "why": "No flip"
+    },
+    "D7": {
+     "score": 2,
+     "why": "Anger, mostly political"
+    },
+    "D8": {
+     "score": 1,
+     "why": "Little to retell"
+    },
+    "D9": {
+     "score": 1,
+     "why": "State vs centre framing"
+    },
+    "D10": {
+     "score": 2,
+     "why": "Students and leaders"
+    },
+    "D11": {
+     "score": 0,
+     "why": "No action"
+    },
+    "D12": {
+     "score": 1,
+     "why": "Shock news"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 1,
+    "news_peg": 1,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0
+   },
+   "fit": {
+    "five_questions": {
+     "buy_use_love_fear": {
+      "yes": true,
+      "why": "Families fear losing a medical seat"
+     },
+     "who_profits_3_players": {
+      "yes": true,
+      "why": "A policy debate, no money system"
+     },
+     "rupee_or_data_shock": {
+      "yes": true,
+      "why": "No rupee shock"
+     },
+     "provable": {
+      "yes": true,
+      "why": "Court and NTA records"
+     },
+     "new_angle": {
+      "yes": true,
+      "why": "Our NEET video already did this (6,244 views)"
+     }
+    },
+    "foreign_or_unknown": false,
+    "pure_tech": false,
+    "repeat_of": null,
+    "new_angle_on_repeat": null,
+    "why": "A policy debate; our NEET video missed"
+   },
+   "safety": {
+    "political_side": false,
+    "stock_tips": false,
+    "fan_war": false,
+    "defamation_risk": false,
+    "faith_or_tragedy_risk": false,
+    "why": "Debate between parties; easy to take a side"
+   },
+   "data": {
+    "core_numbers_checkable": true,
+    "primary_source_ids": [
+     "S1"
+    ],
+    "why": "NTA data"
+   },
+   "saturation": {
+    "verdict": "NOT CHECKED",
+    "method": "not_checked",
+    "angle_fresh": false,
+    "angle_clearly_new": false,
+    "why": "Not checked: the gates drop it"
+   },
+   "demand": {
+    "level": 0,
+    "evidence": [],
+    "outlier": null,
+    "why": "none"
+   },
+   "value": {
+    "viewer_gets": "They hear both sides of a policy fight",
+    "values": [
+     "V10"
+    ],
+    "curiosity_point": "Why are students protesting again?",
+    "why_it_works": [
+     "It is in the news [S1]"
+    ],
+    "who_profits": "No clear money machine in this angle",
+    "careful": "Policy debates with no money lose for us; never take a political side."
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 1,
+     "system_size": 1,
+     "stake_moments": 1,
+     "twist": 0,
+     "characters": 2,
+     "data_density": 1,
+     "personal_payoff": 0
+    },
+    "script_scope": "A protest explainer; few checkable numbers; no money flip."
+   },
+   "source_ids": [
+    "S1",
+    "S2"
+   ]
+  }
+ ]
+}

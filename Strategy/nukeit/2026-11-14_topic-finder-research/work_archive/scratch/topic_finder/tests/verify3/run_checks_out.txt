@@ -1,0 +1,35 @@
+== selftest
+selftest exit 0
+
+selftest: 130 of 130 checks passed
+== validate
+validate exit 0
+   warn  description is 1006 characters (over 200: keep the key trigger words in the first 200)
+validate_skills: 1 skill(s), 0 error(s)
+validate all exit 0
+validate_skills: 10 skill(s), 7 error(s)
+== syntax
+syntax exit 0
+fstring311 exit 0
+12
+bad 0
+== zip
+zipcheck exit 0
+inner files 36 tops {'nukeit-topic-finder'}
+disk files 36 missing from zip [] extra in zip []
+differ from disk []
+pycache []
+outer skills copy 36 differ []
+extracted to <w>/topic_finder/tests/verify3/zipx
+== offline example from zip, network blocked (dead proxy + in-process socket block)
+env exit 0
+MODE=CODE_OFFLINE
+score exit 0
+page exit 0
+zip selftest exit 0
+selftest: 130 of 130 checks passed
+EXAMPLE PAGE IDENTICAL TO DOSSIER
+== today page reproduces
+score exit 0
+page exit 0
+TODAY PAGE IDENTICAL

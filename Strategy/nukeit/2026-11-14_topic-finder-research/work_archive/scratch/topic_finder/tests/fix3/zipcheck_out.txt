@@ -1,0 +1,6 @@
+inner files 36 tops {'nukeit-topic-finder'}
+disk files 36 missing from zip [] extra in zip []
+differ from disk []
+pycache []
+outer skills copy 36 differ []
+extracted to <work folder>/tests/fix3/zipx

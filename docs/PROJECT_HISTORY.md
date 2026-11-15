@@ -389,6 +389,11 @@ The readable copies leave out tool calls and tool output. The raw zips have ever
       - The independent check found 5 medium issues: an undated "after Diwali" claim, the Reddit fallback skipped, two repeats of our own Shorts, and noisy demand evidence. All were fixed and confirmed, and the main session fixed the last few.
       - Page: `channels/nukeit/briefs/topic_finder/2026-11-15_topics.html`.
       - Log: `build_log/18` to `22`.
+    - **Everything pushed (15 Nov 2026), on the user's "Don't leave anything only in the folder":**
+      - Every local work file of the build is now in `Strategy/nukeit/2026-11-14_topic-finder-research/work_archive/`: 2,302 files, with private paths cleaned and YouTube's public web key redacted.
+      - What is in it: the raw research data (including the 8,183-video competitor pool and `driver_scan.py`), model work, tests, every review report, the 9 workflow scripts and their results, all 51 agent chats as markdown, and the saved tool outputs (screenshots, claude.ai page copies, 7 public PDFs the web tool saved on its own during research).
+      - The 1.0.2 claude.ai upload zip is in `deliverables/`. Memory and the main chat copy are already in the repo.
+      - Left out on purpose: raw `.jsonl` logs (account details; their readable copies are in), browser profile caches and repo clones. See the archive README.
 
 ## Decisions to keep
 

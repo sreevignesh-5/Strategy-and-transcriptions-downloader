@@ -1,0 +1,9 @@
+outer files 343
+topic-finder entries in outer: 37
+inner ['channel_skills_master_2026-11-05/claude_ai_upload/nukeit-topic-finder.zip']
+ inner count 36
+ top folders {'nukeit-topic-finder'}
+ SKILL.md at ['nukeit-topic-finder/SKILL.md']
+ missing on disk []  diffs 0
+ on disk not in zip []
+ size bytes 252414

@@ -1,0 +1,13 @@
+wrote <work folder>\tests\smoke\2026-11-14\comments.json
+videos read: 2 of 2 planned
+  nukeit: IPL Is NOT Cricket 😳 It’s a ₹50,000 Crore Business Empire #t | 60 comments | Tamil script 2% | requests 0
+  nukeit: Who Really Runs India? 😳 From Councillor to PM Full Breakdow | 60 comments | Tamil script 0% | requests 3
+  theme ipl_cricket_money: 29 comments, 551 likes, 1 videos; best (204 likes): Cricket is not a game
+It's serious business
+  theme civic_system_money: 6 comments, 73 likes, 2 videos; best (66 likes): 3:53 Mp kamal 😂 ultimate
+  theme ads_decoded: 1 comments, 41 likes, 1 videos; best (41 likes): Entering this video with "STALIN THODARUTUM" AD 😭😭😂😂
+  theme supermarket_retail_psychology: 2 comments, 7 likes, 1 videos; best (4 likes): Nirav and Mallya started it as a business only.
+  theme tasmac_liquor: 1 comments, 13 likes, 1 videos; best (13 likes): Fans Audiences are the real fools. One day these fools will realise this Cricket is more a
+  theme tax_middle_class_vs_rich: 2 comments, 1 likes, 1 videos; best (1 likes): I don’t how come spreading cricket in India is charity ? That’s what BCCI told when they a
+  theme free_first_pay_later: 1 comments, 1 likes, 1 videos; best (1 likes): Monopoly. The only competition, ICL, was handsomely busted 13 years ago!
+Instagram: skipped (Apify is paid; run --instagram-plan and ask the user first)

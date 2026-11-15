@@ -1,0 +1,38 @@
+{
+ "python": "3.14.2",
+ "python_ok": true,
+ "os": "Windows",
+ "skill_dir": "<repo>\\.claude\\skills\\nukeit-topic-finder",
+ "skill_version": "1.0.0",
+ "synced_copy": false,
+ "weights_version": "v1.2",
+ "weights_selfcheck": true,
+ "repo": "<repo>",
+ "claudecode_env": true,
+ "chat_outputs_folder": false,
+ "output": {
+  "kind": "repo",
+  "repo": "<repo>",
+  "run_dir": "<repo>\\channels\\nukeit\\research\\topic_finder\\2026-11-14",
+  "log": "<repo>\\channels\\nukeit\\research\\topic_finder\\prediction_log.csv",
+  "history": "<repo>\\channels\\nukeit\\research\\topic_finder\\trend_history.jsonl",
+  "cache": "<repo>\\channels\\nukeit\\research\\topic_finder\\cache",
+  "page": "<repo>\\channels\\nukeit\\briefs\\topic_finder\\2026-11-14_topics.html"
+ },
+ "net": {
+  "trends": true,
+  "wikimedia": true,
+  "gnews": true
+ },
+ "net_probe": "live",
+ "yt_dlp": true,
+ "playwright": false,
+ "yt_api_key_set": false,
+ "contact_set": false,
+ "snapshot_age_days": {
+  "past_videos_snapshot.md": 0.0,
+  "do_not_pitch.md": 0.0
+ }
+}
+WARN: TF_CONTACT is not set (Wikimedia asks for a contact; the user sets a team contact; never invent one)
+MODE=CODE_LIVE

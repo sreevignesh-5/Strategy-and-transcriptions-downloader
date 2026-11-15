@@ -1,0 +1,150 @@
+PASS model: weights match train.py, anchors (IPL and Pepsi above NEET, RTE, Jana Nayagan), NEET fails G2, input checks
+PASS model: Who Runs India recorded as a known miss (not tested as an anchor)
+PASS model: the views model never says Medium or High on its own in v1.2
+PASS gates: a policy topic with no money system (D4 1) fails G2
+PASS gates: that policy topic is dropped at Step 2
+PASS gates: a policy topic with a money system (D4 3) passes G2
+PASS gates: a forecast fails G2
+PASS gates: stock tips fail G2
+PASS gates: G4 routes D4 1 to a Short, and a Short needs only D4 1 for G1
+PASS gates: a world story with no wallet stake fails G1
+PASS gates: R3 with a wallet stake is R2 for the model (rubric route)
+PASS timing: a trend at 10% of its peak on day 2 gets SKIP NEWS ANGLE (05 anchor, 14-day lead)
+PASS timing: the same at 10% for a business trend is also SKIP NEWS ANGLE
+PASS timing: a rising film trend gets GO NEWS (85 in 100 still wanted)
+PASS timing: with the trend's size not measured, GO NEWS drops to HOOK ONLY
+PASS timing: a dated event still ahead gets GO NEWS (publish 0 to 3 days before)
+PASS timing: a dated event that falls before our publish date gets SKIP NEWS ANGLE
+PASS timing: 60% of the peak on day 3 gets GO NEWS
+PASS timing: the plain line uses a natural frequency
+PASS timing: a film released 9 days before publish day is read with the film table, not SKIP
+PASS timing: a past match, result or yearly day is still SKIP NEWS ANGLE
+PASS timing: a curve from news counts (measured false) is held at HOOK ONLY both ways, and labelled rough
+PASS timing (round 2): a near-normal curve (1.88x, peak 1,275 a day) quotes no table: HOOK ONLY, 'the news is small', told as timeless
+PASS timing: day 15 after the peak is flagged in Details only (not on the card), a curve that peaked before the news is flagged, and no day-2 or points cross-check after day 3
+PASS timing (round 2): under the size floor (2,266 a day) no table chance is quoted; the line names 5,000
+PASS timing (round 2): a big curve whose peak is 10 days before the news is held at HOOK ONLY (it cannot show the news)
+PASS timing (round 2): the size rule never overrides a hard date rule (a past yearly day stays SKIP NEWS ANGLE)
+PASS timing: past the peak, the card gives both a tenth and a quarter of the peak
+PASS saturation: 3 Tamil videos is an OPEN GAP
+PASS saturation (round 2): 3 in the main search but 5 this year with 2 over 1 lakh is HOT, not OPEN GAP
+PASS saturation: 8 fresh videos with median under 20,000 is SATURATED
+PASS saturation: 2 fresh videos over 1 lakh is HOT
+PASS saturation: few fresh videos and weak old ones is DEAD
+PASS saturation: otherwise CROWDED
+PASS saturation: the coded order is OPEN GAP, SATURATED, HOT, DEAD, CROWDED
+PASS demand: nothing is level 0
+PASS demand: news volume alone does not count
+PASS demand: one ask kind is level 1
+PASS demand: two ask kinds is level 2
+PASS demand: outlier plus one ask kind is level 2
+PASS demand: outlier plus two ask kinds is level 3
+PASS demand: an outlier older than 12 months does not count
+PASS demand: an evidence item without a source does not count
+PASS value: a long idea without V1 or V2 is weak
+PASS scope: sit test under 14 turns a long idea into a Short
+PASS score: 55 passes, 54.9 is weak, 39.9 drops
+PASS rules: the numbers in RULES match the lead's decision (55, 40, demand 1, sit 14, 3 cards, 4 Shorts, 60% and 20%)
+PASS verdict: all steps pass is GO
+PASS verdict: one weak step is MAYBE
+PASS verdict: two weak steps drop at the second one
+PASS verdict: a failed step drops there
+PASS verdict: a skipped timing step (TIMELESS) is not weak
+PASS order: GO before MAYBE, then P, then demand, then the model's centred value
+PASS page: at most 3 long cards and 4 Shorts; the rest go to Also checked with 'Page limit'
+PASS page: route mix: when the 3 long cards share one route, the best GO from another route takes the third card
+PASS page: the routes line never says 'nothing today' for a route with a GO or MAYBE cut by the page limit
+PASS page: a route whose only GO was cut reads 'not shown', not 'nothing today'; no swap when routes mix
+PASS page: Job B and other single-topic pages print no routes line
+PASS checks: the bundled example has no errors
+PASS checks: missing driver, inflated demand, missing cite, bad route and a past publish date are refused
+PASS checks: certainty words are refused ('guaranteed', 'definitely')
+PASS checks: 'make sure' is allowed
+PASS checks: a saturation verdict that does not match its numbers is refused
+PASS example: scores offline with exit 0
+PASS example: T1 GO, T2 MAYBE at Step 2 (no primary source read yet), T3 MAYBE, T4 dropped at Step 2, T5 at Step 4
+PASS example: all 3 routes and one Short among the picks
+PASS example: T5's news angle is SKIP NEWS ANGLE (10% of the peak on day 2)
+PASS example: every passing long topic has a views range and the word Low
+PASS page: renders with exit 0
+PASS page: no em or en dashes and no emojis
+PASS page: no certainty words
+PASS page: one numbered source list, at the end
+PASS page: at most 3 long cards
+PASS page: Also checked names the step each dropped topic stopped at
+PASS page: the card fields are there
+PASS page: light and dark colour tokens, phone width
+PASS page: P is a rough guide, with no 'Top fifth for us' claim, and the Details box says how P was tested
+PASS page: plain words: 'Story strength', reasons as a list, no centred score or table codes outside the analyst line
+PASS page: the footer says what 'still wanted' means, and Chat-style rough inputs carry a marker on the card
+PASS page: the listening line shows read, partly read or skipped, and opens to the full notes
+PASS checks: a listening line over 110 characters is refused (the page stays short)
+PASS page: long Google News links show short text
+PASS page: dashes and emojis in Claude's text are stripped
+PASS log: a rerun on the same day replaces its rows (no double counting)
+PASS log: a picked row survives a rerun
+PASS page: 'No topic for today' with the next dated peg when nothing passes
+PASS page: the 'No topic for today' reason names the step where most ideas stopped
+PASS retrain: zero change reproduces the shipped quantiles, tail tables, calibration table and centre
+PASS retrain: the SAMPLE Studio file is flagged with a WARNING
+PASS retrain: 5 logged videos on the SAMPLE file take the fewer-than-12 path (coefficients unchanged, usual views updated)
+PASS retrain: 13 logged videos run the full fit (lambda chosen by leave-one-out, 5% rule applied)
+PASS code: Python 3.11 syntax (ast feature_version) in all 13 scripts
+PASS code: no Python 3.12-only f-strings
+PASS code: standard library only; yt_dlp and playwright only inside try blocks
+PASS code: no email addresses or API keys anywhere in the skill
+PASS code: no stray control characters (for example a backspace inside a regex)
+PASS parsers: Trends RSS item, traffic and date are read
+PASS parsers: the Wikipedia curve gives peak, days since peak, today's share, day-2 share and climb days
+PASS signals: a wiki-only call (step A7) keeps the same day's Trends, News, Reddit and older Wikipedia curves
+PASS run date: TF_RUN_DATE sets the run folder, and the newest run file of the last 2 days is found after midnight
+PASS fetcher: after a refused connection the host is stopped (1 call, not the whole cap)
+PASS instagram: 10 x 50 at 2.30 USD per 1,000 is cut to 4 reels x 50 (about 0.46 USD) and the question says so
+PASS comments: forex classes and stock trades are kept out of the price-rise and brand-ownership themes
+PASS comments: every channel gets a video before any gets a second (the 8th channel is read)
+PASS supply: English channels shown in Tamil never count; a Tamil-script alias finds Tamil titles; songs are off topic
+PASS env_check: snapshot age comes from the date in line 1 (44 days), so a fresh clone still warns
+PASS log: --import adds a Chat log's new rows and keeps the rows already here
+PASS calibration: 45 anchors give small offsets for the labellers' own scores, positive ones for a generous scorer, and too few anchors are refused
+PASS calibration: score_topics.py --scorer-offsets lowers P by the offsets and records the raw score
+PASS sources: the timing study is named as report 03, not an agent
+PASS sources (round 2): model source files carry the skill folder path, and the files exist
+PASS sources (round 2): the timing source says which tables were tested on later months and which were not
+PASS score (round 2): without scorer offsets the Step 7 label says the bands are rough
+PASS plain words (round 2): jargon on a card face is flagged, the same word inside Details is not
+PASS page (round 2): with no Short among the ideas, Job A says 'No Shorts today' with the reason
+PASS scored.json (round 2): the candidates file path names no local user folder
+PASS log (round 2): the prediction log stores the scorer offsets as JSON and retrain.py reads them back
+PASS retrain (round 2): build_features with logged offsets puts each row back on the calibrated scale
+PASS supply (round 2): --outlier results are cached by video id and read offline, with the age worked out
+PASS gates (round 3): a GO whose only primary source is a bare homepage, 'to read during research' or read false becomes MAYBE at Step 2
+PASS gates (round 3): one read primary source among unread ones is enough for GO, and old callers (no sources) are unchanged
+PASS gates (round 3): the capped card says plainly that we have not read a primary source yet
+PASS checks (round 3): a source 'read' that is not true or false, and a peak_date that is not a date, are refused
+PASS timing (round 3): a peak 3 days before the news is held (peak_date given, or worked out from the curve's last day, the day before the run); a 2-day gap is not
+PASS page (round 3): a too-small news curve is labelled 'TIMELESS, news hook' and told as a timeless story, not 'NOW' plus 'so it is timeless'
+PASS page (round 3): the top line counts a news-hook topic as timeless
+PASS plain words (round 3): a G1 drop reads 'not about our viewers' own money or life' on the page, with no gate code or 'self-relevance'
+PASS plain words (round 3): 'wallet stake' on a card face is flagged
+PASS sources (round 3): the timing source gives the day-2 test as ranking (lasting above fading), not 'right' 84 in 100
+PASS comments (round 3): only real viewers count: the uploader, exact copies, links, phone numbers and promotion are left out; a comment with rupee numbers stays
+PASS stage (review of 1.0.1): an idea marked 'not a deal' is never blocked, so normal titles like 'How Reels Took Over Tamil Cinema' pass
+PASS stage (claude.ai test and confirmation): with value.stage 'agreed', 28 ways to overclaim the deal are refused ('Now Owns', 'Acquires', 'Buys', 'Owns Most of', 'Took Control of', Tanglish 'vaangitaaru')
+PASS stage (claude.ai test): agreed-stage wording ('Is Taking Control of', 'Is Buying', 'Agreed to Pay', 'Who Will Own') passes
+PASS stage (final review of 1.0.1): 14 more catchy overclaims are refused on 'agreed' ('Takes Control', 'Sold for', 'Is Now Murdoch's', 'After Murdoch's Takeover', 'Changes Hands', Tanglish 'vithuttaanga')
+PASS stage (final review of 1.0.1): 10 honest lines pass (today's owner, buyers, a pending close, a closed deal with a cite, 'nothing is agreed to yet' on talks, 'a proposed new rule', a rule in force)
+PASS check lines (final review of 1.0.1): a 'not a deal' idea gets a check line on real deal pegs ('Zomato buys Blinkit', 'picks up 51% in') and none on everyday buying words
+PASS stage (confirmation): a missing value.stage is refused (the realistic A2B slip); 'not a deal' on a real deal is not blocked but prints a check line
+PASS stage (review of 1.0.1): 'Now Owns' passes only with value.stage 'closed' and Careful citing a source in the list ([S99] is refused); a finished-deal word in a driver why or in Careful is caught; 'talks' refuses 'Is Buying'; 'proposed' refuses 'Now Must'; 'in force' passes; a bad stage value is refused
+PASS checks (review of 1.0.1): an inline [S#] that is not in the sources list is refused
+PASS checks (review of 1.0.1): malformed candidates never crash the text checks, and a top-level list exits 2
+PASS stage (claude.ai test): score_topics.py exits 2 on the claude.ai A2B title with value.stage 'agreed'
+PASS offsets (claude.ai test): the skill ships Claude Opus 5.5 scorer offsets that load, and they match the repo's copy when the repo is here
+PASS sources (claude.ai test and review): web addresses are links (also 'www.' and upper case), 'File in our repo' only for real paths, every other note reads 'Note:', empty shows nothing
+PASS version: SKILL.md metadata and tf_common.SKILL_VERSION agree
+PASS brief (round 5): the Chat references come in at most 5 parts of at most 25,000 characters, and every planned file is in them
+PASS brief (round 5): the rubric's worked example and the Shorts ids are left out; the Shorts titles and the DO NOT PITCH list stay
+PASS brief (round 5): part 1 names how many parts there are and the next command; a part that does not exist exits 2
+PASS page (round 5): score_topics.py --page scores, builds the page and names the files to present in one step
+
+selftest: 148 of 148 checks passed
