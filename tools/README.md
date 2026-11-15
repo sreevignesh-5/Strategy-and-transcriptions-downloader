@@ -27,6 +27,8 @@ Pick the tool by the job:
 | Windows | `powershell -ExecutionPolicy Bypass -File tools/setup_windows.ps1` |
 | Mac / Linux | `bash tools/setup_mac_linux.sh` |
 
+**Optional: API keys for the topic finder (Reddit and our Instagram).** On the PC that will run it, the user runs `powershell -ExecutionPolicy Bypass -File tools/set_api_keys.ps1` and types the keys; the input is hidden. They are saved as that Windows user's environment variables, never in the repo. Then open a new terminal. `-Check` shows which keys are set, without the values. On Mac or Linux, add `export REDDIT_CLIENT_ID=...` lines (and the others) to `~/.zshrc` or `~/.bashrc`. How to get the keys: `.claude/skills/nukeit-topic-finder/references/api_setup.md`. Claude never asks for, types or saves the keys.
+
 **Requirements:**
 - **Python 3.14** (tested with 3.14.2). Versions 3.10 to 3.14 are accepted. Do not use 3.15 or newer until the packages support it.
   - Windows: install the Python install manager from https://www.python.org/downloads/, then run `py install 3.14`. The setup script uses `py -3.14` by itself when it exists.

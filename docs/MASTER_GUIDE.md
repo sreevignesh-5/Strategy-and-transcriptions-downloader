@@ -230,6 +230,7 @@ Python: use **3.14** (tested on 3.14.2). On a Mac, install Homebrew first (https
 ### Steps (Claude runs these for you)
 
 1. **Setup** (one time): run `tools/setup_windows.ps1` on Windows or `bash tools/setup_mac_linux.sh` on Mac/Linux.
+   - **Optional, topic finder API keys:** you run `tools/set_api_keys.ps1` yourself on that PC and type the Reddit and Instagram keys, which stay on that PC only. Then open a new terminal and test with `python .claude/skills/nukeit-topic-finder/scripts/api_listen.py`. Steps to get the keys: `.claude/skills/nukeit-topic-finder/references/api_setup.md` (Reddit must approve API access first).
 2. **Transcribe:** follow `tools/README.md`. In short: list the videos, download the audio, remove the music, transcribe with Whisper, convert to Tanglish, then save to GitHub.
 3. **Clean up:** run `tools/cleanup_windows.ps1` or `bash tools/cleanup_mac_linux.sh`. It deletes the two environments (about 2.4 GB + 4.4 GB) and keeps your audio, vocals and models unless you say otherwise. See Part 6.
 

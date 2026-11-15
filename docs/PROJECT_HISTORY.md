@@ -399,6 +399,7 @@ The readable copies leave out tool calls and tool output. The raw zips have ever
       - Review: one independent review found no high issues. Its medium point, that Reddit has had to approve API access since Nov 2025, is now in the setup steps, and its low points are fixed.
       - Not tested against the live APIs, because no keys exist yet. claude.ai stays at 1.0.2, as the user asked.
       - Log: `build_log/23`, `24`.
+    - **Keys set-up for another PC (15 Nov 2026):** the user will add the keys on another PC. New `tools/set_api_keys.ps1` asks for each key with the input hidden, saves it as that Windows user's environment variable (never in the repo), and `-Check` shows which keys are set. It is linked from `tools/README.md` and MASTER_GUIDE. The skill itself is unchanged.
 
 ## Decisions to keep
 
