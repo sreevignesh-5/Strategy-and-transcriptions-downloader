@@ -362,6 +362,14 @@ The readable copies leave out tool calls and tool output. The raw zips have ever
       - Problems found: an A2B title said "Now Owns" for a deal that is only agreed (no rule for this yet), and there is no scorer calibration in Chat. Also 2 small ones: a wrong "File in our repo" label, and a reply longer than 5 lines.
       - In Chat every idea ends as MAYBE by design: the GO call needs Claude Code's YouTube supply count.
       - Log: `Strategy/nukeit/2026-11-14_topic-finder-research/build_log/09_claude_ai_test.md`.
+    - **Version 1.0.1 (15 Nov 2026), on the user's "Yes, fix and re-upload":**
+      - **Deal stage:** every idea sets `value.stage` ("not a deal" for most; talks, announced, agreed, approved or closed for a deal). `score_topics.py` refuses words that say more than that stage, in three tiers, and prints `check:` lines for softer cases. "closed" needs a cited source.
+      - **Scorer offsets:** the Opus 5.5 offsets ship inside the skill for Chat. The first test's report overstated this; they move P by about 0 points, and the gain is consistent labels.
+      - **Smaller fixes:** "Note:" source labels, a shorter Chat reply, inline `[S#]` ids must exist, and the date rule for news pages. Selftest has 144 checks; eval case 11 was added.
+      - **Reviews:** four independent reviews ran one at a time. Three failed earlier designs: a check on every title blocked normal titles, and deal detection by word list let the claude.ai title through. The final design passes every probe case.
+      - **The real runs did not change:** the 14 Nov run and the example rescore identically, with `value.stage` added.
+      - **claude.ai:** the first upload and test chat had disappeared from the account (not by us), so 1.0.1 was uploaded as a new private skill. The retest on the A2B question wrote "Is Taking Control of A2B", stated the agreed stage in Careful, corrected "vaangidichaam" to "vaanga pogudhu", and used the offsets.
+      - Log: `build_log/10` to `14` in the dossier.
 
 ## Decisions to keep
 
