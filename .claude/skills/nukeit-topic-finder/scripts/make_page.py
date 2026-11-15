@@ -347,9 +347,7 @@ def render(scored):
     srcs = C.all_in_order()
     items = []
     for k, s in enumerate(srcs, 1):
-        where = s.get("url") or s.get("file") or ""
-        link = (f'<a href="{html.escape(where, quote=True)}">{clean(link_text(where))}</a>' if where.startswith("http")
-                else "File in our repo: " + clean(where))
+        link = source_where(s.get("url") or s.get("file") or "")
         pub = f'{clean(s.get("publisher"))}, ' if s.get("publisher") else ""
         items.append(f'<li id="src-{k}">{pub}{clean(s["title"])}, {clean(tm.date_words(s["date"], True))}. {link}</li>')
     out.append('<section class="box sources"><h2>Sources</h2><ol>' + "".join(items) + "</ol></section>")
@@ -398,6 +396,31 @@ def _short_limit(a):
     """'MAYBE, weak at Step 4 Saturation' becomes 'MAYBE, Step 4' (page length; the full reason is in scored.json)."""
     s = a.get("short") or a["reason"]
     return re.sub(r"weak at (Step \d+)\b[^,;)]*", r"\1", s)
+
+
+# A repo file: the first word (up to a space or ";") is a path with a known file ending, or starts with one of our
+# folders ("references/channel_card.md; ...", "channels/nukeit/..."). "Tata/Mistry notes" or "50/50 split" are notes.
+REPO_FILE = re.compile(r"^(?:[\w.\-]+[/\\])*[\w.\-]+\.(?:md|json|jsonl|csv|tsv|html|py|txt|pdf)$|"
+                       r"^\.?(?:claude|channels|strategy|operations|automations|references|assets|model|scripts|docs|"
+                       r"data|research|archive|deliverables)[/\\]", re.I)
+# Or any word is a file name of ours ("topic_finder research, 04_listening.md"); "Section 2.md" is too short to count.
+FILE_NAME = re.compile(r"^(?=[\w\-]*[A-Za-z_])[\w\-]{3,}\.(?:md|json|jsonl|csv|tsv|html|py|txt|pdf)$", re.I)
+WEB = re.compile(r"(?:https?://|www\.)", re.I)
+
+
+def source_where(where):
+    """Where a source lives, for the sources list: a link for a web page, "File in our repo:" only for a real path,
+    "Note:" for anything else ("chat web search notes", "to read during research"), nothing when empty
+    (claude.ai test, 15 Nov 2026: notes were labelled as repo files; review of 1.0.1: slashes in notes, bare www)."""
+    where = str(where or "").strip()
+    if not where:
+        return ""
+    if WEB.match(where) and " " not in where:
+        url = where if re.match(r"https?://", where, re.I) else "https://" + where
+        return f'<a href="{html.escape(url, quote=True)}">{clean(link_text(url))}</a>'
+    words = [w.strip("().") for w in re.split(r"[\s;,]+", where) if w.strip("().")]
+    repo = bool(words) and (REPO_FILE.search(words[0]) or any(FILE_NAME.match(w) for w in words))
+    return ("File in our repo: " if repo else "Note: ") + clean(where)
 
 
 def link_text(url):

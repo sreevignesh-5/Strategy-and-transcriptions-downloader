@@ -15,6 +15,8 @@ Steps:
        per driver: offset = mean(your scores) - mean(the labellers' consensus) on the anchors you scored;
        writes scorer_offsets.json (default: the topic_finder folder in the repo, or the output folder)
   4. python score_topics.py --scorer-offsets <that file>
+  5. In the repo, also copy it to this skill's model/scorer_offsets.json (Claude chat has no repo and reads that copy;
+     selftest.py checks the two match) and rebuild the claude.ai upload zip.
 Needs 40 or more of the 45 anchors. Offsets are clipped to -1 to 1. Python 3.11, standard library only.
 """
 import argparse

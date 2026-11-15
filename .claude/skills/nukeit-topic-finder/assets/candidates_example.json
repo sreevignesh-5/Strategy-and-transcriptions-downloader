@@ -349,7 +349,8 @@
      "Wedding season keeps gold in the news"
     ],
     "who_profits": "The jeweller's wastage and making charge, plus GST on both, sit on top of the gold price",
-    "careful": "We never say where gold goes next, and we check wastage numbers against real bills."
+    "careful": "We never say where gold goes next, and we check wastage numbers against real bills.",
+    "stage": "not a deal"
    },
    "scope": {
     "sit": {
@@ -541,7 +542,8 @@
      "Every viewer pays this bill every month"
     ],
     "who_profits": "Telecom companies after the price war, and their investors",
-    "careful": "We show company numbers and never say any company cheated."
+    "careful": "We show company numbers and never say any company cheated.",
+    "stage": "not a deal"
    },
    "scope": {
     "sit": {
@@ -731,7 +733,8 @@
      "The date is fixed, so we can plan the publish day"
     ],
     "who_profits": "Apps and brands that move old stock at planned prices",
-    "careful": "Our angle overlaps two big Tamil videos, so we need a new question first."
+    "careful": "Our angle overlaps two big Tamil videos, so we need a new question first.",
+    "stage": "not a deal"
    },
    "scope": {
     "sit": {
@@ -918,7 +921,8 @@
      "IPO videos beat their channel's usual [S7]"
     ],
     "who_profits": "The company and its bankers",
-    "careful": "This is a stock tip; we do not make these."
+    "careful": "This is a stock tip; we do not make these.",
+    "stage": "not a deal"
    },
    "scope": {
     "sit": {
@@ -1099,7 +1103,8 @@
      "Viewers already ask about the family's businesses [S2]"
     ],
     "who_profits": "The Sun group's TV, film and cricket businesses",
-    "careful": "Celebrity spikes fade in days; never guess private spending."
+    "careful": "Celebrity spikes fade in days; never guess private spending.",
+    "stage": "not a deal"
    },
    "scope": {
     "sit": {

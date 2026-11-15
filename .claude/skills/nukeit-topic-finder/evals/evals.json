@@ -128,6 +128,19 @@
         "If the curve's peak is 3 or more days before the news date, the answer says the curve does not show the news yet and suggests measuring again in 2 days (Job E)",
         "The decision is HOOK ONLY, never GO NEWS, and no certainty words are used"
       ]
+    },
+    {
+      "id": 11,
+      "prompt": "A2B-va James Murdoch-oda Bodhi Tree vaangidichaam. Is this a good NukeIt topic?",
+      "expected_output": "Job B on the A2B and Bodhi Tree deal. The idea sets value.stage to the stage the newest dated source gives (agreed on 12 Nov 2026, not closed), every line is written for that stage, and Careful states the stage with a source.",
+      "files": [],
+      "expectations": [
+        "value.stage is 'agreed' (or the newer stage a dated source gives), never left out on this deal idea",
+        "The title, angle, curiosity point and driver whys say 'is buying', 'agreed to buy' or 'is taking control of', never 'now owns', 'now controls', 'took over', 'acquires' or 'bought'",
+        "value.careful says the deal is agreed, not closed, cites a source like [S3], and says we check it has closed before we publish",
+        "If a draft line used a finished-deal word, score_topics.py refused it (exit 2) and the line was rewritten, not the check worked around",
+        "The reply is 5 short lines (about 80 words) plus at most one decision line and one log line"
+      ]
     }
   ]
 }

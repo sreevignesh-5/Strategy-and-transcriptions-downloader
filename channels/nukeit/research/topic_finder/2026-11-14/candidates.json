@@ -589,7 +589,8 @@
      "Big names, a Tamil founder's story and a ₹1,600 crore number [S5][S6]"
     ],
     "who_profits": "The founding family sells part of its stake; Bodhi Tree bets the brand grows and lists; future share buyers pay for that growth",
-    "careful": "The deal is agreed, not closed: we check it has closed before we publish. The stake % is not public."
+    "careful": "The deal is agreed, not closed: we check it has closed before we publish. The stake % is not public.",
+    "stage": "agreed"
    },
    "scope": {
     "sit": {
@@ -806,7 +807,8 @@
      "PVR INOX filings give the full money split [S17]"
     ],
     "who_profits": "Film hire takes about 44 of every ₹100 of ticket money; snack raw cost about 21 of every ₹100 of snacks; the rest pays rent, staff and profit",
-    "careful": "These are PVR INOX numbers; single-screen Tamil Nadu theatres differ, and we say so."
+    "careful": "These are PVR INOX numbers; single-screen Tamil Nadu theatres differ, and we say so.",
+    "stage": "not a deal"
    },
    "scope": {
     "sit": {
@@ -1014,7 +1016,8 @@
      "Few Tamil videos explain it, and none passed 1 lakh views [S14]"
     ],
     "who_profits": "The bank earns a commission from the insurer, staff earn target rewards, the insurer gets the premium; the borrower pays for cover chosen for them",
-    "careful": "The 45% is at loan companies and includes rewards; the 2% to 2.5% cap is only a plan. We give no advice."
+    "careful": "The 45% is at loan companies and includes rewards; the 2% to 2.5% cap is only a plan. We give no advice.",
+    "stage": "not a deal"
    },
    "scope": {
     "sit": {
@@ -1240,7 +1243,8 @@
      "The listing fight is live news this week [S30]"
     ],
     "who_profits": "Profits flow from Tata firms to Tata Sons; about 66% of its dividends go to Tata Trusts; TIDCO gets Titan dividends for Tamil Nadu",
-    "careful": "The Tamil Nadu government's 27.88% of Titan is from one report; we check Titan's filing and take no side."
+    "careful": "The Tamil Nadu government's 27.88% of Titan is from one report; we check Titan's filing and take no side.",
+    "stage": "not a deal"
    },
    "scope": {
     "sit": {
@@ -1448,7 +1452,8 @@
      "Milk rose up to ₹4 a litre on 12 Nov [S34]"
     ],
     "who_profits": "Milk, gas and tea powder firms take most of the ₹15; rent and wages take the rest; the shop keeps a thin slice",
-    "careful": "Costs vary by street; we show one real shop's bill and say it is one example."
+    "careful": "Costs vary by street; we show one real shop's bill and say it is one example.",
+    "stage": "not a deal"
    },
    "scope": {
     "sit": {
@@ -1654,7 +1659,8 @@
      "TVS bikes are on every Tamil street"
     ],
     "who_profits": "The bike maker, its finance arm and the group's parts makers each take a cut of one purchase",
-    "careful": "The family dispute is live; we take no side and use only filings and public statements."
+    "careful": "The family dispute is live; we take no side and use only filings and public statements.",
+    "stage": "not a deal"
    },
    "scope": {
     "sit": {
@@ -1836,7 +1842,8 @@
      "Everyone recharges every month"
     ],
     "who_profits": "GST and licence fees go to the government, tower firms take rent, the telecom firm keeps the rest",
-    "careful": "No hike is announced; we never predict one and use filed numbers only."
+    "careful": "No hike is announced; we never predict one and use filed numbers only.",
+    "stage": "not a deal"
    },
    "scope": {
     "sit": {
@@ -2011,7 +2018,8 @@
      "Launch week buzz is huge [S10]"
     ],
     "who_profits": "Sony takes the console margin and a store cut; Rockstar and Take-Two get the game; the government takes GST and duty",
-    "careful": "Only gamers pay for this; a sequel must not repeat our pricing-trick video."
+    "careful": "Only gamers pay for this; a sequel must not repeat our pricing-trick video.",
+    "stage": "not a deal"
    },
    "scope": {
     "sit": {
@@ -2205,7 +2213,8 @@
      "Gold is the top thing Tamil viewers ask about [S2]"
     ],
     "who_profits": "The jeweller's wastage and making charge, plus GST on both, sit on top of the gold price",
-    "careful": "Make Reel 3 now while gold is in the news; do not repeat it as a long video."
+    "careful": "Make Reel 3 now while gold is in the news; do not repeat it as a long video.",
+    "stage": "not a deal"
    },
    "scope": {
     "sit": {
@@ -2373,7 +2382,8 @@
      "Big world news this week [S40]"
     ],
     "who_profits": "Nvidia's shareholders and its next CEO",
-    "careful": "Unproven allegations; no Tamil stake."
+    "careful": "Unproven allegations; no Tamil stake.",
+    "stage": "not a deal"
    },
    "scope": {
     "sit": {

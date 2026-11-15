@@ -73,6 +73,8 @@ Contents: 1 Top level. 2 One candidate. 3 Timing. 4 Saturation. 5 Demand. 6 Valu
 - `value.viewer_gets` (110 characters), `value.curiosity_point` (110), `value.who_profits` (200), `value.careful` (110): one line each.
 - `value.why_it_works`: 1 to 3 points, 90 characters each, at least one with an inline source like `[S2]`.
 - `value.values`: a list from `V1` to `V12` ([scoring_rubric.md](scoring_rubric.md) section 6).
+- `value.stage` (required on every idea): `not a deal` for most ideas; for an idea about buying, selling or merging a company or a stake, the stage the newest dated source gives: `talks`, `announced`, `agreed`, `approved` or `closed`; for a rule, `proposed` or `in force`. On a deal stage short of closed, finished-deal words ("now owns", "took over", "acquires", "bought") are refused; `closed` needs `careful` to cite a source from the list ([plain_words.md](plain_words.md) section 2b). The bundled example has no deal, so here is how a deal idea's `value` starts:
+  `"title": "Murdoch's Son's Firm Is Taking Control of A2B. Why Pay ₹1,600 Crore? | In Tamil"`, and in `value`: `"careful": "The deal is agreed, not closed; we check it has closed before we publish [S3].", "stage": "agreed"`.
 - `scope.sit`: the 7 keys `question_ladder`, `system_size`, `stake_moments`, `twist`, `characters`, `data_density`, `personal_payoff`, each 0 to 3.
 - `scope.script_scope`: one line, 110 characters or less.
 

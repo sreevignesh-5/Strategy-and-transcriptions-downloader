@@ -15,7 +15,7 @@ Contents: 1 Claude Code: the scripts and their polite limits. 2 Claude chat: web
 
 Notes:
 - **Why Reddit waits 20 s:** on 14 Nov 2026, r/TamilNadu gave HTTP 429 to a call 10 s after the previous one, so the code now waits 20 s and stops Reddit at the first 429. A later test still got a 429 at 20 s, so in Claude Code: if `reddit_stopped` is in the status, or fewer than 2 feeds say ok, use the `site:reddit.com` recipes in section 2 with the WebSearch tool for the top 6 ideas, record the threads as `reddit` evidence (URL and date), and write "Reddit via web search" in `listening.reddit`.
-- **User-Agent:** `nukeit-topic-finder/1.0.0 (contact: $TF_CONTACT)`. Wikimedia asks for a contact. `TF_CONTACT` is a team contact the user sets; never invent one and never type a personal email. Unset, the scripts send "contact: unset" and say so.
+- **User-Agent:** `nukeit-topic-finder/1.0.1 (contact: $TF_CONTACT)`. Wikimedia asks for a contact. `TF_CONTACT` is a team contact the user sets; never invent one and never type a personal email. Unset, the scripts send "contact: unset" and say so.
 - **Never loop retries.** After a block, the scripts stop that source and the page says "not checked". Try another day or another network.
 - **yt-dlp missing:** comments and supply are skipped with a clear line; use the Chat recipes below and mark them "rough".
 - **Useful flags:** `collect_signals.py --skip reddit,news` (only what you need), `--news-query "தங்கம் விலை"` (Tamil search), `--news-query "en:Chennai auto fare"` (English search), `--wiki en:Gold_as_an_investment`, `--offline` (cache only). `collect_comments.py --video-ids ID1,ID2` reads chosen videos only.

@@ -23,6 +23,11 @@ What it checks:
               note or read false makes it MAYBE), the curve's peak date for the before-the-news guard, the 'news hook'
               label for too-small curves, plain gate reasons on the page, the timing source's wording, and the
               real-viewer comment filter (no uploader, copies, links, phone numbers or promotion)
+  round 4     after the first claude.ai test, its review and the confirmation: value.stage is required; on a deal
+              stage short of closed, finished-deal words ("now owns", "acquires", "buys", Tanglish too) are refused;
+              "closed" needs Careful to cite a listed source; "not a deal" is never blocked (a check line instead);
+              inline [S#] ids must exist; malformed files never crash; the bundled Opus 5.5 scorer offsets load and
+              match the repo copy; source labels ('Note:' for notes, links for www); one version everywhere
   checks      candidates.json errors are caught (missing driver, inflated demand, missing cite, certainty words,
               saturation verdict that does not match its numbers)
   end to end  the bundled example scores and renders offline: 1 GO, 2 MAYBE, 2 dropped, all 3 routes, one Short;
@@ -783,6 +788,188 @@ def test_round3(tmpdir):
           "duplicate": 1, "link_or_promo": 3}, f"{[c['text'][:20] for c in kept]} {dropped}")
 
 
+def test_round4(tmpdir):
+    """Fixes after the first claude.ai test (15 Nov 2026)."""
+    import make_page as mp
+    import score_topics as st
+    doc, c = base_candidate()
+
+    peg = "Bodhi Tree to buy most of A2B for $180 million"
+    agreed = "The deal is agreed, not closed; we check it has closed before we publish [S1]."
+
+    def stage(title, stage_="agreed", careful=agreed, d8=None, drop=False):
+        d = copy.deepcopy(doc)
+        cc = copy.deepcopy(c)
+        cc["title"] = title + " | In Tamil"
+        cc["timing"]["peg"] = peg if stage_ != "not a deal" else cc["timing"]["peg"]
+        cc["value"]["careful"] = careful if stage_ != "not a deal" else cc["value"]["careful"]
+        cc["value"]["stage"] = stage_
+        if drop:
+            del cc["value"]["stage"]
+        if d8 is not None:
+            cc["drivers"]["D8"]["why"] = d8
+        d["candidates"] = [cc]
+        return st.stage_problems(d), st.stage_checks(d)
+
+    normal = ["Why Jio Took Over Your Data Habit", "How Reels Took Over Tamil Cinema", "Why Every Shop Now Runs on UPI",
+              "Your Metro Now Runs Till Midnight. Who Pays?", "Why Indians Have Bought More Gold Than Ever",
+              "How Amul Now Controls 40% of India's Butter", "How AI Takes Over Your Job", "Who Really Owns Tata?",
+              "Quick Commerce Takes Over Your Kirana's Customers", "Who Now Controls Your Gold Loan Rate?",
+              "Tamil Nadu Has Bought Into EVs. Why?", "Jio vandhu ellaa data-vum took over pannidichu"]
+    over = ["James Murdoch's Firm Now Owns Most of A2B", "Murdoch Took Over A2B", "Murdoch Takes Over A2B",
+            "A2B Is Now Owned by Murdoch's Firm", "Murdoch's Firm Acquires A2B", "Murdoch's Firm Acquired A2B",
+            "Murdoch's Firm Bought A2B for \u20b91,600 Crore", "Murdoch Has Taken Control of A2B",
+            "Murdoch Now Has Control of A2B", "A2B Now Belongs to Murdoch", "Murdoch's Son: The New Owner of A2B",
+            "Murdoch Firm Completes A2B Buy", "Murdoch's firm took-over A2B", "Murdoch now  owns A2B",
+            "Murdoch A2B-ah vaangitaaru", "A2B ippo Murdoch kaila", "A2B-oda pudhu owner Murdoch",
+            "A2B Sold to Murdoch's Firm", "Bodhi Tree Now Holds Most of A2B", "Murdoch Owns Most of A2B",
+            "Murdoch Controls A2B", "Murdoch Took Control of A2B", "Murdoch Purchased A2B", "Murdoch Buys A2B",
+            "Murdoch Snaps Up A2B", "A2B Is Now Under Murdoch", "Murdoch Owns A2B Now", "Bodhi Tree Holds 51% of A2B"]
+    safe = ["Murdoch's Son's Firm Is Taking Control of A2B", "Murdoch's Firm Is Buying A2B",
+            "Murdoch's Firm Agreed to Pay \u20b91,600 Crore for A2B", "Why Pay \u20b91,600 Crore for a Sweet Shop?",
+            "Who Will Own A2B?"]
+    fb = [x for x in normal if stage(x, "not a deal")[0]]
+    check("stage (review of 1.0.1): an idea marked 'not a deal' is never blocked, so normal titles like 'How Reels Took "
+          "Over Tamil Cinema' pass", not fb, str(fb))
+    miss = [x for x in over if not stage(x)[0]]
+    check("stage (claude.ai test and confirmation): with value.stage 'agreed', 28 ways to overclaim the deal are refused "
+          "('Now Owns', 'Acquires', 'Buys', 'Owns Most of', 'Took Control of', Tanglish 'vaangitaaru')", not miss, str(miss))
+    blocked = [x for x in safe if stage(x)[0]]
+    check("stage (claude.ai test): agreed-stage wording ('Is Taking Control of', 'Is Buying', 'Agreed to Pay', 'Who Will "
+          "Own') passes", not blocked, str(blocked))
+    over2 = ["Murdoch Takes Control of A2B", "Murdoch Gains Control of A2B", "Murdoch Grabs A2B", "A2B Sold for \u20b91,600 Crore",
+             "A2B Is Now Murdoch's", "A2B Under Murdoch: What Changes?", "A2B's New Majority Owner: Murdoch",
+             "Murdoch Closes \u20b91,600 Crore A2B Deal", "After Murdoch's Takeover, Will A2B Sweets Change?",
+             "Murdoch Has 51% of A2B", "A2B Changes Hands", "A2B's Founders Cash Out", "A2B-ai vithuttaanga",
+             "A2B Murdoch-ku poiduchu"]
+    miss2 = [x for x in over2 if not stage(x)[0]]
+    check("stage (final review of 1.0.1): 14 more catchy overclaims are refused on 'agreed' ('Takes Control', 'Sold for', "
+          "'Is Now Murdoch's', 'After Murdoch's Takeover', 'Changes Hands', Tanglish 'vithuttaanga')", not miss2, str(miss2))
+
+    def honest(title, stage_, careful, **kw):
+        d = copy.deepcopy(doc)
+        cc = copy.deepcopy(c)
+        cc["title"], cc["value"]["stage"], cc["value"]["careful"] = title + " | In Tamil", stage_, careful
+        for k, v in kw.items():
+            if k == "why":
+                cc["value"]["why_it_works"] = v
+            elif k == "d8":
+                cc["drivers"]["D8"]["why"] = v
+            elif k == "vg":
+                cc["value"]["viewer_gets"] = v
+        d["candidates"] = [cc]
+        return st.stage_problems(d)
+
+    ok_lines = [honest("The Family That Owns A2B Is Selling to Murdoch", "agreed", agreed),
+                honest("Who Owns A2B Today, and Who Will Tomorrow?", "agreed", agreed),
+                honest("Disney Agreed to Merge With Reliance. Who Controls Your Cricket?", "agreed", agreed),
+                honest("Murdoch's Firm Is Buying A2B", "agreed", agreed, why=["Every Chennai family buys A2B sweets [S1]"]),
+                honest("Murdoch's Firm Is Buying A2B", "agreed", agreed, d8="A2B now runs 150 outlets [S1]"),
+                honest("Murdoch's Firm Is Buying A2B", "agreed", agreed,
+                       vg="Who now controls A2B's recipes, and what changes after the deal closes"),
+                honest("How Tata Bought Air India Back", "closed", "The deal closed on 27 Jan 2022 [S1]."),
+                honest("Airtel in Talks to Buy Tata Play", "talks", "Only talks; nothing is agreed to yet [S1]."),
+                honest("What a Proposed New Rule on Gold Loans Means for You", "proposed", "A draft rule [S1]."),
+                honest("From 1 Nov, Every Jeweller Must Show Hallmark", "in force", "In force from 1 Nov [S1].")]
+    check("stage (final review of 1.0.1): 10 honest lines pass (today's owner, buyers, a pending close, a closed deal "
+          "with a cite, 'nothing is agreed to yet' on talks, 'a proposed new rule', a rule in force)",
+          not any(ok_lines), str([x[:1] for x in ok_lines if x]))
+
+    def hint(peg_, **kw):
+        d = copy.deepcopy(doc)
+        cc = copy.deepcopy(c)
+        cc["timing"]["peg"] = peg_
+        if "why" in kw:
+            cc["value"]["why_it_works"] = kw["why"]
+        d["candidates"] = [cc]
+        return st.stage_checks(d)
+
+    loud = ["Zomato buys Blinkit for $568 million", "HUL sells Pureit to A.O. Smith", "Airtel in talks to buy Tata Play",
+            "Reliance Retail picks up 51% in Ed-a-Mamma", "Swiggy to buy Dineout from Times Internet"]
+    quiet_ = [hint("Gold fell by more than \u20b95,000 in 5 days", why=["Swiggy's customer acquisition cost is about \u20b9500 [S1]"]),
+              hint("Banks push loan customers to sell insurance"), hint("Who buys gold in Diwali"),
+              hint("Tata Trusts hold a 66% stake in Tata Sons"), hint("Why ads sell the brand, not the product")]
+    silent = [x for x in loud if not hint(x)]
+    check("check lines (final review of 1.0.1): a 'not a deal' idea gets a check line on real deal pegs ('Zomato buys "
+          "Blinkit', 'picks up 51% in') and none on everyday buying words", not silent and not any(quiet_),
+          f"silent {silent}; noisy {[q[:1] for q in quiet_ if q]}")
+    slip, _ = stage("James Murdoch's Firm Now Owns Most of A2B", careful="Agreed on 12 Nov, not closed yet [S1].",
+                    d8="Murdoch now controls A2B", drop=True)
+    soft_p, soft_c = stage("James Murdoch's Firm Now Owns Most of A2B", "not a deal")
+    d_soft = copy.deepcopy(doc)
+    cs = copy.deepcopy(c)
+    cs["title"], cs["timing"]["peg"], cs["value"]["stage"] = "James Murdoch's Firm Now Owns Most of A2B | In Tamil", peg, "not a deal"
+    d_soft["candidates"] = [cs]
+    check("stage (confirmation): a missing value.stage is refused (the realistic A2B slip); 'not a deal' on a real deal "
+          "is not blocked but prints a check line", slip and "missing" in slip[0] and not st.stage_problems(d_soft)
+          and st.stage_checks(d_soft) and not soft_p, f"{slip[:1]} {st.stage_checks(d_soft)[:1]}")
+    check("stage (review of 1.0.1): 'Now Owns' passes only with value.stage 'closed' and Careful citing a source in the "
+          "list ([S99] is refused); a finished-deal word in a driver why or in Careful is caught; 'talks' refuses 'Is "
+          "Buying'; 'proposed' refuses 'Now Must'; 'in force' passes; a bad stage value is refused",
+          not stage("Murdoch Now Owns A2B", "closed", "The deal closed on 2 Dec 2026 [S1].")[0]
+          and stage("Murdoch Now Owns A2B", "closed", "The deal closed on 2 Dec 2026 [S99].")[0]
+          and stage("Murdoch's Firm Is Taking Control of A2B", d8="Rupert Murdoch's son now controls A2B")[0]
+          and stage("Murdoch's Firm Is Taking Control of A2B", careful="Bodhi Tree now owns 51% [S1].")[0]
+          and stage("Murdoch's Firm Is Buying A2B", "talks", "Only talks so far [S1].")[0]
+          and stage("Every Jeweller Now Must Show Wastage", "proposed", "A draft rule [S1].")[0]
+          and not stage("From 1 Nov, Every Jeweller Must Show Wastage", "in force", "In force from 1 Nov [S1].")[0]
+          and stage("Murdoch's Firm Is Buying A2B", "done")[0])
+    dc = copy.deepcopy(doc)
+    dc["candidates"][0]["value"]["why_it_works"] = ["Gold is the top thing Tamil viewers ask us to explain [S99]"]
+    check("checks (review of 1.0.1): an inline [S#] that is not in the sources list is refused",
+          any("S99" in e for e in st.cite_problems(dc)) and not st.cite_problems(doc), str(st.cite_problems(dc)))
+    crash = []
+    for weird in (5, True, 1.5, None, "x", [[1]], {"a": 1}, [1, 2]):
+        for fn in (st.stage_problems, st.stage_checks, st.text_problems, st.cite_problems):
+            try:
+                fn({"candidates": weird})
+                fn(weird)
+            except Exception as e:  # noqa: BLE001
+                crash.append(f"{fn.__name__} {weird!r}: {e!r}")
+    lst = Path(tmpdir) / "list_candidates.json"
+    lst.write_text("[1, 2]", encoding="utf-8")
+    rc_l, txt_l = quiet(st.main, [str(lst), "--out-dir", str(Path(tmpdir) / "lst"), "--no-log"])
+    check("checks (review of 1.0.1): malformed candidates never crash the text checks, and a top-level list exits 2",
+          not crash and rc_l == 2 and "one JSON object" in txt_l, "; ".join(crash) + " | " + txt_l[-200:])
+    d = copy.deepcopy(doc)
+    d["candidates"][0]["title"] = "James Murdoch's Firm Now Owns Most of A2B | In Tamil"
+    d["candidates"][0]["timing"]["peg"] = peg
+    d["candidates"][0]["value"]["stage"] = "agreed"
+    f = Path(tmpdir) / "stage_candidates.json"
+    f.write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
+    rc, txt = quiet(st.main, [str(f), "--out-dir", str(Path(tmpdir) / "stage"), "--no-log"])
+    check("stage (claude.ai test): score_topics.py exits 2 on the claude.ai A2B title with value.stage 'agreed'",
+          rc == 2 and "'Now Owns'" in txt and "value.stage is 'agreed'" in txt, txt[-300:])
+    own = SKILL / "model" / "scorer_offsets.json"
+    off, probs = st.load_offsets(own)
+    meta = json.loads(own.read_text(encoding="utf-8")) if own.is_file() else {}
+    repo_copy = (tc.find_repo(Path.cwd(), SKILL) or Path("/nonexistent")) / "channels" / "nukeit" / "research" / \
+        "topic_finder" / "scorer_offsets.json"
+    same = True
+    if repo_copy.is_file():
+        same = json.loads(repo_copy.read_text(encoding="utf-8")).get("offsets") == meta.get("offsets")
+    check("offsets (claude.ai test): the skill ships Claude Opus 5.5 scorer offsets that load, and they match the repo's "
+          "copy when the repo is here", off is not None and not probs and "Opus 5.5" in meta.get("scorer", "") and same,
+          f"{probs} {meta.get('scorer')} same={same}")
+    links = [mp.source_where(x) for x in ("https://www.dtnext.in/news/x", "HTTPS://Example.com/x", "www.dtnext.in/news/x")]
+    files = [mp.source_where(x) for x in ("references/channel_card.md; references/do_not_pitch.md",
+                                          ".claude/skills/nukeit-topic-finder/model/weights.json (timing block)",
+                                          "channel_card.md", "topic_finder research, 04_listening.md")]
+    notes = [mp.source_where(x) for x in ("chat web search notes, 15 Nov 2026", "to read during research",
+                                          "joint statement, not yet located", "Tata/Mistry dispute notes", "50/50 split notes",
+                                          "to read during research: RBI/SEBI filings", "httpfoo notes", "v1.2 notes",
+                                          "Section 2.md of the rulebook")]
+    check("sources (claude.ai test and review): web addresses are links (also 'www.' and upper case), 'File in our repo' "
+          "only for real paths, every other note reads 'Note:', empty shows nothing",
+          all(x.startswith("<a href=") for x in links) and all(x.startswith("File in our repo: ") for x in files)
+          and all(x.startswith("Note: ") for x in notes) and mp.source_where("") == "" and mp.source_where(None) == "",
+          str(links + files + notes))
+    md = (SKILL / "SKILL.md").read_text(encoding="utf-8")
+    m = re.search(r'^\s+version:\s*"([^"]+)"', md, re.M)
+    check("version: SKILL.md metadata and tf_common.SKILL_VERSION agree", m and m.group(1) == tc.SKILL_VERSION,
+          f"{m.group(1) if m else None} vs {tc.SKILL_VERSION}")
+
+
 W = None
 
 
@@ -795,7 +982,7 @@ def main():
         for fn, args in ((test_model, (W,)), (test_gates, ()), (test_timing, ()), (test_steps, ()), (test_verdict, ()),
                          (test_validation, (tmpdir,)), (test_end_to_end, (tmpdir,)), (test_retrain, (tmpdir,)),
                          (test_code, ()), (test_parsers, ()), (test_fixes, (tmpdir,)), (test_round2, (tmpdir,)),
-                         (test_round3, (tmpdir,))):
+                         (test_round3, (tmpdir,)), (test_round4, (tmpdir,))):
             try:
                 fn(*args)
             except Exception as e:  # a crash is a failed check, never a silent pass
