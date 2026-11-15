@@ -355,6 +355,13 @@ The readable copies leave out tool calls and tool output. The raw zips have ever
     - **First real run, 14 Nov 2026:** `channels/nukeit/briefs/topic_finder/2026-11-14_topics.html` with 3 GO topics (Tata trusts own 66% of Tata Sons; your bank is an insurance shop; Murdoch's son's firm taking control of A2B). Run files and the prediction log are in `channels/nukeit/research/topic_finder/`.
     - **Research dossier:** `Strategy/nukeit/2026-11-14_topic-finder-research/` (reports, model reports and audits, the model kit, and `build_log/` with every test, review and fix).
     - Known gaps, told to the user: Instagram comments need paid Apify (the skill asks first); the Shorts lane and the Reddit fallback were not exercised in the test; no real claude.ai upload or Python 3.11 run yet; 6 older skills in the master zip still break claude.ai upload rules (the user's call). During fix round 2 an agent downloaded a public NSE PDF without asking; it was read and deleted.
+    - **claude.ai test (15 Nov 2026), on the user's yes:**
+      - The zip is uploaded to the user's claude.ai account, private to them (not published to the org).
+      - The run started by itself from "NukeIt-ku indha week topic kudu", on Python 3.12.3 in the CHAT_SEARCH mode, and took about 10 minutes.
+      - Result: 4 MAYBE (top pick: the auto that costs more than an AC cab) and 3 drops. The Shorts lane and the Reddit web-search fallback both ran.
+      - Problems found: an A2B title said "Now Owns" for a deal that is only agreed (no rule for this yet), and there is no scorer calibration in Chat. Also 2 small ones: a wrong "File in our repo" label, and a reply longer than 5 lines.
+      - In Chat every idea ends as MAYBE by design: the GO call needs Claude Code's YouTube supply count.
+      - Log: `Strategy/nukeit/2026-11-14_topic-finder-research/build_log/09_claude_ai_test.md`.
 
 ## Decisions to keep
 

@@ -39,7 +39,7 @@ How do we pick NukeIt topics that Tamil viewers will really watch, on all 3 rout
 | [`model/inputs/`](model/inputs/), [`model/research/trend_study/`](model/research/trend_study/) | The files `train.py` reads from outside `kit/`: our long-video and Shorts counts of 11 Nov 2026 (copies of the growth-strategy data) and report 03's timing tables |
 | [`data/nukeit_shorts_codes_2026-11-11.tsv`](data/nukeit_shorts_codes_2026-11-11.tsv) | Report 01's hand codes for all 167 Shorts (place, pillar, value type, mass object, theme), keyed by video id |
 | [`data/nukeit_longform_decode_2026-11-14.csv`](data/nukeit_longform_decode_2026-11-14.csv) | Report 01's decode of every long video (route, pillar, value, curiosity engine), keyed by video id |
-| [`build_log/`](build_log/) | How the skill was tested and fixed, in order: the live test of 14 Nov (`01`), review round 1 and its fixes (`02`, `03`), review round 2 and its fixes (`04`, `05`), the independent check of those fixes (`06`), the final fixes (`07`) and the confirmation that passed (`08`). Each review lists every ask from the user's request and whether it is met. Local paths are replaced with `<work folder>`, `<repo>` and similar labels |
+| [`build_log/`](build_log/) | How the skill was tested and fixed, in order: the live test of 14 Nov (`01`), review round 1 and its fixes (`02`, `03`), review round 2 and its fixes (`04`, `05`), the independent check of those fixes (`06`), the final fixes (`07`), the confirmation that passed (`08`) and the first test inside claude.ai (`09`). Each review lists every ask from the user's request and whether it is met. Local paths are replaced with `<work folder>`, `<repo>` and similar labels |
 
 The skill itself: [`.claude/skills/nukeit-topic-finder/`](../../../.claude/skills/nukeit-topic-finder/). Its plain-words model card is [`references/model_card.md`](../../../.claude/skills/nukeit-topic-finder/references/model_card.md). The two data files above feed `references/past_videos_snapshot.md` through `docs/skill_build_log/master_v2/build_snapshots.py`.
 
@@ -49,6 +49,7 @@ The skill itself: [`.claude/skills/nukeit-topic-finder/`](../../../.claude/skill
 - **Research, 14 Nov 2026,** one agent at a time: report 01 (our videos), 02 (psychology and the algorithm, with a keyword scan of 8,183 videos and a YouTube saturation test), 03 (223 random India Wikipedia spikes, Apr to Oct 2026, plus Tamil and business events and a Tamil YouTube lag check), 04 (39 videos, 4,008 comments, 12 Reddit feeds, 6 news feeds), 05 (official skill docs and tests).
 - **Model, 14 Nov 2026:** 845 competitor long videos from 28 channels, scored blind from titles by 3 labellers; three honest tests (leave-channel-out, time split, both); two independent audits; v1.2 shipped. `train.py` was run twice with byte-identical outputs.
 - **Skill, 14 Nov 2026:** 10 scripts plus a shared helper, Python 3.11 syntax and standard library only; `selftest.py` passed 76 of 76 checks; live smoke tests of signals, comments and supply ran with polite caps. Three review and fix rounds on 15 Nov 2026 (`selftest.py` now 130 checks; scorer calibration for Claude Opus 5.5; a GO now needs a primary source we have read, and comments count only real viewers). Last wording fixes on today's page the same day: the bank card's 45% is for loan companies, and the A2B deal is agreed, not closed. The confirmation run passed with no high or medium issue left (`build_log/08_confirm.json`).
+- **claude.ai test, 15 Nov 2026:** the skill was uploaded to the user's claude.ai account and run from the words "NukeIt-ku indha week topic kudu". It started by itself, ran on Python 3.12.3 in the CHAT_SEARCH mode, and gave 4 MAYBE topics and 3 drops in about 10 minutes. It found 2 medium problems: a deal's stage was overclaimed in a title, and there is no scorer calibration in Chat (`build_log/09_claude_ai_test.md`).
 
 ## How to rerun
 
@@ -64,7 +65,8 @@ The skill itself: [`.claude/skills/nukeit-topic-finder/`](../../../.claude/skill
 - Labels come from titles, scored by Claude models; the rubric is reliable, not proven valid.
 - Wikipedia measures people looking things up, not YouTube demand, and decays slower than social media buzz.
 - Instagram Tamil comments were not read (Apify is paid; it was not available). The skill asks the user before any paid run.
-- Python 3.11 has not been run for real; the syntax checks pass and every script ran on Python 3.14.
+- Python 3.11 has not been run for real. The syntax checks pass, every script ran on Python 3.14, and the Chat run in claude.ai used Python 3.12.3 (15 Nov 2026).
+- In claude.ai every idea ends as MAYBE, because Chat cannot count Tamil YouTube videos. The GO call needs Claude Code's `youtube_supply.py`.
 - The saturation thresholds and the DEAD rule are first guesses; the timing tables are not retrained automatically yet.
 
 ## Next
