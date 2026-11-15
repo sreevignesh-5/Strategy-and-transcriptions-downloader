@@ -50,6 +50,7 @@ Read the WARN lines: a synced copy of the skill (the repo copy wins), an old sna
 - **Read the references with `python3 scripts/brief.py`.** Part 1 says how many parts there are; run each part once (`--part 2` and so on). Do not open the reference files one by one.
 - **Web search: about 20 searches and page reads in all.** That covers:
   - this week's news, one or two per route;
+  - one or two `site:reddit.com` searches for listening (A4), so Reddit is read, not skipped;
   - one combined "<topic> tamil youtube" search per surviving idea, for saturation and outlier proof;
   - each idea's dated primary source;
   - the A12 checks for any GO.

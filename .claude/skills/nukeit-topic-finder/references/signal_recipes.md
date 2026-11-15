@@ -22,7 +22,7 @@ Notes:
 
 ## 2. Claude chat (CHAT_SEARCH, the usual case) and Claude Code without Python network (CODE_OFFLINE)
 
-The claude.ai sandbox usually has no outside internet, so use the web search tool. Search and fetch count toward the tool calls a claude.ai reply allows: keep it to about 20 searches and page reads in all, as SKILL.md section 1 sets out (news, one combined saturation search per idea, primary sources and the checks for any GO). Label everything from search "rough" when it stands in for a measured curve or count.
+The claude.ai sandbox usually has no outside internet, so use the web search tool. Search and fetch count toward the tool calls a claude.ai reply allows: keep it to about 20 searches and page reads in all, as SKILL.md section 1 sets out (news, one or two Reddit searches, one combined saturation search per idea, primary sources and the checks for any GO). Label everything from search "rough" when it stands in for a measured curve or count.
 
 **Trends and news (this week):**
 - English: `Tamil Nadu business news this week`, `Chennai price hike November 2026`, `<object> price India <month year>`.

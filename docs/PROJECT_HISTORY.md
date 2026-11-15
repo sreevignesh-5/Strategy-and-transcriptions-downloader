@@ -376,6 +376,12 @@ The readable copies leave out tool calls and tool output. The raw zips have ever
       - New finding: the run hit claude.ai's tool limit for one reply (23 commands plus 7 tools) and needed "Continue" to attach the log.
       - The Chat prediction logs are not imported to the repo yet.
       - Log: `build_log/15_claude_ai_find_topics_v101.md`.
+    - **Version 1.0.2 (15 Nov 2026), on the user's "if its good for my usecase do it":** fewer tool calls in Claude chat.
+      - **What changed:** new `brief.py` (the references in 5 parts), `score_topics.py --page` (score and page in one command), and Chat rules in SKILL.md: about 20 searches including Reddit, no phone screenshots or HTML edits, and all files presented once.
+      - **Review:** one independent review found no high issues; its medium and low ones were fixed. Selftest has 150 checks.
+      - **claude.ai:** the skill was replaced in place (now v3). The run finished in one reply in about 9 minutes with about 22 tool calls (was about 52) and attached all 4 files. The top pick was bank-sold insurance ("Up to Half Your First Premium Goes to the Seller"), and the A2B card kept the agreed-stage wording.
+      - **Reddit:** that run skipped it to stay inside the budget, so one or two Reddit searches were added to the budget afterwards. That last change was not re-run.
+      - Log: `build_log/16_review_v102.json`, `17_v102_fewer_tool_calls.md`.
 
 ## Decisions to keep
 
