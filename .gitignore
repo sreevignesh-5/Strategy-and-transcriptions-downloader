@@ -35,6 +35,7 @@ models/
 
 # nukeit-topic-finder web cache (HTTP replies, YouTube lists and comments; rebuilt on the next run)
 channels/nukeit/research/topic_finder/cache/
+channels/nukeit/research/topic_finder/*/cache/
 
 # Logs and OS junk
 *.log

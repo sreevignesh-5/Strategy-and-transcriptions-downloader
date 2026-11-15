@@ -1,0 +1,249 @@
+
+NukeIt topics 15 Nov 2026
+NukeIt topics, 15 Nov 2026
+2 to make, 3 maybe. 1 tied to news, 4 timeless. Checked 15 Nov 2026. Model v1.2.
+Routes: Tamil Nadu: 1 shown; India to Tamil: 4 shown, 1 MAYBE not shown; World to Tamil: nothing today (petrol held back by our 2-per-pillar cap; Spotify Wrapped has little money link; Nvidia and Anthropic IPO were ruled out).
+GOTIMELESSIndia to TamilBusiness storyLong
+1Tata Is NOT Owned by a Billionaire. Charity Trusts Own 66% of Tata Sons | In Tamil
+Why it will workTata's own page: trusts own 66% of Tata Sons [1]
+'Who owns what' maps are a top Tamil viewer theme [2]
+The listing fight is in the news again (14 Nov) [3]
+Curiosity pointYou buy Tata salt every month. Who actually gets the profit?
+What viewers getThey learn who really earns when they buy Tata salt, tea or Tanishq
+Enough for a long video?Yes: One Tata salt packet to the trusts; 10+ company numbers; flip: charity owns the empire; 5 chapters. Story strength 17 of 21.
+Likely viewsAbout 3,900 to 1.1 lakh (our usual 15,000) [4]. Confidence: Low.
+CarefulNo listing date is set; reports differ on the 17 Sep board call [3][5]. We take no side.
+Show detailsStepResultWhyLabel
+Step 1 FitPassA 'who really owns it' map of brands every Tamil home buysJUDGMENT
+Step 2 GatesPass (G1 pass, G2 pass, G3 pass, G4 Long)all 4 gates passJUDGMENT (scores) and EVIDENCE (G3 sources)
+Step 3 TimingNot neededTIMELESS: Tata products are in most Tamil homes; the listing fight keeps returning (22 Sep, 14 Nov)JUDGMENT
+Step 4 SaturationPass (HOT)HOT: our angle is fresh; Only 3 Tamil long videos in the main search, 5 this year (2 over 1 lakh); none follows a Tata rupee to the trusts [6]EVIDENCE (YouTube search counts)
+Step 5 Demand proofPass (level 1)level 1: audience theme; no outlier proofEVIDENCE
+Step 6 Value and scopePassviewers get: They learn who really earns when they buy Tata salt, tea or Tanishq; story strength (sit test) 17 of 21JUDGMENT
+Step 7 ScorePasspsychology score 65 of 100 (55+ passes, 40 to 54 is weak, under 40 drops)JUDGMENT (rubric scores by Claude)
+Psychology score (P): 65 of 100, long-form weights. Scorer offsets from the 45 anchor titles were applied (Claude's raw score 65). P was tested on blind scores of titles alone; the drivers should be scored blind too (title and angle first), and the offsets put them on that scale. P sorts today's ideas. Its top fifth passed our upside rule on business channels, but on the newest videos it ranked ideas no better than a coin, so treat P as a rough guide [4]. JUDGMENT (rubric scores by Claude)
+Views model: the middle is about 1.1x our usual; about 2 in 10 ideas like this became big hits; confidence Low, because no idea score picks hits reliably yet (an ordinary idea for the model: thumbnail, title, timing and luck will decide) [4] EVIDENCE (weak: it barely beats a coin)
+Sources for this idea: [2] [6] [1] [3] [5]
+Saturation: HOT. Tamil long videos found: 3 (median 8,100 views); this year: 5 (median 27,000, 2 over 1 lakh). Only 3 Tamil long videos in the main search, 5 this year (2 over 1 lakh); none follows a Tata rupee to the trusts [6] 
+Demand proof, level 1:
+audience theme: Who owns what, brand family maps (theme 11): 7 requests for parent companies [2]
+news volume: Listing remarks on 14 Nov [3]
+Who profits: Tata companies pay dividends to Tata Sons; about two-thirds of Tata Sons is owned by the Tata Trusts and about 18.4% by the SP group, which backs a listing
+Viewer values: V1 understand what they always wondered, V2 see the hidden game (who profits), V5 look smart to friends, V8 feel awe at the scale JUDGMENT
+Driver0 to 3Why (JUDGMENT)
+D1 Curiosity gap2Clear question: who gets the profit from my Tata salt?
+D2 Self-relevance2Tata salt, tea or Tanishq is in most Tamil homes
+D3 Money at stake1No direct cost to the viewer
+D4 Hidden system (who profits)3Tata firms to Tata Sons to the trusts, the SP group and future share buyers [3]
+D5 Mass passion2A widely known daily brand
+D6 Surprise flip2Clear flip: a charity, not a billionaire, owns most of Tata Sons [1]
+D7 Strong feeling1Mild awe
+D8 Shareable fact3One-breath line: trusts own 66% of Tata Sons [1]
+D9 Pride1An Indian group
+D10 People and conflict2Named people with goals: Noel Tata, the SP group, the board [3][5]
+D11 Practical use0No action for the viewer
+D12 Staying power2Timeless; the listing fight keeps coming back
+For the analyst: views model centred score +0.007.
+GOTIMELESSIndia to TamilMoney systemLong
+2Your Repo-Linked Loan Follows RBI Within 3 Months. Your FD Doesn't Have To | In Tamil
+Why it will workLoans tied to RBI's rate must reset at least every 3 months [7]
+RBI raised its rate to 5.50% on 7 Oct and meets 2 to 4 Dec [8]
+Banks have been slow to raise FD rates [9]
+Curiosity pointRBI moves its rate. Why does a repo-linked EMI feel it within 3 months, but your FD may not?
+What viewers getThey check when their loan resets and ask why their FD rate has not moved
+Enough for a long video?Yes: One family's loan and FD after RBI's 4 Dec call; RBI's rule book; flip: no rule for FDs; 5 chapters. Story strength 17 of 21.
+Likely viewsAbout 2,900 to 1.4 lakh (our usual 15,000) [4]. Confidence: Low.
+CarefulOnly loans tied to an outside rate like repo must reset in 3 months [10]. We never guess RBI's call.
+Show detailsStepResultWhyLabel
+Step 1 FitPassA hidden bank-profit gap in two things our viewers ownJUDGMENT
+Step 2 GatesPass (G1 pass, G2 pass, G3 pass, G4 Long)all 4 gates passJUDGMENT (scores) and EVIDENCE (G3 sources)
+Step 3 TimingNot neededTIMELESS: Loans reset on a schedule all year; RBI's 4 Dec decision, 2 days before we publish, is only our openingJUDGMENT
+Step 4 SaturationPass (SATURATED)SATURATED: but our question is clearly new; 25 Tamil repo videos this year all say who is affected; none asks why loans move before FDs (counted 15 Nov) [11]EVIDENCE (YouTube search counts)
+Step 5 Demand proofPass (level 2)level 2: audience theme, reddit; no outlier proofEVIDENCE
+Step 6 Value and scopePassviewers get: They check when their loan resets and ask why their FD rate has not moved; story strength (sit test) 17 of 21JUDGMENT
+Step 7 ScorePasspsychology score 60 of 100 (55+ passes, 40 to 54 is weak, under 40 drops)JUDGMENT (rubric scores by Claude)
+Psychology score (P): 60 of 100, long-form weights. Scorer offsets from the 45 anchor titles were applied (Claude's raw score 60). P was tested on blind scores of titles alone; the drivers should be scored blind too (title and angle first), and the offsets put them on that scale. P sorts today's ideas. Its top fifth passed our upside rule on business channels, but on the newest videos it ranked ideas no better than a coin, so treat P as a rough guide [4]. JUDGMENT (rubric scores by Claude)
+Views model: the middle is about 1.0x our usual; about 2 in 10 ideas like this became big hits; confidence Low, because no idea score picks hits reliably yet (an ordinary idea for the model: thumbnail, title, timing and luck will decide) [4] EVIDENCE (weak: it barely beats a coin)
+Sources for this idea: [2] [11] [12] [8] [7] [10] [13] [9] [14]
+Saturation: SATURATED. Tamil long videos found: 27 (median 560 views); this year: 25 (median 530, 2 over 1 lakh). 25 Tamil repo videos this year all say who is affected; none asks why loans move before FDs (counted 15 Nov) [11] 
+Demand proof, level 2:
+audience theme: Credit cards, EMIs, minimum due and loan rates (theme 8) [2]
+reddit: r/personalfinanceindia, 11 Nov: 'Is a 7% FD still worth it when inflation eats 5%?' [14]
+news volume: Tamil news on 13 Nov: home loan EMIs to rise in December [12]
+Who profits: When RBI's rate rises, repo-linked loans pay the bank more within 3 months, while FD rates move at the bank's own pace; the gap widens the bank's margin for a while
+Viewer values: V1 understand what they always wondered, V2 see the hidden game (who profits), V3 avoid a loss, V11 decide something soon JUDGMENT
+Driver0 to 3Why (JUDGMENT)
+D1 Curiosity gap2Clear question: why does my EMI move before my FD?
+D2 Self-relevance2Most families with a home, vehicle or gold loan or an FD meet it
+D3 Money at stake3A cost they pay without knowing who pockets the gap
+D4 Hidden system (who profits)2RBI, the bank and you: a 3-player deal with the bank's spread in the middle
+D5 Mass passion2Banks, EMIs and FDs are familiar
+D6 Surprise flip2Clear flip: a rule makes your loan reset; nothing makes your FD move [7][9]
+D7 Strong feeling2Fair anger the rule book supports
+D8 Shareable fact2Good fact: loans tied to RBI's rate reset at least every 3 months [7]
+D9 Pride0No pride angle
+D10 People and conflict0No people
+D11 Practical use2One clear action: check your loan's reset date and your FD's rate
+D12 Staying power2Timeless; each RBI meeting brings it back [8]
+For the analyst: views model centred score -0.058.
+MAYBENOW, publish by 13 DecIndia to TamilTrendingLong
+3An IPL Team Bids ₹25 Crore. So Why Does the Player Get Only ₹18 Crore? | In Tamil
+Why it will workOur IPL money video got 21.8x our usual views [15]
+KKR bid ₹25.20 crore; Green gets ₹18 crore; BCCI keeps ₹7.20 crore [16]
+The auction is on 16 Dec in Goa, after we publish [17]
+Curiosity pointKKR bid ₹25.20 crore for Green. He gets ₹18 crore. Where did ₹7.20 crore go?
+What viewers getOn auction day they can read a bid and know what the player really takes home
+Still hot on publish day?Yes. The date is 16 Dec, after we publish. For dated events, about 3 in 10 of the extra interest comes before the day, so we publish 0 to 3 days before 16 Dec. [18]
+Enough for a long video?Yes: One bid to one pay slip; purse, cap, BCCI fund; flip: the bid is not the pay; 5 chapters. Story strength 19 of 21.
+Likely viewsAbout 3,900 to 81,000 (our usual 15,000) [4]. Confidence: Low.
+CarefulThe ₹18 crore cap is the 2026 rule; we recheck it for 2027. Our CSK draft also pegs to 16 Dec [19]. MAYBE because: Tamil YouTube supply not checked.
+Show detailsStepResultWhyLabel
+Step 1 FitPassA money map of our biggest hit vein, on its biggest dated dayJUDGMENT
+Step 2 GatesPass (G1 pass, G2 pass, G3 pass, G4 Long)all 4 gates passJUDGMENT (scores) and EVIDENCE (G3 sources)
+Step 3 TimingPassGO NEWS: Yes. The date is 16 Dec, after we publish. For dated events, about 3 in 10 of the extra interest comes before the day, so we publish 0 to 3 days before 16 Dec.EVIDENCE (03 tables)
+Step 4 SaturationWeak (NOT CHECKED)saturation not checked (Today's 12 YouTube searches were used; a web search showed under 5 Tamil videos to count. To count on 16 Nov)not checked
+Step 5 Demand proofPass (level 2)level 2: audience theme; outlier: IPL Is NOT Cricket It's a ₹50,000 Crore Business Empire (NukeIt) at 21.8x its channel's usualEVIDENCE
+Step 6 Value and scopePassviewers get: On auction day they can read a bid and know what the player really takes home; story strength (sit test) 19 of 21JUDGMENT
+Step 7 ScorePasspsychology score 82 of 100 (55+ passes, 40 to 54 is weak, under 40 drops)JUDGMENT (rubric scores by Claude)
+Psychology score (P): 82 of 100, long-form weights. Scorer offsets from the 45 anchor titles were applied (Claude's raw score 82). P was tested on blind scores of titles alone; the drivers should be scored blind too (title and angle first), and the offsets put them on that scale. P sorts today's ideas. Its top fifth passed our upside rule on business channels, but on the newest videos it ranked ideas no better than a coin, so treat P as a rough guide [4]. JUDGMENT (rubric scores by Claude)
+Views model: the middle is about 1.1x our usual; about 2 in 10 ideas like this became big hits; confidence Low, because no idea score picks hits reliably yet (an ordinary idea for the model: thumbnail, title, timing and luck will decide) [4] EVIDENCE (weak: it barely beats a coin)
+Sources for this idea: [2] [12] [15] [19] [20] [17] [21] [16] [22] [23]
+Timing: GO NEWS. hard rule: the date is still ahead, so publish 0 to 3 days before it (03 section C step 2).  Notes: we publish more than 14 days from now; our tables stop at 14 days, so this chance is an upper bound. [18] EVIDENCE (03 tables)
+Saturation: NOT CHECKED.  Today's 12 YouTube searches were used; a web search showed under 5 Tamil videos to count. To count on 16 Nov 
+Demand proof, level 2:
+audience theme: IPL and cricket money (theme 17): IPL video comments with 274 and 204 likes; auction build-up news [2]
+news volume: 16 Tamil and 40 English auction stories in the last 7 days (retentions, trades) [12]
+outlier: IPL Is NOT Cricket It's a ₹50,000 Crore Business Empire (NukeIt, 8 May 2026) at 21.8x its channel's usual [15]
+Who profits: The BCCI keeps any overseas bid above the cap for its welfare fund; teams spend a purse inside a ₹157 crore salary cap; the player gets the rest, before tax
+Viewer values: V1 understand what they always wondered, V2 see the hidden game (who profits), V5 look smart to friends, V8 feel awe at the scale, V10 stay in the loop JUDGMENT
+Driver0 to 3Why (JUDGMENT)
+D1 Curiosity gap3Most guess the player gets the full bid; KKR paid ₹25.20 crore and Green gets ₹18 crore [16]
+D2 Self-relevance2Most Tamil homes watch IPL; the auction money is not paid by them directly
+D3 Money at stake1Big money, but not the viewer's own rupees; the 'you pay' link comes through tickets and subscriptions
+D4 Hidden system (who profits)3BCCI, 10 franchises, the player, the welfare fund and the salary cap: a multi-player machine [21][22]
+D5 Mass passion3IPL is a mass Tamil passion, and the auction is its biggest off-season day [17]
+D6 Surprise flip3Flip: the bid is not the pay; ₹7.20 crore of Green's bid went to the BCCI [16]
+D7 Strong feeling2Awe at the sums, and a 'that is not fair' feeling
+D8 Shareable fact3One-breath line: KKR paid ₹25.20 crore, Green got ₹18 crore [16]
+D9 Pride1An Indian league; CSK lost that bidding war [22]
+D10 People and conflict3Named players and a bidding war between KKR and CSK [22]
+D11 Practical use0No action for the viewer's money
+D12 Staying power3Scheduled peak: the auction is on 16 Dec, 3 days after we publish [17]
+For the analyst: views model centred score +0.071; timing hard rule scheduled_ahead (prepeak_by_type SCHED).
+Shorts
+Eggs Hit ₹6.25 Last Winter. Who Decides Your Egg Price? | In Tamil (MAYBE, TIMELESS, Tamil Nadu) Your egg price is set in Namakkal every morning. By whom, and why only a 'suggestion'? About 15,000 to 3.2 lakh views [4]. Show detailsWhat viewers get: They learn who sets the egg price each day and why it jumps in winter
+Why a Short: Short by design: one idea, told in under 60 seconds.
+Careful: Prices move daily; we quote the committee's sheet on the day we script and never forecast [24]. MAYBE because: Tamil YouTube supply not checked.
+Likely views: About 15,000 to 3.2 lakh (our usual 45,000) [4]. Confidence: Low.
+StepResultWhyLabel
+Step 1 FitPassA hidden price-setting system behind a daily Tamil food, with a Tamil Nadu hubJUDGMENT
+Step 2 GatesPass (G1 pass, G2 pass, G3 pass, G4 Short)all 4 gates passJUDGMENT (scores) and EVIDENCE (G3 sources)
+Step 3 TimingNot neededTIMELESS: Egg demand rises every winter; last December Namakkal's price hit a record and stayed firm till Pongal [25]JUDGMENT
+Step 4 SaturationWeak (NOT CHECKED)saturation not checked (Today's 12 YouTube searches were used; a web search showed no Tamil videos to count. To count on 16 Nov)not checked
+Step 5 Demand proofPass (level 1)level 1: audience theme; no outlier proofEVIDENCE
+Step 6 Value and scopePassviewers get: They learn who sets the egg price each day and why it jumps in winter; story strength (sit test) 10 of 21JUDGMENT
+Step 7 ScorePasspsychology score 74 of 100 (55+ passes, 40 to 54 is weak, under 40 drops)JUDGMENT (rubric scores by Claude)
+Psychology score (P): 74 of 100, Shorts weights. Scorer offsets from the 45 anchor titles were applied (Claude's raw score 73). P was tested on blind scores of titles alone; the drivers should be scored blind too (title and angle first), and the offsets put them on that scale. P sorts today's ideas. Its top fifth passed our upside rule on business channels, but on the newest videos it ranked ideas no better than a coin, so treat P as a rough guide [4]. JUDGMENT (rubric scores by Claude)
+Views model: our usual Shorts odds (no idea score predicted Shorts in testing); confidence Low, because no idea score picks hits reliably yet (no idea score predicted NukeIt Shorts in testing, so these are our usual Shorts odds) [4] EVIDENCE (weak: it barely beats a coin)
+Sources for this idea: [2] [26] [12] [24] [25] [27]
+Saturation: NOT CHECKED.  Today's 12 YouTube searches were used; a web search showed no Tamil videos to count. To count on 16 Nov 
+Demand proof, level 1:
+audience theme: Price rise, where my money goes (theme 2): rice, milk, cylinder and food [2]
+news volume: Tamil news on 10 and 14 Nov: egg and chicken prices may rise in December (industry warning) [12]
+Who profits: The committee's daily rate sets the trade; feed makers take most of a farm's cost; traders and shops add their margins on top
+Viewer values: V1 understand what they always wondered, V2 see the hidden game (who profits), V6 feel proud JUDGMENT
+Driver0 to 3Why (JUDGMENT)
+D1 Curiosity gap3Most think the shop sets the price; it is set in Namakkal each day [24]
+D2 Self-relevance3Most Tamil homes buy eggs every week
+D3 Money at stake2A cost they pay knowingly; who sets it is hidden
+D4 Hidden system (who profits)2The committee, farms, traders, feed makers and shops
+D5 Mass passion2A daily food everyone knows
+D6 Surprise flip2Clear flip: the price is only a 'suggestion', yet the trade follows it [24]
+D7 Strong feeling1Mild interest
+D8 Shareable fact3One-breath line: your egg price is set in Namakkal every morning
+D9 Pride2Namakkal, a Tamil town, is the south's egg hub
+D10 People and conflict1Mostly faceless farms and a committee
+D11 Practical use1Awareness
+D12 Staying power2Every winter brings it back [25]
+Surf Excel ₹235 to ₹245. Why Brands Raise Prices in Small Steps | In Tamil (MAYBE, TIMELESS, India to Tamil) Why do brands raise prices ₹5 or ₹10 at a time, not all at once? About 15,000 to 3.2 lakh views [4]. Show detailsWhat viewers get: They spot small price steps on daily brands and check the MRP before they buy
+Why a Short: Short by design: one idea, told in under 60 seconds.
+Careful: No report dates the new MRP, so we never say when it came; HUL cites input costs [28]. MAYBE because: Tamil YouTube supply not checked.
+Likely views: About 15,000 to 3.2 lakh (our usual 45,000) [4]. Confidence: Low.
+StepResultWhyLabel
+Step 1 FitPassMarketing psychology on a daily brand, our Shorts laneJUDGMENT
+Step 2 GatesPass (G1 pass, G2 pass, G3 pass (primary not read), G4 Short)all 4 gates pass; G3: no primary source read yet (S29), so MAYBE at mostJUDGMENT (scores) and EVIDENCE (G3 sources)
+Step 3 TimingNot neededTIMELESS: Daily brands keep raising prices a few rupees at a time; Dabur has signalled more [28]JUDGMENT
+Step 4 SaturationWeak (NOT CHECKED)saturation not checked (YouTube cap used on 15 Nov and again today; to count on 16 Nov)not checked
+Step 5 Demand proofPass (level 1)level 1: audience theme; no outlier proofEVIDENCE
+Step 6 Value and scopePassviewers get: They spot small price steps on daily brands and check the MRP before they buy; story strength (sit test) 6 of 21JUDGMENT
+Step 7 ScorePasspsychology score 60 of 100 (55+ passes, 40 to 54 is weak, under 40 drops)JUDGMENT (rubric scores by Claude)
+Psychology score (P): 60 of 100, Shorts weights. Scorer offsets from the 45 anchor titles were applied (Claude's raw score 60). P was tested on blind scores of titles alone; the drivers should be scored blind too (title and angle first), and the offsets put them on that scale. P sorts today's ideas. Its top fifth passed our upside rule on business channels, but on the newest videos it ranked ideas no better than a coin, so treat P as a rough guide [4]. JUDGMENT (rubric scores by Claude)
+Views model: our usual Shorts odds (no idea score predicted Shorts in testing); confidence Low, because no idea score picks hits reliably yet (no idea score predicted NukeIt Shorts in testing, so these are our usual Shorts odds) [4] EVIDENCE (weak: it barely beats a coin)
+Sources for this idea: [2] [29] [28] [30]
+Saturation: NOT CHECKED.  YouTube cap used on 15 Nov and again today; to count on 16 Nov 
+Demand proof, level 1:
+audience theme: Pack-size and shrinkflation tricks (theme 3) and price rise (theme 2) [2]
+Who profits: The brand protects its margin a few rupees at a time, so most buyers do not switch
+Viewer values: V1 understand what they always wondered, V2 see the hidden game (who profits) JUDGMENT
+Driver0 to 3Why (JUDGMENT)
+D1 Curiosity gap2Clear question: why raise a price ₹5 or ₹10 at a time?
+D2 Self-relevance3Almost every home buys detergent
+D3 Money at stake2A cost they pay knowingly
+D4 Hidden system (who profits)1One trick: small steps under the price we notice
+D5 Mass passion2Surf Excel is a daily brand
+D6 Surprise flip2Clear flip: small steps are chosen so we barely notice
+D7 Strong feeling2Mild fair anger
+D8 Shareable fact2Good fact: Surf Excel Quick Wash 1 kg, ₹235 to ₹245 [29]
+D9 Pride0No pride angle
+D10 People and conflict0No people
+D11 Practical use1Awareness
+D12 Staying power1News from October; price rounds keep coming
+Also checked
+Below the page limit: Jio Is Selling You Protection From Jio's Own Prices (MAYBE, Step 4).
+A Cyclone Is Coming. If Chennai Floods, Who Pays? (Step 2 Gates): a forecast that will be settled before or soon after we publish (02: never forecast)
+Anirudh and Kavya Maran's Wedding: Did It Really Cost ₹100 Crore? (Step 1 Fit): topic filter 'buy use love fear' is no (Viewers do not buy or use it)
+Margazhi Season: Who Earns From Chennai's December Kutcheris? (Step 2 Gates): not about our viewers' own money or life
+Listening: YouTube comments: read; Reddit: read; Instagram: skipped; Trends and news: read.YouTube comments: Reused 15 Nov read: 509 viewer comments on 12 recent videos of NukeIt and 7 Tamil channels
+Reddit: 4 feeds ok, 15 Nov (2 from today's cache); API listening skipped: no API keys set yet
+Instagram: skipped: needs Apify, which is paid; the user has not okayed the cost
+Trends and news: Google Trends (India, Tamil Nadu), Google News (12 feeds), Wikipedia (IPL 2027), 15 Nov 2026
+Sources
+Tata group (tata.com), official, About us: '66% of Tata Sons is owned by trusts'; group revenue more than $180 billion in 2024-25, 15 Nov 2026. tata.com
+NukeIt topic finder research (report 04), Listening study: 4,008 viewer comments on 39 Tamil YouTube videos, about 1,000 Reddit posts, 372 news items; the 25 themes Tamil viewers want explained, 14 Nov 2026. File in our repo: Strategy/nukeit/2026-11-14_topic-finder-research/research/04_listening.md
+The Federal, Why Noel Tata fears listing could change the 'Tata way': Trusts hold around 66% of Tata Sons; RBI rejected the bid to surrender its registration in Sept 2026; SP group about 18.4%, 14 Nov 2026. thefederal.com
+NukeIt topic finder, views model, NukeIt topic model v1.2: back-test on 845 Tamil long videos from 28 channels; picks the better of two ideas 53 times in 100 on business channels (a coin gets 50); our usual long video 15,000 views and usual Short 45,000 views, 14 Nov 2026. File in our repo: .claude/skills/nukeit-topic-finder/model/weights.json
+Business Today, Who controls Tata Sons: Tata Trusts' combined 66% holding; SP group 18.4%; on 17 Sep the board decided to comply with a regulatory direction for a public listing, 22 Sep 2026. businesstoday.in
+youtube_supply.py (supply.json), Tamil YouTube supply counts, 14 Nov 2026 (query 'tata trust ownership tamil': 3 Tamil long videos; this year 5, 2 over 1 lakh), 14 Nov 2026. File in our repo: channels/nukeit/research/topic_finder/2026-11-14/supply.json
+Reserve Bank of India, RBI circular RBI/2019-20/53: new floating-rate retail loans (housing, auto) from 1 Oct 2019 linked to an external benchmark such as the repo rate; 'reset at least once in three months', 4 Sep 2019. rbi.org.in
+Reserve Bank of India, Minutes of the MPC meeting, 5 to 7 Oct 2026: repo rate raised 25 basis points to 5.50%; next meeting 2 to 4 Dec 2026, 21 Oct 2026. rbi.org.in
+The Federal, Why banks are not raising FD rates despite RBI's repo rate hike: banks choose when to move deposit rates; new loan rates rose from 8.52% in July to 8.61% in August, 21 Oct 2026. thefederal.com
+Outlook Money, RBI's 3-month reset rule: external-benchmark loans already reset at least once every three months; MCLR loans up to one year; a draft would cap all floating loans at 3 months from 1 Apr 2027 (comments till 11 Sep 2026), 25 Aug 2026. outlookmoney.com
+youtube_supply.py (supply.json), Tamil YouTube supply counts, 15 Nov 2026 (query 'repo rate emi fd tamil': 27 Tamil long videos, 25 this year, 2 over 1 lakh), 15 Nov 2026. File in our repo: channels/nukeit/research/topic_finder/2026-11-15/supply.json
+collect_signals.py (signals.json), This run's signals: Google News (12 feeds incl. IPL auction, December prices, Chennai December), Reddit (4 feeds), Wikipedia (2027 Indian Premier League: peak 1,110 a day on 11 Nov), 15 Nov 2026. File in our repo: channels/nukeit/research/topic_finder/2026-11-15_3week/2026-11-15/signals.json
+Upstox, How RBI rate changes impact your home loan interest rate: reset 'at least once every three months under the applicable RBI framework', 16 Apr 2026. upstox.com
+Reddit r/personalfinanceindia, r/personalfinanceindia: 'Is a 7% FD still worth it when inflation is already eating roughly 5% of it?', 11 Nov 2026. reddit.com
+nukeit-topic-finder references/past_videos_snapshot.md, Our past videos snapshot: IPL money video 3,24,475 views (21.8x our usual long video, 8 May 2026); JioPC Short 93,079 views (13 Oct 2026; our usual Short 45,419), 15 Nov 2026. File in our repo: .claude/skills/nukeit-topic-finder/references/past_videos_snapshot.md
+Business Today, Why Cameron Green won ₹25.20 crore but took home ₹18 crore: overseas mini-auction salary capped at ₹18 crore; ₹7.20 crore to the BCCI's player welfare fund; KKR's purse pays the full ₹25.20 crore, 16 Dec 2025. businesstoday.in
+IANS, BCCI extends IPL 2027 retention deadline to 17 Nov; the player auction will go ahead as planned on 16 Dec in Goa (IANS), 2 Nov 2026. ianslive.in
+Trend timing study (research report 03), Trend timing study: 223 random India Wikipedia spikes of 5,000+ views a day, Apr to Oct 2026. Tested on later months: the day-2 table put a lasting trend above a fading one about 84 times in 100, and a type-only table 75 in 100. The other tables were not tested that way; each card's Details names the table it used, 14 Nov 2026. File in our repo: .claude/skills/nukeit-topic-finder/model/weights.json (timing block)
+NukeIt research (longform_topic_backlog.md), Long-form topic backlog: CSK without Dhoni is PICKED and drafted, pegged to the same auction; Sun TV family picked; DO NOT PITCH list, 23 Oct 2026. File in our repo: channels/nukeit/research/longform_topic_backlog.md
+Business Today, IPL 2027 auction: mini-auction set for December 16 in Goa; retentions due 15 Nov (date from several reports; no formal BCCI release yet), 27 Oct 2026. businesstoday.in
+IPL (iplt20.com), official, IPL Governing Council announces IPL player regulations 2025-27: total salary cap (purse plus performance pay plus match fees) ₹146 crore 2025, ₹151 crore 2026, ₹157 crore 2027; match fee ₹7.5 lakh, 28 Sep 2024. iplt20.com
+Free Press Journal, IPL 2026 auction: ₹18 crore to Cameron Green, ₹7.2 crore to BCCI; the maximum fee rule is the lower of the highest retention slab (₹18 crore) and the top price at the last mega auction (₹27 crore), 16 Dec 2025. freepressjournal.in
+Sportstar, IPL 2027: Cameron Green, Trent Boult among five players on the chopping block (headline in the Google News feed; article not opened), 12 Nov 2026. Google News link
+National Egg Co-ordination Committee (e2necc.com), official, NECC daily rate sheet: suggested egg prices for production centres incl. Namakkal; 'merely suggestive and not mandatory' (page shows no month; read 15 Nov 2026), 15 Nov 2026. e2necc.com
+DT Next, Namakkal egg prices climb to an all-time high of ₹6.25 an egg (NECC); winter demand; NECC expects prices firm at least until Pongal, 15 Dec 2025. dtnext.in
+collect_comments.py (comments.json), Fresh YouTube comments read earlier today: 509 viewer comments on 12 recent videos of NukeIt and 7 Tamil money and business channels, 15 Nov 2026. File in our repo: channels/nukeit/research/topic_finder/2026-11-15/comments.json
+DT Next, Maize for ethanol pushes feed costs up, poultry hub in distress: maize ₹22 to about ₹30 a kg in a year; farm-gate egg about ₹5.20 against a cost of about ₹5.50, 31 Aug 2026. dtnext.in
+Upstox, HUL raises prices, Dabur signals increase: Surf Excel Quick Wash 1 kg ₹235 to ₹245; home care MRPs up to 11%, 11 Nov 2026. upstox.com
+NewsKarnataka, HUL hikes Wheel, Surf Excel and Rin prices: Surf Excel Quick Wash 1 kg ₹235 to ₹245 (dealer checks; no date given for the new MRP), 7 Oct 2026. newskarnataka.com
+Hindustan Unilever, Hindustan Unilever results and investor pages (official; not read this run), 28 Oct 2026. hul.co.in
+Google Trends RSS, Google Trends daily trending searches, India and Tamil Nadu, 15 Nov 2026 (Tamil Nadu top: a low-pressure area in the Bay of Bengal, 2,000+ searches), 15 Nov 2026. trends.google.com
+nukeit-topic-finder references/peg_calendar.md, Peg calendar 14 Nov 2026 to 16 Feb 2027 (IPL auction 16 Dec; RBI decision 4 Dec; Margazhi season and northeast monsoon Dec to mid Jan: floods only if they happen, no forecasts), 14 Nov 2026. File in our repo: .claude/skills/nukeit-topic-finder/references/peg_calendar.md
+Reliance Jio (jio.com), official, Jio Prime Pass: one-time ₹300; protection against future tariff hikes on the plan you are on, until 5 Sept 2027; ₹100 vouchers only on new Jio, JioHome or JioPC connections, valid 7 months (page undated; read 15 Nov 2026), 15 Nov 2026. jio.com
+TelecomTalk, Jio relaunches Prime at a one-time ₹300 with price protection until 5 Sept 2027 (Jio statement of 17 Aug 2026); no tariff hike announced, 22 Aug 2026. telecomtalk.info
+DinaMani, Will cyclone Akwan cross the coast between Chennai and Cuddalore? (Trends story, 15 Nov 2026; not opened), 15 Nov 2026. dinamani.com
+Sakshi Post, Anirudh and Kavya Maran wedding cost Rs. 100 crore? (headline with a question mark, in the Google News feed; not opened), 14 Nov 2026. Google News link
+LiveChennai, Mudhra 32nd Fine Arts Festival 2026, complete programme schedule (December season; headline in the Google News feed), 9 Nov 2026. Google News link
+EVIDENCE means a number from data with a source. JUDGMENT means our reading. "Still wanted" means interest on publish day is at least a tenth of the trend's peak. Confidence is High, Medium or Low, never sure. Views are a range, not a promise.
+

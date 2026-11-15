@@ -400,6 +400,11 @@ The readable copies leave out tool calls and tool output. The raw zips have ever
       - Not tested against the live APIs, because no keys exist yet. claude.ai stays at 1.0.2, as the user asked.
       - Log: `build_log/23`, `24`.
     - **Keys set-up for another PC (15 Nov 2026):** the user will add the keys on another PC. New `tools/set_api_keys.ps1` asks for each key with the input hidden, saves it as that Windows user's environment variable (never in the repo), and `-Check` shows which keys are set. It is linked from `tools/README.md` and MASTER_GUIDE. The skill itself is unchanged.
+    - **Topics for Prabha, three weeks ahead (15 Nov 2026), on the user's request:** Prabha asked for topics to publish around 6 Dec, next to his planned loan app and airport scripts.
+      - Run: CODE_LIVE with `lead_days` 21 in its own folder (`channels/nukeit/research/topic_finder/2026-11-15_3week/`), one research agent and then one checker.
+      - Picks: Tata trusts own 66% (GO), repo-linked loan vs FD (GO), Jio's ₹300 price lock, a Surf Excel Short, a Namakkal egg price Short, and the IPL auction bid vs pay as the one trending topic (13 to 15 Dec). The four MAYBEs only need their Tamil YouTube counts.
+      - Left out by the user's call: Nvidia and the Anthropic IPO (not trending in 3 weeks).
+      - PDF for Prabha: `channels/nukeit/briefs/topic_finder/2026-11-15_prabha_topics_for_6_dec.pdf`. Log: `build_log/25`.
 
 ## Decisions to keep
 

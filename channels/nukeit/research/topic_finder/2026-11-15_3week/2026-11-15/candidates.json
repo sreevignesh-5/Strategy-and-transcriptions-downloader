@@ -1,0 +1,1981 @@
+{
+ "schema": "nukeit-topic-finder/candidates v1",
+ "run_date": "2026-11-15",
+ "job": "A",
+ "mode": "CODE_LIVE",
+ "lead_days": 21,
+ "formats": "both",
+ "routes_checked": {
+  "R1": {
+   "ideas": 11,
+   "note": ""
+  },
+  "R2": {
+   "ideas": 10,
+   "note": ""
+  },
+  "R3": {
+   "ideas": 4,
+   "note": "petrol held back by our 2-per-pillar cap; Spotify Wrapped has little money link; Nvidia and Anthropic IPO were ruled out"
+  }
+ },
+ "listening": {
+  "youtube_comments": "Reused 15 Nov read: 509 viewer comments on 12 recent videos of NukeIt and 7 Tamil channels",
+  "reddit": "4 feeds ok, 15 Nov (2 from today's cache); API listening skipped: no API keys set yet",
+  "instagram": "skipped: needs Apify, which is paid; the user has not okayed the cost",
+  "trends_news": "Google Trends (India, Tamil Nadu), Google News (12 feeds), Wikipedia (IPL 2027), 15 Nov 2026"
+ },
+ "next_peg": {
+  "date": "2026-12-16",
+  "name": "IPL 2027 player auction, Goa, 16 Dec 2026",
+  "source_ids": [
+   "S11"
+  ]
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Google Trends daily trending searches, India and Tamil Nadu, 15 Nov 2026 (Tamil Nadu top: a low-pressure area in the Bay of Bengal, 2,000+ searches)",
+   "publisher": "Google Trends RSS",
+   "date": "2026-11-15",
+   "url": "https://trends.google.com/trending/rss?geo=IN-TN"
+  },
+  {
+   "id": "S2",
+   "title": "Listening study: 4,008 viewer comments on 39 Tamil YouTube videos, about 1,000 Reddit posts, 372 news items; the 25 themes Tamil viewers want explained",
+   "publisher": "NukeIt topic finder research (report 04)",
+   "date": "2026-11-14",
+   "file": "Strategy/nukeit/2026-11-14_topic-finder-research/research/04_listening.md"
+  },
+  {
+   "id": "S3",
+   "title": "Fresh YouTube comments read earlier today: 509 viewer comments on 12 recent videos of NukeIt and 7 Tamil money and business channels",
+   "publisher": "collect_comments.py (comments.json)",
+   "date": "2026-11-15",
+   "file": "channels/nukeit/research/topic_finder/2026-11-15/comments.json"
+  },
+  {
+   "id": "S4",
+   "title": "Tamil YouTube supply counts, 15 Nov 2026 (query 'repo rate emi fd tamil': 27 Tamil long videos, 25 this year, 2 over 1 lakh)",
+   "publisher": "youtube_supply.py (supply.json)",
+   "date": "2026-11-15",
+   "file": "channels/nukeit/research/topic_finder/2026-11-15/supply.json"
+  },
+  {
+   "id": "S5",
+   "title": "Tamil YouTube supply counts, 14 Nov 2026 (query 'tata trust ownership tamil': 3 Tamil long videos; this year 5, 2 over 1 lakh)",
+   "publisher": "youtube_supply.py (supply.json)",
+   "date": "2026-11-14",
+   "file": "channels/nukeit/research/topic_finder/2026-11-14/supply.json"
+  },
+  {
+   "id": "S6",
+   "title": "This run's signals: Google News (12 feeds incl. IPL auction, December prices, Chennai December), Reddit (4 feeds), Wikipedia (2027 Indian Premier League: peak 1,110 a day on 11 Nov)",
+   "publisher": "collect_signals.py (signals.json)",
+   "date": "2026-11-15",
+   "file": "channels/nukeit/research/topic_finder/2026-11-15_3week/2026-11-15/signals.json"
+  },
+  {
+   "id": "S7",
+   "title": "Peg calendar 14 Nov 2026 to 16 Feb 2027 (IPL auction 16 Dec; RBI decision 4 Dec; Margazhi season and northeast monsoon Dec to mid Jan: floods only if they happen, no forecasts)",
+   "publisher": "nukeit-topic-finder references/peg_calendar.md",
+   "date": "2026-11-14",
+   "file": ".claude/skills/nukeit-topic-finder/references/peg_calendar.md"
+  },
+  {
+   "id": "S8",
+   "title": "Our past videos snapshot: IPL money video 3,24,475 views (21.8x our usual long video, 8 May 2026); JioPC Short 93,079 views (13 Oct 2026; our usual Short 45,419)",
+   "publisher": "nukeit-topic-finder references/past_videos_snapshot.md",
+   "date": "2026-11-15",
+   "file": ".claude/skills/nukeit-topic-finder/references/past_videos_snapshot.md"
+  },
+  {
+   "id": "S9",
+   "title": "Long-form topic backlog: CSK without Dhoni is PICKED and drafted, pegged to the same auction; Sun TV family picked; DO NOT PITCH list",
+   "publisher": "NukeIt research (longform_topic_backlog.md)",
+   "date": "2026-10-23",
+   "file": "channels/nukeit/research/longform_topic_backlog.md"
+  },
+  {
+   "id": "S10",
+   "title": "IPL 2027 auction: mini-auction set for December 16 in Goa; retentions due 15 Nov (date from several reports; no formal BCCI release yet)",
+   "publisher": "Business Today",
+   "date": "2026-10-27",
+   "url": "https://www.businesstoday.in/sports/ipl/story/ipl-2027-auction-mini-auction-set-for-december-16-in-goa-all-you-need-to-know-563837-2026-10-27",
+   "read": true
+  },
+  {
+   "id": "S11",
+   "title": "BCCI extends IPL 2027 retention deadline to 17 Nov; the player auction will go ahead as planned on 16 Dec in Goa (IANS)",
+   "publisher": "IANS",
+   "date": "2026-11-02",
+   "url": "https://ianslive.in/bcci-extends-ipl-2027-retention-deadline-to-november-17-due-to-india-nz-fifth-odi-clash--20261102211530",
+   "read": true
+  },
+  {
+   "id": "S12",
+   "title": "IPL Governing Council announces IPL player regulations 2025-27: total salary cap (purse plus performance pay plus match fees) ₹146 crore 2025, ₹151 crore 2026, ₹157 crore 2027; match fee ₹7.5 lakh",
+   "publisher": "IPL (iplt20.com), official",
+   "date": "2024-09-28",
+   "url": "https://www.iplt20.com/news/4109/ipl-governing-council-announces-tata-ipl-player-regulations-2025-27",
+   "read": true
+  },
+  {
+   "id": "S13",
+   "title": "Why Cameron Green won ₹25.20 crore but took home ₹18 crore: overseas mini-auction salary capped at ₹18 crore; ₹7.20 crore to the BCCI's player welfare fund; KKR's purse pays the full ₹25.20 crore",
+   "publisher": "Business Today",
+   "date": "2025-12-16",
+   "url": "https://www.businesstoday.in/latest/trends/photo/why-cameron-green-won-rs2520-crore-but-took-home-rs18-crore-506904-2025-12-16",
+   "read": true
+  },
+  {
+   "id": "S14",
+   "title": "IPL 2026 auction: ₹18 crore to Cameron Green, ₹7.2 crore to BCCI; the maximum fee rule is the lower of the highest retention slab (₹18 crore) and the top price at the last mega auction (₹27 crore)",
+   "publisher": "Free Press Journal",
+   "date": "2025-12-16",
+   "url": "https://www.freepressjournal.in/sports/ipl-2026-auction-18-crore-to-cameron-green-72-crore-to-bcci-explaining-ipls-maximum-fee-rule",
+   "read": true
+  },
+  {
+   "id": "S15",
+   "title": "IPL 2027: Cameron Green, Trent Boult among five players on the chopping block (headline in the Google News feed; article not opened)",
+   "publisher": "Sportstar",
+   "date": "2026-11-12",
+   "url": "https://news.google.com/rss/search?q=IPL%202027%20auction%20December%20when:7d&hl=en-IN&gl=IN&ceid=IN:en",
+   "read": false
+  },
+  {
+   "id": "S16",
+   "title": "Minutes of the MPC meeting, 5 to 7 Oct 2026: repo rate raised 25 basis points to 5.50%; next meeting 2 to 4 Dec 2026",
+   "publisher": "Reserve Bank of India",
+   "date": "2026-10-21",
+   "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63839",
+   "read": true
+  },
+  {
+   "id": "S17",
+   "title": "RBI circular RBI/2019-20/53: new floating-rate retail loans (housing, auto) from 1 Oct 2019 linked to an external benchmark such as the repo rate; 'reset at least once in three months'",
+   "publisher": "Reserve Bank of India",
+   "date": "2019-09-04",
+   "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11677&Mode=0",
+   "read": true
+  },
+  {
+   "id": "S18",
+   "title": "RBI's 3-month reset rule: external-benchmark loans already reset at least once every three months; MCLR loans up to one year; a draft would cap all floating loans at 3 months from 1 Apr 2027 (comments till 11 Sep 2026)",
+   "publisher": "Outlook Money",
+   "date": "2026-08-25",
+   "url": "https://www.outlookmoney.com/banking/rbis-3-month-reset-rule-how-it-may-impact-your-loan-emis",
+   "read": true
+  },
+  {
+   "id": "S19",
+   "title": "How RBI rate changes impact your home loan interest rate: reset 'at least once every three months under the applicable RBI framework'",
+   "publisher": "Upstox",
+   "date": "2026-04-16",
+   "url": "https://upstox.com/learning-center/personal-finance/how-rbi-rate-changes-impact-your-home-loan-interest-rate-april-2026/article-1540/",
+   "read": true
+  },
+  {
+   "id": "S20",
+   "title": "Why banks are not raising FD rates despite RBI's repo rate hike: banks choose when to move deposit rates; new loan rates rose from 8.52% in July to 8.61% in August",
+   "publisher": "The Federal",
+   "date": "2026-10-21",
+   "url": "https://thefederal.com/category/business/why-banks-are-not-raising-fd-rates-despite-rbis-repo-rate-hike-260193",
+   "read": true
+  },
+  {
+   "id": "S21",
+   "title": "r/personalfinanceindia: 'Is a 7% FD still worth it when inflation is already eating roughly 5% of it?'",
+   "publisher": "Reddit r/personalfinanceindia",
+   "date": "2026-11-11",
+   "url": "https://www.reddit.com/r/personalfinanceindia/comments/1xtc5p9/is_a_7_fd_still_worth_it_when_inflation_is/"
+  },
+  {
+   "id": "S22",
+   "title": "About us: '66% of Tata Sons is owned by trusts'; group revenue more than $180 billion in 2024-25",
+   "publisher": "Tata group (tata.com), official",
+   "date": "2026-11-15",
+   "url": "https://www.tata.com/about-us",
+   "read": true
+  },
+  {
+   "id": "S23",
+   "title": "Why Noel Tata fears listing could change the 'Tata way': Trusts hold around 66% of Tata Sons; RBI rejected the bid to surrender its registration in Sept 2026; SP group about 18.4%",
+   "publisher": "The Federal",
+   "date": "2026-11-14",
+   "url": "https://thefederal.com/category/business/noel-tata-sons-philanthropy-rbi-public-listing-262907",
+   "read": true
+  },
+  {
+   "id": "S24",
+   "title": "Who controls Tata Sons: Tata Trusts' combined 66% holding; SP group 18.4%; on 17 Sep the board decided to comply with a regulatory direction for a public listing",
+   "publisher": "Business Today",
+   "date": "2026-09-22",
+   "url": "https://businesstoday.in/latest/corporate/story/who-controls-tata-sons-why-tata-trusts-66-stake-does-not-tell-the-whole-story-557097-2026-09-22",
+   "read": true
+  },
+  {
+   "id": "S25",
+   "title": "Jio Prime Pass: one-time ₹300; protection against future tariff hikes on the plan you are on, until 5 Sept 2027; ₹100 vouchers only on new Jio, JioHome or JioPC connections, valid 7 months (page undated; read 15 Nov 2026)",
+   "publisher": "Reliance Jio (jio.com), official",
+   "date": "2026-11-15",
+   "url": "https://www.jio.com/en-in/jio-prime-mrp-300/",
+   "read": true
+  },
+  {
+   "id": "S26",
+   "title": "Jio relaunches Prime at a one-time ₹300 with price protection until 5 Sept 2027 (Jio statement of 17 Aug 2026); no tariff hike announced",
+   "publisher": "TelecomTalk",
+   "date": "2026-08-22",
+   "url": "https://telecomtalk.info/jio-prime-membership-rs300-prime-pass-tariff/1011087/",
+   "read": true
+  },
+  {
+   "id": "S27",
+   "title": "HUL hikes Wheel, Surf Excel and Rin prices: Surf Excel Quick Wash 1 kg ₹235 to ₹245 (dealer checks; no date given for the new MRP)",
+   "publisher": "NewsKarnataka",
+   "date": "2026-10-07",
+   "url": "https://www.newskarnataka.com/business/hul-hikes-wheel-surf-excel-and-rin-prices/07102026/",
+   "read": true
+  },
+  {
+   "id": "S28",
+   "title": "HUL raises prices, Dabur signals increase: Surf Excel Quick Wash 1 kg ₹235 to ₹245; home care MRPs up to 11%",
+   "publisher": "Upstox",
+   "date": "2026-11-11",
+   "url": "https://upstox.com/news/market-news/stocks/hul-raises-prices-dabur-signals-increase-is-india-s-fmcg-sector-entering-a-new-pricing-cycle/article-203257/",
+   "read": true
+  },
+  {
+   "id": "S29",
+   "title": "Hindustan Unilever results and investor pages (official; not read this run)",
+   "publisher": "Hindustan Unilever",
+   "date": "2026-10-28",
+   "url": "https://www.hul.co.in/",
+   "read": false
+  },
+  {
+   "id": "S30",
+   "title": "NECC daily rate sheet: suggested egg prices for production centres incl. Namakkal; 'merely suggestive and not mandatory' (page shows no month; read 15 Nov 2026)",
+   "publisher": "National Egg Co-ordination Committee (e2necc.com), official",
+   "date": "2026-11-15",
+   "url": "https://www.e2necc.com/home/eggprice",
+   "read": true
+  },
+  {
+   "id": "S31",
+   "title": "Namakkal egg prices climb to an all-time high of ₹6.25 an egg (NECC); winter demand; NECC expects prices firm at least until Pongal",
+   "publisher": "DT Next",
+   "date": "2025-12-15",
+   "url": "https://www.dtnext.in/news/tamilnadu/namakkal-egg-prices-hit-record-high-of-rs-625-likely-to-remain-so-till-pongal-856724",
+   "read": true
+  },
+  {
+   "id": "S32",
+   "title": "Maize for ethanol pushes feed costs up, poultry hub in distress: maize ₹22 to about ₹30 a kg in a year; farm-gate egg about ₹5.20 against a cost of about ₹5.50",
+   "publisher": "DT Next",
+   "date": "2026-08-31",
+   "url": "https://www.dtnext.in/news/tamilnadu/maize-for-ethanol-pushes-feed-costs-up-poultry-hub-in-distress",
+   "read": true
+  },
+  {
+   "id": "S33",
+   "title": "Will cyclone Akwan cross the coast between Chennai and Cuddalore? (Trends story, 15 Nov 2026; not opened)",
+   "publisher": "DinaMani",
+   "date": "2026-11-15",
+   "url": "https://www.dinamani.com/tamilnadu/2026/Nov/15/will-cyclone-akwan-cross-the-coast-between-chennai-and-cuddalore",
+   "read": false
+  },
+  {
+   "id": "S34",
+   "title": "Anirudh and Kavya Maran wedding cost Rs. 100 crore? (headline with a question mark, in the Google News feed; not opened)",
+   "publisher": "Sakshi Post",
+   "date": "2026-11-14",
+   "url": "https://news.google.com/rss/search?q=Tamil%20Nadu%20wedding%20season%20December%202026%20when:7d&hl=en-IN&gl=IN&ceid=IN:en",
+   "read": false
+  },
+  {
+   "id": "S35",
+   "title": "Mudhra 32nd Fine Arts Festival 2026, complete programme schedule (December season; headline in the Google News feed)",
+   "publisher": "LiveChennai",
+   "date": "2026-11-09",
+   "url": "https://news.google.com/rss/search?q=Chennai%20December%202026%20when:7d&hl=en-IN&gl=IN&ceid=IN:en",
+   "read": false
+  },
+  {
+   "id": "S36",
+   "title": "Egg prices at all-time high in Namakkal: NECC sets ₹6.40 an egg on 22 Dec 2025",
+   "publisher": "DT Next",
+   "date": "2025-12-23",
+   "read": true,
+   "url": "https://www.dtnext.in/news/tamilnadu/egg-prices-at-all-time-high-in-namakkal"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "T1",
+   "title": "KKR Bid ₹25.2 Crore for a Foreign Player. Why Does He Get Only ₹18 Crore? | In Tamil",
+   "angle": "BCCI told teams the auction is 16 Dec in Goa. In 2025 KKR bid ₹25.20 crore for Cameron Green; as an overseas player he got ₹18 crore, ₹7.20 crore went to BCCI.",
+   "route": "R2",
+   "wallet_stake": true,
+   "pillar": "P4",
+   "vein": "sports",
+   "format": "long",
+   "timing": {
+    "kind": "NOW",
+    "peg": "IPL 2027 player auction in Goa",
+    "peg_date": "2026-12-16",
+    "publish_by": "2026-12-13",
+    "peg_type": "scheduled",
+    "status": "scheduled_ahead",
+    "measured": true,
+    "wiki_peak_views": 1110,
+    "peak_over_baseline": 2220.0,
+    "rise_days": 3,
+    "peak_date": "2026-11-11",
+    "wiki_article": "en:2027_Indian_Premier_League",
+    "signal": "Wikipedia 2027 IPL article: 198 a day on 5 Nov, peak 1,110 on 11 Nov (retentions and trades)",
+    "source_ids": [
+     "S10",
+     "S11",
+     "S6"
+    ]
+   },
+   "drivers": {
+    "D1": {
+     "score": 3,
+     "why": "Most guess the player gets the full bid; KKR paid ₹25.20 crore and Green gets ₹18 crore [S13]"
+    },
+    "D2": {
+     "score": 2,
+     "why": "Most Tamil homes watch IPL; the auction money is not paid by them directly"
+    },
+    "D3": {
+     "score": 1,
+     "why": "Big money, but not the viewer's own rupees; the 'you pay' link comes through tickets and subscriptions"
+    },
+    "D4": {
+     "score": 3,
+     "why": "BCCI, 10 franchises, the player, the welfare fund and the salary cap: a multi-player machine [S12][S14]"
+    },
+    "D5": {
+     "score": 3,
+     "why": "IPL is a mass Tamil passion, and the auction is its biggest off-season day [S11]"
+    },
+    "D6": {
+     "score": 3,
+     "why": "Flip: the bid is not the pay; ₹7.20 crore of Green's bid went to the BCCI [S13]"
+    },
+    "D7": {
+     "score": 2,
+     "why": "Awe at the sums, and a 'that is not fair' feeling"
+    },
+    "D8": {
+     "score": 3,
+     "why": "One-breath line: KKR paid ₹25.20 crore, Green got ₹18 crore [S13]"
+    },
+    "D9": {
+     "score": 1,
+     "why": "An Indian league; CSK lost that bidding war [S14]"
+    },
+    "D10": {
+     "score": 3,
+     "why": "Named players and a bidding war between KKR and CSK [S14]"
+    },
+    "D11": {
+     "score": 0,
+     "why": "No action for the viewer's money"
+    },
+    "D12": {
+     "score": 3,
+     "why": "Scheduled peak: the auction is on 16 Dec, 3 days after we publish [S11]"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 1,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0
+   },
+   "fit": {
+    "five_questions": {
+     "buy_use_love_fear": {
+      "yes": true,
+      "why": "IPL and CSK are a Tamil passion; most homes watch it"
+     },
+     "who_profits_3_players": {
+      "yes": true,
+      "why": "BCCI, franchises, players, the welfare fund, the broadcaster and the tax office"
+     },
+     "rupee_or_data_shock": {
+      "yes": true,
+      "why": "Bid ₹25.20 crore, pay ₹18 crore, ₹7.20 crore to the BCCI [S13][S14]"
+     },
+     "provable": {
+      "yes": true,
+      "why": "IPL's own regulations page and dated auction reports [S12][S13]"
+     },
+     "new_angle": {
+      "yes": true,
+      "why": "Our IPL video split the revenue; this one is the auction's money rules"
+     }
+    },
+    "foreign_or_unknown": false,
+    "pure_tech": false,
+    "repeat_of": "IPL Is NOT Cricket: ₹50,000 Crore Business Empire (8 May 2026)",
+    "new_angle_on_repeat": "the auction's money rules: why a bid is not the pay, the salary cap and where the extra goes; not the revenue split",
+    "why": "A money map of our biggest hit vein, on its biggest dated day"
+   },
+   "safety": {
+    "political_side": false,
+    "stock_tips": false,
+    "fan_war": false,
+    "defamation_risk": false,
+    "faith_or_tragedy_risk": false,
+    "why": "No team fights, no auction predictions, no betting or fantasy apps; only published rules and bids"
+   },
+   "data": {
+    "core_numbers_checkable": true,
+    "primary_source_ids": [
+     "S12"
+    ],
+    "why": "IPL's own regulations page (read) gives the ₹157 crore 2027 cap; the ₹18 crore cap is from two dated reports"
+   },
+   "saturation": {
+    "verdict": "NOT CHECKED",
+    "method": "not_checked",
+    "angle_fresh": true,
+    "angle_clearly_new": false,
+    "why": "Today's 12 YouTube searches were used; a web search showed under 5 Tamil videos to count. To count on 16 Nov"
+   },
+   "demand": {
+    "level": 2,
+    "evidence": [
+     {
+      "kind": "audience_theme",
+      "text": "IPL and cricket money (theme 17): IPL video comments with 274 and 204 likes; auction build-up news",
+      "source_ids": [
+       "S2"
+      ]
+     },
+     {
+      "kind": "news_volume",
+      "text": "16 Tamil and 40 English auction stories in the last 7 days (retentions, trades)",
+      "source_ids": [
+       "S6"
+      ]
+     }
+    ],
+    "outlier": {
+     "multiple": 21.8,
+     "title": "IPL Is NOT Cricket It's a ₹50,000 Crore Business Empire",
+     "channel": "NukeIt",
+     "date": "2026-05-08",
+     "source_ids": [
+      "S8"
+     ]
+    },
+    "why": "One ask kind plus our own IPL money video at 21.8x our usual"
+   },
+   "value": {
+    "viewer_gets": "On auction day they can read a bid and know what the player really takes home",
+    "values": [
+     "V1",
+     "V2",
+     "V5",
+     "V8",
+     "V10"
+    ],
+    "curiosity_point": "KKR bid ₹25.20 crore for Green. He gets ₹18 crore. Where did ₹7.20 crore go?",
+    "why_it_works": [
+     "Our IPL money video got 21.8x our usual views [S8]",
+     "KKR bid ₹25.20 crore; Green gets ₹18 crore; BCCI keeps ₹7.20 crore [S13]",
+     "BCCI told the teams: auction on 16 Dec in Goa, after we publish [S11]"
+    ],
+    "who_profits": "The BCCI keeps any overseas bid above the cap for its welfare fund; teams spend a purse inside a ₹157 crore salary cap; the player gets the rest, before tax",
+    "careful": "The ₹18 crore cap is for overseas players at mini auctions [S13]; recheck the date on 17 Nov.",
+    "stage": "not a deal"
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 3,
+     "system_size": 3,
+     "stake_moments": 2,
+     "twist": 3,
+     "characters": 3,
+     "data_density": 3,
+     "personal_payoff": 2
+    },
+    "script_scope": "One bid to one pay slip; purse, cap, BCCI fund; flip: the bid is not the pay; 5 chapters."
+   },
+   "source_ids": [
+    "S2",
+    "S6",
+    "S8",
+    "S9",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15"
+   ]
+  },
+  {
+   "id": "T2",
+   "title": "Your Repo-Linked Loan Follows RBI Within 3 Months. Your FD Doesn't Have To | In Tamil",
+   "angle": "RBI decides again on 4 Dec. Loans tied to RBI's rate must reset at least every 3 months; no rule makes your FD follow. Who earns from that gap?",
+   "route": "R2",
+   "wallet_stake": true,
+   "pillar": "P3",
+   "vein": "money_systems",
+   "format": "long",
+   "timing": {
+    "kind": "TIMELESS",
+    "daily_trigger": "Loans reset on a schedule all year; RBI's 4 Dec decision, 2 days before we publish, is only our opening"
+   },
+   "drivers": {
+    "D1": {
+     "score": 2,
+     "why": "Clear question: why does my EMI move before my FD?"
+    },
+    "D2": {
+     "score": 2,
+     "why": "Most families with a bank floating-rate loan or an FD meet it"
+    },
+    "D3": {
+     "score": 3,
+     "why": "A cost they pay without knowing who pockets the gap"
+    },
+    "D4": {
+     "score": 2,
+     "why": "RBI, the bank and you: a 3-player deal with the bank's spread in the middle"
+    },
+    "D5": {
+     "score": 2,
+     "why": "Banks, EMIs and FDs are familiar"
+    },
+    "D6": {
+     "score": 2,
+     "why": "Clear flip: a rule makes your loan reset; nothing makes your FD move [S17][S20]"
+    },
+    "D7": {
+     "score": 2,
+     "why": "Fair anger the rule book supports"
+    },
+    "D8": {
+     "score": 2,
+     "why": "Good fact: loans tied to RBI's rate reset at least every 3 months [S17]"
+    },
+    "D9": {
+     "score": 0,
+     "why": "No pride angle"
+    },
+    "D10": {
+     "score": 0,
+     "why": "No people"
+    },
+    "D11": {
+     "score": 2,
+     "why": "One clear action: check your loan's reset date and your FD's rate"
+    },
+    "D12": {
+     "score": 2,
+     "why": "Timeless; each RBI meeting brings it back [S16]"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 0,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0
+   },
+   "fit": {
+    "five_questions": {
+     "buy_use_love_fear": {
+      "yes": true,
+      "why": "Home, vehicle and gold loans and FDs are in most Tamil families"
+     },
+     "who_profits_3_players": {
+      "yes": true,
+      "why": "RBI, banks, borrowers, depositors"
+     },
+     "rupee_or_data_shock": {
+      "yes": true,
+      "why": "Repo 5.50% from 7 Oct [S16]; loans reset at least every 3 months [S17]"
+     },
+     "provable": {
+      "yes": true,
+      "why": "RBI's own minutes and circular, read 15 Nov 2026 [S16][S17]"
+     },
+     "new_angle": {
+      "yes": true,
+      "why": "Tamil repo videos say who is affected; none asks why loans move before FDs [S4]"
+     }
+    },
+    "foreign_or_unknown": false,
+    "pure_tech": false,
+    "repeat_of": "The Truth About Banks Nobody Explains (10 Oct 2026)",
+    "new_angle_on_repeat": "the speed gap between loan and deposit rates after RBI moves, not how banks create money",
+    "why": "A hidden bank-profit gap in two things our viewers own"
+   },
+   "safety": {
+    "political_side": false,
+    "stock_tips": false,
+    "fan_war": false,
+    "defamation_risk": false,
+    "faith_or_tragedy_risk": false,
+    "why": "We never guess RBI's decision and give no product or investment advice"
+   },
+   "data": {
+    "core_numbers_checkable": true,
+    "primary_source_ids": [
+     "S16",
+     "S17"
+    ],
+    "why": "RBI's MPC minutes (21 Oct 2026) and its 2019 circular, both read on rbi.org.in on 15 Nov 2026"
+   },
+   "saturation": {
+    "verdict": "SATURATED",
+    "method": "youtube_supply",
+    "angle_fresh": true,
+    "angle_clearly_new": true,
+    "numbers": {
+     "relevance": {
+      "n_tamil": 27,
+      "median_views_tamil": 565,
+      "max_views_tamil": 381296,
+      "n_tamil_100k": 2
+     },
+     "this_year": {
+      "n_tamil": 25,
+      "median_views_tamil": 530,
+      "max_views_tamil": 381296,
+      "n_tamil_100k": 2
+     }
+    },
+    "angle_overlap_max": 0.33,
+    "why": "25 Tamil repo videos this year all say who is affected; none asks why loans move before FDs (counted 15 Nov) [S4]",
+    "source_ids": [
+     "S4"
+    ]
+   },
+   "demand": {
+    "level": 2,
+    "evidence": [
+     {
+      "kind": "audience_theme",
+      "text": "Credit cards, EMIs, minimum due and loan rates (theme 8)",
+      "source_ids": [
+       "S2"
+      ]
+     },
+     {
+      "kind": "reddit",
+      "text": "r/personalfinanceindia, 11 Nov: 'Is a 7% FD still worth it when inflation eats 5%?'",
+      "source_ids": [
+       "S21"
+      ]
+     },
+     {
+      "kind": "news_volume",
+      "text": "Tamil news on 13 Nov: home loan EMIs to rise in December",
+      "source_ids": [
+       "S6"
+      ]
+     }
+    ],
+    "outlier": null,
+    "why": "Two kinds of asks; no outlier with a channel usual"
+   },
+   "value": {
+    "viewer_gets": "They check when their bank loan resets and ask why the FD rate for new deposits has not moved",
+    "values": [
+     "V1",
+     "V2",
+     "V3",
+     "V11"
+    ],
+    "curiosity_point": "RBI moves its rate. Why does a repo-linked EMI feel it within 3 months, but your FD may not?",
+    "why_it_works": [
+     "Loans tied to RBI's rate must reset at least every 3 months [S17]",
+     "RBI raised its rate to 5.50% on 7 Oct and meets 2 to 4 Dec [S16]",
+     "Banks have been slow to raise FD rates [S20]"
+    ],
+    "who_profits": "When RBI's rate rises, repo-linked loans pay the bank more within 3 months, while FD rates move at the bank's own pace; the gap widens the bank's margin for a while",
+    "careful": "Only bank loans tied to an outside rate like repo must reset in 3 months [S18]. We never guess RBI.",
+    "stage": "not a deal"
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 3,
+     "system_size": 2,
+     "stake_moments": 3,
+     "twist": 3,
+     "characters": 0,
+     "data_density": 3,
+     "personal_payoff": 3
+    },
+    "script_scope": "One family's loan and FD after RBI's 4 Dec call; RBI's rule book; flip: no rule for FDs; 5 chapters."
+   },
+   "source_ids": [
+    "S2",
+    "S4",
+    "S6",
+    "S16",
+    "S17",
+    "S18",
+    "S19",
+    "S20",
+    "S21"
+   ]
+  },
+  {
+   "id": "T3",
+   "title": "Tata Is NOT Owned by a Billionaire. Charity Trusts Own 66% of Tata Sons | In Tamil",
+   "angle": "Charity trusts own about 66% of Tata Sons, the holding company over the Tata brands; the SP group about 18.4%. RBI wants Tata Sons listed; the trusts oppose. Who really controls the Tata name?",
+   "route": "R2",
+   "wallet_stake": true,
+   "pillar": "P1",
+   "vein": "other",
+   "format": "long",
+   "timing": {
+    "kind": "TIMELESS",
+    "daily_trigger": "Tata products are in most Tamil homes; the listing fight keeps returning (22 Sep, 14 Nov)"
+   },
+   "drivers": {
+    "D1": {
+     "score": 2,
+     "why": "Clear question: who gets the profit from my Tata salt?"
+    },
+    "D2": {
+     "score": 2,
+     "why": "Tata salt, tea or Tanishq is in most Tamil homes"
+    },
+    "D3": {
+     "score": 1,
+     "why": "No direct cost to the viewer"
+    },
+    "D4": {
+     "score": 3,
+     "why": "Tata firms to Tata Sons to the trusts, the SP group and future share buyers [S23]"
+    },
+    "D5": {
+     "score": 2,
+     "why": "A widely known daily brand"
+    },
+    "D6": {
+     "score": 2,
+     "why": "Clear flip: a charity, not a billionaire, owns most of Tata Sons [S22]"
+    },
+    "D7": {
+     "score": 1,
+     "why": "Mild awe"
+    },
+    "D8": {
+     "score": 3,
+     "why": "One-breath line: trusts own 66% of Tata Sons [S22]"
+    },
+    "D9": {
+     "score": 1,
+     "why": "An Indian group"
+    },
+    "D10": {
+     "score": 2,
+     "why": "Named people with goals: Noel Tata, the SP group, the board [S23][S24]"
+    },
+    "D11": {
+     "score": 0,
+     "why": "No action for the viewer"
+    },
+    "D12": {
+     "score": 2,
+     "why": "Timeless; the listing fight keeps coming back"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 0,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0
+   },
+   "fit": {
+    "five_questions": {
+     "buy_use_love_fear": {
+      "yes": true,
+      "why": "Tata salt, tea, Tanishq and Titan are in most Tamil homes"
+     },
+     "who_profits_3_players": {
+      "yes": true,
+      "why": "Tata companies, Tata Sons, the Tata Trusts, the SP group, RBI"
+     },
+     "rupee_or_data_shock": {
+      "yes": true,
+      "why": "Trusts own 66% of Tata Sons [S22]"
+     },
+     "provable": {
+      "yes": true,
+      "why": "Tata's own page and dated reports [S22][S23][S24]"
+     },
+     "new_angle": {
+      "yes": true,
+      "why": "Tamil videos cover board fights; none follows your salt rupee to the trusts [S5]"
+     }
+    },
+    "foreign_or_unknown": false,
+    "pure_tech": false,
+    "repeat_of": null,
+    "new_angle_on_repeat": null,
+    "why": "A 'who really owns it' map of brands every Tamil home buys"
+   },
+   "safety": {
+    "political_side": false,
+    "stock_tips": false,
+    "fan_war": false,
+    "defamation_risk": false,
+    "faith_or_tragedy_risk": false,
+    "why": "We take no side in the listing fight and use only Tata's page and dated reports"
+   },
+   "data": {
+    "core_numbers_checkable": true,
+    "primary_source_ids": [
+     "S22"
+    ],
+    "why": "Tata group's own About page (read 15 Nov 2026) states the 66%"
+   },
+   "saturation": {
+    "verdict": "HOT",
+    "method": "youtube_supply",
+    "angle_fresh": true,
+    "angle_clearly_new": false,
+    "numbers": {
+     "relevance": {
+      "n_tamil": 3,
+      "median_views_tamil": 8051,
+      "max_views_tamil": 27162,
+      "n_tamil_100k": 0
+     },
+     "this_year": {
+      "n_tamil": 5,
+      "median_views_tamil": 27162,
+      "max_views_tamil": 226615,
+      "n_tamil_100k": 2
+     }
+    },
+    "angle_overlap_max": 0.5,
+    "why": "Only 3 Tamil long videos in the main search, 5 this year (2 over 1 lakh); none follows a Tata rupee to the trusts [S5]",
+    "source_ids": [
+     "S5"
+    ]
+   },
+   "demand": {
+    "level": 1,
+    "evidence": [
+     {
+      "kind": "audience_theme",
+      "text": "Who owns what, brand family maps (theme 11): 7 requests for parent companies",
+      "source_ids": [
+       "S2"
+      ]
+     },
+     {
+      "kind": "news_volume",
+      "text": "Listing remarks on 14 Nov",
+      "source_ids": [
+       "S23"
+      ]
+     }
+    ],
+    "outlier": null,
+    "why": "One ask kind; no Tamil outlier with a channel usual"
+   },
+   "value": {
+    "viewer_gets": "They learn who controls Tata, and that the listed Tata brands have many other owners too",
+    "values": [
+     "V1",
+     "V2",
+     "V5",
+     "V8"
+    ],
+    "curiosity_point": "Everyone calls it the Tata family company. So why do charity trusts own two thirds?",
+    "why_it_works": [
+     "Tata's own page: trusts own 66% of Tata Sons [S22]",
+     "'Who owns what' maps are a top Tamil viewer theme [S2]",
+     "The listing fight is in the news again (14 Nov) [S23]"
+    ],
+    "who_profits": "Tata companies pay dividends to Tata Sons; about two-thirds of Tata Sons is owned by the Tata Trusts and about 18.4% by the SP group, which backs a listing",
+    "careful": "No listing date; the board voted on 17 Sep to take steps to list [S24]; trusts oppose. No side.",
+    "stage": "not a deal"
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 3,
+     "system_size": 3,
+     "stake_moments": 1,
+     "twist": 2,
+     "characters": 3,
+     "data_density": 3,
+     "personal_payoff": 2
+    },
+    "script_scope": "Tata Sons' owners; 10+ company numbers; flip: charity controls the holding company; 5 chapters."
+   },
+   "source_ids": [
+    "S2",
+    "S5",
+    "S22",
+    "S23",
+    "S24"
+   ]
+  },
+  {
+   "id": "T4",
+   "title": "Jio Is Selling You Protection From Jio's Own Prices | In Tamil",
+   "angle": "Jio charges ₹300 to lock your plan's price till 5 Sept 2027. Only Jio can raise Jio's price. Why pay the seller to protect you from the seller?",
+   "route": "R2",
+   "wallet_stake": true,
+   "pillar": "P2",
+   "vein": "tech_startups",
+   "format": "long",
+   "timing": {
+    "kind": "TIMELESS",
+    "daily_trigger": "Every phone user recharges every month; tariff talk keeps coming back"
+   },
+   "drivers": {
+    "D1": {
+     "score": 3,
+     "why": "Why pay a company to protect you from that same company? Most guesses will be wrong"
+    },
+    "D2": {
+     "score": 3,
+     "why": "Almost every Tamil adult recharges a phone every month"
+    },
+    "D3": {
+     "score": 2,
+     "why": "₹300 now plus a monthly bill they knowingly pay [S25]"
+    },
+    "D4": {
+     "score": 2,
+     "why": "Jio, its rivals, new connections through vouchers, and you"
+    },
+    "D5": {
+     "score": 2,
+     "why": "A daily service everyone knows"
+    },
+    "D6": {
+     "score": 3,
+     "why": "Flip: a fee to stop a price rise only the seller can make [S25]"
+    },
+    "D7": {
+     "score": 2,
+     "why": "Mild anger at being nudged to pay early"
+    },
+    "D8": {
+     "score": 2,
+     "why": "Retellable line: Jio sells insurance against Jio"
+    },
+    "D9": {
+     "score": 0,
+     "why": "No pride angle"
+    },
+    "D10": {
+     "score": 1,
+     "why": "Companies more than people"
+    },
+    "D11": {
+     "score": 2,
+     "why": "One clear action: decide if ₹300 is worth it"
+    },
+    "D12": {
+     "score": 2,
+     "why": "Stays true until 5 Sept 2027 [S25]"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 0,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0
+   },
+   "fit": {
+    "five_questions": {
+     "buy_use_love_fear": {
+      "yes": true,
+      "why": "Every Tamil family pays a phone bill"
+     },
+     "who_profits_3_players": {
+      "yes": true,
+      "why": "Jio, rival telcos, new connections and users"
+     },
+     "rupee_or_data_shock": {
+      "yes": true,
+      "why": "₹300 now to lock a plan's price till 5 Sept 2027 [S25]"
+     },
+     "provable": {
+      "yes": true,
+      "why": "Jio's own Prime page, read 15 Nov 2026 [S25]"
+     },
+     "new_angle": {
+      "yes": true,
+      "why": "Not 'should you buy it'; why a seller sells a guard against itself"
+     }
+    },
+    "foreign_or_unknown": false,
+    "pure_tech": false,
+    "repeat_of": null,
+    "new_angle_on_repeat": null,
+    "why": "Marketing psychology on a bill every Tamil family pays"
+   },
+   "safety": {
+    "political_side": false,
+    "stock_tips": false,
+    "fan_war": false,
+    "defamation_risk": false,
+    "faith_or_tragedy_risk": false,
+    "why": "No advice to buy or skip; no tariff predictions; only Jio's own terms"
+   },
+   "data": {
+    "core_numbers_checkable": true,
+    "primary_source_ids": [
+     "S25"
+    ],
+    "why": "Jio's own Prime page (read 15 Nov 2026) gives the fee, the end date and the voucher rules"
+   },
+   "saturation": {
+    "verdict": "NOT CHECKED",
+    "method": "not_checked",
+    "angle_fresh": true,
+    "angle_clearly_new": false,
+    "why": "Today's 12 YouTube searches were used; a web search showed under 5 Tamil videos to count. To count on 16 Nov"
+   },
+   "demand": {
+    "level": 2,
+    "evidence": [
+     {
+      "kind": "audience_theme",
+      "text": "'Free first, pay later', the Jio playbook (theme 6): comments with 177 and 105 likes",
+      "source_ids": [
+       "S2"
+      ]
+     }
+    ],
+    "outlier": {
+     "multiple": 2.05,
+     "title": "JioPC: A Computer for ₹11 a Day? #tamil",
+     "channel": "NukeIt (Shorts)",
+     "date": "2026-10-13",
+     "source_ids": [
+      "S8"
+     ]
+    },
+    "why": "One ask kind plus our JioPC Short at about 2x our usual Short"
+   },
+   "value": {
+    "viewer_gets": "They spot the 'pay now so it won't rise' trick when any app asks for money upfront",
+    "values": [
+     "V1",
+     "V2",
+     "V5",
+     "V11"
+    ],
+    "curiosity_point": "Only Jio decides Jio's price. So why pay Jio ₹300 to stop it rising?",
+    "why_it_works": [
+     "₹300 locks your plan price till 5 Sept 2027, on Jio's own page [S25]",
+     "'Free first, pay later' is a top Tamil viewer theme [S2]",
+     "Our JioPC Short got about 2x our usual Short [S8]"
+    ],
+    "who_profits": "Jio gets ₹300 upfront and users who stay put; its ₹100 vouchers work only on new Jio, JioHome or JioPC connections",
+    "careful": "No hike is announced; we never say when or how much prices rise [S26]. No advice to buy.",
+    "stage": "not a deal"
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 3,
+     "system_size": 3,
+     "stake_moments": 2,
+     "twist": 3,
+     "characters": 2,
+     "data_density": 3,
+     "personal_payoff": 2
+    },
+    "script_scope": "Ten years of Jio prices, free to Prime; 8+ numbers; flip: a fee to stop a fee; 5 chapters."
+   },
+   "source_ids": [
+    "S2",
+    "S8",
+    "S25",
+    "S26"
+   ]
+  },
+  {
+   "id": "T5",
+   "title": "Surf Excel ₹235 to ₹245. Why Brands Raise Prices in Small Steps | In Tamil",
+   "angle": "HUL raised Surf Excel Quick Wash 1 kg from ₹235 to ₹245; other packs rose ₹1 to ₹10. Why brands raise prices in small steps we barely notice.",
+   "route": "R2",
+   "wallet_stake": true,
+   "pillar": "P2",
+   "vein": "fmcg_food_retail",
+   "format": "short",
+   "timing": {
+    "kind": "TIMELESS",
+    "daily_trigger": "Daily brands keep raising prices a few rupees at a time; Dabur has signalled more [S28]"
+   },
+   "drivers": {
+    "D1": {
+     "score": 2,
+     "why": "Clear question: why raise a price ₹5 or ₹10 at a time?"
+    },
+    "D2": {
+     "score": 3,
+     "why": "Almost every home buys detergent"
+    },
+    "D3": {
+     "score": 2,
+     "why": "A cost they pay knowingly"
+    },
+    "D4": {
+     "score": 1,
+     "why": "One trick: small steps under the price we notice"
+    },
+    "D5": {
+     "score": 2,
+     "why": "Surf Excel is a daily brand"
+    },
+    "D6": {
+     "score": 2,
+     "why": "Clear flip: small steps are chosen so we barely notice"
+    },
+    "D7": {
+     "score": 2,
+     "why": "Mild fair anger"
+    },
+    "D8": {
+     "score": 2,
+     "why": "Good fact: Surf Excel Quick Wash 1 kg, ₹235 to ₹245 [S27]"
+    },
+    "D9": {
+     "score": 0,
+     "why": "No pride angle"
+    },
+    "D10": {
+     "score": 0,
+     "why": "No people"
+    },
+    "D11": {
+     "score": 1,
+     "why": "Awareness"
+    },
+    "D12": {
+     "score": 1,
+     "why": "News from October; price rounds keep coming"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 0,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 1,
+    "unclear": 0
+   },
+   "fit": {
+    "five_questions": {
+     "buy_use_love_fear": {
+      "yes": true,
+      "why": "Every home buys detergent"
+     },
+     "who_profits_3_players": {
+      "yes": true,
+      "why": "HUL, distributors, shops, you"
+     },
+     "rupee_or_data_shock": {
+      "yes": true,
+      "why": "Surf Excel Quick Wash 1 kg: ₹235 to ₹245 [S27][S28]"
+     },
+     "provable": {
+      "yes": true,
+      "why": "Price lists and HUL's results are public"
+     },
+     "new_angle": {
+      "yes": true,
+      "why": "A small-steps pricing Short, not our shrinkflation video"
+     }
+    },
+    "foreign_or_unknown": false,
+    "pure_tech": false,
+    "repeat_of": null,
+    "new_angle_on_repeat": null,
+    "why": "Marketing psychology on a daily brand, our Shorts lane"
+   },
+   "safety": {
+    "political_side": false,
+    "stock_tips": false,
+    "fan_war": false,
+    "defamation_risk": false,
+    "faith_or_tragedy_risk": false,
+    "why": "We say what changed and why brands do it; no claim of cheating"
+   },
+   "data": {
+    "core_numbers_checkable": true,
+    "primary_source_ids": [
+     "S29"
+    ],
+    "why": "HUL's own results and price lists are the primary; not read yet"
+   },
+   "saturation": {
+    "verdict": "NOT CHECKED",
+    "method": "not_checked",
+    "angle_fresh": true,
+    "angle_clearly_new": false,
+    "why": "YouTube cap used on 15 Nov and again today; to count on 16 Nov"
+   },
+   "demand": {
+    "level": 1,
+    "evidence": [
+     {
+      "kind": "audience_theme",
+      "text": "Pack-size and shrinkflation tricks (theme 3) and price rise (theme 2)",
+      "source_ids": [
+       "S2"
+      ]
+     }
+    ],
+    "outlier": null,
+    "why": "One kind of ask: the audience themes on pack size and price rise"
+   },
+   "value": {
+    "viewer_gets": "They spot small price steps on daily brands and check the MRP before they buy",
+    "values": [
+     "V1",
+     "V2"
+    ],
+    "curiosity_point": "Why do brands raise prices ₹5 or ₹10 at a time, not all at once?",
+    "why_it_works": [
+     "Surf Excel Quick Wash 1 kg went from ₹235 to ₹245 [S27]",
+     "Price tricks are a top viewer theme [S2]"
+    ],
+    "who_profits": "The brand protects its margin a few rupees at a time, so most buyers do not switch",
+    "careful": "No report dates the new MRP, so we never say when it came; HUL cites input costs [S28].",
+    "stage": "not a deal"
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 1,
+     "system_size": 1,
+     "stake_moments": 1,
+     "twist": 1,
+     "characters": 0,
+     "data_density": 1,
+     "personal_payoff": 1
+    },
+    "script_scope": "One pack, two prices, one small-steps trick; 60 seconds."
+   },
+   "source_ids": [
+    "S2",
+    "S27",
+    "S28",
+    "S29"
+   ]
+  },
+  {
+   "id": "T6",
+   "title": "Namakkal Sets Your Egg Price Every Morning. Why Is It Only a 'Suggestion'? | In Tamil",
+   "angle": "A committee in Namakkal posts one 'suggested' egg price every day and says it is not mandatory. Yet farms, traders and shops across the south move with it.",
+   "route": "R1",
+   "wallet_stake": true,
+   "pillar": "P3",
+   "vein": "fmcg_food_retail",
+   "format": "short",
+   "timing": {
+    "kind": "TIMELESS",
+    "daily_trigger": "Egg demand rises every winter; last December Namakkal's price hit a record and stayed firm till Pongal [S31]"
+   },
+   "drivers": {
+    "D1": {
+     "score": 3,
+     "why": "Most think the shop sets the price; it is set in Namakkal each day [S30]"
+    },
+    "D2": {
+     "score": 3,
+     "why": "Most Tamil homes buy eggs every week"
+    },
+    "D3": {
+     "score": 2,
+     "why": "A cost they pay knowingly; who sets it is hidden"
+    },
+    "D4": {
+     "score": 2,
+     "why": "The committee, farms, traders, feed makers and shops"
+    },
+    "D5": {
+     "score": 2,
+     "why": "A daily food everyone knows"
+    },
+    "D6": {
+     "score": 2,
+     "why": "Clear flip: the price is only a 'suggestion', yet the trade follows it [S30]"
+    },
+    "D7": {
+     "score": 1,
+     "why": "Mild interest"
+    },
+    "D8": {
+     "score": 3,
+     "why": "One-breath line: your egg price is set in Namakkal every morning"
+    },
+    "D9": {
+     "score": 2,
+     "why": "Namakkal, a Tamil town, is the south's egg hub"
+    },
+    "D10": {
+     "score": 1,
+     "why": "Mostly faceless farms and a committee"
+    },
+    "D11": {
+     "score": 1,
+     "why": "Awareness"
+    },
+    "D12": {
+     "score": 2,
+     "why": "Every winter brings it back [S31]"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 0,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 1,
+    "unclear": 0
+   },
+   "fit": {
+    "five_questions": {
+     "buy_use_love_fear": {
+      "yes": true,
+      "why": "Eggs are in most Tamil kitchens and school meals"
+     },
+     "who_profits_3_players": {
+      "yes": true,
+      "why": "The egg committee, farms, traders, feed makers, shops"
+     },
+     "rupee_or_data_shock": {
+      "yes": true,
+      "why": "₹6.25 an egg at the farm gate, a record, 15 Dec 2025 [S31]"
+     },
+     "provable": {
+      "yes": true,
+      "why": "The committee's own daily rate sheet and dated reports [S30][S31]"
+     },
+     "new_angle": {
+      "yes": true,
+      "why": "Not how to start a poultry farm; who sets the price you pay"
+     }
+    },
+    "foreign_or_unknown": false,
+    "pure_tech": false,
+    "repeat_of": null,
+    "new_angle_on_repeat": null,
+    "why": "A hidden price-setting system behind a daily Tamil food, with a Tamil Nadu hub"
+   },
+   "safety": {
+    "political_side": false,
+    "stock_tips": false,
+    "fan_war": false,
+    "defamation_risk": false,
+    "faith_or_tragedy_risk": false,
+    "why": "We name no trader or farm; we explain the committee's own words and dated prices"
+   },
+   "data": {
+    "core_numbers_checkable": true,
+    "primary_source_ids": [
+     "S30"
+    ],
+    "why": "The egg committee's own rate sheet (read 15 Nov 2026) says its prices are suggestive, not mandatory"
+   },
+   "saturation": {
+    "verdict": "NOT CHECKED",
+    "method": "not_checked",
+    "angle_fresh": true,
+    "angle_clearly_new": false,
+    "why": "Today's 12 YouTube searches were used; a web search showed no Tamil videos to count. To count on 16 Nov"
+   },
+   "demand": {
+    "level": 1,
+    "evidence": [
+     {
+      "kind": "audience_theme",
+      "text": "Price rise, where my money goes (theme 2): rice, milk, cylinder and food",
+      "source_ids": [
+       "S2"
+      ]
+     },
+     {
+      "kind": "news_volume",
+      "text": "Tamil news on 10 and 14 Nov: egg and chicken prices may rise in December (industry warning)",
+      "source_ids": [
+       "S6"
+      ]
+     }
+    ],
+    "outlier": null,
+    "why": "One ask kind; a viewer joked that eggs climb like gold (15 Nov comments), not counted as an ask"
+   },
+   "value": {
+    "viewer_gets": "They learn who sets the farm egg price each day and what moves it",
+    "values": [
+     "V1",
+     "V2",
+     "V6"
+    ],
+    "curiosity_point": "Your egg price is set in Namakkal every morning. By whom, and why only a 'suggestion'?",
+    "why_it_works": [
+     "The egg committee calls its daily price only a suggestion [S30]",
+     "Namakkal's farm egg price hit ₹6.40 on 22 Dec 2025 [S36]",
+     "Feed maize went from ₹22 to about ₹30 a kg by Aug 2026 [S32]"
+    ],
+    "who_profits": "The committee's daily rate sets the trade; feed makers take most of a farm's cost; traders and shops add their margins on top",
+    "careful": "Farm price, not shop price; prices move daily, so we quote the sheet on script day [S30].",
+    "stage": "not a deal"
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 2,
+     "system_size": 2,
+     "stake_moments": 1,
+     "twist": 2,
+     "characters": 0,
+     "data_density": 2,
+     "personal_payoff": 1
+    },
+    "script_scope": "One egg's price, set in Namakkal each morning; flip: it is only a suggestion; 60 seconds."
+   },
+   "source_ids": [
+    "S2",
+    "S3",
+    "S6",
+    "S30",
+    "S31",
+    "S32"
+   ]
+  },
+  {
+   "id": "T7",
+   "title": "Margazhi Season: Who Earns From Chennai's December Kutcheris? | In Tamil",
+   "angle": "From sabha tickets to the famous canteens: who earns from Chennai's music season, mid December to January.",
+   "route": "R1",
+   "wallet_stake": true,
+   "pillar": "P4",
+   "vein": "other",
+   "format": "long",
+   "timing": {
+    "kind": "TIMELESS",
+    "daily_trigger": "The season runs from mid December to mid January every year [S7]"
+   },
+   "drivers": {
+    "D1": {
+     "score": 2,
+     "why": "Clear question: who earns from a kutcheri?"
+    },
+    "D2": {
+     "score": 1,
+     "why": "One segment of Chennai goes to sabhas; most Tamil homes do not"
+    },
+    "D3": {
+     "score": 1,
+     "why": "Small ticket and canteen spends"
+    },
+    "D4": {
+     "score": 2,
+     "why": "Sabhas, artists, sponsors, caterers"
+    },
+    "D5": {
+     "score": 1,
+     "why": "Known to one segment"
+    },
+    "D6": {
+     "score": 1,
+     "why": "Mildly interesting fact"
+    },
+    "D7": {
+     "score": 1,
+     "why": "Mild interest"
+    },
+    "D8": {
+     "score": 2,
+     "why": "Good fact about canteen crowds"
+    },
+    "D9": {
+     "score": 2,
+     "why": "Tamil cultural pride"
+    },
+    "D10": {
+     "score": 1,
+     "why": "Faceless sabhas"
+    },
+    "D11": {
+     "score": 0,
+     "why": "No action"
+    },
+    "D12": {
+     "score": 3,
+     "why": "The season runs through our publish window [S7]"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 0,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0
+   },
+   "fit": {
+    "five_questions": {
+     "buy_use_love_fear": {
+      "yes": true,
+      "why": "Chennai music lovers pay for tickets and canteen meals"
+     },
+     "who_profits_3_players": {
+      "yes": true,
+      "why": "Sabhas, artists, sponsors, caterers"
+     },
+     "rupee_or_data_shock": {
+      "yes": true,
+      "why": "Ticket and canteen prices"
+     },
+     "provable": {
+      "yes": true,
+      "why": "Sabha schedules and price lists are public [S35]"
+     },
+     "new_angle": {
+      "yes": true,
+      "why": "Tamil videos cover concerts, not the money"
+     }
+    },
+    "foreign_or_unknown": false,
+    "pure_tech": false,
+    "repeat_of": null,
+    "new_angle_on_repeat": null,
+    "why": "A December Tamil season, but for a small slice of our viewers"
+   },
+   "safety": {
+    "political_side": false,
+    "stock_tips": false,
+    "fan_war": false,
+    "defamation_risk": false,
+    "faith_or_tragedy_risk": false,
+    "why": "We would never question the art or the artists"
+   },
+   "data": {
+    "core_numbers_checkable": false,
+    "primary_source_ids": [
+     "S7"
+    ],
+    "why": "Sabha accounts are not public; only schedules and ticket prices"
+   },
+   "saturation": {
+    "verdict": "NOT CHECKED",
+    "method": "not_checked",
+    "angle_fresh": true,
+    "angle_clearly_new": false,
+    "why": "Not checked: it fails the money link to our viewers first"
+   },
+   "demand": {
+    "level": 0,
+    "evidence": [],
+    "outlier": null,
+    "why": "No viewer asks found"
+   },
+   "value": {
+    "viewer_gets": "A look at the money behind the December season",
+    "values": [
+     "V1",
+     "V6"
+    ],
+    "curiosity_point": "Who earns more from the season: the singer or the canteen?",
+    "why_it_works": [
+     "The season runs mid Dec to mid Jan [S7]"
+    ],
+    "who_profits": "Sabhas sell tickets and stalls, sponsors buy names, caterers run canteens, artists earn fees",
+    "careful": "Small slice of viewers; sabha accounts are not public.",
+    "stage": "not a deal"
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 2,
+     "system_size": 2,
+     "stake_moments": 1,
+     "twist": 1,
+     "characters": 1,
+     "data_density": 1,
+     "personal_payoff": 1
+    },
+    "script_scope": "Few public numbers; a Short at most."
+   },
+   "source_ids": [
+    "S7",
+    "S35"
+   ]
+  },
+  {
+   "id": "T8",
+   "title": "A Cyclone Is Coming. If Chennai Floods, Who Pays? | In Tamil",
+   "angle": "A low-pressure area is the top Tamil Nadu search today. If Chennai floods, who pays: insurers, the state or you?",
+   "route": "R1",
+   "wallet_stake": true,
+   "pillar": "P4",
+   "vein": "other",
+   "format": "long",
+   "timing": {
+    "kind": "NOW",
+    "peg": "Low-pressure area in the Bay of Bengal; may become a cyclone near Chennai",
+    "peg_date": "2026-11-15",
+    "publish_by": "2026-12-06",
+    "peg_type": "sudden",
+    "status": "rising",
+    "measured": false,
+    "trends_traffic": 2000,
+    "signal": "Google Trends Tamil Nadu 2,000+ on 15 Nov; no curve measured",
+    "source_ids": [
+     "S1",
+     "S33"
+    ]
+   },
+   "drivers": {
+    "D1": {
+     "score": 2,
+     "why": "Clear question: who pays when Chennai floods?"
+    },
+    "D2": {
+     "score": 2,
+     "why": "Chennai homes, not all of Tamil Nadu"
+    },
+    "D3": {
+     "score": 2,
+     "why": "Repairs and insurance they know they pay"
+    },
+    "D4": {
+     "score": 2,
+     "why": "Insurers, the state, builders, you"
+    },
+    "D5": {
+     "score": 2,
+     "why": "Monsoon fear is familiar"
+    },
+    "D6": {
+     "score": 1,
+     "why": "Mild flip"
+    },
+    "D7": {
+     "score": 2,
+     "why": "Worry"
+    },
+    "D8": {
+     "score": 1,
+     "why": "Little to retell"
+    },
+    "D9": {
+     "score": 0,
+     "why": "No pride"
+    },
+    "D10": {
+     "score": 1,
+     "why": "Faceless"
+    },
+    "D11": {
+     "score": 1,
+     "why": "Awareness"
+    },
+    "D12": {
+     "score": 1,
+     "why": "A sudden event; it may not happen at all"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 1,
+    "policy_or_politics_debate": 0,
+    "news_peg": 1,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0
+   },
+   "fit": {
+    "five_questions": {
+     "buy_use_love_fear": {
+      "yes": true,
+      "why": "Chennai families fear floods"
+     },
+     "who_profits_3_players": {
+      "yes": true,
+      "why": "Insurers, the state, builders, residents"
+     },
+     "rupee_or_data_shock": {
+      "yes": true,
+      "why": "Flood loss numbers, if a flood happens"
+     },
+     "provable": {
+      "yes": true,
+      "why": "Only after the event"
+     },
+     "new_angle": {
+      "yes": true,
+      "why": "Not a weather report"
+     }
+    },
+    "foreign_or_unknown": false,
+    "pure_tech": false,
+    "repeat_of": null,
+    "new_angle_on_repeat": null,
+    "why": "A real Chennai worry, but the story needs a flood that has not happened"
+   },
+   "safety": {
+    "political_side": false,
+    "stock_tips": false,
+    "fan_war": false,
+    "defamation_risk": false,
+    "faith_or_tragedy_risk": false,
+    "why": "A video now would bet on a flood; we make it only if one happens"
+   },
+   "data": {
+    "core_numbers_checkable": false,
+    "primary_source_ids": [
+     "S33"
+    ],
+    "why": "No flood, no numbers yet"
+   },
+   "saturation": {
+    "verdict": "NOT CHECKED",
+    "method": "not_checked",
+    "angle_fresh": false,
+    "angle_clearly_new": false,
+    "why": "Not checked: it fails the safety gate first"
+   },
+   "demand": {
+    "level": 1,
+    "evidence": [
+     {
+      "kind": "trends",
+      "text": "The low-pressure area is the top Tamil Nadu search on 15 Nov (2,000+)",
+      "source_ids": [
+       "S1"
+      ]
+     }
+    ],
+    "outlier": null,
+    "why": "A search spike, not an ask for a money video"
+   },
+   "value": {
+    "viewer_gets": "Who pays after a flood",
+    "values": [
+     "V1",
+     "V3"
+    ],
+    "curiosity_point": "If Chennai floods, who pays for it?",
+    "why_it_works": [
+     "The low-pressure area is the top Tamil Nadu search today [S1]"
+    ],
+    "who_profits": "Insurers, contractors and the state budget, after a flood",
+    "careful": "Only if a flood really happens; no forecasts [S7].",
+    "stage": "not a deal"
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 2,
+     "system_size": 2,
+     "stake_moments": 2,
+     "twist": 1,
+     "characters": 1,
+     "data_density": 1,
+     "personal_payoff": 1
+    },
+    "script_scope": "Needs an event first; not enough today."
+   },
+   "source_ids": [
+    "S1",
+    "S7",
+    "S33"
+   ]
+  },
+  {
+   "id": "T9",
+   "title": "Anirudh and Kavya Maran's Wedding: Did It Really Cost ₹100 Crore? | In Tamil",
+   "angle": "A celebrity wedding cost story is doing the rounds with a question mark. Is there a money system behind it, or only a rumour?",
+   "route": "R1",
+   "wallet_stake": false,
+   "pillar": "P1",
+   "vein": "cinema_celebrity",
+   "format": "long",
+   "timing": {
+    "kind": "NOW",
+    "peg": "Reports ask if a celebrity wedding cost ₹100 crore",
+    "peg_date": "2026-11-14",
+    "publish_by": "2026-12-06",
+    "peg_type": "person",
+    "status": "rising",
+    "measured": false,
+    "signal": "One headline with a question mark; no curve measured",
+    "source_ids": [
+     "S34"
+    ]
+   },
+   "drivers": {
+    "D1": {
+     "score": 2,
+     "why": "Clear question: did it really cost that much?"
+    },
+    "D2": {
+     "score": 1,
+     "why": "About famous people, not the viewer's own money"
+    },
+    "D3": {
+     "score": 0,
+     "why": "No viewer money"
+    },
+    "D4": {
+     "score": 1,
+     "why": "One spender"
+    },
+    "D5": {
+     "score": 3,
+     "why": "Two famous Tamil names"
+    },
+    "D6": {
+     "score": 1,
+     "why": "Mild"
+    },
+    "D7": {
+     "score": 1,
+     "why": "Mild"
+    },
+    "D8": {
+     "score": 2,
+     "why": "Gossip people retell"
+    },
+    "D9": {
+     "score": 1,
+     "why": "Tamil celebrities"
+    },
+    "D10": {
+     "score": 3,
+     "why": "Named people"
+    },
+    "D11": {
+     "score": 0,
+     "why": "No action"
+    },
+    "D12": {
+     "score": 0,
+     "why": "Gossip fades in days"
+    }
+   },
+   "flags": {
+    "tips_or_warning_list": 0,
+    "forecast": 0,
+    "policy_or_politics_debate": 0,
+    "news_peg": 1,
+    "pity_or_sadness": 0,
+    "fits_in_60_seconds": 0,
+    "unclear": 0
+   },
+   "fit": {
+    "five_questions": {
+     "buy_use_love_fear": {
+      "yes": false,
+      "why": "Viewers do not buy or use it"
+     },
+     "who_profits_3_players": {
+      "yes": false,
+      "why": "No money system, one family's spend"
+     },
+     "rupee_or_data_shock": {
+      "yes": false,
+      "why": "₹100 crore is only a question in a headline [S34]"
+     },
+     "provable": {
+      "yes": false,
+      "why": "No bills or filings; a rumour"
+     },
+     "new_angle": {
+      "yes": false,
+      "why": "Theme 23 says celebrity wedding costs are short-lived"
+     }
+    },
+    "foreign_or_unknown": false,
+    "pure_tech": false,
+    "repeat_of": null,
+    "new_angle_on_repeat": null,
+    "why": "Celebrity gossip, not our niche"
+   },
+   "safety": {
+    "political_side": false,
+    "stock_tips": false,
+    "fan_war": false,
+    "defamation_risk": false,
+    "faith_or_tragedy_risk": false,
+    "why": "We would not repeat a rumour about private spending"
+   },
+   "data": {
+    "core_numbers_checkable": false,
+    "primary_source_ids": [],
+    "why": "Only a headline with a question mark"
+   },
+   "saturation": {
+    "verdict": "NOT CHECKED",
+    "method": "not_checked",
+    "angle_fresh": false,
+    "angle_clearly_new": false,
+    "why": "Not checked: it fails Step 1"
+   },
+   "demand": {
+    "level": 0,
+    "evidence": [],
+    "outlier": null,
+    "why": "No asks; theme 23 says skip or Short only"
+   },
+   "value": {
+    "viewer_gets": "Gossip with no use for their money",
+    "values": [
+     "V12"
+    ],
+    "curiosity_point": "Did a celebrity wedding really cost ₹100 crore?",
+    "why_it_works": [
+     "One headline asked it on 14 Nov [S34]"
+    ],
+    "who_profits": "Wedding planners and venues, if the number were true",
+    "careful": "Unproven; private spending.",
+    "stage": "not a deal"
+   },
+   "scope": {
+    "sit": {
+     "question_ladder": 1,
+     "system_size": 1,
+     "stake_moments": 0,
+     "twist": 1,
+     "characters": 3,
+     "data_density": 0,
+     "personal_payoff": 0
+    },
+    "script_scope": "One rumour; not enough for 10 minutes."
+   },
+   "source_ids": [
+    "S34"
+   ]
+  }
+ ]
+}
